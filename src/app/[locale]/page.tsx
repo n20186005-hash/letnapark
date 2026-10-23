@@ -18,6 +18,7 @@ import Gallery from '@/components/Gallery';
 import Reviews from '@/components/Reviews';
 import FaqSection from '@/components/FaqSection';
 import Footer from '@/components/Footer';
+import TopicLinks from '@/components/TopicLinks';
 
 // Order follows the way visitors actually plan the trip: what it is → where to stand
 // → where it is → history → practicalities → travel → events → photos → more.
@@ -50,6 +51,7 @@ export default async function HomePage({
         <Gallery />
         <Reviews />
         <FaqSection />
+        <TopicLinks locale={locale} />
       </main>
       <Footer />
     </>

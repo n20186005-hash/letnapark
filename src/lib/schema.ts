@@ -62,3 +62,48 @@ export function ratingLabelParts(countFormatted: string, syncedAt: string) {
     syncedAt,
   };
 }
+
+// BreadcrumbList for a topic guide: Home → topic.
+export function buildTopicBreadcrumbJsonLd(locale: string, slug: string, name: string) {
+  return {
+    '@context': 'https://schema.org',
+    '@type': 'BreadcrumbList',
+    itemListElement: [
+      {
+        '@type': 'ListItem',
+        position: 1,
+        name: 'Letná Park',
+        item: localizedPath(locale),
+      },
+      {
+        '@type': 'ListItem',
+        position: 2,
+        name,
+        item: localizedPath(locale, `/${slug}`),
+      },
+    ],
+  };
+}
+
+// WebPage node for a topic guide. It points at the site-level attraction entity so
+// every language version is understood to be about the same place.
+export function buildTopicWebPageJsonLd(
+  locale: string,
+  slug: string,
+  name: string,
+  description: string,
+  htmlLang: string
+) {
+  return {
+    '@context': 'https://schema.org',
+    '@type': 'WebPage',
+    '@id': localizedPath(locale, `/${slug}#webpage`),
+    name,
+    description,
+    url: localizedPath(locale, `/${slug}`),
+    inLanguage: htmlLang,
+    isPartOf: { '@id': SITE_URL },
+    about: { '@id': `${SITE_URL}#attraction` },
+    primaryImageOfPage: { '@id': `${SITE_URL}#attraction` },
+  };
+}

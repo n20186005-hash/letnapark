@@ -48,6 +48,18 @@ export const OFFICIAL_LINKS = {
   czechTourism: 'https://www.visitczechia.com/en-uk',
   czechTourismCs: 'https://www.visitczechia.com/cs-cz',
   prague7: 'https://www.praha7.cz/',
+  // Official public transport authority (journey planner and live disruptions).
+  pid: 'https://pid.cz/en/travel-information/pid-mobile-app/',
+  // Prague Castle administration.
+  pragueCastle: 'https://www.hrad.cz/en',
+  // Landmark detail pages on Prague City Tourism.
+  charlesBridge: 'https://prague.eu/en/location/charles-bridge/',
+  oldTownSquare: 'https://prague.eu/en/location/old-town-square/',
+  // Operators of the park facilities.
+  letenskyZamecek: 'https://www.letenskyzamecek.cz/',
+  ntm: 'https://www.ntm.cz/',
+  nzm: 'https://www.nzm.cz/',
+  letniLetna: 'https://letniletna.cz/',
 } as const;
 
 export const MAP_EMBED_SRC = 'https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d9104.82363201352!2d14.405755893579105!3d50.09598640000001!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x470b94db7467266d%3A0x945bf38ff60c58da!2sLetna%20Park!5e1!3m2!1s2112!2s!4v1787895519956!5m2!1s2112!2s';

@@ -1,7 +1,7 @@
 {
   "meta": {
-    "title": "布拉格莱特纳公园 Letná Park｜观景台、交通、地图与游览攻略",
-    "description": "布拉格七区莱特纳公园（Letná Park / Letenské sady）免费开放：最佳观景台位置、电车地铁怎么去、停车建议、节拍器历史与啤酒花园营业时间。",
+    "title": "布拉格莱特纳公园攻略：观景点、日落、啤酒花园与交通",
+    "description": "布拉格莱特纳公园（Letná Park / Letenské sady）免费观景攻略：观景点对比、日落时间、啤酒花园、节拍器与哈纳夫斯基亭阁，以及交通、停车与步行路线。",
     "siteName": "莱特纳公园布拉格旅游指南",
     "ogImageAlt": "从莱特纳公园俯瞰伏尔塔瓦河与布拉格各座桥"
   },
@@ -20,7 +20,7 @@
     "title": "Letná Park 布拉格莱特纳公园（萊特納公園）",
     "subtitle": "位于布拉格七区高地、俯瞰伏尔塔瓦河的免费观景台",
     "rating": "4.7",
-    "reviewCount": "Google 地图 29,657 条评价，2026 年 10 月核对",
+    "reviewCount": "Google 地图 29,739 条评价，2026 年 10 月核对",
     "hours": "全天开放，全年无休",
     "openMaps": "查看位置",
     "ratingNote": "评分与评价数会持续变动，请在 Google 地图查看最新数字。"
@@ -105,7 +105,7 @@
       {
         "id": "architecture",
         "title": "景观特色",
-        "content": "莱特纳公园的布局是为散步设计的：林荫道沿着山脊延伸，打开视野后连接草坪与一道沿着护墙延伸的铺石平台。平台高出河面约 40 米，这正是全景好看的原因——视线是平推过河，而不是向上仰看。1891 年布拉格博览会留下的铸铁建筑哈纳夫斯基亭位于园区东端，是公园里唯一具规模的建筑地标。"
+        "content": "莱特纳公园的布局是为散步设计的：林荫道沿着山脊延伸，打开视野后连接草坪与一道沿着护墙延伸的铺石平台。平台高出河面约 40 米，这正是全景好看的原因——视线是平推过河，而不是向上仰看。1891 年布拉格领地博览会的铸铁混凝土建筑哈纳夫斯基亭位于公园西南角的岩台上，在节拍器再过去几分钟，是公园内唯一重要的历史建筑。"
       },
       {
         "id": "culture",
@@ -159,7 +159,7 @@
     "airport": "机场交通",
     "airportDesc": "从布拉格瓦茨拉夫·哈维尔机场（PRG）搭 59 路无轨电车至 Nádraží Veleslavín，换乘地铁 A 线至 Hradčanská，穿过园区上坡步行约 10 分钟即到平台。",
     "intercity": "城际交通",
-    "intercityDesc": "从布拉格中央火车站（Praha hlavní nádraží）搭地铁 C 线至 Muzeum 换乘 A 线到 Hradčanská；或直接搭 26 路电车到 Letenské náměstí，下车几乎就在公园里。",
+    "intercityDesc": "从布拉格中央火车站（Praha hlavní nádraží）搭地铁 C 线至 Muzeum 换乘 A 线到 Hradčanská；也可从河岸电车站搭往 Letenské náměstí 方向的电车，具体线路请在 PID 换乘查询中确认（市中心线路常因施工调整）。",
     "metro": "地铁（推荐）",
     "metroDesc": "地铁 A 线 Hradčanská 站，穿公园上坡约 10 分钟到观景平台；想走更短但更陡的上坡，可在同线 Malostranská 站下车。",
     "tram": "电车",
@@ -285,7 +285,7 @@
   },
   "reviews": {
     "title": "游客评价",
-    "intro": "莱特纳公园在 Google 地图上的评分为 4.7 分（满分 5 分），截至 2026 年 10 月记录共 29,657 条评价。",
+    "intro": "莱特纳公园在 Google 地图上的评分为 4.7 分（满分 5 分），截至 2026 年 10 月记录共 29,739 条评价。",
     "policy": "我们不会复制、翻译或转载其他平台的评价内容，因此这里除评分本身之外没有可阅读的评论。请在 Google 地图查看最新评分、评论与游客上传的照片。",
     "moreReviews": "在 Google 地图查看最新评价"
   },
@@ -350,7 +350,7 @@
       "czechTourism": "捷克旅游"
     },
     "disclaimer": "本网站是一个独立的第三方旅游资讯项目，与当地政府或其他官方机构没有任何关联。",
-    "ratingNote": "Google 地图评分快照：4.7 / 5（29,657 条评价），2026 年 10 月记录。最新数字请一律以 Google 地图为准。"
+    "ratingNote": "Google 地图评分快照：4.7 / 5（29,739 条评价），2026 年 10 月记录。最新数字请一律以 Google 地图为准。"
   },
   "privacy": {
     "title": "隐私政策",
@@ -426,9 +426,9 @@
     "govtTourismNote": "关于官方最新动态与区域旅游资讯，请访问",
     "govtTourismLink": "Prague City Tourism 官方旅游门户",
     "attractions": [
-      {"name": "布拉格城堡", "url": "https://www.prague.eu/en"},
-      {"name": "查理大桥", "url": "https://www.prague.eu/en"},
-      {"name": "老城广场", "url": "https://www.prague.eu/en"},
+      {"name": "布拉格城堡", "url": "https://www.hrad.cz/en"},
+      {"name": "查理大桥", "url": "https://prague.eu/en/objevujte/charles-bridge-karluv-most/"},
+      {"name": "老城广场", "url": "https://prague.eu/en/objevujte/old-town-square-staromestske-namesti/"},
       {"name": "伏尔塔瓦河游船", "url": "https://www.visitczechia.com/en-uk"}
     ],
     "tours": [
@@ -437,5 +437,29 @@
       {"name": "伏尔塔瓦河游船", "url": "https://www.visitczechia.com/en-uk"},
       {"name": "捷克啤酒文化体验", "url": "https://www.visitczechia.com/en-uk"}
     ]
+  },
+  "topics": {
+    "title": "专题指南",
+    "intro": "四十篇专题，每篇只回答一个关于莱特纳公园的问题：观景、交通、地标、路线、实用信息与历史活动。按需要挑选——每页都可独立阅读，并链接到相关专题。",
+    "groups": {
+      "viewpoints": "观景与摄影",
+      "transport": "交通与地图",
+      "landmarks": "高原上的地标",
+      "routes": "步行与活动路线",
+      "practical": "实用信息",
+      "history": "历史与活动"
+    },
+    "groupsIntro": {
+      "viewpoints": "该站在哪里、光线何时最好，以及入夜后的高原是什么样子。",
+      "transport": "电车、地铁、停车、无障碍，以及从老城、小城区、中央火车站与机场步行进入的路线。",
+      "landmarks": "节拍器、哈纳夫斯基亭阁、莱特纳城堡、旋转木马、Expo 58 展馆与莱特纳平原。",
+      "routes": "完整步行环线、跑步、骑行、滑板点，以及通往布拉格城堡与 Stromovka 的路线。",
+      "practical": "开放时间与费用、设施、亲子、野餐、博物馆、啤酒花园与住宿区域。",
+      "history": "高原如何变成公园、斯大林纪念碑旧址、1989 年示威与当前活动。"
+    },
+    "faqTitle": "常见问题",
+    "relatedTitle": "相关专题",
+    "sourcesTitle": "来源与官方链接",
+    "checked": "信息核对"
   }
 }

@@ -1,7 +1,7 @@
 {
   "meta": {
-    "title": "Letenské sady a Letenská pláň Praha: mapa, vyhlídky a doprava",
-    "description": "Letenské sady (Letná Park) v Praze 7: kde je nejlepší vyhlídka, jak se sem dostat tramvají a metrem, kde zaparkovat, historie Metronomu a provozní doba pivní zahrady. Vstup je zdarma.",
+    "title": "Letenské sady Praha: vyhlídky, západ slunce, pivní zahrada a mapa",
+    "description": "Letenské sady (Letná Park) v Praze 7: bezplatné vyhlídky, kde chytit západ slunce, pivní zahrada u zámečku, Metronom a Hanavský pavilon – plus doprava, parkování a pěší trasa.",
     "siteName": "Průvodce Letnou",
     "ogImageAlt": "Pohled z Letenských sadů na Vltavu a pražské mosty"
   },
@@ -20,7 +20,7 @@
     "title": "Letenské sady a Letenská pláň v Praze",
     "subtitle": "Bezplatná vyhlídka vysoko nad Vltavou v Praze 7",
     "rating": "4,7",
-    "reviewCount": "29 657 hodnocení na Google Maps, ověřeno v říjnu 2026",
+    "reviewCount": "29 739 hodnocení na Google Maps, ověřeno v říjnu 2026",
     "hours": "Otevřeno denně, celý den",
     "openMaps": "Zobrazit polohu",
     "ratingNote": "Hodnocení i počet recenzí se průběžně mění – aktuální údaje najdete na Google Maps."
@@ -105,7 +105,7 @@
       {
         "id": "architecture",
         "title": "Krajinné rysy",
-        "content": "Letenské sady jsou koncipované k promenádám: stinné aleje vedou po hřbetu plošiny a otevírají se na trávníky a na dlážděnou terasu sledující opěrnou zeď nad řekou. Právě zhruba čtyřicetimetrový rozdíl výšky mezi terasou a hladinou dělá panorama tak působivým – díváte se přes řeku, ne nahoru. Hanavský pavilon, litinová stavba ze Zemské jubilejní výstavy 1891, stojí na východním konci parku a je jeho jedinou výraznější stavbou."
+        "content": "Letenské sady jsou koncipované k promenádám: stinné aleje vedou po hřbetu plošiny a otevírají se na trávníky a na dlážděnou terasu sledující opěrnou zeď nad řekou. Právě zhruba čtyřicetimetrový rozdíl výšky mezi terasou a hladinou dělá panorama tak působivým – díváte se přes řeku, ne nahoru. Hanavský pavilon, litinová a betonová stavba ze Zemské jubilejní výstavy 1891, stojí na skalním výběžku v jihozápadním rohu parku, pár minut za Metronomem, a je jeho jedinou výraznější historickou stavbou."
       },
       {
         "id": "culture",
@@ -159,7 +159,7 @@
     "airport": "Z letiště",
     "airportDesc": "Z Letiště Václava Havla Praha jeďte trolejbusem 59 na Nádraží Veleslavín, pak metrem A na Hradčanskou a asi 10 minut stoupejte parkem na terasu.",
     "intercity": "Z vlakových stanic",
-    "intercityDesc": "Z Prahy hlavního nádraží jeďte metrem C na Muzeum a přestupte na linku A na Hradčanskou, nebo použijte tramvaj 26 přímo na Letenské náměstí, která vás vysadí prakticky v parku.",
+    "intercityDesc": "Z Prahy hlavního nádraží jeďte metrem C na Muzeum a přestupte na linku A na Hradčanskou. Tramvají z zastávek na nábřeží se dostanete také směrem na Letenské náměstí – aktuální linku si kvůli pravidelným opravám v centru ověřte v plánovači PID.",
     "metro": "Metro (doporučeno)",
     "metroDesc": "Metro A na Hradčanskou, pak asi 10 minut do kopce Letenskými sady na vyhlídku. Chcete-li kratší, ale prudší stoupání, použijte Malostranskou na stejné lince.",
     "tram": "Tramvaj",
@@ -285,7 +285,7 @@
   },
   "reviews": {
     "title": "Hodnocení návštěvníků",
-    "intro": "Letenské sady mají na Google Maps hodnocení 4,7 z 5, při 29 657 recenzích zaznamenaných v říjnu 2026.",
+    "intro": "Letenské sady mají na Google Maps hodnocení 4,7 z 5, při 29 739 recenzích zaznamenaných v říjnu 2026.",
     "policy": "Recenze z jiných platforem nekopírujeme, nepřekládáme ani znovu nepublikujeme – zde tedy nenajdete nic než samotné číslo. Aktuální hodnocení, nejnovější recenze i fotografie návštěvníků otevřete na Google Maps.",
     "moreReviews": "Aktuální recenze na Google Maps"
   },
@@ -350,7 +350,7 @@
       "czechTourism": "Czech Tourism"
     },
     "disclaimer": "Tento web je nezávislý projekt turistických informací třetí strany. Nejsme spojeni s městem ani s žádnou oficiální institucí.",
-    "ratingNote": "Snímek hodnocení Google Maps: 4,7 / 5 (29 657 recenzí), říjen 2026. Aktuální údaje vždy ověřte na Google Maps."
+    "ratingNote": "Snímek hodnocení Google Maps: 4,7 / 5 (29 739 recenzí), říjen 2026. Aktuální údaje vždy ověřte na Google Maps."
   },
   "privacy": {
     "title": "Zásady ochrany osobních údajů",
@@ -426,9 +426,9 @@
     "govtTourismNote": "Oficiální aktualizace a regionální turistické informace najdete na",
     "govtTourismLink": "oficiálním portálu Prague City Tourism",
     "attractions": [
-      {"name": "Pražský hrad", "url": "https://www.prague.eu/cs"},
-      {"name": "Karlův most", "url": "https://www.prague.eu/cs"},
-      {"name": "Staroměstské náměstí", "url": "https://www.prague.eu/cs"},
+      {"name": "Pražský hrad", "url": "https://www.hrad.cz/cz"},
+      {"name": "Karlův most", "url": "https://prague.eu/cs/objekt/mista/93/karluv-most"},
+      {"name": "Staroměstské náměstí", "url": "https://prague.eu/cs/objevujte/staromestske-namesti/"},
       {"name": "Plavba po Vltavě", "url": "https://www.visitczechia.com/cs-cz"}
     ],
     "tours": [
@@ -437,5 +437,29 @@
       {"name": "Plavba po Vltavě", "url": "https://www.visitczechia.com/cs-cz"},
       {"name": "Ochutnávka českého piva", "url": "https://www.visitczechia.com/cs-cz"}
     ]
+  },
+  "topics": {
+    "title": "Tématické průvodce",
+    "intro": "Čtyřicet průvodců, z nichž každý odpovídá na jednu otázku o Letenských sadech: vyhlídky, doprava, pamětihodnosti, trasy, praktické informace a historie. Vyberte si to, co potřebujete – každá stránka stojí sama a odkazuje na související.",
+    "groups": {
+      "viewpoints": "Vyhlídky a fotografie",
+      "transport": "Doprava a mapy",
+      "landmarks": "Pamětihodnosti na plošině",
+      "routes": "Pěší a sportovní trasy",
+      "practical": "Praktické informace",
+      "history": "Historie a akce"
+    },
+    "groupsIntro": {
+      "viewpoints": "Kde stát, kdy je nejlepší světlo a jak plošina vypadá po setmění.",
+      "transport": "Tramvaje, metro, parkování, bezbariérovost a příchody ze Starého Města, Malé Strany, hlavního nádraží i letiště.",
+      "landmarks": "Metronom, Hanavský pavilon, Letenský zámeček, kolotoč, pavilon Expo 58 a Letenská pláň.",
+      "routes": "Kompletní pěší okruhy, běh, kola, skate spot a trasy na Pražský hrad a do Stromovky.",
+      "practical": "Otevírací doba a vstupné, zařízení, děti, piknik, muzea, pivní zahrada a kde bydlet.",
+      "history": "Jak se z plošiny stal park, místo Stalinova pomníku, demonstrace 1989 a co se právě jede."
+    },
+    "faqTitle": "Časté dotazy",
+    "relatedTitle": "Související průvodce",
+    "sourcesTitle": "Zdroje a oficiální odkazy",
+    "checked": "Informace ověřeny"
   }
 }

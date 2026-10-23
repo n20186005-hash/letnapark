@@ -1,7 +1,7 @@
 {
   "meta": {
-    "title": "Letná Park Prague (Letenské sady): Viewpoints, Map & Guide",
-    "description": "Letná Park (Letenské sady) in Prague 7: where the free viewpoint is, how to get there by tram or metro, parking, Metronome history and beer garden hours.",
+    "title": "Letná Park Prague: Viewpoints, Sunset, Beer Garden & Map",
+    "description": "Letná Park Prague: the free viewpoints, sunset spots, beer garden terrace, Metronome and Hanavský Pavilion, plus how to get there, parking and a walking route.",
     "siteName": "Letná Park Prague Guide",
     "ogImageAlt": "View over the Vltava river and Prague's bridges from Letná Park"
   },
@@ -20,7 +20,7 @@
     "title": "Letná Park Prague — Letenské sady",
     "subtitle": "A free viewpoint terrace high above the Vltava in Prague 7",
     "rating": "4.7",
-    "reviewCount": "29,657 Google Maps reviews, checked October 2026",
+    "reviewCount": "29,739 Google Maps reviews, checked October 2026",
     "hours": "Open all day, every day",
     "openMaps": "View Location",
     "ratingNote": "Ratings and review counts change over time — open Google Maps for the current figure."
@@ -105,7 +105,7 @@
       {
         "id": "architecture",
         "title": "Landscape Features",
-        "content": "Letenské sady is laid out for promenading: tree-lined allées run along the ridge, opening onto lawns and onto a paved terrace that follows the retaining wall above the river. The drop of roughly 40 metres from the terrace to the water is what makes the panorama work — you look across, not up. The Hanavský Pavilion, a cast-iron structure from the 1891 Jubilee Exhibition, sits at the eastern end and is the park's only significant built landmark."
+        "content": "Letenské sady is laid out for promenading: tree-lined allées run along the ridge, opening onto lawns and onto a paved terrace that follows the retaining wall above the river. The drop of roughly 40 metres from the terrace to the water is what makes the panorama work — you look across, not up. The Hanavský Pavilion, a cast-iron structure from the 1891 Jubilee Territorial Exhibition, stands on an outcrop at the south-western corner of the park, a few minutes beyond the Metronome, and is the park's only significant historic landmark."
       },
       {
         "id": "culture",
@@ -159,7 +159,7 @@
     "airport": "From the Airport",
     "airportDesc": "From Václav Havel Airport Prague take trolleybus 59 to Nádraží Veleslavín, then Metro A to Hradčanská and walk up through the park, about 10 minutes to the terrace.",
     "intercity": "From Train Stations",
-    "intercityDesc": "From Praha hlavní nádraží take Metro C to Muzeum and change to Metro A for Hradčanská, or take tram 26 straight to Letenské náměstí, which drops you almost inside the park.",
+    "intercityDesc": "From Praha hlavní nádraží take Metro C to Muzeum and change to Metro A for Hradčanská. Trams from the embankment stops also run towards Letenské náměstí — check the current line on the PID journey planner, because routes around the centre change with construction.",
     "metro": "Metro (Recommended)",
     "metroDesc": "Metro A to Hradčanská, then about 10 minutes uphill through Letenské sady to the viewpoint. Malostranská (also line A) works if you prefer a short, steeper climb.",
     "tram": "Tram",
@@ -285,7 +285,7 @@
   },
   "reviews": {
     "title": "Visitor Reviews",
-    "intro": "Letná Park is rated 4.7 out of 5 on Google Maps, based on 29,657 reviews recorded in October 2026.",
+    "intro": "Letná Park is rated 4.7 out of 5 on Google Maps, based on 29,739 reviews recorded in October 2026.",
     "policy": "We do not copy, translate or republish reviews from other platforms, so there is nothing to read here beyond the figure itself. Open Google Maps to see the current rating, the latest reviews and photos from visitors.",
     "moreReviews": "Check current reviews on Google Maps"
   },
@@ -350,7 +350,7 @@
       "czechTourism": "Czech Tourism"
     },
     "disclaimer": "This website is an independent third-party tourist information project. We are not affiliated with the local government or any other official institutions.",
-    "ratingNote": "Google Maps rating snapshot: 4.7 / 5 (29,657 reviews), recorded October 2026. Always check Google Maps for current figures."
+    "ratingNote": "Google Maps rating snapshot: 4.7 / 5 (29,739 reviews), recorded October 2026. Always check Google Maps for current figures."
   },
   "privacy": {
     "title": "Privacy Policy",
@@ -426,9 +426,9 @@
     "govtTourismNote": "For official updates and regional tourism information, visit the",
     "govtTourismLink": "Prague City Tourism official portal",
     "attractions": [
-      {"name": "Prague Castle", "url": "https://www.prague.eu/en"},
-      {"name": "Charles Bridge", "url": "https://www.prague.eu/en"},
-      {"name": "Old Town Square", "url": "https://www.prague.eu/en"},
+      {"name": "Prague Castle", "url": "https://www.hrad.cz/en"},
+      {"name": "Charles Bridge", "url": "https://prague.eu/en/objevujte/charles-bridge-karluv-most/"},
+      {"name": "Old Town Square", "url": "https://prague.eu/en/objevujte/old-town-square-staromestske-namesti/"},
       {"name": "Vltava River Cruise", "url": "https://www.visitczechia.com/en-uk"}
     ],
     "tours": [
@@ -437,5 +437,29 @@
       {"name": "Vltava River Cruise", "url": "https://www.visitczechia.com/en-uk"},
       {"name": "Czech Beer Culture Experience", "url": "https://www.visitczechia.com/en-uk"}
     ]
+  },
+  "topics": {
+    "title": "Topic guides",
+    "intro": "Forty guides, each answering one question about Letná Park: viewpoints, transport, landmarks, routes, practical details and history. Pick the one that matches what you need — every page stands on its own and links to the related ones.",
+    "groups": {
+      "viewpoints": "Viewpoints & photography",
+      "transport": "Getting there & maps",
+      "landmarks": "Landmarks on the plateau",
+      "routes": "Walking & activity routes",
+      "practical": "Practical information",
+      "history": "History & events"
+    },
+    "groupsIntro": {
+      "viewpoints": "Where to stand, when the light is best, and what the plateau looks like after dark.",
+      "transport": "Trams, metro, parking, accessibility and the walks in from the Old Town, Malá Strana, the main station and the airport.",
+      "landmarks": "The Metronome, the Hanavský Pavilion, Letná Château, the carousel, the Expo 58 pavilion and Letenská pláň.",
+      "routes": "Complete walking loops, runs, rides, the skate spot, and routes on to Prague Castle and Stromovka.",
+      "practical": "Opening hours and fees, facilities, children, picnics, the museums, the beer garden and where to stay.",
+      "history": "How the plateau became a park, the Stalin Monument site, the 1989 demonstrations and what is on."
+    },
+    "faqTitle": "Frequently asked questions",
+    "relatedTitle": "Related guides",
+    "sourcesTitle": "Sources & official links",
+    "checked": "Information checked"
   }
 }
