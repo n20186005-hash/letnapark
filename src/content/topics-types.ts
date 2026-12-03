@@ -6,6 +6,7 @@ export interface TopicSection {
   body?: string;
   /** Rendered as a bullet list when present. */
   list?: string[];
+  ordered?: boolean;
 }
 
 export interface TopicFaq {
@@ -26,6 +27,7 @@ export interface TopicContent {
   /** Paragraphs separated by \n\n. May contain <strong> tags. */
   intro: string;
   sections: TopicSection[];
+  about?: { heading: string; body: string };
   faq: TopicFaq[];
   /** Slugs of related topic guides (same language). */
   related: string[];
@@ -38,8 +40,11 @@ export interface TopicContent {
     hours?: string;
     admission?: string;
     map: string;
+    mapLabel?: string;
+    directionsHeading?: string;
     official?: string;
     image?: string;
+    detailImage?: { image: string; source: string } | null;
   };
 }
 

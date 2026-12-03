@@ -67,6 +67,22 @@ export default function TopicPage({
           />
         ))}
 
+        {visit?.mapLabel && (
+          <div className="mb-8 flex flex-wrap items-center gap-4">
+            <span>{visit.hours}</span>
+            <a className="rounded-lg px-4 py-2 underline" style={{ color: 'var(--accent)', border: '1px solid var(--border-color)' }} href={visit.map}>
+              {visit.mapLabel}
+            </a>
+          </div>
+        )}
+
+        {content.about && (
+          <section className="mt-8 rounded-lg p-5 sm:p-7" style={{ background: 'var(--card-bg)', border: '1px solid var(--border-color)' }}>
+            <h2 className="font-display text-xl sm:text-2xl font-semibold mb-4">{content.about.heading}</h2>
+            <p className="leading-relaxed" style={{ color: 'var(--text-secondary)' }}>{content.about.body}</p>
+          </section>
+        )}
+
         {visit && (
           <section className="mt-8 rounded-lg p-5" style={{ background: 'var(--card-bg)', border: '1px solid var(--border-color)' }}>
             <h2 className="font-display text-xl font-semibold mb-4">{t.facts}</h2>
@@ -77,7 +93,7 @@ export default function TopicPage({
                 ))}
             </dl>
             <div className="mt-5 flex flex-wrap gap-4" style={{ color: 'var(--accent)' }}>
-              <a className="underline" href={visit.map}>{t.map}</a>
+              <a className="underline" href={visit.map}>{visit.mapLabel ?? t.map}</a>
               {visit.official && <a className="underline" href={visit.official}>{t.official}</a>}
             </div>
           </section>
@@ -87,8 +103,9 @@ export default function TopicPage({
           <img src={visit.image} alt={content.h1} className="mt-8 w-full aspect-video object-cover rounded-lg" loading="lazy" referrerPolicy="no-referrer" />
         )}
 
-        {content.sections.map((section, i) => (
-          <section key={i} className="mt-10 scroll-mt-20">
+        {content.sections.map((section, i) => {
+          const List = section.ordered ? 'ol' : 'ul';
+          return <section key={i} className="mt-10 scroll-mt-20">
             <h2 className="font-display text-xl sm:text-2xl font-semibold mb-4" style={{ color: 'var(--text-primary)' }}>
               {section.heading}
             </h2>
@@ -98,16 +115,23 @@ export default function TopicPage({
               </p>
             ))}
             {section.list && section.list.length > 0 && (
-              <ul className="list-disc pl-6 space-y-2 mb-4">
+              <List className={(section.ordered ? 'list-decimal' : 'list-disc') + ' pl-6 space-y-2 mb-4'}>
                 {section.list.map((item, j) => (
                   <li key={j} className="text-base leading-relaxed" style={{ color: 'var(--text-secondary)' }}>
                     {item}
                   </li>
                 ))}
-              </ul>
+              </List>
             )}
-          </section>
-        ))}
+          </section>;
+        })}
+
+        {visit?.detailImage && (
+          <figure className="mt-8">
+            {/* eslint-disable-next-line @next/next/no-img-element */}
+            <img src={visit.detailImage.image} alt={content.h1} className="max-h-[34rem] w-full rounded-lg object-contain" loading="lazy" decoding="async" />
+          </figure>
+        )}
 
         {content.checked && (
           <p className="text-sm mt-10 mb-4" style={{ color: 'var(--text-muted)' }}>
@@ -166,6 +190,14 @@ export default function TopicPage({
           <section className="mt-12">
             <h2 className="font-display text-xl font-semibold mb-4">{t.reviews}</h2>
             <a className="underline" href={visit.map} style={{ color: 'var(--accent)' }}>{content.h1} · Google Maps</a>
+          </section>
+        )}
+
+        {visit?.directionsHeading && (
+          <section className="mt-10">
+            <h2 className="font-display text-xl font-semibold mb-3">{visit.directionsHeading}</h2>
+            <address className="not-italic mb-2">{visit.address}</address>
+            <a className="underline" href={visit.map} style={{ color: 'var(--accent)' }}>{visit.mapLabel}</a>
           </section>
         )}
 
