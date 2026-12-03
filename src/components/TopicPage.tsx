@@ -1,3 +1,4 @@
+import { planningLabels } from '@/content/nearby-planning';
 import { nearbyLabels } from '@/content/nearby';
 import type { AppLocale } from '@/data/site';
 import type { TopicContent, TopicMeta } from '@/types/topic';
@@ -26,9 +27,34 @@ export default function TopicPage({
 }) {
   const t = nearbyLabels[locale as AppLocale];
   const visit = content.visit;
+  const guide = content.guide;
+  const planning = planningLabels[locale as AppLocale];
   const related = (content.related || [])
     .map((slug) => ({ slug, item: getTopicContent(locale, slug) }))
     .filter((entry) => entry.item);
+
+  function renderSection(section: TopicContent['sections'][number], i: number) {
+          const List = section.ordered ? 'ol' : 'ul';
+          return <section key={i} className="mt-10 scroll-mt-20">
+            <h2 className="font-display text-xl sm:text-2xl font-semibold mb-4" style={{ color: 'var(--text-primary)' }}>
+              {section.heading}
+            </h2>
+            {section.body?.split('\n\n').map((paragraph, j) => (
+              <p key={j} className="text-base leading-relaxed mb-4" style={{ color: 'var(--text-secondary)' }}>
+                {paragraph}
+              </p>
+            ))}
+            {section.list && section.list.length > 0 && (
+              <List className={(section.ordered ? 'list-decimal' : 'list-disc') + ' pl-6 space-y-2 mb-4'}>
+                {section.list.map((item, j) => (
+                  <li key={j} className="text-base leading-relaxed" style={{ color: 'var(--text-secondary)' }}>
+                    {item}
+                  </li>
+                ))}
+              </List>
+            )}
+          </section>;
+  }
 
   return (
     <article className="min-h-screen" style={{ background: 'var(--bg-primary)' }}>
@@ -58,6 +84,27 @@ export default function TopicPage({
         </h1>
         <div className="w-12 h-0.5 mb-8" style={{ background: 'var(--accent)' }} />
 
+        {guide && (
+          <p className="mb-5 text-lg leading-relaxed" style={{ color: 'var(--text-secondary)' }}>{guide.tagline}</p>
+        )}
+        {visit?.mapLabel && (
+          <div className="mb-8 flex flex-wrap items-center gap-4">
+            <span>{visit.hours}</span>
+            {guide && <a className="underline" href={visit.map} style={{ color: 'var(--accent)' }}>{planning.rating}</a>}
+            <a className="rounded-lg px-4 py-2 underline" style={{ color: 'var(--accent)', border: '1px solid var(--border-color)' }} href={visit.map}>
+              {visit.mapLabel}
+            </a>
+          </div>
+        )}
+
+        {visit?.image && (
+          // eslint-disable-next-line @next/next/no-img-element
+          <img src={visit.image} alt={content.h1} className="mb-8 w-full aspect-video object-cover rounded-lg" loading={guide ? 'eager' : 'lazy'} referrerPolicy="no-referrer" />
+        )}
+
+        {guide && (
+          <h2 className="font-display text-xl sm:text-2xl font-semibold mb-4">{planning.explore}</h2>
+        )}
         {content.intro.split('\n\n').map((paragraph, i) => (
           <p
             key={i}
@@ -67,14 +114,7 @@ export default function TopicPage({
           />
         ))}
 
-        {visit?.mapLabel && (
-          <div className="mb-8 flex flex-wrap items-center gap-4">
-            <span>{visit.hours}</span>
-            <a className="rounded-lg px-4 py-2 underline" style={{ color: 'var(--accent)', border: '1px solid var(--border-color)' }} href={visit.map}>
-              {visit.mapLabel}
-            </a>
-          </div>
-        )}
+        {guide && content.sections.slice(0, 2).map(renderSection)}
 
         {content.about && (
           <section className="mt-8 rounded-lg p-5 sm:p-7" style={{ background: 'var(--card-bg)', border: '1px solid var(--border-color)' }}>
@@ -86,10 +126,10 @@ export default function TopicPage({
         {visit && (
           <section className="mt-8 rounded-lg p-5" style={{ background: 'var(--card-bg)', border: '1px solid var(--border-color)' }}>
             <h2 className="font-display text-xl font-semibold mb-4">{t.facts}</h2>
-            <dl className="space-y-3">
-              {[[t.address, visit.address], [t.operator, visit.operator], [t.hours, visit.hours], [t.admission, visit.admission]]
+            <dl className="divide-y" style={{ borderColor: 'var(--border-color)' }}>
+              {[[planning.name, guide?.localName], [planning.district, guide?.district], [t.address, visit.address], [t.operator, visit.operator], [t.hours, visit.hours], [t.admission, visit.admission]]
                 .filter(([, value]) => value).map(([label, value]) => (
-                  <div key={label}><dt className="font-medium">{label}</dt><dd>{value}</dd></div>
+                  <div key={label} className="py-3 sm:grid sm:grid-cols-[10rem_1fr] sm:gap-3"><dt className="font-medium">{label}</dt><dd>{value}</dd></div>
                 ))}
             </dl>
             <div className="mt-5 flex flex-wrap gap-4" style={{ color: 'var(--accent)' }}>
@@ -98,33 +138,7 @@ export default function TopicPage({
             </div>
           </section>
         )}
-        {visit?.image && (
-          // eslint-disable-next-line @next/next/no-img-element
-          <img src={visit.image} alt={content.h1} className="mt-8 w-full aspect-video object-cover rounded-lg" loading="lazy" referrerPolicy="no-referrer" />
-        )}
-
-        {content.sections.map((section, i) => {
-          const List = section.ordered ? 'ol' : 'ul';
-          return <section key={i} className="mt-10 scroll-mt-20">
-            <h2 className="font-display text-xl sm:text-2xl font-semibold mb-4" style={{ color: 'var(--text-primary)' }}>
-              {section.heading}
-            </h2>
-            {section.body?.split('\n\n').map((paragraph, j) => (
-              <p key={j} className="text-base leading-relaxed mb-4" style={{ color: 'var(--text-secondary)' }}>
-                {paragraph}
-              </p>
-            ))}
-            {section.list && section.list.length > 0 && (
-              <List className={(section.ordered ? 'list-decimal' : 'list-disc') + ' pl-6 space-y-2 mb-4'}>
-                {section.list.map((item, j) => (
-                  <li key={j} className="text-base leading-relaxed" style={{ color: 'var(--text-secondary)' }}>
-                    {item}
-                  </li>
-                ))}
-              </List>
-            )}
-          </section>;
-        })}
+        {(guide ? content.sections.slice(2) : content.sections).map(renderSection)}
 
         {visit?.detailImage && (
           <figure className="mt-8">

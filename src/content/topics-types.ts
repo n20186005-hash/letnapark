@@ -27,6 +27,7 @@ export interface TopicContent {
   /** Paragraphs separated by \n\n. May contain <strong> tags. */
   intro: string;
   sections: TopicSection[];
+  guide?: { tagline: string; localName: string; district: string };
   about?: { heading: string; body: string };
   faq: TopicFaq[];
   /** Slugs of related topic guides (same language). */

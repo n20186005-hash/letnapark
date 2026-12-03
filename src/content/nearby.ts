@@ -1,3 +1,5 @@
+import visitorData from './nearby-visitor.json';
+import { planningLabels, stayNear, visitTime } from './nearby-planning';
 import type { AppLocale } from '@/data/site';
 import type { TopicContent } from './topics-types';
 import data from './nearby-data.json';
@@ -19,8 +21,6 @@ const detailLabels = {
     navigate: (name: string) => 'Directions to ' + name,
     photoQuestion: 'Where is a good place to take photos?',
     onwardQuestion: 'How can I continue the walk?',
-    waterHours: 'The outdoor area opens daily 10:00–18:00. The tower follows its published visiting and programme hours.',
-    waterAdmission: 'Viewing from the public street is free. A tower visit has a separate admission charge.',
   },
   cs: {
     about: (name: string) => 'O místě ' + name,
@@ -30,8 +30,6 @@ const detailLabels = {
     navigate: (name: string) => 'Trasa k místu ' + name,
     photoQuestion: 'Odkud se dá dobře fotit?',
     onwardQuestion: 'Jak pokračovat v procházce?',
-    waterHours: 'Venkovní areál je otevřen denně od 10 do 18 hodin. Vstup do věže se řídí zveřejněnou otevírací dobou a programem.',
-    waterAdmission: 'Pohled z veřejné ulice je zdarma. Na prohlídku věže se platí vstupné.',
   },
   zh: {
     about: (name: string) => '关于' + name,
@@ -41,8 +39,6 @@ const detailLabels = {
     navigate: (name: string) => '导航至' + name,
     photoQuestion: '从哪里拍照更合适？',
     onwardQuestion: '看完以后怎么继续走？',
-    waterHours: '室外区域每日 10:00–18:00 开放。进塔参观按水塔公布的开放和活动安排。',
-    waterAdmission: '在公共街道看水塔外观免费，进塔参观另购票。',
   },
 };
 
@@ -95,20 +91,33 @@ export function getNearbyContent(locale: string, slug: string): TopicContent | u
   const address = /Praha/.test(place.address) ? place.address : place.address + ', Praha';
   const map = 'https://www.google.com/maps/search/?api=1&query=' +
     encodeURIComponent(place.names.cs + ', ' + address);
-  const visitHours = slug === 'letna-water-tower' ? labels.waterHours : hours;
-  const visitAdmission = slug === 'letna-water-tower' ? labels.waterAdmission : admission;
+  const planning = planningLabels[locale];
+  const visitor = (visitorData as Record<string, Record<AppLocale, { tagline: string; note: string; hours?: string; price?: string }>>)[slug][locale];
+  const visitHours = visitor.hours ?? hours;
+  const visitAdmission = visitor.price ?? admission;
+  const stay = stayNear(locale, index);
+  const district = index <= 13 || index >= 29 ? 'Praha 7'
+    : index === 14 ? 'Praha 7 / Praha 8'
+    : index === 15 ? 'Praha 7 / Praha 1' : 'Praha 1';
   const next = data[index + 1] ?? data[index - 1];
-  const questions = [...t.questions.slice(0, 4), labels.photoQuestion, labels.onwardQuestion];
-  const answers = [detail.approach, arrival + ' — ' + detail.approach, visitHours, visitAdmission, detail.photograph, detail.onward];
+  const questions = [...t.questions.slice(0, 4), labels.photoQuestion, labels.onwardQuestion, planning.bookingQuestion, planning.stayQuestion];
+  const answers = [detail.approach, arrival + ' — ' + detail.approach, visitHours, visitAdmission, detail.photograph, detail.onward, visitor.note, stay];
 
   return {
     h1: name, metaTitle: name + ' | Letná Park', metaDescription: tip, intro: tip,
-    about: { heading: labels.about(name), body: labels.managed(operator) + ' ' + detail.history },
+    guide: { tagline: visitor.tagline, localName: place.names.cs, district },
+    about: { heading: labels.about(name), body: labels.managed(operator) },
     sections: [
-      { heading: labels.advice, body: place.highlights[locale] },
+      { heading: labels.advice, body: visitTime(locale, index) },
+      { heading: planning.features, body: place.highlights[locale] },
+      { heading: t.hours, body: visitHours },
+      { heading: t.admission, body: visitAdmission },
       { heading: t.arrival, body: arrival + '\n\n' + detail.approach },
+      { heading: planning.heritage, body: detail.history },
       { heading: labels.walk, list: [detail.approach, tip, detail.onward], ordered: true },
+      { heading: planning.notes, body: visitor.note },
       { heading: labels.photo, body: detail.photograph },
+      { heading: planning.stay, body: stay },
     ],
     visit: {
       address, operator, hours: visitHours, admission: visitAdmission, map,

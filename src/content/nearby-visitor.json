@@ -1,0 +1,594 @@
+{
+  "letna-water-tower": {
+    "en": {
+      "tagline": "A clock tower, periscope and neighbourhood library",
+      "note": "The tower stairs are the only way up. Use the courtyard entrance for step-free access to the annex.",
+      "hours": "Courtyard daily 10:00–18:00. Tower Tue, Thu, Sat and Sun 14:00–18:00; cultural programmes and booked tours have their own times.",
+      "price": "Tower admission 75 CZK, reduced 50 CZK. The street view is free."
+    },
+    "cs": {
+      "tagline": "Hodinová věž, periskop a sousedská knihovna",
+      "note": "Do věže vedou pouze schody. Bez schodů se do přístavby dostanete ze dvora.",
+      "hours": "Dvůr denně 10.00–18.00. Věž v úterý, čtvrtek, sobotu a neděli 14.00–18.00; programy a rezervované prohlídky mají vlastní čas.",
+      "price": "Věž 75 Kč, zlevněné vstupné 50 Kč. Pohled z ulice zdarma."
+    },
+    "zh": {
+      "tagline": "带塔钟、潜望镜与社区图书馆的旧水塔",
+      "note": "登塔只能走楼梯。需要无台阶通行时，从院内进入附楼。",
+      "hours": "院落每日 10:00–18:00。塔楼周二、周四、周六及周日 14:00–18:00，活动及预约导览另有安排。",
+      "price": "登塔成人 75 捷克克朗，优惠票 50 捷克克朗。街道观景免费。"
+    }
+  },
+  "st-anthony-church": {
+    "en": {
+      "tagline": "A pair of Gothic Revival spires above the tram junction",
+      "note": "Give the parish priority during Mass. Take exterior photos from the square and stay clear of the tram tracks.",
+      "hours": "Mon–Fri 10:00–19:00; Sun 07:00–12:00 and 17:00–19:00; Sat closed. Services follow the parish calendar.",
+      "price": "The square and exterior are free to visit. Concerts or special events follow the parish programme."
+    },
+    "cs": {
+      "tagline": "Dvojice novogotických věží nad tramvajovou křižovatkou",
+      "note": "Při mši dejte přednost farníkům. Exteriér foťte z náměstí mimo tramvajové koleje.",
+      "hours": "Po–pá 10.00–19.00, ne 7.00–12.00 a 17.00–19.00, v sobotu zavřeno. Bohoslužby podle farního kalendáře.",
+      "price": "Náměstí a pohled na exteriér jsou zdarma. Koncerty a zvláštní akce se řídí farním programem."
+    },
+    "zh": {
+      "tagline": "电车交会处上方的新哥特双塔",
+      "note": "弥撒时给堂区信众留出空间。外观在广场上拍，避开电车轨道。",
+      "hours": "周一至周五 10:00–19:00，周日 07:00–12:00、17:00–19:00，周六关闭。礼拜按堂区日历。",
+      "price": "广场与教堂外观免费。参观音乐会等特别活动按堂区安排。"
+    }
+  },
+  "trade-fair-palace": {
+    "en": {
+      "tagline": "Modern art on the galleries of a Functionalist landmark",
+      "note": "Choose an exhibition and its floor before buying a ticket. Leave extra time if you want both the permanent collections and a temporary show.",
+      "hours": "The National Gallery publishes gallery opening and holiday hours. Check the Trade Fair Palace listing for the exhibition you want.",
+      "price": "Adult permanent-collection ticket 250 CZK. Temporary exhibitions have separate prices."
+    },
+    "cs": {
+      "tagline": "Moderní umění na ochozech funkcionalistické dominanty",
+      "note": "Před nákupem vstupenky si vyberte výstavu a její patro. Na stálé sbírky i krátkodobou výstavu si nechte více času.",
+      "hours": "Národní galerie zveřejňuje běžnou i sváteční otevírací dobu. Hledejte položku Veletržní palác a svou výstavu.",
+      "price": "Základní vstupné na stálé sbírky 250 Kč. Krátkodobé výstavy mají vlastní ceny."
+    },
+    "zh": {
+      "tagline": "功能主义展览宫里的现代艺术",
+      "note": "买票前先确定展览与楼层。打算兼看馆藏和临展时，给两部分各留时间。",
+      "hours": "从布拉格国立美术馆的开放日历中选展览宫，并对照所选展览的日期与节假日安排。",
+      "price": "常设馆藏成人票 250 捷克克朗，临展独立计价。"
+    }
+  },
+  "stromovka": {
+    "en": {
+      "tagline": "Pond paths and broad lawns in the former royal reserve",
+      "note": "For a stroller, stay on the lower pond paths and return the same way. The climb towards the summer residence adds a steeper leg."
+    },
+    "cs": {
+      "tagline": "Rybníky a louky v bývalé královské oboře",
+      "note": "S kočárkem zůstaňte na dolních cestách u rybníků a vraťte se stejnou trasou. K letohrádku vede strmější úsek."
+    },
+    "zh": {
+      "tagline": "皇家猎苑旧址的池塘与草地",
+      "note": "推婴儿车可选池塘低处步道原路返回。接着去总督夏宫会多走一段上坡。"
+    }
+  },
+  "prague-planetarium": {
+    "en": {
+      "tagline": "A full-dome screening beside Stromovka",
+      "note": "Check the show language and age recommendation when booking. Reach the entrance before the screening time on the ticket."
+    },
+    "cs": {
+      "tagline": "Projekce v kopuli u Stromovky",
+      "note": "Při rezervaci zkontrolujte jazyk a doporučený věk. Ke vstupu dorazte před časem projekce na vstupence."
+    },
+    "zh": {
+      "tagline": "斯特罗莫夫卡公园旁的穹幕放映",
+      "note": "订票时查看放映语种和建议年龄，按票面场次提前到达入口。"
+    }
+  },
+  "industrial-palace": {
+    "en": {
+      "tagline": "The iron and glass landmark of the 1891 Exhibition",
+      "note": "The palace is an event venue. Buy admission for the named show and use the hall or entrance specified on its ticket.",
+      "hours": "Exterior from the exhibition grounds. The hall opens for listed events and special tours.",
+      "price": "Outdoor views are free during public access. Buy an event ticket from its organiser for the hall."
+    },
+    "cs": {
+      "tagline": "Železná a prosklená dominanta výstavy z roku 1891",
+      "note": "Palác slouží akcím. Kupte vstupenku na vybranou akci a zamiřte do haly či ke vstupu uvedenému na lístku.",
+      "hours": "Exteriér je vidět z Výstaviště. Hala se otevírá při uvedených akcích a zvláštních prohlídkách.",
+      "price": "Pohled z veřejného prostranství je zdarma. Vstupenku na akci v hale prodává pořadatel."
+    },
+    "zh": {
+      "tagline": "布拉格 1891 年博览会的钢铁玻璃地标",
+      "note": "工业宫是活动场馆。按活动名称购票，并以票面标注的展厅或入口为准。",
+      "hours": "从展览场公共区域看外观。大厅在公布的活动或特别导览期间开放。",
+      "price": "公共区域开放时可免费观建筑外观，入厅按活动主办方购票。"
+    }
+  },
+  "lapidarium": {
+    "en": {
+      "tagline": "Original Prague stone carvings brought indoors",
+      "note": "The museum lists partial step-free access and a pushchair entrance. Use its visitor page to plan the rooms you can reach.",
+      "hours": "The National Museum has temporarily closed the Lapidarium for technical reasons. Use the museum’s reopening notice before planning an interior visit.",
+      "price": "The museum lists 70 CZK for a standard adult ticket. Plan ticket purchase for after the building reopens."
+    },
+    "cs": {
+      "tagline": "Originální pražské kamenné plastiky pod střechou",
+      "note": "Muzeum uvádí částečný bezbariérový přístup a vstup s kočárkem. Dosažitelné sály si naplánujte podle pokynů muzea.",
+      "hours": "Národní muzeum lapidárium dočasně uzavřelo z technických důvodů. Návštěvu interiéru naplánujte podle oznámení o znovuotevření.",
+      "price": "Muzeum uvádí běžné vstupné pro dospělého 70 Kč. Nákup naplánujte až po znovuotevření."
+    },
+    "zh": {
+      "tagline": "移入室内保存的布拉格石雕原作",
+      "note": "博物馆提供部分无障碍通行及婴儿车入口。参观前按博物馆说明安排可到达的展厅。",
+      "hours": "捷克国家博物馆因技术原因暂停开放石雕馆。安排馆内参观前请查看博物馆的恢复开放公告。",
+      "price": "博物馆公布成人标准票 70 捷克克朗，待恢复开放后再安排购票。"
+    }
+  },
+  "sea-world": {
+    "en": {
+      "tagline": "Aquarium tanks and underwater habitats at Výstaviště",
+      "note": "Start with the largest tank and let your eyes adjust to the dark. Keep flash off and leave space at the viewing windows.",
+      "hours": "Use the aquarium’s daily visiting times, including last entry, when planning your stop at the exhibition grounds.",
+      "price": "Standard adult admission listed at 440 CZK. The aquarium publishes separate weekday and child tariffs."
+    },
+    "cs": {
+      "tagline": "Akvária a podvodní prostředí na Výstavišti",
+      "note": "Začněte u největší nádrže a nechte oči přivyknout tmě. Nepoužívejte blesk a u oken ponechte místo ostatním.",
+      "hours": "Délku návštěvy na Výstavišti plánujte podle denní otevírací doby akvária a posledního vstupu.",
+      "price": "Běžné vstupné pro dospělého je 440 Kč. Akvárium uvádí samostatné ceny na všední dny a pro děti."
+    },
+    "zh": {
+      "tagline": "展览场里的水族馆与水下栖息环境",
+      "note": "先看最大的水槽，让眼睛适应光线。拍摄时关掉闪光灯，给观景窗前的其他访客留位置。",
+      "hours": "结合水族馆当日开放时段和最后入场时间安排展览场这一站。",
+      "price": "公布的成人标准票价为 440 捷克克朗。平日与儿童票价另列。"
+    }
+  },
+  "dox": {
+    "en": {
+      "tagline": "Contemporary art beneath the Gulliver airship",
+      "note": "For an event inside the airship, check its own listing and ticket. Use the regular gallery admission to plan the exhibitions below.",
+      "hours": "Tue–Sun 11:00–19:00; Monday closed. Event schedules are separate.",
+      "price": "Standard gallery entry 330 CZK, reduced 180 CZK, family 660 CZK. Check each event separately."
+    },
+    "cs": {
+      "tagline": "Současné umění pod vzducholodí Gulliver",
+      "note": "U akce ve vzducholodi si otevřete její vlastní program a vstupenky. Výstavy pod ní plánujte podle běžného vstupného.",
+      "hours": "Út–ne 11.00–19.00, v pondělí zavřeno. Akce mají vlastní program.",
+      "price": "Základní vstup do galerie 330 Kč, snížený 180 Kč a rodinný 660 Kč. Akce mají vlastní vstupné."
+    },
+    "zh": {
+      "tagline": "木制格列佛飞艇下的当代艺术",
+      "note": "想去飞艇里参加活动，单独查对应活动与票务。楼下展厅按美术馆常规参观安排走。",
+      "hours": "周二至周日 11:00–19:00，周一闭馆。活动另按节目安排。",
+      "price": "展厅成人 330、优惠 180、家庭票 660 捷克克朗。活动票另查。"
+    }
+  },
+  "holesovice-market": {
+    "en": {
+      "tagline": "Produce halls and industrial lanes by the river",
+      "note": "Shop in Hall 22 earlier in the day. Treat restaurants and special markets as separate stops with their own hours.",
+      "hours": "Grounds open around the clock. Hall 22 normally Mon–Fri 07:30–17:00 and Sat 07:30–14:00; individual vendors set their own hours.",
+      "price": "Walking through the grounds is free. Purchases and ticketed events cost separately."
+    },
+    "cs": {
+      "tagline": "Zelinářská hala a průmyslové ulice u řeky",
+      "note": "Do haly 22 za nákupem vyrazte dříve. Restaurace a zvláštní trhy mají vlastní otevírací dobu.",
+      "hours": "Areál je přístupný nepřetržitě. Hala 22 obvykle po–pá 7.30–17.00 a so 7.30–14.00. Stánky mají vlastní hodiny.",
+      "price": "Průchod areálem je zdarma. Zboží a placené akce se hradí zvlášť."
+    },
+    "zh": {
+      "tagline": "河边旧屠宰场里的生鲜厅与砖砌街巷",
+      "note": "想买蔬果就早些到 22 号厅。餐厅和主题市集按各自的营业时段安排。",
+      "hours": "市场院区全天可通行。22 号厅常规为周一至周五 07:30–17:00、周六 07:30–14:00，各商户时段各自安排。",
+      "price": "逛院区免费，商品消费和售票活动另付费。"
+    }
+  },
+  "cross-club": {
+    "en": {
+      "tagline": "Welded machinery and late-night live music",
+      "note": "Save the room and event name alongside the address. Before the show, look up your late return from Nádraží Holešovice."
+    },
+    "cs": {
+      "tagline": "Svařované stroje a noční živá hudba",
+      "note": "K adrese si uložte název sálu i akce. Před koncertem si najděte noční spoj od Nádraží Holešovice."
+    },
+    "zh": {
+      "tagline": "焊接机械装置与夜间现场音乐",
+      "note": "把演出厅和活动名称与地址一起存好。开演前查好从 Nádraží Holešovice 出发的夜间回程。"
+    }
+  },
+  "la-fabrika": {
+    "en": {
+      "tagline": "Live performance in converted factory halls",
+      "note": "Book the specific performance online. Use the venue’s reservation contact if you need wheelchair seating.",
+      "hours": "The theatre and foyer bar open one hour before the performance.",
+      "price": "Choose the performance and buy through the theatre’s online ticketing."
+    },
+    "cs": {
+      "tagline": "Živé umění v přestavěných továrních halách",
+      "note": "Vybrané představení si rezervujte online. Pro místo pro vozíčkáře kontaktujte rezervace divadla.",
+      "hours": "Divadlo a bar ve foyer otevírají hodinu před představením.",
+      "price": "Vyberte představení a kupte lístek online u divadla."
+    },
+    "zh": {
+      "tagline": "旧厂房大厅里的现场表演",
+      "note": "按场次网上订票。需要轮椅座席时，直接联系剧场订位。",
+      "hours": "剧场与门厅酒吧于演出前一小时开放。",
+      "price": "按演出场次通过剧场网上票务购票。"
+    }
+  },
+  "vnitroblock": {
+    "en": {
+      "tagline": "A coffee stop in a former factory courtyard",
+      "note": "Use the Tusarova passage for the courtyard. Check the programme separately if you are coming for a workshop rather than the café.",
+      "hours": "Café listed daily 09:00–22:00. Workshop and private event hours follow the listings.",
+      "price": "No sightseeing ticket for a café visit. Order at the café or buy workshop admission separately."
+    },
+    "cs": {
+      "tagline": "Káva ve dvoře bývalé továrny",
+      "note": "Do dvora vstupte průchodem z Tusarovy. Pokud míříte na dílnu, otevřete si její samostatný program.",
+      "hours": "Kavárna má uvedeno denně 9.00–22.00. Dílny a soukromé akce mají vlastní časy.",
+      "price": "K návštěvě kavárny není prohlídková vstupenka potřeba. Platí se útrata nebo vstupné na dílnu."
+    },
+    "zh": {
+      "tagline": "旧工厂院落里的咖啡歇脚点",
+      "note": "从 Tusarova 的通道进院子。专程参加工作坊时，另外看对应活动时段。",
+      "hours": "咖啡馆公布为每日 09:00–22:00。工作坊与包场活动按节目时段。",
+      "price": "去咖啡馆无需景点门票，按餐饮消费，工作坊另购票。"
+    }
+  },
+  "bio-oko": {
+    "en": {
+      "tagline": "A neighbourhood cinema with one screen",
+      "note": "Read the original-language and subtitle labels before choosing a screening. The evening box office opens before the first evening film.",
+      "hours": "The box office opens 30 minutes before the first evening screening and closes 15 minutes after the last screening starts.",
+      "price": "Cinema tickets are priced per screening. Pick the film and session before paying."
+    },
+    "cs": {
+      "tagline": "Čtvrťové kino s jedním sálem",
+      "note": "Před výběrem projekce si přečtěte informace o znění a titulcích. Večerní pokladna otevírá před prvním večerním filmem.",
+      "hours": "Pokladna otevírá 30 minut před první večerní projekcí a zavírá 15 minut po začátku poslední projekce.",
+      "price": "Vstupné se liší podle projekce. Před nákupem vyberte film a čas."
+    },
+    "zh": {
+      "tagline": "莱特纳街区的单厅电影院",
+      "note": "选片时先看原声和字幕标注。晚间售票处在首场晚间电影前开门。",
+      "hours": "售票处于首场晚间放映前 30 分钟开放，末场开始后 15 分钟关闭。",
+      "price": "电影票按放映场次定价，先选影片和时间再买票。"
+    }
+  },
+  "holka-footbridge": {
+    "en": {
+      "tagline": "A riverside crossing via Štvanice island",
+      "note": "Keep the centre clear for people crossing and use the island or riverbank for photos. Decide at the junction whether to enter Štvanice or carry on to Karlín."
+    },
+    "cs": {
+      "tagline": "Přechod přes Vltavu s odbočkou na Štvanici",
+      "note": "Střed lávky nechte průchozí a foťte z ostrova či nábřeží. Na odbočce si vyberte Štvanici nebo pokračování do Karlína."
+    },
+    "zh": {
+      "tagline": "经什特瓦尼采岛连接河岸两区的步桥",
+      "note": "留出桥面通道，想停拍就下岛或到河岸。在分岔处选什特瓦尼采岛支线或继续走向卡林。"
+    }
+  },
+  "cech-bridge": {
+    "en": {
+      "tagline": "Art Nouveau figures on a bridge between Letná and Josefov",
+      "note": "Stay on the pavement when crossing. For the metal arches, take the riverbank detour instead of stopping beside traffic."
+    },
+    "cs": {
+      "tagline": "Secesní postavy na mostě mezi Letnou a Josefovem",
+      "note": "Přecházejte po chodníku. Kovové oblouky si prohlédněte z nábřeží mimo provoz."
+    },
+    "zh": {
+      "tagline": "连接莱特纳与约瑟夫城的新艺术桥梁",
+      "note": "过桥走人行道。想看金属桥拱就绕到河岸，别在车流旁停留。"
+    }
+  },
+  "rudolfinum": {
+    "en": {
+      "tagline": "Music and visual arts above the Vltava",
+      "note": "Identify your venue before entering. A gallery visit and a philharmonic concert use different programmes and ticketing arrangements.",
+      "hours": "The Philharmonic’s box office normally opens weekdays 10:00–18:00, July–August 10:00–15:00. Concert and gallery hours are listed separately.",
+      "price": "Concert tickets depend on date and seats. The gallery uses its own admission arrangements."
+    },
+    "cs": {
+      "tagline": "Hudba a výtvarné umění nad Vltavou",
+      "note": "Před vstupem si vyhledejte konkrétní sál. Galerie a koncert filharmonie mají vlastní program i vstupenky.",
+      "hours": "Pokladna filharmonie obvykle po–pá 10.00–18.00, v červenci a srpnu do 15.00. Koncerty a galerie mají vlastní časy.",
+      "price": "Vstupenky na koncert se řídí termínem a místem. Galerie má vlastní podmínky vstupu."
+    },
+    "zh": {
+      "tagline": "伏尔塔瓦河畔的音乐与视觉艺术场馆",
+      "note": "进场前区分展览入口与音乐会入口。美术馆与捷克爱乐的节目和票务各自安排。",
+      "hours": "捷克爱乐售票处常规为工作日 10:00–18:00，七八月至 15:00。音乐会与美术馆另有时段。",
+      "price": "音乐会按场次与座位定价，美术馆另有入场安排。"
+    }
+  },
+  "museum-of-decorative-arts": {
+    "en": {
+      "tagline": "Glass, textiles and design in a Neo-Renaissance museum",
+      "note": "Pick the main museum on 17. listopadu when you check hours. The museum also operates other buildings with separate schedules.",
+      "hours": "Main building Tue 10:00–20:00, Wed–Sun 10:00–18:00, Mon closed. See the museum’s holiday hours."
+    },
+    "cs": {
+      "tagline": "Sklo, textil a design v novorenesančním muzeu",
+      "note": "Při kontrole otevírací doby vyberte hlavní budovu v ulici 17. listopadu. Další objekty muzea mají vlastní rozpis.",
+      "hours": "Hlavní budova v úterý 10.00–20.00, st–ne 10.00–18.00, pondělí zavřeno. Svátky podle muzea."
+    },
+    "zh": {
+      "tagline": "新文艺复兴博物馆里的玻璃、织物与设计",
+      "note": "查开放时间时选 17. listopadu 街的主楼。博物馆的其他馆舍有各自开放安排。",
+      "hours": "主楼周二 10:00–20:00，周三至周日 10:00–18:00，周一闭馆。节假日按博物馆日历。"
+    }
+  },
+  "old-jewish-cemetery": {
+    "en": {
+      "tagline": "A centuries-old burial ground in Josefov",
+      "note": "Allow other visitors to pass on the narrow marked path. Look closely at stones from the path and respect the cemetery’s rules.",
+      "hours": "Opens at 09:00 on regular visiting days. The Jewish Museum sets closing time by season and closes on Saturdays and Jewish holidays.",
+      "price": "Included in the Jewish Town circuit ticket. The published adult circuit price is 600 CZK."
+    },
+    "cs": {
+      "tagline": "Staletý hřbitov v Josefově",
+      "note": "Na úzké vyznačené cestě nechte ostatní projít. Náhrobky si prohlížejte z cesty a respektujte pravidla hřbitova.",
+      "hours": "V běžných návštěvních dnech otevřeno od 9.00. Muzeum stanoví čas zavření podle sezóny, v sobotu a o židovských svátcích je zavřeno.",
+      "price": "Vstup je součástí okruhu Židovské Město. Zveřejněné základní vstupné je 600 Kč."
+    },
+    "zh": {
+      "tagline": "约瑟夫城里延续数百年历史的墓园",
+      "note": "标记小径较窄，停留时给其他访客让路。从步道观察石碑，并遵守墓园规定。",
+      "hours": "常规参观日 09:00 开门，闭馆时间按犹太博物馆的季节日历。周六及犹太节日关闭。",
+      "price": "纳入犹太城联票，公布的成人联票价格为 600 捷克克朗。"
+    }
+  },
+  "spanish-synagogue": {
+    "en": {
+      "tagline": "Moorish Revival patterns and Jewish history in Josefov",
+      "note": "Keep the central aisle clear. View the upper decoration before turning to the exhibition so you have time for both.",
+      "hours": "Opens at 09:00 on regular visiting days. The Jewish Museum sets closing time by season and closes on Saturdays and Jewish holidays.",
+      "price": "Included in the Jewish Town circuit ticket. The published adult circuit price is 600 CZK."
+    },
+    "cs": {
+      "tagline": "Maurské vzory a židovské dějiny v Josefově",
+      "note": "Ponechte střední uličku průchozí. Nejprve si prohlédněte výzdobu nahoře a potom věnujte čas výstavě.",
+      "hours": "V běžných návštěvních dnech otevřeno od 9.00. Muzeum stanoví čas zavření podle sezóny, v sobotu a o židovských svátcích je zavřeno.",
+      "price": "Vstup je součástí okruhu Židovské Město. Zveřejněné základní vstupné je 600 Kč."
+    },
+    "zh": {
+      "tagline": "约瑟夫城的摩尔复兴建筑与犹太历史",
+      "note": "给中央过道留出通行位置。先看上方装饰，再留一段时间阅读展陈。",
+      "hours": "常规参观日 09:00 开门，闭馆时间按犹太博物馆的季节日历。周六及犹太节日关闭。",
+      "price": "纳入犹太城联票，公布的成人联票价格为 600 捷克克朗。"
+    }
+  },
+  "old-new-synagogue": {
+    "en": {
+      "tagline": "A medieval Gothic hall still used for worship",
+      "note": "Check the synagogue’s own calendar for shorter Friday hours. Follow its visitor and conduct rules at the entrance.",
+      "hours": "Normally 09:00–17:00 except Saturdays and Jewish holidays. Fridays and special dates have earlier closing times.",
+      "price": "Included in the Jewish Town circuit. Adult circuit admission 600 CZK, reduced 400 CZK for the published categories."
+    },
+    "cs": {
+      "tagline": "Středověký gotický sál, který stále slouží bohoslužbám",
+      "note": "V kalendáři synagogy si zkontrolujte zkrácenou páteční dobu. U vchodu respektujte návštěvní pravidla.",
+      "hours": "Obvykle 9.00–17.00 kromě sobot a židovských svátků. V pátky a zvláštní dny se zavírá dříve.",
+      "price": "Součást okruhu Židovské Město. Dospělý 600 Kč, zlevněné vstupné 400 Kč podle zveřejněných kategorií."
+    },
+    "zh": {
+      "tagline": "仍用于礼拜的中世纪哥特会堂",
+      "note": "出发前查会堂日历里的周五缩短时段，在入口按宗教场所的访客规则参观。",
+      "hours": "常规 09:00–17:00，周六和犹太节日关闭。周五及特别日期提前闭馆。",
+      "price": "纳入犹太城联票，成人 600 捷克克朗，公布类别的优惠票 400 捷克克朗。"
+    }
+  },
+  "pinkas-synagogue": {
+    "en": {
+      "tagline": "A synagogue and memorial in Prague’s Jewish Quarter",
+      "note": "Read the names at a quiet pace and leave time in your circuit for the memorial before the cemetery.",
+      "hours": "Opens at 09:00 on regular visiting days. The Jewish Museum sets closing time by season and closes on Saturdays and Jewish holidays.",
+      "price": "Included in the Jewish Town circuit ticket. The published adult circuit price is 600 CZK."
+    },
+    "cs": {
+      "tagline": "Synagoga a památník v pražském Židovském Městě",
+      "note": "Jména čtěte v klidu a v okruhu si vyhraďte čas na památník před hřbitovem.",
+      "hours": "V běžných návštěvních dnech otevřeno od 9.00. Muzeum stanoví čas zavření podle sezóny, v sobotu a o židovských svátcích je zavřeno.",
+      "price": "Vstup je součástí okruhu Židovské Město. Zveřejněné základní vstupné je 600 Kč."
+    },
+    "zh": {
+      "tagline": "布拉格犹太区的会堂与纪念空间",
+      "note": "慢慢读纪念墙上的姓名，接着去墓园时也为纪念展留足时间。",
+      "hours": "常规参观日 09:00 开门，闭馆时间按犹太博物馆的季节日历。周六及犹太节日关闭。",
+      "price": "纳入犹太城联票，公布的成人联票价格为 600 捷克克朗。"
+    }
+  },
+  "prague-castle": {
+    "en": {
+      "tagline": "Courtyards, palaces and St Vitus Cathedral above Prague",
+      "note": "Decide first whether you want the courtyards or a ticketed interior circuit. Start from the north tram approach when you want to avoid beginning with the uphill stairs.",
+      "hours": "Grounds 06:00–22:00. Key historic buildings usually 09:00–17:00 April–October and 09:00–16:00 November–March; the cathedral has its own schedule."
+    },
+    "cs": {
+      "tagline": "Nádvoří, paláce a katedrála sv. Víta nad Prahou",
+      "note": "Nejprve si vyberte nádvoří nebo placený okruh interiéry. Od severní tramvajové zastávky nezačnete výstupem po schodech.",
+      "hours": "Areál 6.00–22.00. Hlavní historické budovy obvykle 9.00–17.00 od dubna do října a 9.00–16.00 od listopadu do března. Katedrála má vlastní rozpis."
+    },
+    "zh": {
+      "tagline": "俯瞰布拉格的庭院、宫殿与圣维特主教座堂",
+      "note": "先决定只走庭院，还是买室内联票。想避开一开始就爬坡，可从北侧电车站进入。",
+      "hours": "城堡区 06:00–22:00。主要历史建筑 4–10 月常规 09:00–17:00，11 月至次年 3 月 09:00–16:00；主教座堂另有日程。"
+    }
+  },
+  "lobkowicz-palace": {
+    "en": {
+      "tagline": "A private family collection inside the castle precinct",
+      "note": "Choose between the collection and the concert when booking. Enter the castle grounds first and follow Jiřská towards the eastern end.",
+      "hours": "Palace museum daily 09:00–17:00. Concerts use their own schedule.",
+      "price": "Buy the palace collection or concert ticket separately from the Prague Castle circuit."
+    },
+    "cs": {
+      "tagline": "Rodová sbírka uvnitř hradního areálu",
+      "note": "Při rezervaci si vyberte sbírky nebo koncert. Nejprve vstupte do areálu Hradu a po Jiřské dojděte k východnímu konci.",
+      "hours": "Palácové muzeum denně 9.00–17.00. Koncerty mají vlastní časy.",
+      "price": "Vstupenky na palácové sbírky či koncert se kupují zvlášť od hradního okruhu."
+    },
+    "zh": {
+      "tagline": "布拉格城堡区内的洛布科维茨家族藏品",
+      "note": "订票时分清家族馆藏与音乐会。先进入城堡区，再沿 Jiřská 走到东端。",
+      "hours": "宫殿博物馆每日 09:00–17:00，音乐会按场次时间。",
+      "price": "馆藏参观和音乐会票单独购买，与城堡参观联票分开。"
+    }
+  },
+  "wallenstein-garden": {
+    "en": {
+      "tagline": "A Baroque garden behind the Senate palace walls",
+      "note": "Use a gate open for visitors and allow time to return to it before closing. Plan the palace interiors separately.",
+      "hours": "April–October weekdays 07:00–19:00, weekends 09:00–19:00. Outside the garden season, plan a nearby stop instead.",
+      "price": "Garden entry is free. The adjacent buildings have separate visitor arrangements."
+    },
+    "cs": {
+      "tagline": "Barokní zahrada za zdmi senátního paláce",
+      "note": "Využijte bránu otevřenou návštěvníkům a nechte si čas vrátit se k ní před zavřením. Interiéry paláce plánujte zvlášť.",
+      "hours": "Duben–říjen ve všední dny 7.00–19.00, o víkendech 9.00–19.00. Mimo sezónu si vyberte jinou zastávku v okolí.",
+      "price": "Vstup do zahrady zdarma. Sousední budovy mají vlastní podmínky vstupu."
+    },
+    "zh": {
+      "tagline": "捷克参议院宫墙后的巴洛克花园",
+      "note": "从对外开放的园门入内，闭园前给回到门口留时间。宫殿室内需另作安排。",
+      "hours": "4–10 月开放，工作日 07:00–19:00，周末 09:00–19:00。闭园季可改去附近景点。",
+      "price": "花园免费入内，相邻建筑按各自参观安排。"
+    }
+  },
+  "charles-bridge": {
+    "en": {
+      "tagline": "Stone arches, bridge towers and riverside views",
+      "note": "Cross early for a quieter walk. Cobblestones and crowded pinch points slow the route, especially near the towers."
+    },
+    "cs": {
+      "tagline": "Kamenné oblouky, věže a výhledy od řeky",
+      "note": "Přejděte brzy ráno, kdy je klidněji. Dlažba a úzká místa s davem zpomalují cestu hlavně u věží."
+    },
+    "zh": {
+      "tagline": "石拱、桥塔与伏尔塔瓦河景",
+      "note": "清早过桥人少些。石铺桥面和狭窄处会放慢脚步，尤其是桥塔附近。"
+    }
+  },
+  "old-town-square": {
+    "en": {
+      "tagline": "A historic market square framed by towers and civic buildings",
+      "note": "Viewing the clock from the square is free. For the tower or historic rooms, plan a separate visit to the Old Town Hall."
+    },
+    "cs": {
+      "tagline": "Historické tržiště mezi věžemi a městskými stavbami",
+      "note": "Pohled na orloj z náměstí je zdarma. Na věž či do historických sálů si naplánujte samostatnou návštěvu radnice."
+    },
+    "zh": {
+      "tagline": "被教堂双塔与历史市政建筑围合的老城广场",
+      "note": "在广场看天文钟免费。想登塔或参观历史厅室，另安排老城市政厅参观。"
+    }
+  },
+  "museum-kampa": {
+    "en": {
+      "tagline": "Modern art in former mills on the Vltava",
+      "note": "Choose permanent collections, temporary exhibitions or a combined ticket at entry. Leave time for the waterfront when the galleries close.",
+      "hours": "Daily 10:00–18:00, last exhibition entry 30 minutes before closing.",
+      "price": "Adult: all exhibitions 360 CZK, temporary exhibitions 300 CZK, permanent exhibition 200 CZK."
+    },
+    "cs": {
+      "tagline": "Moderní umění v bývalých mlýnech u Vltavy",
+      "note": "U vstupu si vyberte stálou sbírku, aktuální výstavu nebo kombinovanou vstupenku. Po prohlídce si nechte čas na nábřeží.",
+      "hours": "Denně 10.00–18.00, poslední vstup na výstavy 30 minut před zavřením.",
+      "price": "Dospělý: všechny výstavy 360 Kč, dočasné výstavy 300 Kč, stálá expozice 200 Kč."
+    },
+    "zh": {
+      "tagline": "伏尔塔瓦河畔旧磨坊里的现代艺术",
+      "note": "入馆前先选常设展、临展或联票。展厅关门后也可沿河岸步行。",
+      "hours": "每日 10:00–18:00，展厅在闭馆前 30 分钟停止入场。",
+      "price": "成人全展联票 360、临展 300、常设展 200 捷克克朗。"
+    }
+  },
+  "st-agnes-convent": {
+    "en": {
+      "tagline": "Early Gothic rooms and medieval art by the river",
+      "note": "Allow separate time for the convent and for the medieval art galleries. Find the visitor entrance from Na Františku or Anežská.",
+      "hours": "Tue–Sun 10:00–18:00. Use the National Gallery holiday calendar for special dates.",
+      "price": "The National Gallery lists the permanent exhibition at 250 CZK for adults. Site access and special programmes are listed separately."
+    },
+    "cs": {
+      "tagline": "Raně gotické prostory a středověké umění u řeky",
+      "note": "Vyhraďte si zvlášť čas na klášter i na středověké umění. Vstup hledejte z Na Františku nebo Anežské.",
+      "hours": "Út–ne 10.00–18.00. Pro svátky platí kalendář Národní galerie.",
+      "price": "Národní galerie uvádí základní vstupné na stálou expozici 250 Kč. Přístup do areálu a zvláštní programy uvádí zvlášť."
+    },
+    "zh": {
+      "tagline": "河畔早期哥特建筑与中世纪艺术",
+      "note": "修道院建筑与中世纪展厅各留一段时间，从 Na Františku 或 Anežská 找访客入口。",
+      "hours": "周二至周日 10:00–18:00，特殊日期按国立美术馆节假日日历。",
+      "price": "国立美术馆公布的成人常设展票为 250 捷克克朗。建筑空间及特别活动按各自安排。"
+    }
+  },
+  "prague-zoo": {
+    "en": {
+      "tagline": "Animal habitats from the river lowlands to the Troja hillside",
+      "note": "Choose an upper or lower loop first. In winter, arrive earlier to allow for shorter gate hours and exhibit closing times.",
+      "hours": "From 09:00. Typical closing is 16:00 in winter, 17:00 in March and October, 18:00 in April, May and September, and 19:00 in summer. Entrances and pavilions use separate cutoffs.",
+      "price": "Adults 330 CZK, children aged 3–15 250 CZK. Family and online tariffs are listed by the zoo."
+    },
+    "cs": {
+      "tagline": "Výběhy od říční nivy po trojský svah",
+      "note": "Nejprve si vyberte horní nebo dolní okruh. V zimě přijďte dříve kvůli kratší otevírací době vstupů i expozic.",
+      "hours": "Od 9.00. Zavírací doba obvykle 16.00 v zimě, 17.00 v březnu a říjnu, 18.00 v dubnu, květnu a září a 19.00 v létě. Vstupy a pavilony mají vlastní časy.",
+      "price": "Dospělí 330 Kč, děti 3–15 let 250 Kč. Rodinné a online tarify uvádí zoo."
+    },
+    "zh": {
+      "tagline": "由河边低地延伸到特罗亚山坡的动物园",
+      "note": "先逛上坡区或河边低区其中一段。冬季提早抵达，为入口和部分展区提前关闭留余地。",
+      "hours": "每日 09:00 开园。常规冬季 16:00 闭园，3 月和 10 月 17:00，4、5、9 月 18:00，夏季 19:00。入口与馆舍另有截止时间。",
+      "price": "成人 330 捷克克朗，3–15 岁儿童 250 捷克克朗。家庭票与线上票按动物园票价表。"
+    }
+  },
+  "troja-chateau": {
+    "en": {
+      "tagline": "A Baroque garden axis and staircase in Troja",
+      "note": "Plan the painted hall and the outdoor garden as separate parts. The gallery lists step-free entry only to the ground floor.",
+      "hours": "The château has a seasonal interior schedule. Use the gallery’s current listing for the palace and garden separately.",
+      "price": "Adult palace admission 200 CZK, reduced 90 CZK for the listed categories, 50 CZK for children aged 6–10."
+    },
+    "cs": {
+      "tagline": "Barokní zahradní osa a schodiště v Troji",
+      "note": "Malovaný sál a venkovní zahradu plánujte odděleně. Galerie uvádí bezbariérový přístup pouze do přízemí.",
+      "hours": "Interiéry zámku mají sezónní provoz. Zámek a zahradu plánujte podle aktuálních údajů galerie zvlášť.",
+      "price": "Dospělý 200 Kč, zlevněné vstupné 90 Kč pro uvedené kategorie a 50 Kč za děti 6–10 let."
+    },
+    "zh": {
+      "tagline": "特罗亚的巴洛克园林中轴与雕塑阶梯",
+      "note": "壁画大厅和室外花园分开安排。美术馆公布的无障碍可达范围为底层。",
+      "hours": "宫殿室内按季节开放。花园和殿内的开放表分别以市立美术馆公布为准。",
+      "price": "殿内成人 200 捷克克朗，公布类别的优惠票 90 捷克克朗，6–10 岁儿童 50 捷克克朗。"
+    }
+  },
+  "prague-botanical-garden": {
+    "en": {
+      "tagline": "Hillside collections and the Fata Morgana greenhouse",
+      "note": "Decide on the outdoor route or greenhouse before getting off the bus. They use different opening schedules, and the hillside walk takes extra time.",
+      "hours": "Outdoor exhibits and Fata Morgana use separate schedules. Outdoor exhibits publish 09:00–19:00 March–October, with winter and evening exhibition times listed separately.",
+      "price": "Standard adult admission: 180 CZK at the gate or 150 CZK online. Check coverage for special events."
+    },
+    "cs": {
+      "tagline": "Svahové sbírky a skleník Fata Morgana",
+      "note": "Ještě před vystoupením z autobusu si vyberte venkovní trasu či skleník. Mají odlišnou otevírací dobu a svah zabere více času.",
+      "hours": "Venkovní expozice a Fata Morgana mají vlastní rozpis. Venkovní expozice uvádějí od března do října 9.00–19.00, zimní a večerní výstavy zvlášť.",
+      "price": "Běžné vstupné pro dospělého: 180 Kč na místě nebo 150 Kč online. U zvláštních akcí si ověřte rozsah vstupenky."
+    },
+    "zh": {
+      "tagline": "坡地植物展区与 Fata Morgana 温室",
+      "note": "下公交前先决定走室外区或先去温室。两者开放时段不同，坡地步行要多留时间。",
+      "hours": "室外展区和 Fata Morgana 温室使用不同的开放表。3–10 月室外区公布为 09:00–19:00，冬季和夜间展览另列。",
+      "price": "成人标准票现场 180 捷克克朗、网上 150 捷克克朗。特别活动按对应票种。"
+    }
+  }
+}
