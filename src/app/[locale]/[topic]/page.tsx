@@ -36,7 +36,8 @@ export async function generateMetadata({
   }
   languages['x-default'] = `${SITE_URL}/en/${topic}`;
 
-  const image = `${SITE_URL}/gallery/images%20(1).jpg`;
+  const photo = content.visit?.image;
+  const image = (photo?.startsWith('/') ? SITE_URL + photo : photo) ?? `${SITE_URL}/gallery/images%20(1).jpg`;
 
   return {
     title: content.metaTitle,
@@ -94,7 +95,8 @@ export default async function TopicGuidePage({
     topic,
     content.h1,
     content.metaDescription,
-    HTML_LANG[locale as keyof typeof HTML_LANG] || 'en'
+    HTML_LANG[locale as keyof typeof HTML_LANG] || 'en',
+    content.visit
   );
   const faqJsonLd = buildFaqJsonLd(content.faq);
 

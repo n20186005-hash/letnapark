@@ -1,3 +1,5 @@
+import { nearbyPlaces } from '@/content/nearby';
+
 // Central registry of the 40 topic guides. Slugs are identical in every language
 // (cs/zh/en) so that hreflang, the language switcher and the sitemap stay simple.
 // Per-language copy lives in src/content/topics.{en,zh,cs}.ts.
@@ -71,6 +73,8 @@ export const TOPICS: TopicMeta[] = [
   { slug: 'velvet-revolution', group: 'history' },
   { slug: 'events', group: 'history' },
   { slug: 'letni-letna', group: 'history' },
+  { slug: 'nearby', group: 'landmarks' },
+  ...nearbyPlaces.map(({ slug }) => ({ slug, group: 'landmarks' as const })),
 ];
 
 export const TOPIC_SLUGS: string[] = TOPICS.map((t) => t.slug);
@@ -80,7 +84,7 @@ export function getTopic(slug: string): TopicMeta | undefined {
 }
 
 export function getTopicsByGroup(group: TopicGroupKey): TopicMeta[] {
-  return TOPICS.filter((t) => t.group === group);
+  return TOPICS.filter((t) => t.group === group && !nearbyPlaces.some(({ slug }) => slug === t.slug));
 }
 
 export function topicPath(locale: string, slug: string): string {

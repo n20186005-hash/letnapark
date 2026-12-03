@@ -1,0 +1,802 @@
+[
+  {
+    "slug": "letna-water-tower",
+    "names": {
+      "en": "Letná Water Tower",
+      "cs": "Letenská vodárenská věž",
+      "zh": "莱特纳水塔"
+    },
+    "address": "Na Výšinách 1",
+    "stop": "Letenské náměstí",
+    "operator": "DDM Praha 7",
+    "kind": "outside",
+    "tips": {
+      "en": "Look up from the opposite pavement for the tower clock and the upper arcade.",
+      "cs": "Z protějšího chodníku si prohlédněte věžní hodiny a horní arkádu.",
+      "zh": "从街对面抬头看水塔钟面和顶部拱廊。"
+    },
+    "map": "https://www.google.com/maps/search/?api=1&query=Letensk%C3%A1%20vod%C3%A1rensk%C3%A1%20v%C4%9B%C5%BE%2C%20Praha",
+    "official": "https://prague.eu/en/objevujte/letna-water-tower/",
+    "image": "/nearby/letna-water-tower.webp",
+    "highlights": {
+      "en": "The tower once supplied the growing Letná neighbourhood; its current uses include a community library.",
+      "cs": "Věž zásobovala rozrůstající se Letnou vodou a dnes v ní mimo jiné funguje sousedská knihovna.",
+      "zh": "水塔过去为扩建中的莱特纳供水，现在塔内设有社区图书馆。"
+    }
+  },
+  {
+    "slug": "st-anthony-church",
+    "names": {
+      "en": "Church of St Anthony of Padua Holešovice",
+      "cs": "Kostel sv. Antonína Paduánského Holešovice",
+      "zh": "帕多瓦圣安多尼教堂"
+    },
+    "address": "Strossmayerovo náměstí",
+    "stop": "Strossmayerovo náměstí",
+    "operator": "Římskokatolická farnost Praha-Holešovice",
+    "kind": "church",
+    "tips": {
+      "en": "Frame the twin spires from the square, then cross at the marked crossing to look at the pointed entrance arches.",
+      "cs": "Vyfoťte obě věže z náměstí, pak po přechodu dojděte k lomeným obloukům vstupu.",
+      "zh": "先从广场拍下双塔，再沿斑马线过街近看入口尖拱。"
+    },
+    "map": "https://www.google.com/maps/search/?api=1&query=Kostel%20sv.%20Anton%C3%ADna%20Padu%C3%A1nsk%C3%A9ho%20Hole%C5%A1ovice%2C%20Praha",
+    "official": "https://prague.eu/en/objevujte/the-church-of-st-anthony-of-padua-kostel-sv-antonina-paduanskeho/",
+    "image": "/nearby/st-anthony-church.webp",
+    "highlights": {
+      "en": "The church is a parish landmark at a busy tram junction. Plan an interior visit around services.",
+      "cs": "Farní kostel stojí u rušného tramvajového uzlu. Návštěvu interiéru přizpůsobte bohoslužbám.",
+      "zh": "教堂位于电车交会处，是这一带的堂区地标。进堂参观可避开礼拜时段。"
+    }
+  },
+  {
+    "slug": "trade-fair-palace",
+    "names": {
+      "en": "Trade Fair Palace National Gallery",
+      "cs": "Veletržní palác",
+      "zh": "布拉格国立美术馆展览宫"
+    },
+    "address": "Dukelských hrdinů 47",
+    "stop": "Veletržní palác",
+    "operator": "Národní galerie Praha",
+    "kind": "ticket",
+    "tips": {
+      "en": "Start in the central hall to see the open galleries, then pick one exhibition floor for a short visit.",
+      "cs": "Začněte v centrální hale s otevřenými ochozy a na krátkou návštěvu si vyberte jedno výstavní patro.",
+      "zh": "先看中央大厅的开放式回廊，时间短就挑一个展层慢慢逛。"
+    },
+    "map": "https://www.google.com/maps/search/?api=1&query=Veletr%C5%BEn%C3%AD%20pal%C3%A1c%2C%20Praha",
+    "official": "https://www.ngprague.cz/en/about/admission",
+    "image": "/nearby/trade-fair-palace.webp",
+    "highlights": {
+      "en": "The former trade exhibition building now houses National Gallery collections and temporary shows.",
+      "cs": "Někdejší veletržní budova dnes slouží sbírkám Národní galerie a dočasným výstavám.",
+      "zh": "这座旧展览建筑现在用于布拉格国立美术馆的馆藏展和临展。"
+    }
+  },
+  {
+    "slug": "stromovka",
+    "names": {
+      "en": "Stromovka Royal Game Reserve",
+      "cs": "Královská obora Stromovka",
+      "zh": "斯特罗莫夫卡公园"
+    },
+    "address": "Královská obora",
+    "stop": "Výstaviště",
+    "operator": "Hlavní město Praha",
+    "kind": "park",
+    "tips": {
+      "en": "Follow the lower trails between the ponds for a gentler loop or climb towards the governor’s former summer residence.",
+      "cs": "Vydejte se po rovinatějších cestách mezi rybníky, nebo vystoupejte k Místodržitelskému letohrádku.",
+      "zh": "沿池塘间较平缓的步道绕行，也可往山坡上的原总督夏宫走。"
+    },
+    "map": "https://www.google.com/maps/search/?api=1&query=Kr%C3%A1lovsk%C3%A1%20obora%20Stromovka%2C%20Praha",
+    "official": "https://prague.eu/en/objevujte/royal-game-reserve-stromovka/",
+    "image": "/nearby/stromovka.webp",
+    "highlights": {
+      "en": "The former royal game reserve now has a network of ponds, lawns and playgrounds. Enter beside the Exhibition Grounds for the lower paths.",
+      "cs": "Bývalá královská obora dnes nabízí rybníky, louky a hřiště. K dolním cestám vstupte od Výstaviště.",
+      "zh": "旧皇家猎苑如今有池塘、草地和游乐场。从展览场一侧进入，比较容易接上低处步道。"
+    }
+  },
+  {
+    "slug": "prague-planetarium",
+    "names": {
+      "en": "Prague Planetarium",
+      "cs": "Planetárium Praha",
+      "zh": "布拉格天文馆"
+    },
+    "address": "Královská obora 233",
+    "stop": "Výstaviště",
+    "operator": "Planetum",
+    "kind": "show",
+    "tips": {
+      "en": "Choose a dome screening by language and age range, and leave time before the doors close.",
+      "cs": "Projekci v kopuli vybírejte podle jazyka a věku diváků. Přijďte s předstihem.",
+      "zh": "穹幕放映按语言和年龄选场，给检票入场留出时间。"
+    },
+    "map": "https://www.google.com/maps/search/?api=1&query=Planet%C3%A1rium%20Praha%2C%20Praha",
+    "official": "https://www.planetum.cz/en/planetarium-prague/",
+    "image": "/nearby/prague-planetarium.webp",
+    "highlights": {
+      "en": "The large LED dome is the focus of the visit. Before or after a screening, the paths of Stromovka start nearby.",
+      "cs": "Hlavním bodem návštěvy je velká LED kopule. Před projekcí nebo po ní se můžete projít nedalekou Stromovkou.",
+      "zh": "大型 LED 穹幕是馆内的重点。放映前后可以接着走旁边的斯特罗莫夫卡公园。"
+    }
+  },
+  {
+    "slug": "industrial-palace",
+    "names": {
+      "en": "Výstaviště Prague Industrial Palace",
+      "cs": "Průmyslový palác Výstaviště",
+      "zh": "布拉格工业宫"
+    },
+    "address": "Výstaviště 67",
+    "stop": "Výstaviště",
+    "operator": "Výstaviště Praha",
+    "kind": "show",
+    "tips": {
+      "en": "Approach along the main exhibition axis to see the clock tower and both wings in one frame.",
+      "cs": "Přijďte po hlavní ose Výstaviště, abyste viděli hodinovou věž i obě křídla v jediném záběru.",
+      "zh": "沿展览场主轴走，可把中央钟楼和两翼一起拍下来。"
+    },
+    "map": "https://www.google.com/maps/search/?api=1&query=Pr%C5%AFmyslov%C3%BD%20pal%C3%A1c%20V%C3%BDstavi%C5%A1t%C4%9B%2C%20Praha",
+    "official": "https://pragueexhibitiongrounds.com/industrial-palace-opening/",
+    "image": "/nearby/industrial-palace.webp",
+    "highlights": {
+      "en": "The steel-and-glass hall was a landmark of the 1891 Jubilee Exhibition. Use the event listing to find the correct entrance for your ticket.",
+      "cs": "Ocelová a prosklená hala byla dominantou Jubilejní výstavy roku 1891. Vchod ke své vstupence najdete v programu akce.",
+      "zh": "铁与玻璃构成的展厅是 1891 年布拉格博览会的地标。参加活动时按节目页面找对应入口。"
+    }
+  },
+  {
+    "slug": "lapidarium",
+    "names": {
+      "en": "Lapidarium National Museum Prague",
+      "cs": "Lapidárium Národního muzea",
+      "zh": "捷克国家博物馆石雕馆"
+    },
+    "address": "Výstaviště 422",
+    "stop": "Výstaviště",
+    "operator": "Národní muzeum",
+    "kind": "ticket",
+    "tips": {
+      "en": "Find the separate museum entrance and look closely at the original stone carvings associated with Charles Bridge.",
+      "cs": "Najděte samostatný vchod muzea a prohlédněte si zblízka původní kamenná díla spojená s Karlovým mostem.",
+      "zh": "先找石雕馆的独立入口，进馆后近看与查理大桥有关的石雕原作。"
+    },
+    "map": "https://www.google.com/maps/search/?api=1&query=Lapid%C3%A1rium%20N%C3%A1rodn%C3%ADho%20muzea%2C%20Praha",
+    "official": "https://www.nm.cz/en/visit-us/buildings/lapidarium-of-the-national-museum",
+    "image": "/nearby/lapidarium.webp",
+    "highlights": {
+      "en": "Original stonework is kept indoors here. Pair the museum with a later walk on Charles Bridge to compare the two settings.",
+      "cs": "Originální kamenická díla jsou tu chráněna pod střechou. Pro porovnání pak navštivte také Karlův most.",
+      "zh": "这里的石雕原作保存在室内。看完可再走一趟查理大桥，对照石雕在馆内和桥上的观看角度。"
+    }
+  },
+  {
+    "slug": "sea-world",
+    "names": {
+      "en": "Mořský svět Prague",
+      "cs": "Mořský svět Výstaviště",
+      "zh": "布拉格海洋世界水族馆"
+    },
+    "address": "Výstaviště 419",
+    "stop": "Výstaviště",
+    "operator": "Mořský svět",
+    "kind": "ticket",
+    "tips": {
+      "en": "Start with the large tanks, then let your eyes adjust as you move into the darker displays.",
+      "cs": "Začněte u velkých nádrží a při přechodu do tmavších místností nechte oči přivyknout.",
+      "zh": "先看大水槽，进入较暗的展厅时放慢脚步，让眼睛适应光线。"
+    },
+    "map": "https://www.google.com/maps/search/?api=1&query=Mo%C5%99sk%C3%BD%20sv%C4%9Bt%20V%C3%BDstavi%C5%A1t%C4%9B%2C%20Praha",
+    "official": "https://prague.eu/en/objevujte/sea-world-morsky-svet/",
+    "image": "/nearby/sea-world.webp",
+    "highlights": {
+      "en": "Look for the aquarium entrance at the Exhibition Grounds and turn off the flash before photographing through glass.",
+      "cs": "Na Výstavišti hledejte samostatný vstup do akvária a před focením přes sklo vypněte blesk.",
+      "zh": "在展览场认准水族馆入口，隔玻璃拍照前记得关掉闪光灯。"
+    }
+  },
+  {
+    "slug": "dox",
+    "names": {
+      "en": "DOX Centre for Contemporary Art",
+      "cs": "DOX Centrum současného umění",
+      "zh": "DOX 当代艺术中心"
+    },
+    "address": "Poupětova 1",
+    "stop": "Ortenovo náměstí",
+    "operator": "Centrum současného umění DOX",
+    "kind": "ticket",
+    "tips": {
+      "en": "Look above the former factory buildings for the wooden Gulliver airship, then choose a temporary exhibition.",
+      "cs": "Nad bývalými továrními budovami hledejte dřevěnou vzducholoď Gulliver a pak si vyberte aktuální výstavu.",
+      "zh": "先认准旧厂房上方的木制「格列佛」飞艇，再选一场临展。"
+    },
+    "map": "https://www.google.com/maps/search/?api=1&query=DOX%20Centrum%20sou%C4%8Dasn%C3%A9ho%20um%C4%9Bn%C3%AD%2C%20Praha",
+    "official": "https://www.dox.cz/en/visit-us",
+    "image": "/nearby/dox.webp",
+    "highlights": {
+      "en": "The airship and exhibitions share an industrial complex. Consult the event programme if you specifically want to go inside the airship.",
+      "cs": "Vzducholoď a výstavy jsou součástí bývalého průmyslového areálu. Pokud chcete přímo dovnitř vzducholodi, otevřete si program akcí.",
+      "zh": "飞艇和展厅同在一片旧工业建筑内。专程想进飞艇的话，出发前打开活动日程。"
+    }
+  },
+  {
+    "slug": "holesovice-market",
+    "names": {
+      "en": "Holešovice Market Prague",
+      "cs": "Holešovická tržnice",
+      "zh": "霍莱绍维采市场"
+    },
+    "address": "Bubenské nábřeží 306",
+    "stop": "Pražská tržnice",
+    "operator": "Výstaviště Praha",
+    "kind": "market",
+    "tips": {
+      "en": "Use the hall numbers to find produce in Hall 22 and look at the brick buildings of the former slaughterhouse on the way.",
+      "cs": "Podle čísel hal najděte ovoce a zeleninu v hale 22. Cestou si prohlédněte cihlové budovy bývalých jatek.",
+      "zh": "买蔬果可认准 22 号厅，路上看看旧屠宰场留下的砖建筑。"
+    },
+    "map": "https://www.google.com/maps/search/?api=1&query=Hole%C5%A1ovick%C3%A1%20tr%C5%BEnice%2C%20Praha",
+    "official": "https://prague.eu/en/objevujte/market-in-holesovice/",
+    "image": "/nearby/holesovice-market.webp",
+    "highlights": {
+      "en": "From the market’s river side, follow the embankment towards the HolKa footbridge for a walk across to Štvanice.",
+      "cs": "Od strany tržnice u řeky pokračujte po nábřeží k lávce HolKa a na Štvanici.",
+      "zh": "逛完市场可从河边出来，沿堤岸走到 HolKa 步桥，再上什特瓦尼采岛。"
+    }
+  },
+  {
+    "slug": "cross-club",
+    "names": {
+      "en": "Cross Club Prague",
+      "cs": "Cross Club",
+      "zh": "Cross Club 音乐俱乐部"
+    },
+    "address": "Plynární 1096/23",
+    "stop": "Nádraží Holešovice",
+    "operator": "Cross Club",
+    "kind": "show",
+    "tips": {
+      "en": "Look for the gears around the entrance and check the room and start time of your chosen set.",
+      "cs": "U vstupu si všimněte ozubených kol a u vybraného vystoupení ověřte sál i začátek.",
+      "zh": "先看入口周围的齿轮装置，再按节目确认演出厅和开场时间。"
+    },
+    "map": "https://www.google.com/maps/search/?api=1&query=Cross%20Club%2C%20Praha",
+    "official": "https://prague.eu/en/objevujte/cross-club/",
+    "image": "/nearby/cross-club.webp",
+    "highlights": {
+      "en": "The machine parts continue indoors. For a late set, use Nádraží Holešovice as the starting point for planning your return trip.",
+      "cs": "Kovové součásti pokračují i uvnitř. Po pozdním vystoupení plánujte návrat od zastávky Nádraží Holešovice.",
+      "zh": "室内同样有机械零件装饰。看晚场的话，可提前按 Nádraží Holešovice 站规划回程。"
+    }
+  },
+  {
+    "slug": "la-fabrika",
+    "names": {
+      "en": "La Fabrika Prague",
+      "cs": "La Fabrika Holešovice",
+      "zh": "La Fabrika 剧场"
+    },
+    "address": "Komunardů 1001/30",
+    "stop": "Dělnická",
+    "operator": "La Fabrika",
+    "kind": "show",
+    "tips": {
+      "en": "Match the hall on your ticket and check the performance language before booking a dialogue-heavy show.",
+      "cs": "Najděte sál uvedený na vstupence a u činohry si před koupí ověřte jazyk představení.",
+      "zh": "按票面找演出厅，买对白较多的剧目前先看演出语言。"
+    },
+    "map": "https://www.google.com/maps/search/?api=1&query=La%20Fabrika%20Hole%C5%A1ovice%2C%20Praha",
+    "official": "https://prague.eu/en/objevujte/la-fabrika/",
+    "image": "/nearby/la-fabrika.webp",
+    "highlights": {
+      "en": "The theatre occupies former industrial spaces, so give the foyer a few minutes before taking your seat.",
+      "cs": "Divadlo sídlí v bývalých průmyslových prostorách, proto si před představením nechte chvíli na foyer.",
+      "zh": "剧场保留了旧工业空间，开演前可以在门厅停几分钟看布局。"
+    }
+  },
+  {
+    "slug": "vnitroblock",
+    "names": {
+      "en": "Vnitroblock Prague",
+      "cs": "Vnitroblock",
+      "zh": "Vnitroblock 文化空间"
+    },
+    "address": "Tusarova 791/31",
+    "stop": "Tusarova",
+    "operator": "Vnitroblock",
+    "kind": "market",
+    "tips": {
+      "en": "Look for the courtyard passage off Tusarova and take a coffee break under the old factory structure.",
+      "cs": "Z Tusarovy hledejte průchod do dvora a dejte si kávu pod konstrukcí bývalé továrny.",
+      "zh": "从 Tusarova 街找通往院子的通道，在保留旧厂房结构的大厅里喝杯咖啡。"
+    },
+    "map": "https://www.google.com/maps/search/?api=1&query=Vnitroblock%2C%20Praha",
+    "official": "https://prague.eu/en/objevujte/vnitroblock/",
+    "image": "/nearby/vnitroblock.webp",
+    "highlights": {
+      "en": "The courtyard is a sheltered break between the streets of Holešovice. Use the venue programme for workshops and other events.",
+      "cs": "Dvůr nabízí klidnější zastávku uprostřed Holešovic. Dílny a další akce najdete v programu podniku.",
+      "zh": "院子是霍莱绍维采街区里适合歇脚的一站。工作坊和活动可从场馆日程选。"
+    }
+  },
+  {
+    "slug": "bio-oko",
+    "names": {
+      "en": "Bio Oko Prague",
+      "cs": "Bio Oko",
+      "zh": "Bio Oko 电影院"
+    },
+    "address": "Františka Křížka 460/15",
+    "stop": "Strossmayerovo náměstí",
+    "operator": "Bio Oko",
+    "kind": "show",
+    "tips": {
+      "en": "Pick the screening by original audio and subtitle language, then leave a few minutes for the foyer.",
+      "cs": "Projekci vyberte podle znění a titulků a nechte si pár minut ve foyer.",
+      "zh": "选片时先看原声和字幕语种，开场前可在门厅坐一会儿。"
+    },
+    "map": "https://www.google.com/maps/search/?api=1&query=Bio%20Oko%2C%20Praha",
+    "official": "https://prague.eu/en/objevujte/bio-oko/",
+    "image": "/nearby/bio-oko.webp",
+    "highlights": {
+      "en": "The cinema is a natural indoor stop after a Letná walk, especially when you want to end your route near the tram.",
+      "cs": "Kino je přirozenou zastávkou po procházce Letnou, zvlášť pokud chcete zakončit trasu u tramvaje.",
+      "zh": "走完莱特纳公园后想找一处室内活动，可到这里看电影，散场后方便接电车。"
+    }
+  },
+  {
+    "slug": "holka-footbridge",
+    "names": {
+      "en": "HolKa Footbridge Prague",
+      "cs": "Lávka HolKa",
+      "zh": "HolKa 步行桥"
+    },
+    "address": "Bubenské nábřeží – Štvanice – Karlín",
+    "stop": "Pražská tržnice",
+    "operator": "Hlavní město Praha / TSK Praha",
+    "kind": "bridge",
+    "tips": {
+      "en": "Cross from Holešovice, taking the island connection to Štvanice or continuing over the river to Karlín.",
+      "cs": "Vyjděte z Holešovic a odbočte na Štvanici, nebo přejděte přes řeku až do Karlína.",
+      "zh": "从霍莱绍维采岸上桥，可下到什特瓦尼采岛，也可继续走到卡林。"
+    },
+    "map": "https://www.google.com/maps/search/?api=1&query=L%C3%A1vka%20HolKa%2C%20Praha",
+    "official": "https://prague.eu/en/objevujte/the-holka-footbridge/",
+    "image": "/nearby/holka-footbridge.webp",
+    "highlights": {
+      "en": "The bridge is shared with cyclists. For a photo of the pale span, step off onto the riverside rather than stopping in the middle of the deck.",
+      "cs": "Lávku využívají i cyklisté. Světlou konstrukci si vyfoťte z nábřeží mimo průchozí trasu.",
+      "zh": "步桥也有骑行者通行。想拍浅色桥身全景，可以下桥到河岸取景。"
+    }
+  },
+  {
+    "slug": "cech-bridge",
+    "names": {
+      "en": "Čech Bridge Prague",
+      "cs": "Čechův most",
+      "zh": "切赫桥"
+    },
+    "address": "Čechův most",
+    "stop": "Čechův most",
+    "operator": "Hlavní město Praha / TSK Praha",
+    "kind": "bridge",
+    "tips": {
+      "en": "Look up at the figures on the bridge columns, then follow Pařížská towards the Jewish Quarter.",
+      "cs": "Podívejte se na postavy na mostních sloupech a potom pokračujte Pařížskou ulicí do Josefova.",
+      "zh": "抬头看桥上高柱的雕像，过桥再沿 Pařížská 街走进犹太区。"
+    },
+    "map": "https://www.google.com/maps/search/?api=1&query=%C4%8Cech%C5%AFv%20most%2C%20Praha",
+    "official": "https://prague.eu/en/objevujte/svatopluk-cech-bridge/",
+    "image": "/nearby/cech-bridge.webp",
+    "highlights": {
+      "en": "The embankment gives a wider view of the Art Nouveau bridge and its columns than the pavement across the span.",
+      "cs": "Secesní most i jeho sloupy nejlépe vyniknou z nábřeží, odkud uvidíte celou konstrukci.",
+      "zh": "想看新艺术风格的桥身和桥柱，可退到河岸，从侧面观察整座桥。"
+    }
+  },
+  {
+    "slug": "rudolfinum",
+    "names": {
+      "en": "Rudolfinum Prague",
+      "cs": "Rudolfinum",
+      "zh": "鲁道夫音乐厅"
+    },
+    "address": "Alšovo nábřeží 12",
+    "stop": "Staroměstská",
+    "operator": "Česká filharmonie / Galerie Rudolfinum",
+    "kind": "show",
+    "tips": {
+      "en": "Start at Jan Palach Square for the façade, then use the entrance named in your concert or exhibition listing.",
+      "cs": "Začněte na náměstí Jana Palacha před průčelím a pak použijte vchod uvedený u koncertu nebo výstavy.",
+      "zh": "先到扬·帕拉赫广场看正面，再按音乐会或展览页面找对应入口。"
+    },
+    "map": "https://www.google.com/maps/search/?api=1&query=Rudolfinum%2C%20Praha",
+    "official": "https://prague.eu/en/objevujte/rudolfinum/",
+    "image": "/nearby/rudolfinum.webp",
+    "highlights": {
+      "en": "The building houses the Czech Philharmonic and an art gallery. Their opening and ticket arrangements are separate.",
+      "cs": "V budově sídlí Česká filharmonie i galerie. Každá má vlastní program a vstupenky.",
+      "zh": "楼内有捷克爱乐乐团和美术馆，音乐会与展览的时间及票务各自安排。"
+    }
+  },
+  {
+    "slug": "museum-of-decorative-arts",
+    "names": {
+      "en": "Museum of Decorative Arts Prague",
+      "cs": "Uměleckoprůmyslové museum v Praze",
+      "zh": "布拉格工艺美术博物馆"
+    },
+    "address": "17. listopadu 2",
+    "stop": "Staroměstská",
+    "operator": "Uměleckoprůmyslové museum v Praze",
+    "kind": "ticket",
+    "tips": {
+      "en": "Pick a gallery for glass, textiles or design and look at the staircase as you move between floors.",
+      "cs": "Vyberte si sál se sklem, textilem nebo designem a mezi patry si prohlédněte schodiště.",
+      "zh": "玻璃、织物和设计展厅可选一个细看，换楼层时留意楼梯本身。"
+    },
+    "map": "https://www.google.com/maps/search/?api=1&query=Um%C4%9Bleckopr%C5%AFmyslov%C3%A9%20museum%20v%20Praze%2C%20Praha",
+    "official": "https://www.upm.cz/en/visiting/opening-hours/",
+    "image": "/nearby/museum-of-decorative-arts.webp",
+    "highlights": {
+      "en": "The main museum building is close to the Rudolfinum and the river. Allow time to look at smaller objects up close rather than rushing through all the rooms.",
+      "cs": "Hlavní budova je nedaleko Rudolfina a řeky. Místo rychlého průchodu všemi sály si nechte čas na drobné předměty.",
+      "zh": "主馆靠近鲁道夫音乐厅和河岸。比起匆匆走遍展厅，在小件展品前停下来能看清更多细节。"
+    }
+  },
+  {
+    "slug": "old-jewish-cemetery",
+    "names": {
+      "en": "Old Jewish Cemetery Prague",
+      "cs": "Starý židovský hřbitov Josefov",
+      "zh": "布拉格旧犹太公墓"
+    },
+    "address": "Široká 3",
+    "stop": "Staroměstská",
+    "operator": "Židovské muzeum v Praze",
+    "kind": "jewish",
+    "tips": {
+      "en": "Follow the marked path among tightly layered gravestones and pause at the wider points to look at the carved motifs.",
+      "cs": "Držte se značené cesty mezi hustými vrstvami náhrobků a na širších místech si prohlédněte vytesané symboly.",
+      "zh": "沿标记路线走过层层排列的墓碑，在较宽处停下细看石面符号。"
+    },
+    "map": "https://www.google.com/maps/search/?api=1&query=Star%C3%BD%20%C5%BEidovsk%C3%BD%20h%C5%99bitov%20Josefov%2C%20Praha",
+    "official": "https://www.jewishmuseum.cz/en/info/visit/opening-hours/",
+    "image": "/nearby/old-jewish-cemetery.webp",
+    "highlights": {
+      "en": "The cemetery is visited on a designated path. Follow the Jewish Museum route and confirm whether your circuit starts at Pinkas Synagogue.",
+      "cs": "Hřbitov se prochází po vyznačené trase. V pokynech Židovského muzea zjistíte, zda váš okruh začíná u Pinkasovy synagogy.",
+      "zh": "墓园沿指定小径参观。按犹太博物馆的套票动线走，先看票上是否从平卡斯会堂进场。"
+    }
+  },
+  {
+    "slug": "spanish-synagogue",
+    "names": {
+      "en": "Spanish Synagogue Prague",
+      "cs": "Španělská synagoga",
+      "zh": "西班牙犹太会堂"
+    },
+    "address": "Vězeňská 1",
+    "stop": "Staroměstská",
+    "operator": "Židovské muzeum v Praze",
+    "kind": "jewish",
+    "tips": {
+      "en": "Use the central aisle to take in the patterned interior before turning to the museum exhibition.",
+      "cs": "Než zamíříte k expozici, prohlédněte si zdobený interiér ze střední uličky.",
+      "zh": "先在中央过道看满布纹样的内饰，再去看展。"
+    },
+    "map": "https://www.google.com/maps/search/?api=1&query=%C5%A0pan%C4%9Blsk%C3%A1%20synagoga%2C%20Praha",
+    "official": "https://www.jewishmuseum.cz/en/info/visit/opening-hours/",
+    "image": "/nearby/spanish-synagogue.webp",
+    "highlights": {
+      "en": "Finish outside in the small square. The nearby Franz Kafka sculpture gives this part of Josefov a second short stop.",
+      "cs": "Prohlídku zakončete na prostranství před vchodem, kde stojí také nedaleká socha Franze Kafky.",
+      "zh": "参观结束后回到门口小广场，顺路看旁边的卡夫卡雕像。"
+    }
+  },
+  {
+    "slug": "old-new-synagogue",
+    "names": {
+      "en": "Old-New Synagogue Prague",
+      "cs": "Staronová synagoga",
+      "zh": "旧新犹太会堂"
+    },
+    "address": "Červená 2",
+    "stop": "Staroměstská",
+    "operator": "Židovská obec v Praze",
+    "kind": "jewish",
+    "tips": {
+      "en": "Approach from Červená for a view of the stepped gable and leave time for the Gothic vaulted hall.",
+      "cs": "Přijďte z Červené kvůli pohledu na stupňovitý štít a uvnitř si nechte čas na gotický klenutý sál.",
+      "zh": "沿 Červená 街走近，先看阶梯式山墙，进门再看哥特式拱顶大厅。"
+    },
+    "map": "https://www.google.com/maps/search/?api=1&query=Staronov%C3%A1%20synagoga%2C%20Praha",
+    "official": "https://www.synagogue.cz/en/old-new-synagogue",
+    "image": "/nearby/old-new-synagogue.webp",
+    "highlights": {
+      "en": "This is an active place of worship. Organise your visit around its calendar and follow the instructions at the entrance.",
+      "cs": "Synagoga slouží bohoslužbám. Návštěvu naplánujte podle kalendáře a řiďte se pokyny u vchodu.",
+      "zh": "会堂仍用于宗教活动，行程按访客日历安排，入场时留意门口指引。"
+    }
+  },
+  {
+    "slug": "pinkas-synagogue",
+    "names": {
+      "en": "Jewish Museum Pinkas Synagogue Prague",
+      "cs": "Pinkasova synagoga",
+      "zh": "平卡斯犹太会堂"
+    },
+    "address": "Široká 3",
+    "stop": "Staroměstská",
+    "operator": "Židovské muzeum v Praze",
+    "kind": "jewish",
+    "tips": {
+      "en": "Give the names on the memorial walls time and continue towards the cemetery by the signed route.",
+      "cs": "Věnujte čas jménům na pamětních stěnách a potom pokračujte podle značení ke hřbitovu.",
+      "zh": "在写有遇难者姓名的纪念墙前留出时间，再沿指示走向墓地。"
+    },
+    "map": "https://www.google.com/maps/search/?api=1&query=Pinkasova%20synagoga%2C%20Praha",
+    "official": "https://www.jewishmuseum.cz/en/info/visit/opening-hours/",
+    "image": "/nearby/pinkas-synagogue.webp",
+    "highlights": {
+      "en": "The memorial is best taken slowly. If the exhibition of children’s drawings is open, give it time before moving on to the cemetery.",
+      "cs": "Památník si projděte pomalu. Pokud je otevřená výstava dětských kreseb, věnujte jí čas před cestou na hřbitov.",
+      "zh": "纪念馆适合慢慢看。儿童绘画展开放时，可以留出时间看完再去墓园。"
+    }
+  },
+  {
+    "slug": "prague-castle",
+    "names": {
+      "en": "Prague Castle",
+      "cs": "Pražský hrad",
+      "zh": "布拉格城堡"
+    },
+    "address": "Hradčany, Praha 1",
+    "stop": "Pražský hrad",
+    "operator": "Správa Pražského hradu",
+    "kind": "castle",
+    "tips": {
+      "en": "Cross the courtyards towards St Vitus Cathedral, then finish at the eastern end for the descent to Malostranská.",
+      "cs": "Projděte nádvořími ke katedrále sv. Víta a zakončete návštěvu na východě, odkud se schází k Malostranské.",
+      "zh": "穿过庭院走向圣维特主教座堂，再从东侧下山去 Malostranská。"
+    },
+    "map": "https://www.google.com/maps/search/?api=1&query=Pra%C5%BEsk%C3%BD%20hrad%2C%20Praha",
+    "official": "https://www.hrad.cz/en/prague-castle-for-visitors/opening-hours",
+    "image": "/nearby/prague-castle.webp",
+    "highlights": {
+      "en": "The tram approach takes you to the north side of the complex. Choose the buildings you want to see before buying a circuit ticket.",
+      "cs": "Tramvaj vás přiveze na severní stranu areálu. Před koupí vstupenky na okruh si vyberte budovy, které chcete vidět.",
+      "zh": "从北侧电车站进城堡区方便。买套票前先看清线路包含哪些建筑。"
+    }
+  },
+  {
+    "slug": "lobkowicz-palace",
+    "names": {
+      "en": "Lobkowicz Palace Prague",
+      "cs": "Lobkowiczký palác Pražský hrad",
+      "zh": "洛布科维茨宫"
+    },
+    "address": "Jiřská 3",
+    "stop": "Pražský hrad",
+    "operator": "House of Lobkowicz",
+    "kind": "ticket",
+    "tips": {
+      "en": "Follow Jiřská to the eastern end of the castle and choose between a visit to the family collections and a concert booking.",
+      "cs": "Po Jiřské dojděte na východní konec Hradu a vyberte si návštěvu rodových sbírek nebo rezervaci koncertu.",
+      "zh": "沿 Jiřská 街走到城堡区东端，可参观家族收藏，也可单独订音乐会。"
+    },
+    "map": "https://www.google.com/maps/search/?api=1&query=Lobkowiczk%C3%BD%20pal%C3%A1c%20Pra%C5%BEsk%C3%BD%20hrad%2C%20Praha",
+    "official": "https://www.lobkowicz.cz/en/lobkowicz-palace",
+    "image": "/nearby/lobkowicz-palace.webp",
+    "highlights": {
+      "en": "The palace sits inside the castle area but runs its own museum and concert programme. Check its own booking page for each.",
+      "cs": "Palác leží v areálu Hradu, má ale vlastní muzeum i koncertní program. Rezervace najdete na stránkách paláce.",
+      "zh": "宫殿位于城堡区内，博物馆与音乐会由宫殿另行安排。参观和订场次都看宫殿自己的页面。"
+    }
+  },
+  {
+    "slug": "wallenstein-garden",
+    "names": {
+      "en": "Wallenstein Garden Prague",
+      "cs": "Valdštejnská zahrada",
+      "zh": "瓦伦斯坦花园"
+    },
+    "address": "Letenská, Malá Strana",
+    "stop": "Malostranská",
+    "operator": "Senát Parlamentu České republiky",
+    "kind": "garden",
+    "tips": {
+      "en": "Walk the formal paths towards the sala terrena, then look across the pond for a different angle on the palace.",
+      "cs": "Po pravidelných cestách dojděte k sale terreně a pak si prohlédněte palác přes rybník.",
+      "zh": "沿规整园路走向柱廊大厅，再隔着池塘换个角度看宫殿。"
+    },
+    "map": "https://www.google.com/maps/search/?api=1&query=Vald%C5%A1tejnsk%C3%A1%20zahrada%2C%20Praha",
+    "official": "https://prague.eu/en/objevujte/wallenstein-garden-valdstejnska-zahrada/",
+    "image": "/nearby/wallenstein-garden.webp",
+    "highlights": {
+      "en": "The artificial grotto wall gives the garden a very different texture from the clipped hedges and formal paths.",
+      "cs": "Umělá krápníková stěna výrazně kontrastuje se stříhanými živými ploty a pravidelnými cestami.",
+      "zh": "园里的人造石窟墙粗糙起伏，与修剪整齐的树篱和规整园路很不一样。"
+    }
+  },
+  {
+    "slug": "charles-bridge",
+    "names": {
+      "en": "Charles Bridge Prague",
+      "cs": "Karlův most",
+      "zh": "查理大桥"
+    },
+    "address": "Karlův most, Praha 1",
+    "stop": "Staroměstská",
+    "operator": "Hlavní město Praha / TSK Praha",
+    "kind": "bridge",
+    "tips": {
+      "en": "Enter beside the Old Town Bridge Tower and turn back for the towers from the Malá Strana end.",
+      "cs": "Vstupte u Staroměstské mostecké věže a na malostranském konci se ohlédněte za věžemi.",
+      "zh": "从老城桥塔一端上桥，走到小城区一端再转身回看桥塔。"
+    },
+    "map": "https://www.google.com/maps/search/?api=1&query=Karl%C5%AFv%20most%2C%20Praha",
+    "official": "https://accessprague.com/charles-bridge/",
+    "image": "/nearby/charles-bridge.webp",
+    "highlights": {
+      "en": "Early morning is a good time to stop for photos without obstructing people crossing. The bridge itself is free; tower admission is separate.",
+      "cs": "Brzy ráno se dá lépe zastavit na fotku, aniž překážíte ostatním. Most je zdarma, vstup do věží se platí zvlášť.",
+      "zh": "清早桥上更方便停下来取景。走桥免费，登桥塔另行购票。"
+    }
+  },
+  {
+    "slug": "old-town-square",
+    "names": {
+      "en": "Old Town Square Prague",
+      "cs": "Staroměstské náměstí",
+      "zh": "老城广场"
+    },
+    "address": "Staroměstské náměstí",
+    "stop": "Staroměstská",
+    "operator": "Hlavní město Praha",
+    "kind": "park",
+    "tips": {
+      "en": "From the middle of the square, pick out the Týn Church towers above the houses before walking around the Jan Hus Memorial.",
+      "cs": "Ze středu náměstí najděte věže Týnského chrámu nad domy a pak obejděte pomník Jana Husa.",
+      "zh": "站在广场中间，先找从房屋后露出的泰恩教堂双塔，再绕到胡斯纪念碑旁。"
+    },
+    "map": "https://www.google.com/maps/search/?api=1&query=Starom%C4%9Bstsk%C3%A9%20n%C3%A1m%C4%9Bst%C3%AD%2C%20Praha",
+    "official": "https://prague.eu/en/objevujte/old-town-square-staromestske-namesti/",
+    "image": "/nearby/old-town-square.webp",
+    "highlights": {
+      "en": "The Astronomical Clock sits on the south side of the Old Town Hall. Keep the clock stop distinct from a paid visit up the tower.",
+      "cs": "Orloj je na jižní straně Staroměstské radnice. Zastávku u orloje můžete spojit se samostatně placeným výstupem na věž.",
+      "zh": "天文钟在老城市政厅南侧。从广场看钟与购票上塔是两种不同的参观安排。"
+    }
+  },
+  {
+    "slug": "museum-kampa",
+    "names": {
+      "en": "Kampa Museum Prague",
+      "cs": "Museum Kampa",
+      "zh": "康帕博物馆"
+    },
+    "address": "U Sovových mlýnů 2",
+    "stop": "Újezd",
+    "operator": "Nadace Jana a Medy Mládkových",
+    "kind": "ticket",
+    "tips": {
+      "en": "Follow the waterfront to the former mills and leave time after the exhibition for the courtyard and riverbank.",
+      "cs": "Po nábřeží dojděte k bývalým mlýnům a po výstavě si nechte čas na dvůr a břeh řeky.",
+      "zh": "沿河走到旧磨坊，参观展览后再留一点时间逛院子和河岸。"
+    },
+    "map": "https://www.google.com/maps/search/?api=1&query=Museum%20Kampa%2C%20Praha",
+    "official": "https://www.museumkampa.cz/visit/",
+    "image": "/nearby/museum-kampa.webp",
+    "highlights": {
+      "en": "Set in riverside mills, the museum is a useful indoor stop on a Kampa walk. The courtyard and the nearby park make easy next stops.",
+      "cs": "Muzeum v bývalých mlýnech doplní procházku po Kampě. Po výstavě můžete pokračovat do nádvoří a nedalekého parku.",
+      "zh": "博物馆设在临河磨坊，是逛康帕岛时顺路的室内一站。看完展可接着去院子和旁边的公园。"
+    }
+  },
+  {
+    "slug": "st-agnes-convent",
+    "names": {
+      "en": "National Gallery St Agnes Convent Prague",
+      "cs": "Klášter sv. Anežky České",
+      "zh": "圣阿涅丝修道院"
+    },
+    "address": "U Milosrdných 17",
+    "stop": "Dlouhá třída",
+    "operator": "Národní galerie Praha",
+    "kind": "ticket",
+    "tips": {
+      "en": "Follow the quiet streets north of the square, then give the stone rooms and medieval carvings separate time.",
+      "cs": "Přijďte klidnějšími ulicemi ze severu náměstí a věnujte čas kamenným prostorám i středověkým řezbám.",
+      "zh": "从广场北侧较安静的街巷走去，分别留时间看石砌房间和中世纪雕刻。"
+    },
+    "map": "https://www.google.com/maps/search/?api=1&query=Kl%C3%A1%C5%A1ter%20sv.%20Ane%C5%BEky%20%C4%8Cesk%C3%A9%2C%20Praha",
+    "official": "https://www.ngprague.cz/en/about/admission",
+    "image": "/nearby/st-agnes-convent.webp",
+    "highlights": {
+      "en": "The Gothic rooms and the medieval collection reward different kinds of looking. Start with the building and leave enough time for the galleries.",
+      "cs": "Gotické prostory a středověká sbírka stojí za pozornost každý zvlášť. Začněte stavbou a nechte si dost času na sály.",
+      "zh": "哥特式房间和中世纪馆藏都值得细看。先逛建筑，再给展厅单独留时间。"
+    }
+  },
+  {
+    "slug": "prague-zoo",
+    "names": {
+      "en": "Prague Zoo Troja",
+      "cs": "Zoo Praha",
+      "zh": "布拉格动物园"
+    },
+    "address": "U Trojského zámku 120/3",
+    "stop": "Zoologická zahrada",
+    "operator": "Zoo Praha",
+    "kind": "ticket",
+    "tips": {
+      "en": "Choose a few animals before setting off. The riverside area and the upper slopes work best as separate loops.",
+      "cs": "Vyberte si několik zvířat ještě před cestou. Dolní část u řeky a horní svahy si naplánujte jako dva okruhy.",
+      "zh": "先选几种最想看的动物，把靠河的低处和有坡道的上层分成两段走。"
+    },
+    "map": "https://www.google.com/maps/search/?api=1&query=Zoo%20Praha%2C%20Praha",
+    "official": "https://www.zoopraha.cz/en/before-visit",
+    "image": "/nearby/prague-zoo.webp",
+    "highlights": {
+      "en": "From the main entrance in Troja, choose a route with breaks if visiting with children. The steep sections take longer than a flat river walk.",
+      "cs": "Od hlavního vstupu v Troji si s dětmi naplánujte trasu s přestávkami. Strmá místa zaberou víc času než rovina u řeky.",
+      "zh": "从特罗亚主入口出发，带小朋友的话可沿途安排休息。上坡区花的时间比沿河平路更长。"
+    }
+  },
+  {
+    "slug": "troja-chateau",
+    "names": {
+      "en": "Troja Chateau Prague",
+      "cs": "Zámek Troja",
+      "zh": "特罗亚宫"
+    },
+    "address": "U Trojského zámku 1/4",
+    "stop": "Zoologická zahrada",
+    "operator": "Galerie hlavního města Prahy",
+    "kind": "ticket",
+    "tips": {
+      "en": "Start on the garden axis for the Baroque façade, then walk towards the sculpted staircase.",
+      "cs": "Začněte na ose zahrady s výhledem na barokní průčelí a pak dojděte ke schodišti se sochami.",
+      "zh": "先在花园中轴线上看完整的巴洛克立面，再走近带雕塑的楼梯。"
+    },
+    "map": "https://www.google.com/maps/search/?api=1&query=Z%C3%A1mek%20Troja%2C%20Praha",
+    "official": "https://www.ghmp.cz/en/opening-hours-and-admission/ghmp-zamek-troja/",
+    "image": "/nearby/troja-chateau.webp",
+    "highlights": {
+      "en": "The château and garden may follow different schedules. Pick your date around the painted hall if the interior is the main reason for going.",
+      "cs": "Zámek a zahrada mohou mít odlišnou otevírací dobu. Pokud jedete za malovaným sálem, plánujte podle termínu prohlídky interiéru.",
+      "zh": "宫殿和花园开放安排可能不同。专程看室内壁画大厅时，按殿内开放日选日期。"
+    }
+  },
+  {
+    "slug": "prague-botanical-garden",
+    "names": {
+      "en": "Prague Botanical Garden Troja",
+      "cs": "Botanická zahrada hl. m. Prahy",
+      "zh": "布拉格植物园"
+    },
+    "address": "Trojská 800/196",
+    "stop": "Botanická zahrada Troja",
+    "operator": "Botanická zahrada hl. m. Prahy",
+    "kind": "ticket",
+    "tips": {
+      "en": "Choose an entrance for the outdoor hillside paths or make the Fata Morgana greenhouse your first stop.",
+      "cs": "Vyberte vchod podle venkovních cest ve svahu, nebo začněte ve skleníku Fata Morgana.",
+      "zh": "按要走的山坡室外路线选择入口，也可以把 Fata Morgana 温室排在第一站。"
+    },
+    "map": "https://www.google.com/maps/search/?api=1&query=Botanick%C3%A1%20zahrada%20hl.%20m.%20Prahy%2C%20Praha",
+    "official": "https://www.botanicka.cz/en/for-visitors/basic-info/opening-hours",
+    "image": "/nearby/prague-botanical-garden.webp",
+    "highlights": {
+      "en": "The outdoor collections extend over sloping ground. Review the greenhouse schedule and ticket options separately before starting uphill.",
+      "cs": "Venkovní sbírky se rozkládají ve svahu. Než vyrazíte vzhůru, prohlédněte si otevírací dobu skleníku a vstupenky.",
+      "zh": "室外展区沿山坡展开。上坡前可先核对温室的开放时段和票种。"
+    }
+  }
+]

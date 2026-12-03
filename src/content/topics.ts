@@ -1,4 +1,7 @@
+import { addExistingVisitorInformation } from './nearby-existing';
+import type { AppLocale } from '@/data/site';
 import type { TopicContent, TopicContentMap } from './topics-types';
+import { getNearbyContent } from './nearby';
 import { topicsEn } from './topics.en';
 import { topicsZh } from './topics.zh';
 import { topicsCs } from './topics.cs';
@@ -11,15 +14,16 @@ const MAPS: Record<string, TopicContentMap> = {
 };
 
 export function getTopicContent(locale: string, slug: string): TopicContent | undefined {
-  return MAPS[locale]?.[slug];
+  const topic = MAPS[locale]?.[slug];
+  return topic ? addExistingVisitorInformation(topic, locale as AppLocale, slug) : getNearbyContent(locale, slug);
 }
 
 /** Sanity helper: every locale must provide every slug. */
 export function missingTopicKeys(): string[] {
   const missing: string[] = [];
-  for (const [locale, map] of Object.entries(MAPS)) {
+  for (const locale of Object.keys(MAPS)) {
     for (const slug of TOPIC_SLUGS) {
-      if (!map[slug]) missing.push(`${locale}:${slug}`);
+      if (!getTopicContent(locale, slug)) missing.push(`${locale}:${slug}`);
     }
   }
   return missing;

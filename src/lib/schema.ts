@@ -1,3 +1,4 @@
+import type { TopicContent } from '@/content/topics-types';
 import { ATTRACTION, OFFICIAL_LINKS, RATING_SNAPSHOT, SITE_URL, localizedPath } from '@/data/site';
 
 // All three locales point at the same @id so Google treats them as one entity.
@@ -92,8 +93,10 @@ export function buildTopicWebPageJsonLd(
   slug: string,
   name: string,
   description: string,
-  htmlLang: string
+  htmlLang: string,
+  visit?: TopicContent['visit']
 ) {
+  const image = visit?.image?.startsWith('/') ? SITE_URL + visit.image : visit?.image;
   return {
     '@context': 'https://schema.org',
     '@type': 'WebPage',
@@ -103,7 +106,14 @@ export function buildTopicWebPageJsonLd(
     url: localizedPath(locale, `/${slug}`),
     inLanguage: htmlLang,
     isPartOf: { '@id': SITE_URL },
-    about: { '@id': `${SITE_URL}#attraction` },
-    primaryImageOfPage: { '@id': `${SITE_URL}#attraction` },
+    about: visit ? {
+      '@type': 'TouristAttraction',
+      '@id': localizedPath('en', '/' + slug + '#place'),
+      name,
+      address: visit.address,
+      hasMap: visit.map,
+      ...(image && { image }),
+    } : { '@id': SITE_URL + '#attraction' },
+    ...(image && { primaryImageOfPage: { '@type': 'ImageObject', url: image } }),
   };
 }

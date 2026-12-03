@@ -32,6 +32,15 @@ export interface TopicContent {
   sources?: TopicSource[];
   /** Verification note shown on the page, e.g. "October 2026". */
   checked?: string;
+  visit?: {
+    address: string;
+    operator?: string;
+    hours?: string;
+    admission?: string;
+    map: string;
+    official?: string;
+    image?: string;
+  };
 }
 
 export type TopicContentMap = Record<string, TopicContent>;

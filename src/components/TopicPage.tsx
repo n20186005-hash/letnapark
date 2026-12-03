@@ -1,3 +1,5 @@
+import { nearbyLabels } from '@/content/nearby';
+import type { AppLocale } from '@/data/site';
 import type { TopicContent, TopicMeta } from '@/types/topic';
 import { getTopicContent } from '@/content/topics';
 
@@ -22,6 +24,8 @@ export default function TopicPage({
     backToHome: string;
   };
 }) {
+  const t = nearbyLabels[locale as AppLocale];
+  const visit = content.visit;
   const related = (content.related || [])
     .map((slug) => ({ slug, item: getTopicContent(locale, slug) }))
     .filter((entry) => entry.item);
@@ -62,6 +66,26 @@ export default function TopicPage({
             dangerouslySetInnerHTML={{ __html: paragraph }}
           />
         ))}
+
+        {visit && (
+          <section className="mt-8 rounded-lg p-5" style={{ background: 'var(--card-bg)', border: '1px solid var(--border-color)' }}>
+            <h2 className="font-display text-xl font-semibold mb-4">{t.facts}</h2>
+            <dl className="space-y-3">
+              {[[t.address, visit.address], [t.operator, visit.operator], [t.hours, visit.hours], [t.admission, visit.admission]]
+                .filter(([, value]) => value).map(([label, value]) => (
+                  <div key={label}><dt className="font-medium">{label}</dt><dd>{value}</dd></div>
+                ))}
+            </dl>
+            <div className="mt-5 flex flex-wrap gap-4" style={{ color: 'var(--accent)' }}>
+              <a className="underline" href={visit.map}>{t.map}</a>
+              {visit.official && <a className="underline" href={visit.official}>{t.official}</a>}
+            </div>
+          </section>
+        )}
+        {visit?.image && (
+          // eslint-disable-next-line @next/next/no-img-element
+          <img src={visit.image} alt={content.h1} className="mt-8 w-full aspect-video object-cover rounded-lg" loading="lazy" referrerPolicy="no-referrer" />
+        )}
 
         {content.sections.map((section, i) => (
           <section key={i} className="mt-10 scroll-mt-20">
@@ -135,6 +159,13 @@ export default function TopicPage({
                 </details>
               ))}
             </div>
+          </section>
+        )}
+
+        {visit && (
+          <section className="mt-12">
+            <h2 className="font-display text-xl font-semibold mb-4">{t.reviews}</h2>
+            <a className="underline" href={visit.map} style={{ color: 'var(--accent)' }}>{content.h1} · Google Maps</a>
           </section>
         )}
 
