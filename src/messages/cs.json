@@ -6,6 +6,9 @@
     "ogImageAlt": "Pohled z Letenských sadů na Vltavu a pražské mosty"
   },
   "header": {
+    "switchLanguage": "Změnit jazyk",
+    "toggleTheme": "Přepnout světlý a tmavý režim",
+    "breadcrumb": "Drobečková navigace",
     "home": "Hlavní stránka",
     "gallery": "Galerie",
     "reviews": "Hodnocení",

@@ -23,6 +23,7 @@ export default function TopicPage({
     sourcesTitle: string;
     checked: string;
     backToHome: string;
+    breadcrumb: string;
   };
 }) {
   const t = nearbyLabels[locale as AppLocale];
@@ -71,7 +72,7 @@ export default function TopicPage({
           {labels.backToHome}
         </a>
 
-        <nav aria-label="Breadcrumb" className="text-sm mb-6" style={{ color: 'var(--text-muted)' }}>
+        <nav aria-label={labels.breadcrumb} className="text-sm mb-6" style={{ color: 'var(--text-muted)' }}>
           <a href={`/${locale}`} className="underline" style={{ color: 'var(--text-muted)' }}>{labels.home}</a>
           <span className="mx-2">›</span>
           <span>{labels.group}</span>

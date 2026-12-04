@@ -87,6 +87,7 @@ export default async function TopicGuidePage({
     sourcesTitle: t('sourcesTitle'),
     checked: t('checked'),
     backToHome: ht('backToHome'),
+    breadcrumb: ht('breadcrumb'),
   };
 
   const breadcrumbJsonLd = buildTopicBreadcrumbJsonLd(locale, topic, content.h1);

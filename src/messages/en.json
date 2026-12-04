@@ -6,6 +6,9 @@
     "ogImageAlt": "View over the Vltava river and Prague's bridges from Letná Park"
   },
   "header": {
+    "switchLanguage": "Switch language",
+    "toggleTheme": "Toggle theme",
+    "breadcrumb": "Breadcrumb",
     "home": "Home",
     "gallery": "Gallery",
     "reviews": "Reviews",
