@@ -1,5 +1,3 @@
-'use client';
-
 import { useTranslations } from 'next-intl';
 import { ATTRACTION, RATING_SNAPSHOT } from '@/data/site';
 
@@ -9,7 +7,7 @@ export default function Hero() {
   const meta = useTranslations('meta');
 
   return (
-    <section className="relative min-h-screen flex items-end pb-16 sm:pb-24 overflow-hidden">
+    <section className="park-hero relative min-h-screen flex items-end pb-16 sm:pb-24 overflow-hidden">
       <div className="absolute inset-0">
         <img
           src={ATTRACTION.heroImage}

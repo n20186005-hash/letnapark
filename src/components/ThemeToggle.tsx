@@ -1,24 +1,18 @@
 'use client';
 
 import { useEffect, useState } from 'react';
-import { useTranslations } from 'next-intl';
 
-export default function ThemeToggle() {
-  const t = useTranslations('header');
+export default function ThemeToggle({ label }: { label: string }) {
   const [theme, setTheme] = useState<'light' | 'dark'>('light');
 
   useEffect(() => {
-    const saved = localStorage.getItem('theme') as 'light' | 'dark' | null;
-    if (saved) {
-      setTheme(saved);
-      document.documentElement.setAttribute('data-theme', saved);
-    }
+    if (document.documentElement.dataset.theme === 'dark') setTheme('dark');
   }, []);
 
   const toggle = () => {
     const next = theme === 'light' ? 'dark' : 'light';
     setTheme(next);
-    localStorage.setItem('theme', next);
+    try { localStorage.setItem('theme', next); } catch { /* Storage may be disabled. */ }
     document.documentElement.setAttribute('data-theme', next);
   };
 
@@ -27,7 +21,7 @@ export default function ThemeToggle() {
       onClick={toggle}
       className="p-2 rounded-full transition-colors"
       style={{ background: 'var(--bg-tertiary)' }}
-      aria-label={t('toggleTheme')}
+      aria-label={label}
     >
       {theme === 'light' ? (
         <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2">

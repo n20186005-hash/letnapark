@@ -1,6 +1,5 @@
 'use client';
 
-import { useTranslations, useLocale } from 'next-intl';
 import { useState, useEffect } from 'react';
 
 function CookieToggle({
@@ -49,11 +48,12 @@ function CookieToggle({
   );
 }
 
-export default function CookieSettingsClient() {
-  const t = useTranslations('cookieSettings');
-  const ht = useTranslations('header');
-  const locale = useLocale();
-  const homeHref = locale === 'it' ? '/' : `/${locale}`;
+export default function CookieSettingsClient({ locale, labels, back }: {
+  locale: string;
+  labels: typeof import('@/messages/en.json')['cookieSettings'];
+  back: string;
+}) {
+  const homeHref = '/' + locale;
 
   const [analytics, setAnalytics] = useState(false);
   const [marketing, setMarketing] = useState(false);
@@ -85,33 +85,33 @@ export default function CookieSettingsClient() {
             <line x1="19" y1="12" x2="5" y2="12" />
             <polyline points="12 19 5 12 12 5" />
           </svg>
-          {ht('backToHome')}
+          {back}
         </a>
 
         <h1 className="font-display text-3xl sm:text-4xl font-bold mb-3" style={{ color: 'var(--text-primary)' }}>
-          {t('title')}
+          {labels.title}
         </h1>
-        <p className="text-sm mb-10" style={{ color: 'var(--text-muted)' }}>{t('description')}</p>
+        <p className="text-sm mb-10" style={{ color: 'var(--text-muted)' }}>{labels.description}</p>
         <div className="w-12 h-0.5 mb-10" style={{ background: 'var(--accent)' }} />
 
         <div className="space-y-4 mb-8">
           <CookieToggle
-            label={t('essential.title')}
-            description={t('essential.description')}
+            label={labels.essential.title}
+            description={labels.essential.description}
             enabled={true}
             onToggle={() => {}}
             locked={true}
-            badge={t('essential.badge')}
+            badge={labels.essential.badge}
           />
           <CookieToggle
-            label={t('analytics.title')}
-            description={t('analytics.description')}
+            label={labels.analytics.title}
+            description={labels.analytics.description}
             enabled={analytics}
             onToggle={() => setAnalytics(!analytics)}
           />
           <CookieToggle
-            label={t('marketing.title')}
-            description={t('marketing.description')}
+            label={labels.marketing.title}
+            description={labels.marketing.description}
             enabled={marketing}
             onToggle={() => setMarketing(!marketing)}
           />
@@ -122,7 +122,7 @@ export default function CookieSettingsClient() {
           className="px-6 py-2.5 rounded-full text-sm font-medium text-white transition-colors"
           style={{ background: 'var(--accent)' }}
         >
-          {saved ? t('saved') : t('save')}
+          {saved ? labels.saved : labels.save}
         </button>
       </div>
     </div>

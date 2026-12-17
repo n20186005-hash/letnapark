@@ -116,8 +116,8 @@ export default async function TopicGuidePage({
             Letná Park
           </a>
           <div className="flex items-center gap-2">
-            <ThemeToggle />
-            <LanguageToggle />
+            <ThemeToggle label={ht('toggleTheme')} />
+            <LanguageToggle locale={lang} label={ht('switchLanguage')} />
           </div>
         </div>
       </header>

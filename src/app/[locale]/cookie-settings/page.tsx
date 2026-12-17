@@ -43,12 +43,13 @@ export default async function CookiePage({
 }) {
   const { locale } = await params;
   setRequestLocale(locale);
+  const messages = await getTranslations({ locale });
   const t = await getTranslations({ locale, namespace: 'cookieSettings' });
   return (
     <>
       <PageSchema locale={locale as AppLocale} url={localizedPath(locale, PAGE_SUFFIX)}
         name={t('title')} description={t('metaDescription')} />
-      <CookieSettingsClient />
+      <CookieSettingsClient locale={locale} labels={messages.raw('cookieSettings')} back={messages('header.backToHome')} />
     </>
   );
 }

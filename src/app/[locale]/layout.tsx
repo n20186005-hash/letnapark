@@ -1,5 +1,4 @@
-import { NextIntlClientProvider } from 'next-intl';
-import { getMessages, getTranslations, setRequestLocale } from 'next-intl/server';
+import { getTranslations, setRequestLocale } from 'next-intl/server';
 import { notFound } from 'next/navigation';
 import { routing } from '@/i18n/routing';
 import type { Metadata } from 'next';
@@ -78,10 +77,13 @@ export default async function LocaleLayout({
   }
 
   setRequestLocale(locale);
-  const messages = await getMessages();
   return (
     <html lang={HTML_LANG[locale as keyof typeof HTML_LANG] || 'en'} suppressHydrationWarning>
       <head>
+        {['dm-sans', 'playfair-display'].map((family) => (
+          <link key={family} rel="preload" as="font" type="font/woff2" crossOrigin="anonymous"
+            href={`/fonts/${family}-latin-wght-normal.woff2`} />
+        ))}
         <script
           dangerouslySetInnerHTML={{
             __html: `
@@ -98,9 +100,7 @@ export default async function LocaleLayout({
         />
       </head>
       <body className="min-h-screen">
-        <NextIntlClientProvider messages={messages}>
-          {children}
-        </NextIntlClientProvider>
+        {children}
       </body>
     </html>
   );

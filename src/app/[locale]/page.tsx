@@ -45,7 +45,7 @@ export default async function HomePage({
         description={description} place={buildPark(lang, description)}
         faq={faq} faqTitle={t('faq.title')}
       />
-      <Header />
+      <Header locale={lang} labels={t.raw('header')} />
       <main>
         <Hero />
         <Intro />

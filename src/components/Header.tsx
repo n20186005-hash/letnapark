@@ -1,17 +1,19 @@
 'use client';
 
-import { useTranslations, useLocale } from 'next-intl';
+import type { AppLocale } from '@/data/site';
 import LanguageToggle from './LanguageToggle';
 import ThemeToggle from './ThemeToggle';
 import { useState, useEffect } from 'react';
 
-export default function Header() {
-  const t = useTranslations('header');
-  const locale = useLocale();
+export default function Header({ locale, labels }: {
+  locale: AppLocale;
+  labels: typeof import('@/messages/en.json')['header'];
+}) {
   const [scrolled, setScrolled] = useState(false);
 
   useEffect(() => {
     const handler = () => setScrolled(window.scrollY > 50);
+    handler();
     window.addEventListener('scroll', handler, { passive: true });
     return () => window.removeEventListener('scroll', handler);
   }, []);
@@ -44,14 +46,14 @@ export default function Header() {
               className="text-sm font-medium transition-colors"
               style={{ color: scrolled ? 'var(--text-secondary)' : 'rgba(255,255,255,0.85)' }}
             >
-              {t(item.key)}
+              {labels[item.key]}
             </a>
           ))}
         </nav>
 
         <div className="flex items-center gap-2">
-          <ThemeToggle />
-          <LanguageToggle />
+          <ThemeToggle label={labels.toggleTheme} />
+          <LanguageToggle locale={locale} label={labels.switchLanguage} />
         </div>
       </div>
     </header>

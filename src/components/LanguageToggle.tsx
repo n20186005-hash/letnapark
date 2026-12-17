@@ -1,8 +1,7 @@
 'use client';
 
-import { useLocale, useTranslations } from 'next-intl';
 import { useRouter, usePathname } from 'next/navigation';
-import { routing, type Locale } from '@/i18n/routing';
+import { LOCALES, type AppLocale } from '@/data/site';
 import { useState, useRef, useEffect } from 'react';
 
 const labels: Record<string, string> = {
@@ -11,9 +10,7 @@ const labels: Record<string, string> = {
   en: 'English',
 };
 
-export default function LanguageToggle() {
-  const locale = useLocale();
-  const t = useTranslations('header');
+export default function LanguageToggle({ locale, label }: { locale: AppLocale; label: string }) {
   const router = useRouter();
   const pathname = usePathname();
   const [open, setOpen] = useState(false);
@@ -29,7 +26,7 @@ export default function LanguageToggle() {
     return () => document.removeEventListener('mousedown', handleClick);
   }, []);
 
-  function switchLocale(next: Locale) {
+  function switchLocale(next: AppLocale) {
     setOpen(false);
     
     // 如果当前已经在目标语言，不执行任何操作
@@ -38,7 +35,7 @@ export default function LanguageToggle() {
     const segments = pathname.split('/').filter(Boolean);
     
     // Remove current locale prefix if present
-    if (routing.locales.includes(segments[0] as Locale)) {
+    if (LOCALES.includes(segments[0] as AppLocale)) {
       segments.shift();
     }
     
@@ -58,7 +55,7 @@ export default function LanguageToggle() {
           background: 'var(--tag-bg)',
           color: 'var(--tag-text)',
         }}
-        aria-label={t('switchLanguage')}
+        aria-label={label}
       >
         <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
           <circle cx="12" cy="12" r="10"/>
@@ -76,7 +73,7 @@ export default function LanguageToggle() {
           className="absolute right-0 mt-2 w-40 rounded-lg shadow-lg overflow-hidden z-50"
           style={{ background: 'var(--card-bg)', border: '1px solid var(--border-color)' }}
         >
-          {routing.locales.map((loc) => (
+          {LOCALES.map((loc) => (
             <button
               key={loc}
               onClick={() => switchLocale(loc)}
