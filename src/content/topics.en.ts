@@ -310,60 +310,84 @@ export const topicsEn: TopicContentMap = {
   },
 
   parking: {
-    h1: 'Parking near Letná Park: zones, car parks and park-and-ride',
-    metaTitle: 'Parking near Letná Park: Zones, Car Parks & Park+Ride',
-    metaDescription: 'Where to park near Letná Park in Prague: resident blue zones, the paid car parks that fill first, park-and-ride options, event-day closures and how to check current tariffs officially.',
-    intro: 'Parking is the most common practical question about Letná, and the honest answer is short: do not rely on street parking here. Most streets across Letná and Holešovice are resident-priority blue zones with weekday enforcement, and visitor bays are few.\n\nUse this page to pick a strategy before you drive, not to find a free space on arrival.',
-    sections: [
+    "h1": "Parking near Letná Park: zones, car parks and park-and-ride",
+    "metaTitle": "Parking near Letná Park: Zones, Car Parks & Park+Ride",
+    "metaDescription": "Where to park near Letná Park in Prague: resident blue zones, the paid car parks that fill first, park-and-ride options, event-day closures and how to check current tariffs officially.",
+    "intro": "If you need to drive, check Garáže Letná on Milady Horákové before setting out. For a longer stay, compare the drive into Prague with a metro transfer from P+R Letňany.",
+    "sections": [
       {
-        heading: 'Street parking: what the zones mean',
-        body: 'Blue zones (modré zóny) across Letná and Holešovice are primarily for residents and are enforced on weekdays. Visitors can use marked bays with a valid parking disc or payment, but capacity is limited and spaces go early. Tariffs, time limits and zone boundaries are set by the city and change during the year — always read the on-site signs rather than any guide, including this one.',
+        "heading": "Street parking: what the zones mean",
+        "body": "Read the sign for your specific stretch of street. In a blue zone visitors can pay online for a short stay of up to three hours. Check the local limit and enter the correct licence plate and zone code."
       },
       {
-        heading: 'Paid car parks',
-        list: [
-          'Paid car parks near the stadium and Letenské náměstí are the closest option, but they fill quickly on sunny weekends',
-          'On concert, match or festival days, expect them to be full long before the event starts',
-          'Assume no parking within walking distance on the biggest event days',
-        ],
+        "heading": "Paid car parks",
+        "body": "Approach Garáže Letná from Milady Horákové opposite U Sparty. Check the rate and any entry restrictions at the ramp before driving in."
       },
       {
-        heading: 'Park-and-ride: usually faster overall',
-        body: 'Leave the car at P+R Nádraží Veleslavín or P+R Nádraží Holešovice and finish by metro line A or tram. Both sites are designed for all-day parking and connect directly to the lines that serve Letná. For most visitors this is the least stressful option, especially with luggage or children.',
+        "heading": "From P+R Letňany by metro",
+        "body": "Take metro C from Letňany to Vltavská. Use PID to choose a connecting tram towards Letenské náměstí for the museums or Sparta for the plain."
       },
       {
-        heading: 'How to check tariffs officially',
-        body: 'Prague publishes its parking zone map and current tariffs through the city’s transport authority; the on-street signage is always the final word. Check both before you leave, and prefer a P+R site if you are unsure — a blue-zone fine costs far more than a day of park-and-ride.',
+        "heading": "How to check tariffs officially",
+        "body": "Compare the price for your whole stay, including the return tram journey. Check the parking operator’s conditions for leaving the car overnight."
       },
       {
-        heading: 'Event days',
-        body: 'Large events on Letenská pláň bring temporary closures and traffic controls around the plateau. On those days treat parking as unavailable nearby, use park-and-ride, and expect trams to be crowded in both directions.',
-      },
+        "heading": "Event days",
+        "body": "Large events on Letenská pláň bring temporary closures and traffic controls around the plateau. On those days treat parking as unavailable nearby, use park-and-ride, and expect trams to be crowded in both directions."
+      }
     ],
-    faq: [
+    "faq": [
       {
-        question: 'Is there free parking at Letná Park?',
-        answer: 'Not reliably. Most nearby streets are resident blue zones enforced on weekdays, and the free bays that exist fill early. Park-and-ride is usually the practical answer.',
+        "question": "Is street parking free on Sundays?",
+        "answer": "Check the operating hours on the sign for your block. A weekend alone does not establish that parking is free."
       },
       {
-        question: 'What does parking cost near Letná Park?',
-        answer: 'Tariffs for paid car parks and visitor bays are set by the city and change several times a year. Check the current price on the official Prague parking information or on the on-site signage before you park.',
+        "question": "Can I use a parking disc in a blue zone?",
+        "answer": "A disc does not pay for parking. Visitors need online payment during regulated hours and must respect the posted limit."
       },
       {
-        question: 'Where is the best park-and-ride for Letná Park?',
-        answer: 'P+R Nádraží Veleslavín or P+R Nádraží Holešovice. Both connect to metro line A or trams that reach Letenské náměstí and Hradčanská.',
+        "question": "Which destination should I put in the satnav?",
+        "answer": "Search for Garáže Letná. A park pin can send you towards a pedestrian path instead of the vehicle entrance."
       },
       {
-        question: 'Can I park at Letná Park for a concert?',
-        answer: 'Plan as if you cannot. Event days bring closures around Letenská pláň, and the nearest car parks fill hours in advance.',
+        "question": "Is Letňany within walking distance of Letná?",
+        "answer": "They are different districts. Allow for metro C to Vltavská and an onward tram."
       },
+      {
+        "question": "Where can I leave the car for a half day?",
+        "answer": "Compare a garage with a P+R site. A four-hour visit exceeds the blue-zone visitor limit during regulated hours."
+      },
+      {
+        "question": "What changes on match days?",
+        "answer": "Check road restrictions around the stadium and the return journey in PID. Allow for queues after the match."
+      }
     ],
-    related: ['getting-here', 'map', 'events', 'letenska-plan', 'accessibility'],
-    sources: [
-      { label: 'PID — travel information', url: 'https://pid.cz/en/travel-information/pid-mobile-app/' },
-      { label: 'Google Maps — Letná Park', url: 'https://maps.app.goo.gl/ZbALGJAhPn7YohZaA' },
+    "related": [
+      "getting-here",
+      "map",
+      "events",
+      "letenska-plan",
+      "accessibility"
     ],
-    checked: 'October 2026',
+    "sources": [
+      {
+        "label": "Parking Praha – P+R Letňany",
+        "url": "https://parking.praha.eu/en/parking-options-in-prague/pr-park-ride/letnany/"
+      },
+      {
+        "label": "Parking Praha – Modrá zóna",
+        "url": "https://parking.praha.eu/en/parking-options-in-prague/parking-in-zones/blue-zone/"
+      },
+      {
+        "label": "PID",
+        "url": "https://pid.cz/en/"
+      },
+      {
+        "label": "Google Maps – Garáže Letná",
+        "url": "https://www.google.com/maps/search/?api=1&query=Gar%C3%A1%C5%BEe%20Letn%C3%A1%2C%20Praha%207"
+      }
+    ],
+    "checked": "December 2026"
   },
 
   'letenska-plan': {
@@ -617,7 +641,7 @@ export const topicsEn: TopicContentMap = {
     sources: [
       { label: 'Přes bariéry – park access', url: 'https://www.presbariery.cz/cz/parky/item/9966-letenske-sady' },
       { label: 'Prague City Tourism — Letná without barriers', url: 'https://prague.eu/en/home/information/practical-information/accessible-prague/letna-without-barriers' },
-      { label: 'Prague City Tourism — Hanavský Pavilion', url: 'https://prague.eu/en/objevujte/hanavsky-pavilion-hanavsky-pavilion/' },
+      { label: 'Prague City Tourism — Hanavský Pavilion', url: 'https://prague.eu/en/objevujte/hanavsky-pavilion-hanavsky-pavilon/' },
     ],
     checked: 'December 2026',
   },
@@ -851,7 +875,7 @@ export const topicsEn: TopicContentMap = {
           'Letná Carousel — operates in season (2026: 1 May to 28 September) on Fridays, Saturdays, Sundays and public holidays; one ride 120 CZK, tickets on the spot only',
           'National Technical Museum — ticketed, typically closed Mondays; check ntm.cz for current hours',
           'National Museum of Agriculture — ticketed, check nzm.cz',
-          'Restaurace Praha (Expo 58 pavilion) — restaurant and gallery with their own opening times',
+          'Expo 58 ART – check public exhibition dates',
         ],
       },
       {
@@ -899,56 +923,77 @@ export const topicsEn: TopicContentMap = {
   },
 
   facilities: {
-    h1: 'Letná Park facilities: toilets, water, playgrounds and bins',
-    metaTitle: 'Letná Park Facilities: Toilets, Water, Playgrounds & Bins',
-    metaDescription: 'Where the toilets, playgrounds, refreshment points and bins are around Letná Park, what is seasonal, and what to bring with you.',
-    intro: 'Letná is a city park, not a managed attraction, so facilities are limited and partly seasonal. The honest summary: there are toilets and refreshment at a couple of points, a good playground, and not much else — plan to carry water and take your rubbish with you.',
-    sections: [
+    "h1": "Letná Park facilities: toilets, water, playgrounds and bins",
+    "metaTitle": "Letná Park Facilities: Toilets, Water, Playgrounds & Bins",
+    "metaDescription": "Where the toilets, playgrounds, refreshment points and bins are around Letná Park, what is seasonal, and what to bring with you.",
+    "intro": "Letná is a city park, not a managed attraction, so facilities are limited and partly seasonal. The honest summary: there are toilets and refreshment at a couple of points, a good playground, and not much else — plan to carry water and take your rubbish with you.",
+    "sections": [
       {
-        heading: 'Toilets',
-        body: 'The public toilet at the Na Baště refreshment house, near the bastion of St Thomas, is partially accessible (cabin about 157 cm wide, with folding and fixed grab rails). The beer garden and château restaurant have their own customer facilities. Do not count on toilets elsewhere on the plateau, especially in winter.',
+        "heading": "Toilets",
+        "body": "The public toilet at the Na Baště refreshment house, near the bastion of St Thomas, is partially accessible (cabin about 157 cm wide, with folding and fixed grab rails). The beer garden and château restaurant have their own customer facilities. Do not count on toilets elsewhere on the plateau, especially in winter."
       },
       {
-        heading: 'Drinking water',
-        body: 'There is no reliable network of drinking fountains across the park. Bring water with you in summer, particularly if you are walking the full loop or visiting with children, and refill at the museum café area or back in the city.',
+        "heading": "Drinking water",
+        "body": "Carry drinking water. If you need a refill, ask at an open refreshment stand before heading out along the ridge."
       },
       {
-        heading: 'Playgrounds',
-        body: 'There is a large, imaginative playground near the crossroads by the bastion of St Thomas, along the straight asphalt roadway — a welcome stop for families walking the barrier-free route. A smaller playground sits next to the beer garden around Letná Château.',
+        "heading": "Playgrounds",
+        "body": "There is a large, imaginative playground near the crossroads by the bastion of St Thomas, along the straight asphalt roadway — a welcome stop for families walking the barrier-free route. A smaller playground sits next to the beer garden around Letná Château."
       },
       {
-        heading: 'Refreshment and bins',
-        list: [
-          'Na Baště — refreshment house with an outdoor terrace near the St Thomas bastion',
-          'Beer garden and château restaurant at the eastern end of the park',
-          'Kiosks along the main promenade, mostly seasonal',
-          'Bins are provided at the busy points; at quiet times, carry your rubbish out',
-        ],
+        "heading": "Refreshment and bins",
+        "list": [
+          "Na Baště — refreshment house with an outdoor terrace near the St Thomas bastion",
+          "Beer garden and château restaurant at the eastern end of the park",
+          "Kiosks along the main promenade, mostly seasonal",
+          "Bins are provided at the busy points; at quiet times, carry your rubbish out"
+        ]
       },
       {
-        heading: 'What to bring',
-        body: 'Water, a layer for the wind on the ridge, and a small bag for rubbish. In winter, a torch — lighting along the allées is moderate rather than bright, and the park is genuinely dark in the side paths.',
-      },
+        "heading": "What to bring",
+        "body": "Water, a layer for the wind on the ridge, and a small bag for rubbish. In winter, a torch — lighting along the allées is moderate rather than bright, and the park is genuinely dark in the side paths."
+      }
     ],
-    faq: [
+    "faq": [
       {
-        question: 'Are there toilets at Letná Park?',
-        answer: 'Yes — the public toilet at Na Baště near the bastion of St Thomas is partially accessible, and the beer garden and château restaurant have customer facilities.',
+        "question": "Are there toilets at Letná Park?",
+        "answer": "Yes — the public toilet at Na Baště near the bastion of St Thomas is partially accessible, and the beer garden and château restaurant have customer facilities."
       },
       {
-        question: 'Is there drinking water at Letná Park?',
-        answer: 'Not reliably. Bring water with you, especially in summer, and refill at the museum area or back in the city.',
+        "question": "Is there drinking water at Letná Park?",
+        "answer": "Bring your own water, especially in summer. Ask at an open kiosk before counting on a refill."
       },
       {
-        question: 'Is there a playground at Letná Park?',
-        answer: 'Yes. A large playground sits near the bastion of St Thomas, and a smaller one next to the beer garden around Letná Château.',
+        "question": "Is there a playground at Letná Park?",
+        "answer": "Yes. A large playground sits near the bastion of St Thomas, and a smaller one next to the beer garden around Letná Château."
       },
+      {
+        "question": "Will a wheelchair fit at Na Baště?",
+        "answer": "The toilet cubicle is about 157 cm wide and has grab rails. The approach includes uneven paving. Check turning space and current access before relying on it."
+      },
+      {
+        "question": "Can I buy food in winter?",
+        "answer": "Seasonal kiosks may be closed. Pick up snacks near Letenské náměstí before going into the park."
+      },
+      {
+        "question": "What should I do with picnic waste?",
+        "answer": "Use a bin with room to spare. Carry leftovers and packaging out if bins are full so animals cannot reach them."
+      }
     ],
-    related: ['accessibility', 'with-kids', 'picnic', 'map', 'opening-hours-fees'],
-    sources: [
-      { label: 'Prague City Tourism — Letná without barriers', url: 'https://prague.eu/en/home/information/practical-information/accessible-prague/letna-without-barriers' },
+    "related": [
+      "accessibility",
+      "with-kids",
+      "picnic",
+      "map",
+      "opening-hours-fees"
     ],
-    checked: 'October 2026',
+    "sources": [
+      {
+        "label": "Prague City Tourism — Letná without barriers",
+        "url": "https://prague.eu/en/home/information/practical-information/accessible-prague/letna-without-barriers"
+      }
+    ],
+    "checked": "December 2026"
   },
 
   'with-kids': {
@@ -1020,49 +1065,73 @@ export const topicsEn: TopicContentMap = {
   },
 
   picnic: {
-    h1: 'Picnic at Letná Park: where to spread out and what to know',
-    metaTitle: 'Picnic at Letná Park: Best Lawns, Rules & Supplies',
-    metaDescription: 'How to picnic at Letná Park: the lawns that work best, the local rules on barbecues and alcohol, rubbish, and where to buy supplies nearby.',
-    intro: 'Picnicking on the grass is what Letná is for, at least as far as Praguers are concerned. On a warm evening the lawns fill with blankets, and nobody minds as long as you follow the basic rules.\n\nThis page covers where to sit, what is actually allowed, and how to do it without becoming the person everyone complains about.',
-    sections: [
+    "h1": "Picnic at Letná Park: where to spread out and what to know",
+    "metaTitle": "Picnic at Letná Park: Best Lawns, Rules & Supplies",
+    "metaDescription": "Picnic lawns at Letná, where to pick up food, how to find shade and what Prague 7 says about grilling.",
+    "intro": "Picnicking on the grass is what Letná is for, at least as far as Praguers are concerned. On a warm evening the lawns fill with blankets, and nobody minds as long as you follow the basic rules.\n\nThis page covers where to sit, what is actually allowed, and how to do it without becoming the person everyone complains about.",
+    "sections": [
       {
-        heading: 'Where to spread out',
-        list: [
-          'The lawns around the promenade in the middle of the park — closest to the viewpoint wall',
-          'The open grass of Letenská pláň — more space, more wind, fewer people on weekdays',
-          'The terraced area around Letná Château — near the playground and the beer garden',
-          'Avoid the sports fields and the skate area below the Metronome',
-        ],
+        "heading": "Where to spread out",
+        "list": [
+          "The lawns around the promenade in the middle of the park — closest to the viewpoint wall",
+          "The open grass of Letenská pláň — more space, more wind, fewer people on weekdays",
+          "The terraced area around Letná Château — near the playground and the beer garden",
+          "Avoid the sports fields and the skate area below the Metronome"
+        ]
       },
       {
-        heading: 'Rules and etiquette',
-        body: 'Letná is municipal green space, so normal park rules apply: no barbecues or open fire, no glass on the lawns where signs ask otherwise, dogs on leads where required, and no damage to the trees and lawns. Keep music personal — the whole hill can hear you. The local habit is to take every piece of rubbish home or to the nearest bin.',
+        "heading": "Rules and etiquette",
+        "body": "Letná is municipal green space, so normal park rules apply: no barbecues or open fire, no glass on the lawns where signs ask otherwise, dogs on leads where required, and no damage to the trees and lawns. Keep music personal — the whole hill can hear you. The local habit is to take every piece of rubbish home or to the nearest bin."
       },
       {
-        heading: 'Supplies',
-        body: 'There is no supermarket on the plateau. Buy food and drink before you come up — the shops around Letenské náměstí and in Holešovice are the practical options — and carry water, because fountains on the park are not reliable. The kiosks and the beer garden cover the essentials if you forget.',
+        "heading": "Supplies",
+        "body": "Pick up food around Letenské náměstí before heading down Ovenecká. Bring water even if you plan to visit a kiosk."
       },
       {
-        heading: 'Timing',
-        body: 'Late afternoon is the sweet spot: the day-trippers have gone, the light is good, and you can stay for sunset. On warm weekends the best spots near the wall go early, so arrive before 17:00 or head out to Letenská pláň for space.',
-      },
+        "heading": "Timing",
+        "body": "Choose your patch while there is daylight to see the ground. Before sunset, pack up in time to walk back to the main paths."
+      }
     ],
-    faq: [
+    "faq": [
       {
-        question: 'Can you have a picnic at Letná Park?',
-        answer: 'Yes — picnicking on the lawns is one of the main uses of the park. Just no barbecues or open fire, and take your rubbish with you.',
+        "question": "Can you have a picnic at Letná Park?",
+        "answer": "Yes — picnicking on the lawns is one of the main uses of the park. Just no barbecues or open fire, and take your rubbish with you."
       },
       {
-        question: 'Where is the best picnic spot at Letná?',
-        answer: 'The lawns along the middle promenade for the view, or the open grass of Letenská pláň if you want more space and fewer people.',
+        "question": "Where is the best picnic spot at Letná?",
+        "answer": "The lawns along the middle promenade for the view, or the open grass of Letenská pláň if you want more space and fewer people."
       },
       {
-        question: 'Are there shops near Letná Park for picnic supplies?',
-        answer: 'Not on the plateau itself. Shop around Letenské náměstí or in Holešovice before climbing up, and carry water with you.',
+        "question": "Are there shops near Letná Park for picnic supplies?",
+        "answer": "Buy food near Letenské náměstí before walking into the park. Carry enough water for the walk back."
       },
+      {
+        "question": "Can I use a disposable grill?",
+        "answer": "Prague 7 does not allow grilling in Letenské sady. Bring food you can serve cold."
+      },
+      {
+        "question": "Where should I sit on a hot day?",
+        "answer": "Look along the tree-lined avenues for shade on the grass. The open plain offers little shelter at midday."
+      },
+      {
+        "question": "Do I need a blanket?",
+        "answer": "Bring one if you need a guaranteed seat. Tables and benches are shared and may already be occupied."
+      }
     ],
-    related: ['facilities', 'with-kids', 'viewpoints', 'seasons', 'letenska-plan'],
-    checked: 'October 2026',
+    "related": [
+      "facilities",
+      "with-kids",
+      "viewpoints",
+      "seasons",
+      "letenska-plan"
+    ],
+    "checked": "December 2026",
+    "sources": [
+      {
+        "label": "Praha 7 – Pořádání pikniků",
+        "url": "https://www.praha7.cz/potrebuji-zaridit/poradani-akci/poradani-pikniku/"
+      }
+    ]
   },
 
   running: {
@@ -1503,48 +1572,72 @@ export const topicsEn: TopicContentMap = {
   },
 
   'expo-58': {
-    h1: 'Expo 58 in Letná: the Czechoslovak pavilion that stayed',
-    metaTitle: 'Expo 58 Pavilion Letná: Brussels Glass & Steel Building',
-    metaDescription: 'The Expo 58 Czechoslovak pavilion on Letná: the glass-and-steel Brussels prize-winner of 1958, dismantled and rebuilt in Prague in 1959, now a restaurant and gallery.',
-    intro: 'On the Letná side of the river stands one of the most important pieces of 1950s Czech architecture: the Czechoslovak pavilion from the 1958 Brussels World’s Fair, winner of the fair’s main prize, taken apart after the exhibition and rebuilt here.',
-    sections: [
+    "h1": "Expo 58 ART in the former Brussels restaurant",
+    "metaTitle": "Expo 58 ART Prague – architecture, exhibitions and access",
+    "metaDescription": "Find the former Czechoslovak restaurant from Expo 58 in Letná Park. See the curved glass façade and check gallery access before visiting.",
+    "intro": "The curved glass building above the Vltava once served diners at the Brussels World’s Fair. Today look for Expo 58 ART on the eastern side of Letná.",
+    "sections": [
       {
-        heading: 'What won in Brussels',
-        body: 'At Expo 58 in Brussels — the first World’s Fair after the Second World War — the Czechoslovak pavilion was the eye-catcher. Designed by František Cubr, Josef Hrubý and Zdeněk Pokorný, its glass-and-steel restaurant won the grand prix (the Gold Star) plus more than a dozen further awards, and with some six million visitors it was among the most visited pavilions of the fair. It became a symbol of Czechoslovak architecture rejoining international modernism.',
+        "heading": "The restaurant at the fair",
+        "body": "František Cubr, Josef Hrubý and Zdeněk Pokorný designed the Czechoslovak complex for Brussels in 1958. The part on Letná was its restaurant."
       },
       {
-        heading: 'From Brussels to Letná',
-        body: 'The pavilion was designed to be disassembled. After the fair it was moved to Prague and rebuilt on Letná, where it still stands — a neo-functionalist glass and steel structure on two levels, with transparent walls that open views towards the river and the city. Below it, renovation work uncovered a sixteenth-century Renaissance cellar, part of which is now accessible.',
+        "heading": "From Brussels to Letná",
+        "body": "After the fair the restaurant was dismantled and reassembled above the river. Walk along the public path to see how the glass curves around the slope."
       },
       {
-        heading: 'What it is used for now',
-        body: 'The building and its surroundings today house a restaurant and gallery — Restaurace Praha Expo 58 — hosting rotating exhibitions by Czech and international artists, alongside other uses in the pavilion complex. Interior access varies with the restaurant and exhibition programme, so check the venue’s own listing before travelling specifically for the gallery.',
+        "heading": "What it is used for now",
+        "body": "Expo 58 ART hosts exhibitions and auction previews. Check the dates and the last public viewing day for the work you want to see."
       },
       {
-        heading: 'Visiting',
-        body: 'The pavilion stands at Letenské sady 80, on the Letná side below the park proper — an easy walk from the viewpoint if you are already on the plateau, or from the Holešovice riverbank. It combines naturally with the National Technical Museum and the museum quarter on Kostelní street.',
-      },
+        "heading": "Visiting",
+        "body": "From the carousel and Letná Château follow the upper park paths east. Use Letenské sady 1500/80 as the destination."
+      }
     ],
-    faq: [
+    "faq": [
       {
-        question: 'What is the Expo 58 building in Prague?',
-        answer: 'The Czechoslovak pavilion from the 1958 Brussels World’s Fair — a glass-and-steel structure that won the fair’s main prize and was rebuilt on Letná after the exhibition.',
+        "question": "Did the entire pavilion move here?",
+        "answer": "Only the restaurant section of the Czechoslovak exhibition complex was rebuilt here."
       },
       {
-        question: 'Can you visit the Expo 58 pavilion?',
-        answer: 'The building houses a restaurant and gallery (Restaurace Praha Expo 58). Interior access depends on the current restaurant and exhibition programme — check the venue before travelling.',
+        "question": "Can I come here for lunch?",
+        "answer": "The old restaurant name refers to the building’s history. For food, check the opening times at nearby Letná Château."
       },
       {
-        question: 'Where is the Expo 58 pavilion?',
-        answer: 'At Letenské sady 80, on the Letná side of the river, a short walk from Letná Park and the museum quarter.',
+        "question": "Can I go inside between shows?",
+        "answer": "Plan an exterior visit unless the gallery lists public opening hours for your date."
       },
+      {
+        "question": "Where can I photograph the glazing?",
+        "answer": "Stand back on the public path and look along the curve. Keep the gallery doorway clear."
+      },
+      {
+        "question": "Which address should I use?",
+        "answer": "Enter Letenské sady 1500/80, Praha 7. Stay on the park side if you are already on the ridge."
+      },
+      {
+        "question": "What pairs well with a short exterior visit?",
+        "answer": "Walk back towards the carousel for the two museums on Kostelní. Check museum hours before planning an indoor stop."
+      }
     ],
-    related: ['history', 'national-technical-museum', 'letna-carousel', 'walking-route', 'getting-here'],
-    sources: [
-      { label: 'VisitCzechia — Expo 1958 Pavilion', url: 'https://www.visitczechia.com/en-us/things-to-do/places/landmarks/urban-architecture/c-prague-expo58-pavilion' },
-      { label: 'Mapa památek — Pavilon Expo 58', url: 'https://mapamatky.cz/en/seznam-mapamatek/pavilon-expo-58-2/' },
+    "related": [
+      "history",
+      "national-technical-museum",
+      "letna-carousel",
+      "walking-route",
+      "getting-here"
     ],
-    checked: 'October 2026',
+    "sources": [
+      {
+        "label": "Prague City Tourism – Expo 58 ART",
+        "url": "https://prague.eu/en/objevujte/expo-58-art/"
+      },
+      {
+        "label": "Expo 58 ART",
+        "url": "https://expo58art.cz/kontakt"
+      }
+    ],
+    "checked": "December 2026"
   },
 
   'national-technical-museum': {
@@ -1617,91 +1710,141 @@ export const topicsEn: TopicContentMap = {
   },
 
   'national-agricultural-museum': {
-    h1: 'National Museum of Agriculture next to Letná Park',
-    metaTitle: 'National Museum of Agriculture (Letná): Visit Guide',
-    metaDescription: 'The National Museum of Agriculture on Kostelní street, next to the National Technical Museum and Letná Park: the functionalist building, the roof terrace and how to visit.',
-    intro: 'The National Museum of Agriculture is the quieter twin of the National Technical Museum next door: the same 1930s functionalist architect, the same Letná address, a fraction of the visitors — and a roof terrace with one of the best views in the district.',
-    sections: [
+    "h1": "National Museum of Agriculture next to Letná Park",
+    "metaTitle": "National Museum of Agriculture (Letná): Visit Guide",
+    "metaDescription": "The National Museum of Agriculture on Kostelní street, next to the National Technical Museum and Letná Park: the functionalist building, the roof terrace and how to visit.",
+    "intro": "The National Museum of Agriculture at Kostelní 44 combines farming machinery and food exhibits with a rooftop view when the terrace is open.",
+    "sections": [
       {
-        heading: 'The building and the collection',
-        body: 'The museum occupies a functionalist building from the second half of the 1930s designed by architect Milan Babuška — the same architect as its technical twin opposite. The exhibitions cover farming, forestry, food and rural life in the Czech lands, with a strong collection of machinery and a genuinely good branch museum network for anyone interested in the countryside.',
+        "heading": "The building and the collection",
+        "body": "The museum occupies a functionalist building from the second half of the 1930s designed by architect Milan Babuška — the same architect as its technical twin opposite. The exhibitions cover farming, forestry, food and rural life in the Czech lands, with a strong collection of machinery and a genuinely good branch museum network for anyone interested in the countryside."
       },
       {
-        heading: 'The roof terrace',
-        body: 'Unlike its technical twin, the agriculture museum has no café — but it has something better: a spacious, partially grassy roof terrace with impressive views over the city, reached by lift. It is one of the least crowded viewpoints on the whole Letná slope, and it is accessible.',
+        "heading": "The roof terrace",
+        "body": "The lift reaches the partly grassed roof. Ask at reception whether the terrace is open before heading upstairs, especially in bad weather."
       },
       {
-        heading: 'Access',
-        body: 'An access staircase with a four-section ramp leads to the main entrance, and a second adapted entrance at the back of the building has a vertical platform lift. Two lifts connect the basement to the roof terrace, and adapted toilets are available — this is one of the more accessible museum buildings in Prague.',
+        "heading": "Access",
+        "body": "An access staircase with a four-section ramp leads to the main entrance, and a second adapted entrance at the back of the building has a vertical platform lift. Two lifts connect the basement to the roof terrace, and adapted toilets are available — this is one of the more accessible museum buildings in Prague."
       },
       {
-        heading: 'Combining with Letná',
-        body: 'The museum stands on Kostelní street, a few steps along from the National Technical Museum and directly below the paved walkway that climbs into Letenské sady. An hour here plus the ridge loop makes a good, unhurried half day.',
-      },
+        "heading": "Combining with Letná",
+        "body": "From Letenské náměstí walk along Ovenecká to Kostelní. The path into the park opposite the museums climbs steeply. For a gentler approach to the park, start at Korunovační."
+      }
     ],
-    faq: [
+    "faq": [
       {
-        question: 'What is in the National Museum of Agriculture?',
-        answer: 'Exhibitions on farming, forestry, food and rural life in the Czech lands, in a 1930s functionalist building by Milan Babuška on Kostelní street, next to the National Technical Museum.',
+        "question": "What is in the National Museum of Agriculture?",
+        "answer": "Exhibitions on farming, forestry, food and rural life in the Czech lands, in a 1930s functionalist building by Milan Babuška on Kostelní street, next to the National Technical Museum."
       },
       {
-        question: 'Does the agriculture museum have a viewpoint?',
-        answer: 'Yes — a spacious, partially grassy roof terrace with wide city views, reached by lift. It is among the least crowded viewpoints on the Letná slope.',
+        "question": "Does the agriculture museum have a viewpoint?",
+        "answer": "The roof terrace overlooks Prague. Check at reception that it is open before taking the lift."
       },
       {
-        question: 'Is the National Museum of Agriculture accessible?',
-        answer: 'Largely yes: ramped access, a second adapted entrance with a platform lift, lifts to the roof terrace and adapted toilets.',
+        "question": "Is the National Museum of Agriculture accessible?",
+        "answer": "Largely yes: ramped access, a second adapted entrance with a platform lift, lifts to the roof terrace and adapted toilets."
       },
+      {
+        "question": "How do I tell the museums apart?",
+        "answer": "Agriculture is at Kostelní 44. The National Technical Museum is next door at 42 and has its own tickets."
+      },
+      {
+        "question": "Can I visit on Monday?",
+        "answer": "Normal visiting days are Tuesday to Sunday, 09:00–17:00. Check the Prague branch for holiday exceptions."
+      },
+      {
+        "question": "What should we see with limited time?",
+        "answer": "Choose the farm machinery for a short family visit. Leave time for the lift back down before closing."
+      }
     ],
-    related: ['national-technical-museum', 'accessibility', 'half-day-itinerary', 'expo-58', 'map'],
-    sources: [
-      { label: 'Prague City Tourism — National Museum of Agriculture', url: 'https://prague.eu/en/objevujte/national-museum-of-agriculture-narodni-zemedelske-muzeum/' },
-      { label: 'Prague City Tourism — Letná without barriers', url: 'https://prague.eu/en/home/information/practical-information/accessible-prague/letna-without-barriers' },
+    "related": [
+      "national-technical-museum",
+      "accessibility",
+      "half-day-itinerary",
+      "expo-58",
+      "map"
     ],
-    checked: 'October 2026',
+    "sources": [
+      {
+        "label": "Prague City Tourism — National Museum of Agriculture",
+        "url": "https://prague.eu/en/objevujte/national-museum-of-agriculture-narodni-zemedelske-muzeum/"
+      },
+      {
+        "label": "Prague City Tourism — Letná without barriers",
+        "url": "https://prague.eu/en/home/information/practical-information/accessible-prague/letna-without-barriers"
+      },
+      {
+        "label": "NZM Praha",
+        "url": "https://www.nzm.cz/en/visit-us/tickets-and-entrance/nzm-prague"
+      }
+    ],
+    "checked": "December 2026"
   },
 
   'to-stromovka': {
-    h1: 'Walking from Letná Park to Stromovka',
-    metaTitle: 'Letná Park to Stromovka: Walking Route & What to See',
-    metaDescription: 'How to walk from Letná Park to Stromovka (Královská obora): the route through Holešovice and the exhibition grounds, distance, time and how the two parks differ.',
-    intro: 'Stromovka — the Royal Game Reserve — is Prague’s other big central park, and it is closer to Letná than most visitors realise. The walk between them crosses the Holešovice side of the hill and takes you past the exhibition grounds and the Industrial Palace.',
-    sections: [
+    "h1": "Walking from Letná Park to Stromovka",
+    "metaTitle": "Letná Park to Stromovka: Walking Route & What to See",
+    "metaDescription": "Walk from Kostelní via Ovenecká to upper Stromovka or start near Výstaviště for the ponds and planetarium.",
+    "intro": "Choose your destination first. The museum side of Letná leads to the upper park, while Výstaviště is closer to the planetarium and the lower paths.",
+    "sections": [
       {
-        heading: 'The route',
-        body: 'From Letná, head north and east down towards Holešovice, cross the railway and tram corridor near the exhibition grounds (Výstaviště), and continue into Stromovka. The distance is roughly 2 km and the walk takes 20–25 minutes at an easy pace, mostly flat with a short descent from the Letná plateau.',
-        list: [
-          'Start: viewpoint wall or Letenské náměstí',
-          'Pass: the exhibition grounds and the Industrial Palace (Průmyslový palác)',
-          'Finish: Stromovka’s lawns and the planetarium end of the park',
-          'Time: 20–25 minutes; 2 km',
-        ],
+        "heading": "The route",
+        "body": "From Kostelní follow Ovenecká north. Cross the tram tracks at the marked crossing at Letenské náměstí and stay on Ovenecká towards the park near Místodržitelský letohrádek. Follow the signed paths downhill for the ponds."
       },
       {
-        heading: 'What is different about Stromovka',
-        body: 'Stromovka is a valley park — flat, wooded, bounded by the river and the railway — while Letná is a ridge with a view. Stromovka is better for a long shaded walk, the planetarium and the aquarium; Letná is better for the panorama and sunset. They are complements, not substitutes.',
+        "heading": "What is different about Stromovka",
+        "body": "Stromovka is a valley park — flat, wooded, bounded by the river and the railway — while Letná is a ridge with a view. Stromovka is better for a long shaded walk, the planetarium and the aquarium; Letná is better for the panorama and sunset. They are complements, not substitutes."
       },
       {
-        heading: 'Practical notes',
-        body: 'The corridor between the two parks is crossed by busy roads and tram tracks, so use the marked crossings. The exhibition grounds are fenced during trade fairs, which pushes the walking route around the outside. Check the PID planner if you would rather take a tram for part of the way.',
-      },
+        "heading": "Practical notes",
+        "body": "For the lower approach, plan a tram to Výstaviště in PID. Walk towards the planetarium using the park paths and stay outside fenced event areas."
+      }
     ],
-    faq: [
+    "faq": [
       {
-        question: 'How far is Stromovka from Letná Park?',
-        answer: 'About 2 kilometres — a 20–25 minute walk through the Holešovice side of the hill.',
+        "question": "How long should I allow?",
+        "answer": "Budget about half an hour from the museums to the upper park at a relaxed pace. Add time for the descent to the ponds."
       },
       {
-        question: 'Which is better, Letná or Stromovka?',
-        answer: 'Letná for the viewpoint and sunset; Stromovka for a long shaded walk, the planetarium and a woodland atmosphere. They pair well in one day.',
+        "question": "Do I need to cross the railway?",
+        "answer": "The route along Ovenecká enters from the south without a railway crossing."
       },
       {
-        question: 'Can I walk from Letná to Stromovka with a pushchair?',
-        answer: 'Mostly yes on the flat sections, but the corridor between the parks involves busy crossings and some unpaved paths — take the tram if you want an easier option.',
+        "question": "Which way is easier with a stroller?",
+        "answer": "For the ponds start at Výstaviště to avoid the long descent from the upper edge. Check diversions locally."
       },
+      {
+        "question": "Do I need an exhibition ticket?",
+        "answer": "The public park paths are free. Follow signs for Stromovka if the exhibition grounds are gated."
+      },
+      {
+        "question": "Where should I end for sunset?",
+        "answer": "Finish at Letná for river views. On the return walk from the ponds allow extra time for the climb."
+      },
+      {
+        "question": "Can I add the aquarium?",
+        "answer": "Sea World is in the exhibition grounds. Check its own last entry and ticket price before leaving the park."
+      }
     ],
-    related: ['walking-route', 'cycling', 'running', 'prague-parks-comparison', 'map'],
-    checked: 'October 2026',
+    "related": [
+      "walking-route",
+      "cycling",
+      "running",
+      "prague-parks-comparison",
+      "map"
+    ],
+    "checked": "December 2026",
+    "sources": [
+      {
+        "label": "Prague City Tourism – Stromovka",
+        "url": "https://prague.eu/en/objevujte/royal-game-reserve-stromovka/"
+      },
+      {
+        "label": "PID",
+        "url": "https://pid.cz/en/"
+      }
+    ]
   },
 
   'to-prague-castle': {
@@ -2023,144 +2166,227 @@ export const topicsEn: TopicContentMap = {
   },
 
   history: {
-    h1: 'The history of Letná Park: from vineyards to the city’s balcony',
-    metaTitle: 'History of Letná Park: Vineyards, Stalin & the Metronome',
-    metaDescription: 'A sourced timeline of Letná Park: vineyards outside the walls, the 1891 Jubilee Exhibition, the Stalin Monument of 1955, its demolition in 1962, the Metronome of 1991 and the 1989 demonstrations.',
-    intro: 'Letná is a manufactured landscape with an unusually compact history: within a hundred years the plateau went from vineyards and scrub outside the city walls to an exhibition ground, a Stalinist monument site, and finally the park Praguers treat as their own balcony.',
-    sections: [
+    "h1": "The history of Letná Park: from vineyards to the city’s balcony",
+    "metaTitle": "History of Letná Park: Vineyards, Stalin & the Metronome",
+    "metaDescription": "A sourced timeline of Letná Park: vineyards outside the walls, the 1891 Jubilee Exhibition, the Stalin Monument of 1955, its demolition in 1962, the Metronome of 1991 and the 1989 demonstrations.",
+    "intro": "A walk across Letná links a nineteenth-century public park, a former monument site and the open ground where demonstrators gathered in 1989.",
+    "sections": [
       {
-        heading: 'Vineyards and city walls',
-        body: 'Before it was a park, the Letná plateau was vineyards and open land outside the city walls. The position — a clifftop roughly forty metres above the Vltava, looking across to the Old Town — is what made it valuable, and eventually public.',
+        "heading": "Vineyards and city walls",
+        "body": "Before it was a park, the Letná plateau was vineyards and open land outside the city walls. The position — a clifftop roughly forty metres above the Vltava, looking across to the Old Town — is what made it valuable, and eventually public."
       },
       {
-        heading: 'The 19th-century park and the 1891 exhibition',
-        body: 'Letná was planted as public green space in the 19th century, laid out for promenading: tree-lined allées along the ridge, lawns, and a paved terrace following the retaining wall above the river. The Prague Jubilee Territorial Exhibition of 1891 brought the cast-iron Hanavský Pavilion, built by the Komárov Ironworks and historically the first Prague structure of cast iron and concrete. The wooden carousel that still runs in Letenské sady dates from the same era.',
+        "heading": "The 19th-century park and the 1891 exhibition",
+        "body": "Letná was planted as public green space in the 19th century, laid out for promenading: tree-lined allées along the ridge, lawns, and a paved terrace following the retaining wall above the river. The Prague Jubilee Territorial Exhibition of 1891 brought the cast-iron Hanavský Pavilion, built by the Komárov Ironworks and historically the first Prague structure of cast iron and concrete. The wooden carousel that still runs in Letenské sady dates from the same era."
       },
       {
-        heading: 'The Stalin Monument and its demolition',
-        body: 'The largest structure ever built on the plateau was the Stalin Monument: a 15.5-metre granite statue by Otakar Švec, unveiled on 1 May 1955 after more than five years of work and then the world’s largest representation of Stalin. It was demolished in late 1962, leaving only the huge concrete plinth.',
+        "heading": "The Stalin Monument and its demolition",
+        "body": "The largest structure ever built on the plateau was the Stalin Monument: a 15.5-metre granite statue by Otakar Švec, unveiled on 1 May 1955 after more than five years of work and then the world’s largest representation of Stalin. It was demolished in late 1962, leaving only the huge concrete plinth."
       },
       {
-        heading: 'The Metronome and the modern park',
-        body: 'In 1991 the Metronome by Vratislav Karel Novák was installed on the surviving plinth — a moving, impermanent object deliberately covering the site. Since then the plateau has hosted the biggest open-air concerts in Prague, the skate culture below the Metronome, and the everyday park life of picnics, running and dog walking that defines it today.',
+        "heading": "The Metronome and the modern park",
+        "body": "Crowds gathered on Letenská pláň on 25 and 26 November 1989. In May 1991 the Metronome by Vratislav Karel Novák began moving above the former monument base on the river side."
       },
       {
-        heading: 'Sources and further reading',
-        body: 'The main primary references for this timeline are the Prague City Tourism pages on the individual landmarks, the National Technical Museum (which operates the carousel), and standard reference works on the Stalin Monument. Where dates are contested — for example the exact sequence of the 1891 exhibition buildings — this guide follows the account published by Prague City Tourism.',
-      },
+        "heading": "Sources and further reading",
+        "body": "Prague City Tourism describes how the park developed. Radio Prague International recounts the weekend demonstrations and the move from central Prague to the plain."
+      }
     ],
-    faq: [
+    "faq": [
       {
-        question: 'When was Letná Park created?',
-        answer: 'The plateau was planted as public green space in the 19th century, on land that had previously been vineyards outside the city walls.',
+        "question": "When was Letná Park created?",
+        "answer": "The plateau was planted as public green space in the 19th century, on land that had previously been vineyards outside the city walls."
       },
       {
-        question: 'What stood on the Metronome site before?',
-        answer: 'The Stalin Monument — a 15.5-metre granite statue unveiled on 1 May 1955 and demolished in late 1962. Only its concrete plinth remains.',
+        "question": "What stood on the Metronome site before?",
+        "answer": "The Stalin Monument — a 15.5-metre granite statue unveiled on 1 May 1955 and demolished in late 1962. Only its concrete plinth remains."
       },
       {
-        question: 'What happened at Letná in 1989?',
-        answer: 'The plateau hosted large demonstrations during the 1989 protests that led to the Velvet Revolution; see the dedicated guide for the detail.',
+        "question": "What happened at Letná in 1989?",
+        "answer": "The plateau hosted large demonstrations during the 1989 protests that led to the Velvet Revolution; see the dedicated guide for the detail."
       },
+      {
+        "question": "Which building came from the 1891 exhibition?",
+        "answer": "The Hanavský Pavilion was built for the Jubilee Exhibition and later moved to the western part of the park."
+      },
+      {
+        "question": "Was the carousel always here?",
+        "answer": "It was moved from Vinohrady to Letná in 1894. Look for it near Letná Château."
+      },
+      {
+        "question": "How can I see the landmarks in one walk?",
+        "answer": "Begin by the carousel, follow the ridge west to the Metronome and continue to the Hanavský Pavilion. The plain is inland from the ridge."
+      }
     ],
-    related: ['stalin-monument', 'velvet-revolution', 'metronome', 'hanavsky-pavilion', 'letna-carousel', 'expo-58'],
-    sources: [
-      { label: 'Prague City Tourism — Letná without barriers', url: 'https://prague.eu/en/home/information/practical-information/accessible-prague/letna-without-barriers' },
-      { label: 'Prague City Tourism — Hanavský Pavilion', url: 'https://prague.eu/en/objevujte/hanavsky-pavilion-hanavsky-pavilion/' },
+    "related": [
+      "stalin-monument",
+      "velvet-revolution",
+      "metronome",
+      "hanavsky-pavilion",
+      "letna-carousel",
+      "expo-58"
     ],
-    checked: 'October 2026',
+    "sources": [
+      {
+        "label": "Prague City Tourism — Letná without barriers",
+        "url": "https://prague.eu/en/home/information/practical-information/accessible-prague/letna-without-barriers"
+      },
+      {
+        "label": "Prague City Tourism — Hanavský Pavilion",
+        "url": "https://prague.eu/en/objevujte/hanavsky-pavilion-hanavsky-pavilon/"
+      },
+      {
+        "label": "Prague City Tourism – Letenské sady",
+        "url": "https://prague.eu/en/objevujte/letna-parks-letenske-sady/"
+      },
+      {
+        "label": "Radio Prague International – Letná",
+        "url": "https://english.radio.cz/places-velvet-revolution-3-wenceslas-square-and-letna-plain-8115621"
+      }
+    ],
+    "checked": "December 2026"
   },
 
   'stalin-monument': {
-    h1: 'The Stalin Monument site on Letná',
-    metaTitle: 'Stalin Monument Prague: Letná Site, 1955–1962',
-    metaDescription: 'The Stalin Monument on Letná: the 15.5-metre granite statue unveiled in 1955, its demolition in 1962, what survives on the plinth today and how the Metronome replaced it.',
-    intro: 'The biggest thing ever built on Letná was not the park. For seven years the plateau carried the world’s largest representation of Stalin — and the site is still readable today, if you know what to look for.',
-    sections: [
+    "h1": "The Stalin Monument site on Letná",
+    "metaTitle": "Stalin Monument Prague: Letná Site, 1955–1962",
+    "metaDescription": "The Stalin Monument on Letná: the 15.5-metre granite statue unveiled in 1955, its demolition in 1962, what survives on the plinth today and how the Metronome replaced it.",
+    "intro": "The biggest thing ever built on Letná was not the park. For seven years the plateau carried the world’s largest representation of Stalin — and the site is still readable today, if you know what to look for.",
+    "sections": [
       {
-        heading: 'What was built',
-        body: 'The Stalin Monument was a 15.5-metre granite statue by the sculptor Otakar Švec, unveiled on 1 May 1955 after more than five years of work. At the time it was the largest representation of Stalin anywhere in the world, and it stood on a huge concrete pedestal — the base that still exists in Letná Park today.',
+        "heading": "What was built",
+        "body": "The Stalin Monument was a 15.5-metre granite statue by the sculptor Otakar Švec, unveiled on 1 May 1955 after more than five years of work. At the time it was the largest representation of Stalin anywhere in the world, and it stood on a huge concrete pedestal — the base that still exists in Letná Park today."
       },
       {
-        heading: 'Demolition',
-        body: 'The statue was demolished in late 1962, in the wave of de-Stalinisation that followed Khrushchev’s secret speech. The demolition was carried out by controlled explosions, and the plinth was left in place — too large and too useful as a platform to remove.',
+        "heading": "Demolition",
+        "body": "Demolition crews used explosives to remove the sculpture in 1962 during de-Stalinisation. The broad base remained above the river."
       },
       {
-        heading: 'What survives',
-        list: [
-          'The huge concrete plinth, now the platform for the Metronome',
-          'The scale of the site: the plinth alone explains why the plateau was chosen',
-          'The skate area below, which uses the plinth approach as a working spot',
-        ],
+        "heading": "What survives",
+        "list": [
+          "The huge concrete plinth, now the platform for the Metronome",
+          "The scale of the site: the plinth alone explains why the plateau was chosen",
+          "The skate area below, which uses the plinth approach as a working spot"
+        ]
       },
       {
-        heading: 'The Metronome as replacement',
-        body: 'In 1991 the Metronome by Vratislav Karel Novák was installed on the plinth — about 25 metres tall with its pendulum, weighing around seven tonnes. Where the monument claimed permanence, the Metronome is explicitly temporary: it keeps time. That contrast is the point of the work, and it is why the site reads as a memorial rather than a leftover.',
-      },
+        "heading": "The Metronome as replacement",
+        "body": "The Metronome by Vratislav Karel Novák first moved here on 15 May 1991. From Čech Bridge you can see the whole composition of stairs, base and sculpture above the river."
+      }
     ],
-    faq: [
+    "faq": [
       {
-        question: 'When was the Stalin Monument in Prague demolished?',
-        answer: 'In late 1962, seven years after its unveiling on 1 May 1955.',
+        "question": "When was the Stalin Monument in Prague demolished?",
+        "answer": "In late 1962, seven years after its unveiling on 1 May 1955."
       },
       {
-        question: 'How big was the Stalin Monument on Letná?',
-        answer: 'The granite statue was 15.5 metres high and was then the world’s largest representation of Stalin.',
+        "question": "How big was the Stalin Monument on Letná?",
+        "answer": "The granite statue was 15.5 metres high and was then the world’s largest representation of Stalin."
       },
       {
-        question: 'What is on the Stalin Monument site now?',
-        answer: 'The Metronome, a kinetic sculpture installed in 1991 on the surviving concrete plinth.',
+        "question": "What is on the Stalin Monument site now?",
+        "answer": "The Metronome, a kinetic sculpture installed in 1991 on the surviving concrete plinth."
       },
+      {
+        "question": "What should I search for on a map?",
+        "answer": "Use Pražský metronom. The old statue is gone, and Letenská pláň points farther inland."
+      },
+      {
+        "question": "Can I see the base without climbing the riverside stairs?",
+        "answer": "Look up from Čech Bridge. For a closer view approach from the upper park. Steps and a steep ramp limit access to the top."
+      },
+      {
+        "question": "Where can I stop safely for a photograph?",
+        "answer": "Use the edge of the promenade away from the skaters’ lines. Keep the stair landings clear."
+      }
     ],
-    related: ['metronome', 'history', 'velvet-revolution', 'skateboarding', 'viewpoints'],
-    sources: [
-      { label: 'Prague City Tourism — Letná without barriers', url: 'https://prague.eu/en/home/information/practical-information/accessible-prague/letna-without-barriers' },
+    "related": [
+      "metronome",
+      "history",
+      "velvet-revolution",
+      "skateboarding",
+      "viewpoints"
     ],
-    checked: 'October 2026',
+    "sources": [
+      {
+        "label": "Prague City Tourism — Letná without barriers",
+        "url": "https://prague.eu/en/home/information/practical-information/accessible-prague/letna-without-barriers"
+      },
+      {
+        "label": "Prague City Tourism – Metronom",
+        "url": "https://prague.eu/en/objevujte/metronome/"
+      }
+    ],
+    "checked": "December 2026"
   },
 
   'velvet-revolution': {
-    h1: 'Letná and the Velvet Revolution of 1989',
-    metaTitle: 'Letná Park & the Velvet Revolution: 1989 Demonstrations',
-    metaDescription: 'What happened on Letenská pláň during the 1989 demonstrations that led to the Velvet Revolution, and how the site relates to the events that changed Czechoslovakia.',
-    intro: 'The open ground of Letenská pláň was one of the natural assembly points for the mass demonstrations of 1989, the protests that brought down the communist government in Czechoslovakia within a few weeks.\n\nThis page summarises what is documented and points to authoritative sources, rather than repeating the mythology.',
-    sections: [
+    "h1": "Letná and the Velvet Revolution of 1989",
+    "metaTitle": "Letná Park & the Velvet Revolution: 1989 Demonstrations",
+    "metaDescription": "What happened on Letenská pláň during the 1989 demonstrations that led to the Velvet Revolution, and how the site relates to the events that changed Czechoslovakia.",
+    "intro": "On 25 and 26 November 1989 demonstrators filled Letenská pláň. To see the scale of those gatherings, walk out onto the open ground across from the stadium.",
+    "sections": [
       {
-        heading: 'Why the plain was used',
-        body: 'Letenská pláň is a large, flat, open area on the edge of the city centre with several transport approaches — exactly what a mass assembly needs. During the November 1989 demonstrations it became one of the gathering points for the crowds that filled central Prague.',
+        "heading": "Why the plain was used",
+        "body": "Letenská pláň is a large, flat, open area on the edge of the city centre with several transport approaches — exactly what a mass assembly needs. During the November 1989 demonstrations it became one of the gathering points for the crowds that filled central Prague."
       },
       {
-        heading: 'What is well documented',
-        list: [
-          'Mass demonstrations in Prague through November 1989 led to the end of one-party rule',
-          'Letenská pláň was among the open grounds used for assemblies during those weeks',
-          'The general strike and the crowds on Letná are part of the standard account of the revolution',
-        ],
+        "heading": "What is well documented",
+        "body": "As the crowds outgrew Wenceslas Square, the weekend rallies moved to Letná. The nationwide general strike followed on Monday 27 November."
       },
       {
-        heading: 'How to read the site today',
-        body: 'There is no single monument on the plain to the 1989 events; the landscape itself is the record. The nearby Metronome, installed in 1991 on the Stalin plinth, is the most direct physical commentary on the period — installed two years after the revolution, deliberately impermanent where the old regime claimed eternity.',
+        "heading": "How to read the site today",
+        "body": "The plain and the Metronome are separate stops. Walk towards the river to see the base of the Stalin monument, demolished in 1962. The Metronome was added in 1991."
       },
       {
-        heading: 'Where to read more',
-        body: 'For a serious account, start with the Czech National Museum and the Institute for the Study of Totalitarian Regimes, both of which hold documentation on the 1989 protests. Prague City Tourism’s pages on Letná give the standard short version of the plateau’s modern history.',
-      },
+        "heading": "Where to read more",
+        "body": "Radio Prague International traces the demonstrations from Wenceslas Square to Letná. Compare the photographs with the open ground before heading to the river."
+      }
     ],
-    faq: [
+    "faq": [
       {
-        question: 'What happened at Letná in 1989?',
-        answer: 'Letenská pláň was used for assemblies during the November 1989 demonstrations that led to the Velvet Revolution and the end of communist rule.',
+        "question": "What happened at Letná in 1989?",
+        "answer": "Letenská pláň was used for assemblies during the November 1989 demonstrations that led to the Velvet Revolution and the end of communist rule."
       },
       {
-        question: 'Is there a monument to the Velvet Revolution at Letná?',
-        answer: 'No single monument on the plain marks the 1989 events; the Metronome, installed in 1991 on the Stalin plinth, is the closest physical reference to that period.',
+        "question": "Was the Metronome there in 1989?",
+        "answer": "No. It was installed in 1991. Look towards the open plain for the setting of the rallies."
       },
+      {
+        "question": "Which dates should I look for in archive photographs?",
+        "answer": "Look for 25 and 26 November 1989. The general strike on 27 November was a separate event."
+      },
+      {
+        "question": "Which tram stop is closest to the open ground?",
+        "answer": "Use Sparta and cross Milady Horákové at the marked crossing towards the plain."
+      },
+      {
+        "question": "Can I reach the site without the river stairs?",
+        "answer": "Approach from the stadium side. The plain is already on the plateau, so the climb from Čech Bridge is unnecessary."
+      },
+      {
+        "question": "Can I walk across during a festival?",
+        "answer": "Temporary fencing may close part of the ground. Follow the public perimeter paths and check the organiser’s access plan."
+      }
     ],
-    related: ['history', 'stalin-monument', 'metronome', 'letenska-plan', 'events'],
-    sources: [
-      { label: 'Prague City Tourism — Letná (overview)', url: 'https://prague.eu/en' },
+    "related": [
+      "history",
+      "stalin-monument",
+      "metronome",
+      "letenska-plan",
+      "events"
     ],
-    checked: 'October 2026',
+    "sources": [
+      {
+        "label": "Radio Prague International – Letná",
+        "url": "https://english.radio.cz/places-velvet-revolution-3-wenceslas-square-and-letna-plain-8115621"
+      },
+      {
+        "label": "Prague City Tourism – Letenské sady",
+        "url": "https://prague.eu/en/objevujte/letna-parks-letenske-sady/"
+      }
+    ],
+    "checked": "December 2026"
   },
 
   events: {

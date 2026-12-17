@@ -17,10 +17,10 @@ const places: Record<string, ExistingPlace> = {
   'hanavsky-pavilion': { mapName: 'Hanavský pavilon', address: 'Letenské sady 173, Praha 7', stop: 'Chotkovy sady', access: 'exterior' },
   'letensky-chateau': { mapName: 'Letenský zámeček', address: 'Letenské sady 341, Praha 7', stop: 'Letenské náměstí', operator: 'Letenský zámeček', access: 'venue', official: 'https://www.letenskyzamecek.cz/' },
   'letna-carousel': { mapName: 'Letenský kolotoč', address: 'Letenské sady / Kostelní, Praha 7', stop: 'Letenské náměstí', operator: 'Národní technické muzeum', access: 'venue', official: 'https://www.ntm.cz/en/for-visitors/admission/the-letna-carousel' },
-  'expo-58': { mapName: 'Pavilon Expo 58 Letná', address: 'Letenské sady 80, Praha 7', stop: 'Strossmayerovo náměstí', access: 'exterior' },
+  'expo-58': { mapName: 'Pavilon Expo 58 Letná', address: 'Letenské sady 1500/80, Praha 7', stop: 'Strossmayerovo náměstí', access: 'exterior', official: 'https://prague.eu/en/objevujte/expo-58-art/' },
   'letenska-plan': { mapName: 'Letenská pláň', address: 'Letenská pláň, Praha 7', stop: 'Sparta', operator: 'Hlavní město Praha', access: 'public' },
   'national-technical-museum': { mapName: 'Národní technické muzeum', address: 'Kostelní 42, Praha 7', stop: 'Letenské náměstí', operator: 'Národní technické muzeum', access: 'venue', official: 'https://www.ntm.cz/' },
-  'national-agricultural-museum': { mapName: 'Národní zemědělské muzeum', address: 'Kostelní 44, Praha 7', stop: 'Letenské náměstí', operator: 'Národní zemědělské muzeum', access: 'venue', official: 'https://www.nzm.cz/' },
+  'national-agricultural-museum': { mapName: 'Národní zemědělské muzeum', address: 'Kostelní 44, Praha 7', stop: 'Letenské náměstí', operator: 'Národní zemědělské muzeum', access: 'venue', official: 'https://www.nzm.cz/en/visit-us/tickets-and-entrance/nzm-prague' },
   'beer-garden': { mapName: 'Letná Beer Garden', address: 'Letenské sady 341, Praha 7', stop: 'Letenské náměstí', access: 'venue', official: 'https://www.letenskyzamecek.cz/' },
 };
 

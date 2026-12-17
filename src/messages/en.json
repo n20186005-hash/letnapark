@@ -169,7 +169,7 @@
     "bus": "Bus",
     "busDesc": "If arriving by bus, enter your chosen tram stop as the destination in PID. A search for the park alone can leave you down by the river.",
     "selfDrive": "Driving & Parking",
-    "selfDriveDesc": "Driving is the weakest option: parking across Letná is dominated by resident-only blue zones with weekday enforcement. See the parking section below for paid alternatives.",
+    "selfDriveDesc": "Check garage access or choose a park-and-ride before driving to Letná.",
     "walking": "Walking",
     "walkingDesc": "From the Old Town the walk takes 20–30 minutes across the river and up; from Malá Strana it is a 15–20 minute climb.",
     "cycling": "Cycling",
@@ -181,12 +181,12 @@
     "title": "Parking near Letná Park",
     "intro": "Parking is the single most common practical question about this area, and the honest answer is: do not rely on street parking here.",
     "items": [
-      "Streets across Letná and Holešovice are largely resident-priority blue zones (modré zóny) enforced on weekdays; visitor parking is limited to a few marked bays",
-      "The few paid car parks around the stadium and Letenské náměstí fill quickly on sunny weekends and during events on Letenská pláň",
-      "A park-and-ride is usually faster overall: leave the car at P+R Nádraží Veleslavín or P+R Nádraží Holešovice and finish by Metro A or tram",
+      "In blue zones check the sign and pay online during regulated hours. The visitor limit is at most three hours.",
+      "Garáže Letná has an entrance on Milady Horákové opposite U Sparty. Check availability on match days.",
+      "From P+R Letňany take metro C to Vltavská and check PID for a tram to Letenské náměstí.",
       "On concert days expect temporary closures and traffic controls around the plateau — assume no parking nearby"
     ],
-    "note": "We deliberately do not publish tariffs or hour limits: zone rules and prices are updated by the city and change several times a year. Check the on-site signage or the official Prague parking zone map before you leave."
+    "note": "Check the tariff and operating hours for your exact parking section before paying."
   },
   "events": {
     "title": "Events on Letenská pláň",
@@ -309,7 +309,7 @@
       },
       {
         "question": "Where can I park near Letná Park?",
-        "answer": "Street parking across Letná is mostly resident-priority blue zones with weekday enforcement, so it is not a reliable option. Use the paid car parks near the stadium and Letenské náměstí when they have space, or park at P+R Nádraží Veleslavín or P+R Nádraží Holešovice and finish by metro or tram."
+        "answer": "Check Garáže Letná on Milady Horákové or take metro C from P+R Letňany to Vltavská and change to a tram. On street, follow the signs for your block."
       },
       {
         "question": "What is the Metronome and why is it there?",

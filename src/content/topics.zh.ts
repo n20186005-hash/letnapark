@@ -310,60 +310,84 @@ export const topicsZh: TopicContentMap = {
   },
 
   parking: {
-    h1: '莱特纳公园停车指南：停车区、停车场与 P+R',
-    metaTitle: '莱特纳公园停车指南：蓝区、收费场与 P+R',
-    metaDescription: '在莱特纳公园周边停车：居民优先蓝区、很快停满的收费停车场、P+R 方案、活动日封路，以及如何官方查询当前收费标准。',
-    intro: '停车是莱特纳最常见的实际问题，坦白说答案很短：不要指望路边停车。Letná 与 Holešovice 大部分街道是工作日执法的居民优先蓝区，访客车位很少。\n\n请用本页在开车前定好策略，而不是到场再找空位。',
-    sections: [
+    "h1": "莱特纳公园停车指南：停车区、停车场与 P+R",
+    "metaTitle": "莱特纳公园停车指南：蓝区、收费场与 P+R",
+    "metaDescription": "在莱特纳公园周边停车：居民优先蓝区、很快停满的收费停车场、P+R 方案、活动日封路，以及如何官方查询当前收费标准。",
+    "intro": "自驾先查 Milady Horákové 街的 Garáže Letná 车库。若计划逛一整天，也可考虑在 P+R Letňany 停车换地铁。",
+    "sections": [
       {
-        heading: '路边停车：蓝区意味着什么',
-        body: 'Letná 与 Holešovice 的蓝区（modré zóny）主要供居民使用、工作日执法。访客可使用有停车盘或付费的标线车位，但容量有限且很早停满。收费标准、时限与区域边界由城市设定、年内多次变动——请以现场标志为准，本页信息也不例外。',
+        "heading": "路边停车：蓝区意味着什么",
+        "body": "看清所在路段的标志。蓝区允许访客在线付费短停，最长三小时。付款前核对本段限时、车牌和区段代码。"
       },
       {
-        heading: '收费停车场',
-        list: [
-          '体育场与 Letenské náměstí 附近的收费场是最近选择，但晴天周末很快停满',
-          '演唱会、球赛或节庆日，它们在活动开始前很久就满了',
-          '大型活动日请按「步行范围内无车位」规划',
-        ],
+        "heading": "收费停车场",
+        "body": "从 Milady Horákové 街驶向 U Sparty 街对面的车库入口。下坡道前先看费率与车辆限制。"
       },
       {
-        heading: 'P+R：通常总体更快',
-        body: '把车停在 P+R Nádraží Veleslavín 或 P+R Nádraží Holešovice，再换 A 线地铁或电车完成最后一段。两处均为全天停车设计，并直连接达莱特纳的线路。对多数游客（尤其带行李或孩子）这是最省心的方案。',
+        "heading": "从 P+R Letňany 换乘地铁",
+        "body": "从 Letňany 搭地铁 C 线到 Vltavská，再用 PID 查接驳电车。去博物馆选 Letenské náměstí，去平原选 Sparta。"
       },
       {
-        heading: '如何官方查询收费',
-        body: '布拉格通过城市交通主管部门公布停车区图与当前费率；路面标志永远是最终依据。出发前两者都看，不确定就选 P+R——一张蓝区罚单远比一天 P+R 贵。',
+        "heading": "如何官方查询收费",
+        "body": "比较全程停车费和来回交通费。若要过夜，先查停车场的跨夜规定。"
       },
       {
-        heading: '活动日',
-        body: '莱特纳平原的大型活动会带来临时封路与交通管制。当天请视附近停车为不可用，改用 P+R，并预期电车双向拥挤。',
-      },
+        "heading": "活动日",
+        "body": "莱特纳平原的大型活动会带来临时封路与交通管制。当天请视附近停车为不可用，改用 P+R，并预期电车双向拥挤。"
+      }
     ],
-    faq: [
+    "faq": [
       {
-        question: '莱特纳公园有免费停车吗？',
-        answer: '不可靠。附近多数街道为工作日执法的居民蓝区，少量免费位也很早停满。P+R 通常是实际答案。',
+        "question": "周日街边停车免费吗？",
+        "answer": "以该路段标志的收费时段为准，周末也要看牌。"
       },
       {
-        question: '莱特纳公园附近停车多少钱？',
-        answer: '收费场与访客车位的费率由城市设定、一年内多次调整。请在官方停车信息或现场标志上查当前价格。',
+        "question": "蓝区放停车计时盘就够了吗？",
+        "answer": "计时盘不能代替缴费。管制时段内访客需在线付费，并遵守限时。"
       },
       {
-        question: '去莱特纳公园最佳 P+R 是哪个？',
-        answer: 'P+R Nádraží Veleslavín 或 P+R Nádraží Holešovice，两者都接驳 A 线地铁或通往 Letenské náměstí 的电车。',
+        "question": "导航应该搜什么？",
+        "answer": "搜 Garáže Letná。公园定位可能把车带到步道旁，离车库入口还有一段路。"
       },
       {
-        question: '演唱会那天能在莱特纳停车吗？',
-        answer: '请当作不能。活动日莱特纳平原周边封路，最近停车场数小时前即满。',
+        "question": "Letňany 就在莱特纳公园旁吗？",
+        "answer": "两处相距较远，需要预留地铁 C 线到 Vltavská 和换电车的时间。"
       },
+      {
+        "question": "玩半天适合停哪里？",
+        "answer": "可选车库或换乘停车场。管制时段内连续停四小时已超过蓝区访客上限。"
+      },
+      {
+        "question": "球赛当天要注意什么？",
+        "answer": "先查体育场周边封路和 PID 返程班次，散场时预留排队时间。"
+      }
     ],
-    related: ['getting-here', 'map', 'events', 'letenska-plan', 'accessibility'],
-    sources: [
-      { label: 'PID——出行信息', url: 'https://pid.cz/en/travel-information/pid-mobile-app/' },
-      { label: 'Google 地图——Letná Park', url: 'https://maps.app.goo.gl/ZbALGJAhPn7YohZaA' },
+    "related": [
+      "getting-here",
+      "map",
+      "events",
+      "letenska-plan",
+      "accessibility"
     ],
-    checked: '2026 年 10 月',
+    "sources": [
+      {
+        "label": "Parking Praha – P+R Letňany",
+        "url": "https://parking.praha.eu/en/parking-options-in-prague/pr-park-ride/letnany/"
+      },
+      {
+        "label": "Parking Praha – Modrá zóna",
+        "url": "https://parking.praha.eu/en/parking-options-in-prague/parking-in-zones/blue-zone/"
+      },
+      {
+        "label": "PID",
+        "url": "https://pid.cz/en/"
+      },
+      {
+        "label": "Google Maps – Garáže Letná",
+        "url": "https://www.google.com/maps/search/?api=1&query=Gar%C3%A1%C5%BEe%20Letn%C3%A1%2C%20Praha%207"
+      }
+    ],
+    "checked": "2026 年 12 月"
   },
 
   'letenska-plan': {
@@ -617,7 +641,7 @@ export const topicsZh: TopicContentMap = {
     sources: [
       { label: 'Přes bariéry 公园通行调查', url: 'https://www.presbariery.cz/cz/parky/item/9966-letenske-sady' },
       { label: '布拉格城市旅游——Letná without barriers', url: 'https://prague.eu/en/home/information/practical-information/accessible-prague/letna-without-barriers' },
-      { label: '布拉格城市旅游——Hanavský Pavilion', url: 'https://prague.eu/en/objevujte/hanavsky-pavilion-hanavsky-pavilion/' },
+      { label: '布拉格城市旅游——Hanavský Pavilion', url: 'https://prague.eu/en/objevujte/hanavsky-pavilion-hanavsky-pavilon/' },
     ],
     checked: '2026 年 12 月',
   },
@@ -851,7 +875,7 @@ export const topicsZh: TopicContentMap = {
           '莱特纳旋转木马——2026 年季 5 月 1 日至 9 月 28 日，周五、周六、周日与公共假日运营；单次 120 捷克克朗，仅现场购票',
           '国家技术博物馆——收费，通常周一闭馆；当前时间查 ntm.cz',
           '国家农业博物馆——收费，查 nzm.cz',
-          'Restaurace Praha（Expo 58 展馆）——餐厅与画廊各自开放时间',
+          'Expo 58 ART 画廊，出发前先查公众展期',
         ],
       },
       {
@@ -899,56 +923,77 @@ export const topicsZh: TopicContentMap = {
   },
 
   facilities: {
-    h1: '莱特纳公园设施：厕所、饮水、游乐场与垃圾桶',
-    metaTitle: '莱特纳公园设施：厕所、饮水、游乐场',
-    metaDescription: '莱特纳公园周边的厕所、游乐场、餐饮点与垃圾桶位置，哪些是季节性开放，以及你该自带什么。',
-    intro: '莱特纳是城市公园而非受管理景区，因此设施有限且部分季节性。老实说：厕所与餐饮只有两三处，游乐场很好，其他别指望——请自带饮水并带走垃圾。',
-    sections: [
+    "h1": "莱特纳公园设施：厕所、饮水、游乐场与垃圾桶",
+    "metaTitle": "莱特纳公园设施：厕所、饮水、游乐场",
+    "metaDescription": "莱特纳公园周边的厕所、游乐场、餐饮点与垃圾桶位置，哪些是季节性开放，以及你该自带什么。",
+    "intro": "莱特纳是城市公园而非受管理景区，因此设施有限且部分季节性。老实说：厕所与餐饮只有两三处，游乐场很好，其他别指望——请自带饮水并带走垃圾。",
+    "sections": [
       {
-        heading: '厕所',
-        body: 'Na Bašťe 餐饮点（圣托马斯棱堡附近）的公共厕所为部分无障碍（厕间宽约 157 厘米，有折叠与固定扶手）。啤酒花园与城堡餐厅有顾客设施。高原其他地方的厕所不要指望，冬季尤甚。',
+        "heading": "厕所",
+        "body": "Na Bašťe 餐饮点（圣托马斯棱堡附近）的公共厕所为部分无障碍（厕间宽约 157 厘米，有折叠与固定扶手）。啤酒花园与城堡餐厅有顾客设施。高原其他地方的厕所不要指望，冬季尤甚。"
       },
       {
-        heading: '饮水',
-        body: '公园内没有可靠的饮水点网络。夏季请自带饮水——尤其走完整圈或带孩子时——并在博物馆咖啡区或回城后补水。',
+        "heading": "饮水",
+        "body": "自带饮用水。走上观景步道前如需补水，先问营业中的小卖部。"
       },
       {
-        heading: '游乐场',
-        body: '圣托马斯棱堡附近岔口、直沥青路沿线有一座大型创意游乐场，是无障碍路线上的亲子停靠点。莱特纳城堡周围啤酒花园旁还有一座较小游乐场。',
+        "heading": "游乐场",
+        "body": "圣托马斯棱堡附近岔口、直沥青路沿线有一座大型创意游乐场，是无障碍路线上的亲子停靠点。莱特纳城堡周围啤酒花园旁还有一座较小游乐场。"
       },
       {
-        heading: '餐饮与垃圾桶',
-        list: [
-          'Na Bašťe——圣托马斯棱堡附近带露天座的餐饮点',
-          '公园东端啤酒花园与城堡餐厅',
-          '主散步道上的售货亭，多为季节性',
-          '热门点设桶；人少时请把垃圾带走',
-        ],
+        "heading": "餐饮与垃圾桶",
+        "list": [
+          "Na Bašťe——圣托马斯棱堡附近带露天座的餐饮点",
+          "公园东端啤酒花园与城堡餐厅",
+          "主散步道上的售货亭，多为季节性",
+          "热门点设桶；人少时请把垃圾带走"
+        ]
       },
       {
-        heading: '该带什么',
-        body: '水、一件挡风外套（山脊风大）、一个小垃圾袋。冬季请带手电——林荫道照明中等，小径则真的黑。',
-      },
+        "heading": "该带什么",
+        "body": "水、一件挡风外套（山脊风大）、一个小垃圾袋。冬季请带手电——林荫道照明中等，小径则真的黑。"
+      }
     ],
-    faq: [
+    "faq": [
       {
-        question: '莱特纳公园有厕所吗？',
-        answer: '有——Na Bašťe（圣托马斯棱堡附近）的公共厕所为部分无障碍，啤酒花园与城堡餐厅有顾客设施。',
+        "question": "莱特纳公园有厕所吗？",
+        "answer": "有——Na Bašťe（圣托马斯棱堡附近）的公共厕所为部分无障碍，啤酒花园与城堡餐厅有顾客设施。"
       },
       {
-        question: '莱特纳公园有直饮水吗？',
-        answer: '不可靠。请自带饮水，夏季尤甚，并在博物馆区或回城后补水。',
+        "question": "莱特纳公园有直饮水吗？",
+        "answer": "尤其夏天请自带水，如需补水可先问营业中的小卖部。"
       },
       {
-        question: '莱特纳公园有游乐场吗？',
-        answer: '有。圣托马斯棱堡附近一座大型游乐场，莱特纳城堡啤酒花园旁一座较小的。',
+        "question": "莱特纳公园有游乐场吗？",
+        "answer": "有。圣托马斯棱堡附近一座大型游乐场，莱特纳城堡啤酒花园旁一座较小的。"
       },
+      {
+        "question": "Na Baště 的卫生间轮椅能进吗？",
+        "answer": "隔间宽约 157 厘米，有扶手，入口路面不平。请提前确认轮椅转向空间和当天通行情况。"
+      },
+      {
+        "question": "冬天园内能买到吃的吗？",
+        "answer": "季节性摊位可能停业，可在 Letenské náměstí 附近先买好点心。"
+      },
+      {
+        "question": "野餐垃圾怎么处理？",
+        "answer": "投进还有空间的垃圾桶。桶满时把食物残渣和包装带走，避免动物翻食。"
+      }
     ],
-    related: ['accessibility', 'with-kids', 'picnic', 'map', 'opening-hours-fees'],
-    sources: [
-      { label: '布拉格城市旅游——Letná without barriers', url: 'https://prague.eu/en/home/information/practical-information/accessible-prague/letna-without-barriers' },
+    "related": [
+      "accessibility",
+      "with-kids",
+      "picnic",
+      "map",
+      "opening-hours-fees"
     ],
-    checked: '2026 年 10 月',
+    "sources": [
+      {
+        "label": "布拉格城市旅游——Letná without barriers",
+        "url": "https://prague.eu/en/home/information/practical-information/accessible-prague/letna-without-barriers"
+      }
+    ],
+    "checked": "2026 年 12 月"
   },
 
   'with-kids': {
@@ -1020,49 +1065,73 @@ export const topicsZh: TopicContentMap = {
   },
 
   picnic: {
-    h1: '莱特纳公园野餐：铺开的地点与须知',
-    metaTitle: '莱特纳公园野餐：草坪选择、规则与补给',
-    metaDescription: '在莱特纳公园野餐：哪些草坪好用、当地对烧烤与酒精的规定、垃圾处理，以及附近哪里买补给。',
-    intro: '在草地上野餐正是莱特纳存在的意义——至少对布拉格人如此。温暖傍晚草坪上铺满毯子，没人介意，只要你遵守基本规矩。\n\n本页讲坐哪里、什么真的被允许，以及如何不当那个被人吐槽的人。',
-    sections: [
+    "h1": "莱特纳公园野餐：铺开的地点与须知",
+    "metaTitle": "莱特纳公园野餐：草坪选择、规则与补给",
+    "metaDescription": "莱特纳公园野餐指南，含草地选择、采购补水、遮阴建议及布拉格第七区烧烤规定。",
+    "intro": "在草地上野餐正是莱特纳存在的意义——至少对布拉格人如此。温暖傍晚草坪上铺满毯子，没人介意，只要你遵守基本规矩。\n\n本页讲坐哪里、什么真的被允许，以及如何不当那个被人吐槽的人。",
+    "sections": [
       {
-        heading: '在哪里铺开',
-        list: [
-          '公园中部散步道沿线草坪——离观景墙最近',
-          '莱特纳平原开阔草地——空间大、风大、工作日人少',
-          '莱特纳城堡周围台地——靠近游乐场与啤酒花园',
-          '避开运动场与节拍器下方滑板区',
-        ],
+        "heading": "在哪里铺开",
+        "list": [
+          "公园中部散步道沿线草坪——离观景墙最近",
+          "莱特纳平原开阔草地——空间大、风大、工作日人少",
+          "莱特纳城堡周围台地——靠近游乐场与啤酒花园",
+          "避开运动场与节拍器下方滑板区"
+        ]
       },
       {
-        heading: '规则与礼仪',
-        body: '莱特纳是市政绿地，适用普通公园规则：禁止烧烤与明火、按告示避免玻璃制品上草坪、犬只必要时系绳、不得损坏树木草坪。音乐请私人化——整座山都听得见。本地习惯是把每一件垃圾带走或投入最近垃圾桶。',
+        "heading": "规则与礼仪",
+        "body": "莱特纳是市政绿地，适用普通公园规则：禁止烧烤与明火、按告示避免玻璃制品上草坪、犬只必要时系绳、不得损坏树木草坪。音乐请私人化——整座山都听得见。本地习惯是把每一件垃圾带走或投入最近垃圾桶。"
       },
       {
-        heading: '补给',
-        body: '高原上没有超市。请在上来前买好食物饮料——Letenské náměstí 与 Holešovice 一带的商店是实际选择——并自带饮水，因为公园内饮水点不可靠。售货亭与啤酒花园可救急。',
+        "heading": "补给",
+        "body": "可在 Letenské náměstí 附近采购，沿 Ovenecká 走向公园。即使打算光顾小卖部，也建议带水。"
       },
       {
-        heading: '时机',
-        body: '傍晚晚些是甜点时段：一日游客已散、光线正好、可以坐到日落。温暖周末墙边好位很早被占，请在 17:00 前到，或去莱特纳平原找空间。',
-      },
+        "heading": "时机",
+        "body": "趁天亮看清地面再铺垫子。日落前留出收拾和回主路的时间。"
+      }
     ],
-    faq: [
+    "faq": [
       {
-        question: '莱特纳公园可以野餐吗？',
-        answer: '可以——草坪野餐是公园主要用途之一。只是禁止烧烤与明火，并请带走垃圾。',
+        "question": "莱特纳公园可以野餐吗？",
+        "answer": "可以——草坪野餐是公园主要用途之一。只是禁止烧烤与明火，并请带走垃圾。"
       },
       {
-        question: '莱特纳公园最佳野餐地点？',
-        answer: '想看景选中部散步道沿线草坪；想空间大、人少去莱特纳平原草地。',
+        "question": "莱特纳公园最佳野餐地点？",
+        "answer": "想看景选中部散步道沿线草坪；想空间大、人少去莱特纳平原草地。"
       },
       {
-        question: '莱特纳公园附近有买野餐补给的地方吗？',
-        answer: '高原本身没有。请在 Letenské náměstí 或 Holešovice 买好再上山，并自带饮水。',
+        "question": "莱特纳公园附近有买野餐补给的地方吗？",
+        "answer": "入园前可在 Letenské náměstí 附近采购，带足回程饮用水。"
       },
+      {
+        "question": "一次性烤炉可以用吗？",
+        "answer": "布拉格第七区不允许在莱特纳公园烧烤，建议带能直接吃的冷食。"
+      },
+      {
+        "question": "热天哪里有树荫？",
+        "answer": "在林荫道旁的草地找阴凉处，开阔平原中午很少有遮挡。"
+      },
+      {
+        "question": "需要带野餐垫吗？",
+        "answer": "建议带。桌椅由大家共用，到场时可能已经坐满。"
+      }
     ],
-    related: ['facilities', 'with-kids', 'viewpoints', 'seasons', 'letenska-plan'],
-    checked: '2026 年 10 月',
+    "related": [
+      "facilities",
+      "with-kids",
+      "viewpoints",
+      "seasons",
+      "letenska-plan"
+    ],
+    "checked": "2026 年 12 月",
+    "sources": [
+      {
+        "label": "Praha 7 – Pořádání pikniků",
+        "url": "https://www.praha7.cz/potrebuji-zaridit/poradani-akci/poradani-pikniku/"
+      }
+    ]
   },
 
   running: {
@@ -1503,48 +1572,72 @@ export const topicsZh: TopicContentMap = {
   },
 
   'expo-58': {
-    h1: '莱特纳的 Expo 58：留下来的捷克斯洛伐克展馆',
-    metaTitle: 'Expo 58 展馆（莱特纳）：布鲁塞尔玻璃钢建筑',
-    metaDescription: '莱特纳的 Expo 58 捷克斯洛伐克展馆：1958 年布鲁塞尔世博会获奖的玻璃钢建筑，1959 年拆运到布拉格重建，今为餐厅与画廊。',
-    intro: '在莱特纳一侧的河岸旁，立着 1950 年代捷克建筑最重要的作品之一：1958 年布鲁塞尔世博会捷克斯洛伐克馆——夺得世博会最高奖，展后被拆解运来此地重建。',
-    sections: [
+    "h1": "Expo 58 ART 与世博会餐厅旧址",
+    "metaTitle": "布拉格 Expo 58 ART 建筑、展览与参观路线",
+    "metaDescription": "在莱特纳公园寻找布鲁塞尔世博会捷克斯洛伐克餐厅旧址，了解弧形玻璃外墙的观赏位置及画廊开放安排。",
+    "intro": "伏尔塔瓦河上方这座弧形玻璃建筑，曾接待布鲁塞尔世博会的食客。今天沿莱特纳公园东侧找 Expo 58 ART 即可。",
+    "sections": [
       {
-        heading: '它在布鲁塞尔赢得了什么',
-        body: '在 1958 年布鲁塞尔世博会——二战后第一届世博会——捷克斯洛伐克馆是全场的焦点。由 František Cubr、Josef Hrubý 与 Zdeněk Pokorný 设计，其玻璃钢餐厅夺得大奖（金之星）及十余项其他奖项，凭约六百万访客成为全场最受欢迎的展馆之一，并成为捷克斯洛伐克建筑重返国际现代主义的象征。',
+        "heading": "世博会上的餐厅",
+        "body": "František Cubr、Josef Hrubý 和 Zdeněk Pokorný 为 1958 年布鲁塞尔世博会设计了捷克斯洛伐克展区。迁到莱特纳的是其中的餐厅。"
       },
       {
-        heading: '从布鲁塞尔到莱特纳',
-        body: '展馆本就是为可拆解而设计。世博会后它被运到布拉格并在莱特纳重建，至今仍在——一座两层新功能主义玻璃钢建筑，透明墙面朝向河景与城景。其下方翻修中露出一座十六世纪文艺复兴酒窖，部分现已开放。',
+        "heading": "从布鲁塞尔到莱特纳",
+        "body": "世博会后餐厅被拆运到布拉格，在河岸高处重建。沿公共步道走，能看到玻璃幕墙如何顺着山坡转弯。"
       },
       {
-        heading: '现在的用途',
-        body: '该建筑及周边如今作为餐厅与画廊使用——Restaurace Praha Expo 58——轮换展出捷克与国际艺术家作品，展馆综合体内还有其他用途。内部开放随餐厅与展览节目而变，专为画廊前往者请先查场馆信息。',
+        "heading": "现在的用途",
+        "body": "Expo 58 ART 举办展览和拍卖预展。若想看某件作品，请核对预展日期和最后一个公众参观日。"
       },
       {
-        heading: '参观',
-        body: '展馆位于 Letenské sady 80，在公园下方的莱特纳一侧——已在高原上步行轻松可达，或从 Holešovice 河岸来。它与国家技术博物馆及 Kostelní 街博物馆区可自然串成一线。',
-      },
+        "heading": "参观",
+        "body": "从旋转木马和莱特纳城堡一带沿园内高处步道向东，目的地是 Letenské sady 1500/80。"
+      }
     ],
-    faq: [
+    "faq": [
       {
-        question: '布拉格的 Expo 58 建筑是什么？',
-        answer: '1958 年布鲁塞尔世博会捷克斯洛伐克馆——一座夺得世博会最高奖的玻璃钢建筑，展后迁至莱特纳重建。',
+        "question": "整座世博展馆都迁到了这里吗？",
+        "answer": "莱特纳重建的是捷克斯洛伐克展区的餐厅部分。"
       },
       {
-        question: '能参观 Expo 58 展馆吗？',
-        answer: '建筑内设餐厅与画廊（Restaurace Praha Expo 58）。内部开放取决于当前餐厅与展览安排——前往前请查场馆。',
+        "question": "现在还能来这里吃午餐吗？",
+        "answer": "“布鲁塞尔餐厅”是历史名称。想吃饭可查附近莱特纳城堡餐厅的营业时间。"
       },
       {
-        question: 'Expo 58 展馆在哪里？',
-        answer: 'Letenské sady 80，在河畔莱特纳一侧，步行短程可达莱特纳公园与博物馆区。',
+        "question": "两场展览之间能进楼吗？",
+        "answer": "若画廊当天没有公布公众开放时段，请按只看外观安排。"
       },
+      {
+        "question": "哪里适合拍玻璃幕墙？",
+        "answer": "在公共步道上退开几步，沿弧面斜拍，给画廊门口留出通道。"
+      },
+      {
+        "question": "导航填什么地址？",
+        "answer": "填 Letenské sady 1500/80, Praha 7。已经在山上就沿公园步道走。"
+      },
+      {
+        "question": "看完外观还能顺路去哪？",
+        "answer": "往旋转木马方向折返，可接着去 Kostelní 街的两座博物馆。先确认开馆时间。"
+      }
     ],
-    related: ['history', 'national-technical-museum', 'letna-carousel', 'walking-route', 'getting-here'],
-    sources: [
-      { label: 'VisitCzechia——Expo 1958 Pavilion', url: 'https://www.visitczechia.com/en-us/things-to-do/places/landmarks/urban-architecture/c-prague-expo58-pavilion' },
-      { label: 'Mapa památek——Pavilon Expo 58', url: 'https://mapamatky.cz/en/seznam-mapamatek/pavilon-expo-58-2/' },
+    "related": [
+      "history",
+      "national-technical-museum",
+      "letna-carousel",
+      "walking-route",
+      "getting-here"
     ],
-    checked: '2026 年 10 月',
+    "sources": [
+      {
+        "label": "Prague City Tourism – Expo 58 ART",
+        "url": "https://prague.eu/en/objevujte/expo-58-art/"
+      },
+      {
+        "label": "Expo 58 ART",
+        "url": "https://expo58art.cz/kontakt"
+      }
+    ],
+    "checked": "2026 年 12 月"
   },
 
   'national-technical-museum': {
@@ -1617,91 +1710,141 @@ export const topicsZh: TopicContentMap = {
   },
 
   'national-agricultural-museum': {
-    h1: '国家农业博物馆：莱特纳旁安静的孪生馆',
-    metaTitle: '国家农业博物馆（莱特纳）参观指南',
-    metaDescription: 'Kostelní 街上的国家农业博物馆，紧邻国家技术博物馆与莱特纳公园：功能主义建筑、屋顶露台与参观方式。',
-    intro: '国家农业博物馆是隔壁国家技术博物馆安静的孪生：同一位 1930 年代功能主义建筑师、同一个莱特纳地址、访客零头——却有一个全区最好的观景屋顶露台。',
-    sections: [
+    "h1": "国家农业博物馆：莱特纳旁安静的孪生馆",
+    "metaTitle": "国家农业博物馆（莱特纳）参观指南",
+    "metaDescription": "Kostelní 街上的国家农业博物馆，紧邻国家技术博物馆与莱特纳公园：功能主义建筑、屋顶露台与参观方式。",
+    "intro": "农业博物馆在 Kostelní 街 44 号，可看农机和食物主题展览。屋顶露台开放时还能俯瞰布拉格。",
+    "sections": [
       {
-        heading: '建筑与藏品',
-        body: '博物馆占用的功能主义建筑建于 1930 年代后半，由建筑师 Milan Babuška 设计——与对面的技术馆同一建筑师。展览涵盖捷克土地的农业、林业、食品与乡村生活，农机藏品扎实，对乡村议题感兴趣者还有实用的支馆网络。',
+        "heading": "建筑与藏品",
+        "body": "博物馆占用的功能主义建筑建于 1930 年代后半，由建筑师 Milan Babuška 设计——与对面的技术馆同一建筑师。展览涵盖捷克土地的农业、林业、食品与乡村生活，农机藏品扎实，对乡村议题感兴趣者还有实用的支馆网络。"
       },
       {
-        heading: '屋顶露台',
-        body: '与技术馆不同，农业馆没有好咖啡馆——但有更好的：一处宽敞、部分草皮的屋顶露台，可俯瞰城市，乘电梯到达。它是整条莱特纳坡最不拥挤的观景点之一，且无障碍可达。',
+        "heading": "屋顶露台",
+        "body": "电梯可到部分铺有草坪的屋顶。天气不好时尤其要先问前台露台是否开放。"
       },
       {
-        heading: '无障碍',
-        body: '入口楼梯配四段坡道，建筑后侧还有第二适应入口带垂直升降台。两部电梯连接地下室与屋顶露台，并设适应厕所——这是布拉格较无障碍的博物馆建筑之一。',
+        "heading": "无障碍",
+        "body": "入口楼梯配四段坡道，建筑后侧还有第二适应入口带垂直升降台。两部电梯连接地下室与屋顶露台，并设适应厕所——这是布拉格较无障碍的博物馆建筑之一。"
       },
       {
-        heading: '与莱特纳串联',
-        body: '博物馆在 Kostelní 街，与国家技术博物馆隔几步，就在那条爬入 Letenské sady 的铺装步道下方。这里一小时加山脊环线，是一个不匆忙的好半日。',
-      },
+        "heading": "与莱特纳串联",
+        "body": "从 Letenské náměstí 沿 Ovenecká 到 Kostelní。博物馆对面进公园的路较陡，想走缓一些的入园路线可从 Korunovační 出发。"
+      }
     ],
-    faq: [
+    "faq": [
       {
-        question: '国家农业博物馆有什么？',
-        answer: '农业、林业、食品与捷克乡村生活展览，位于 Kostelní 街 1930 年代功能主义建筑内，紧邻国家技术博物馆。',
+        "question": "国家农业博物馆有什么？",
+        "answer": "农业、林业、食品与捷克乡村生活展览，位于 Kostelní 街 1930 年代功能主义建筑内，紧邻国家技术博物馆。"
       },
       {
-        question: '农业博物馆有观景台吗？',
-        answer: '有——一处宽敞、部分草皮的屋顶露台，视野开阔，乘电梯可达，是莱特纳坡最不拥挤的观景点之一。',
+        "question": "农业博物馆有观景台吗？",
+        "answer": "屋顶露台可以俯瞰布拉格，搭电梯前先问前台当天是否开放。"
       },
       {
-        question: '国家农业博物馆无障碍吗？',
-        answer: '基本可以：坡道入口、后侧带升降台的第二适应入口、通往屋顶露台的电梯与适应厕所。',
+        "question": "国家农业博物馆无障碍吗？",
+        "answer": "基本可以：坡道入口、后侧带升降台的第二适应入口、通往屋顶露台的电梯与适应厕所。"
       },
+      {
+        "question": "怎样避免进错馆？",
+        "answer": "农业博物馆是 44 号，隔壁 42 号是技术博物馆，两馆分别售票。"
+      },
+      {
+        "question": "周一能参观吗？",
+        "answer": "通常周二至周日 09:00–17:00 开放，节假日请查布拉格分馆公告。"
+      },
+      {
+        "question": "带孩子时间有限先看什么？",
+        "answer": "可优先看农机展。若还想上屋顶，闭馆前留出等电梯下楼的时间。"
+      }
     ],
-    related: ['national-technical-museum', 'accessibility', 'half-day-itinerary', 'expo-58', 'map'],
-    sources: [
-      { label: '布拉格城市旅游——National Museum of Agriculture', url: 'https://prague.eu/en/objevujte/national-museum-of-agriculture-narodni-zemedelske-muzeum/' },
-      { label: '布拉格城市旅游——Letná without barriers', url: 'https://prague.eu/en/home/information/practical-information/accessible-prague/letna-without-barriers' },
+    "related": [
+      "national-technical-museum",
+      "accessibility",
+      "half-day-itinerary",
+      "expo-58",
+      "map"
     ],
-    checked: '2026 年 10 月',
+    "sources": [
+      {
+        "label": "布拉格城市旅游——National Museum of Agriculture",
+        "url": "https://prague.eu/en/objevujte/national-museum-of-agriculture-narodni-zemedelske-muzeum/"
+      },
+      {
+        "label": "布拉格城市旅游——Letná without barriers",
+        "url": "https://prague.eu/en/home/information/practical-information/accessible-prague/letna-without-barriers"
+      },
+      {
+        "label": "NZM Praha",
+        "url": "https://www.nzm.cz/en/visit-us/tickets-and-entrance/nzm-prague"
+      }
+    ],
+    "checked": "2026 年 12 月"
   },
 
   'to-stromovka': {
-    h1: '从莱特纳公园步行到斯特罗莫夫卡公园',
-    metaTitle: '莱特纳公园到 Stromovka：步行路线',
-    metaDescription: '从莱特纳公园步行到 Stromovka（皇家鹿苑）：穿 Holešovice 与展览区的路线、距离时间，以及两座公园的差异。',
-    intro: 'Stromovka（Královská obora）是布拉格另一座大型中央公园，而且比多数游客以为的更近。两园之间的步行穿过 Holešovice 一侧山坡，途经展览区与工业宫。',
-    sections: [
+    "h1": "从莱特纳公园步行到斯特罗莫夫卡公园",
+    "metaTitle": "莱特纳公园到 Stromovka：步行路线",
+    "metaDescription": "从 Kostelní 经 Ovenecká 到斯特罗莫夫卡上方入口，或从 Výstaviště 前往池塘和天文馆。",
+    "intro": "先选目的地。从莱特纳的博物馆一侧走去公园高处较顺路，去天文馆和低处步道则从 Výstaviště 更近。",
+    "sections": [
       {
-        heading: '路线',
-        body: '从莱特纳向北再向东下行朝 Holešovice，在展览区（Výstaviště）附近穿过铁路与电车走廊，再进入 Stromovka。距离约 2 公里，轻松步速 20–25 分钟，基本平坦，含从莱特纳高原的短下坡。',
-        list: [
-          '起点：观景墙或 Letenské náměstí',
-          '途经：展览区与工业宫（Průmyslový palác）',
-          '终点：Stromovka 草坪与天文馆一侧',
-          '时间：20–25 分钟；2 公里',
-        ],
+        "heading": "路线",
+        "body": "从 Kostelní 沿 Ovenecká 向北，在 Letenské náměstí 走人行横道过电车轨道，继续沿 Ovenecká 到 Místodržitelský letohrádek 一带的公园入口，再循指示下坡去池塘。"
       },
       {
-        heading: 'Stromovka 有何不同',
-        body: 'Stromovka 是谷地公园——平坦、多树、夹在河与铁路之间；莱特纳是有景的山脊。Stromovka 更适合长距离荫下散步、天文馆与水族馆；莱特纳更适合全景与日落。两者互补而非替代。',
+        "heading": "Stromovka 有何不同",
+        "body": "Stromovka 是谷地公园——平坦、多树、夹在河与铁路之间；莱特纳是有景的山脊。Stromovka 更适合长距离荫下散步、天文馆与水族馆；莱特纳更适合全景与日落。两者互补而非替代。"
       },
       {
-        heading: '实务提示',
-        body: '两园之间的走廊有繁忙道路与电车轨道，请走标线人行横道。展期展览区会围栏，把步行路线挤到外侧。若想部分坐车，请查 PID 换乘查询。',
-      },
+        "heading": "实务提示",
+        "body": "想从低处进园，可用 PID 查到 Výstaviště 的电车，再沿园路向天文馆走，绕开活动围栏。"
+      }
     ],
-    faq: [
+    "faq": [
       {
-        question: 'Stromovka 离莱特纳公园多远？',
-        answer: '约 2 公里——穿 Holešovice 一侧步行 20–25 分钟。',
+        "question": "要预留多久？",
+        "answer": "从博物馆慢走到公园上方边缘可预留约半小时，下坡去池塘另算。"
       },
       {
-        question: '莱特纳和 Stromovka 哪个好？',
-        answer: '莱特纳看观景与日落；Stromovka 适合长距离荫下散步、天文馆与林地氛围。一天内可搭配。',
+        "question": "要过铁路吗？",
+        "answer": "沿 Ovenecká 从南侧入园，无需跨过铁路。"
       },
       {
-        question: '能推婴儿车从莱特纳走到 Stromovka 吗？',
-        answer: '平坦段基本可以，但两园之间的走廊有繁忙横道与部分未铺装路径——想省力请坐电车。',
+        "question": "推婴儿车去池塘怎么走省力？",
+        "answer": "从 Výstaviště 一侧进园可避开高处下来的长坡，注意现场绕行标志。"
       },
+      {
+        "question": "需要买展览场门票吗？",
+        "answer": "公共园路免费。若展览场设闸，沿 Stromovka 指示牌走。"
+      },
+      {
+        "question": "想看日落在哪结束？",
+        "answer": "想看河景就把莱特纳放在最后。从池塘返回时要预留爬坡时间。"
+      },
+      {
+        "question": "能顺道去水族馆吗？",
+        "answer": "海洋世界在展览场内。离开公园前先查水族馆的最晚入场时间和票价。"
+      }
     ],
-    related: ['walking-route', 'cycling', 'running', 'prague-parks-comparison', 'map'],
-    checked: '2026 年 10 月',
+    "related": [
+      "walking-route",
+      "cycling",
+      "running",
+      "prague-parks-comparison",
+      "map"
+    ],
+    "checked": "2026 年 12 月",
+    "sources": [
+      {
+        "label": "Prague City Tourism – Stromovka",
+        "url": "https://prague.eu/en/objevujte/royal-game-reserve-stromovka/"
+      },
+      {
+        "label": "PID",
+        "url": "https://pid.cz/en/"
+      }
+    ]
   },
 
   'to-prague-castle': {
@@ -2023,144 +2166,227 @@ export const topicsZh: TopicContentMap = {
   },
 
   history: {
-    h1: '莱特纳公园历史：从葡萄园到城市阳台',
-    metaTitle: '莱特纳公园历史：葡萄园、斯大林与节拍器',
-    metaDescription: '有出处的莱特纳公园时间线：城墙外葡萄园、1891 年博览会、1955 年斯大林纪念碑、1962 年拆除、1991 年节拍器与 1989 年示威。',
-    intro: '莱特纳是一座人工景观，历史却异常紧凑：一百年内，这座高原从城墙外的葡萄园与荒坡，变成展览场地、斯大林主义纪念物基址，最后成为布拉格人当作自家阳台的公园。',
-    sections: [
+    "h1": "莱特纳公园历史：从葡萄园到城市阳台",
+    "metaTitle": "莱特纳公园历史：葡萄园、斯大林与节拍器",
+    "metaDescription": "有出处的莱特纳公园时间线：城墙外葡萄园、1891 年博览会、1955 年斯大林纪念碑、1962 年拆除、1991 年节拍器与 1989 年示威。",
+    "intro": "沿莱特纳散步，可以串起十九世纪的公园、纪念碑旧址和 1989 年示威者聚集的平原。",
+    "sections": [
       {
-        heading: '葡萄园与城墙',
-        body: '成为公园之前，莱特纳高原是城墙外的葡萄园与开阔地。位置——高出伏尔塔瓦河约四十米的崖顶，隔河望老城——才是它的价值所在，并最终使其公共化。',
+        "heading": "葡萄园与城墙",
+        "body": "成为公园之前，莱特纳高原是城墙外的葡萄园与开阔地。位置——高出伏尔塔瓦河约四十米的崖顶，隔河望老城——才是它的价值所在，并最终使其公共化。"
       },
       {
-        heading: '19 世纪公园与 1891 年博览会',
-        body: '莱特纳在 19 世纪被辟为公共绿地，按散步功能布局：沿山脊的林荫道、草坪，以及顺崖壁而上的铺装台地。1891 年布拉格领地百年博览会带来了铸铁的哈纳夫斯基亭阁——由 Komárov 铁厂建造，是布拉格历史上第一座铸铁与混凝土建筑。至今仍在 Letenské sady 运转的木制旋转木马也属同一时代。',
+        "heading": "19 世纪公园与 1891 年博览会",
+        "body": "莱特纳在 19 世纪被辟为公共绿地，按散步功能布局：沿山脊的林荫道、草坪，以及顺崖壁而上的铺装台地。1891 年布拉格领地百年博览会带来了铸铁的哈纳夫斯基亭阁——由 Komárov 铁厂建造，是布拉格历史上第一座铸铁与混凝土建筑。至今仍在 Letenské sady 运转的木制旋转木马也属同一时代。"
       },
       {
-        heading: '斯大林纪念碑及其拆除',
-        body: '高原上建造过的最宏大构筑物是斯大林纪念碑：一座 15.5 米花岗岩雕像，由 Otakar Švec 创作，1955 年 5 月 1 日揭幕，历时五年余，是当时世界最大的斯大林形象。它于 1962 年底被拆除，只留下巨大的混凝土基座。',
+        "heading": "斯大林纪念碑及其拆除",
+        "body": "高原上建造过的最宏大构筑物是斯大林纪念碑：一座 15.5 米花岗岩雕像，由 Otakar Švec 创作，1955 年 5 月 1 日揭幕，历时五年余，是当时世界最大的斯大林形象。它于 1962 年底被拆除，只留下巨大的混凝土基座。"
       },
       {
-        heading: '节拍器与现代公园',
-        body: '1991 年，Vratislav Karel Novák 的节拍器被安装在那座遗存基座上——一个会动的、明确非永久的物件。此后高原承办了布拉格最大的露天演唱会、节拍器下方的滑板文化，以及定义今日莱特纳的野餐、跑步与遛狗日常。',
+        "heading": "节拍器与现代公园",
+        "body": "1989 年 11 月 25 日和 26 日，人们在莱特纳平原集会。1991 年 5 月，Vratislav Karel Novák 设计的节拍器在临河的原纪念碑基座上开始摆动。"
       },
       {
-        heading: '出处与延伸',
-        body: '本时间线的主要一手参考是布拉格城市旅游各地标页面、运营旋转木马的国家技术博物馆，以及斯大林纪念碑的标准参考文献。凡日期有争议处（如 1891 年展览建筑的具体序列），本指南依布拉格城市旅游公布的说法。',
-      },
+        "heading": "出处与延伸",
+        "body": "布拉格市旅游局介绍了公园的发展沿革。捷克广播电台国际台则回顾了人群从市中心转往平原集会的那个周末。"
+      }
     ],
-    faq: [
+    "faq": [
       {
-        question: '莱特纳公园是什么时候建的？',
-        answer: '高原在 19 世纪被辟为公共绿地，此前为城墙外的葡萄园。',
+        "question": "莱特纳公园是什么时候建的？",
+        "answer": "高原在 19 世纪被辟为公共绿地，此前为城墙外的葡萄园。"
       },
       {
-        question: '节拍器位置上原来是什么？',
-        answer: '斯大林纪念碑——一座 15.5 米花岗岩雕像，1955 年 5 月 1 日揭幕、1962 年底拆除，仅存混凝土基座。',
+        "question": "节拍器位置上原来是什么？",
+        "answer": "斯大林纪念碑——一座 15.5 米花岗岩雕像，1955 年 5 月 1 日揭幕、1962 年底拆除，仅存混凝土基座。"
       },
       {
-        question: '1989 年莱特纳发生了什么？',
-        answer: '高原承办了导致天鹅绒革命的 1989 年示威中的大型集会，详见专题页。',
+        "question": "1989 年莱特纳发生了什么？",
+        "answer": "高原承办了导致天鹅绒革命的 1989 年示威中的大型集会，详见专题页。"
       },
+      {
+        "question": "哪座建筑来自 1891 年的展览？",
+        "answer": "哈纳夫斯基亭最初为纪念展而建，后来移到公园西侧。"
+      },
+      {
+        "question": "旋转木马一直在这里吗？",
+        "answer": "它于 1894 年从维诺赫拉迪迁来，就在莱特纳城堡附近。"
+      },
+      {
+        "question": "怎样一次走完这些地标？",
+        "answer": "从旋转木马沿山脊向西，经过节拍器再到哈纳夫斯基亭。想去平原则往远离河岸的方向走。"
+      }
     ],
-    related: ['stalin-monument', 'velvet-revolution', 'metronome', 'hanavsky-pavilion', 'letna-carousel', 'expo-58'],
-    sources: [
-      { label: '布拉格城市旅游——Letná without barriers', url: 'https://prague.eu/en/home/information/practical-information/accessible-prague/letna-without-barriers' },
-      { label: '布拉格城市旅游——Hanavský Pavilion', url: 'https://prague.eu/en/objevujte/hanavsky-pavilion-hanavsky-pavilion/' },
+    "related": [
+      "stalin-monument",
+      "velvet-revolution",
+      "metronome",
+      "hanavsky-pavilion",
+      "letna-carousel",
+      "expo-58"
     ],
-    checked: '2026 年 10 月',
+    "sources": [
+      {
+        "label": "布拉格城市旅游——Letná without barriers",
+        "url": "https://prague.eu/en/home/information/practical-information/accessible-prague/letna-without-barriers"
+      },
+      {
+        "label": "布拉格城市旅游——Hanavský Pavilion",
+        "url": "https://prague.eu/en/objevujte/hanavsky-pavilion-hanavsky-pavilon/"
+      },
+      {
+        "label": "Prague City Tourism – Letenské sady",
+        "url": "https://prague.eu/en/objevujte/letna-parks-letenske-sady/"
+      },
+      {
+        "label": "Radio Prague International – Letná",
+        "url": "https://english.radio.cz/places-velvet-revolution-3-wenceslas-square-and-letna-plain-8115621"
+      }
+    ],
+    "checked": "2026 年 12 月"
   },
 
   'stalin-monument': {
-    h1: '莱特纳的斯大林纪念碑旧址',
-    metaTitle: '布拉格斯大林纪念碑：莱特纳旧址 1955–1962',
-    metaDescription: '莱特纳的斯大林纪念碑：1955 年揭幕的 15.5 米花岗岩雕像、1962 年拆除、基座今日遗存与节拍器如何取代它。',
-    intro: '莱特纳上建造过最大的东西不是公园。有七年，这座高原扛着世界最大的斯大林形象——而这个旧址今天依然可读，只要你知道该看什么。',
-    sections: [
+    "h1": "莱特纳的斯大林纪念碑旧址",
+    "metaTitle": "布拉格斯大林纪念碑：莱特纳旧址 1955–1962",
+    "metaDescription": "莱特纳的斯大林纪念碑：1955 年揭幕的 15.5 米花岗岩雕像、1962 年拆除、基座今日遗存与节拍器如何取代它。",
+    "intro": "莱特纳上建造过最大的东西不是公园。有七年，这座高原扛着世界最大的斯大林形象——而这个旧址今天依然可读，只要你知道该看什么。",
+    "sections": [
       {
-        heading: '建造了什么',
-        body: '斯大林纪念碑是雕塑家 Otakar Švec 创作的 15.5 米花岗岩雕像，1955 年 5 月 1 日揭幕，历时五年余。它是当时世界最大的斯大林形象，立于巨大的混凝土基座上——这个基座今天仍在莱特纳公园。',
+        "heading": "建造了什么",
+        "body": "斯大林纪念碑是雕塑家 Otakar Švec 创作的 15.5 米花岗岩雕像，1955 年 5 月 1 日揭幕，历时五年余。它是当时世界最大的斯大林形象，立于巨大的混凝土基座上——这个基座今天仍在莱特纳公园。"
       },
       {
-        heading: '拆除',
-        body: '雕像于 1962 年底被拆除，正值赫鲁晓夫秘密报告之后的去斯大林化浪潮。拆除以控制爆破进行，基座被保留——它太大，作为平台也太有用。',
+        "heading": "拆除",
+        "body": "1962 年去斯大林化期间，工人用爆破方式拆除了群雕，河岸上方宽阔的基座保留至今。"
       },
       {
-        heading: '今天还剩什么',
-        list: [
-          '巨大的混凝土基座，如今是节拍器的平台',
-          '场地尺度：仅基座就解释了为何选这座高原',
-          '下方的滑板区，把基座坡道当实用场地使用',
-        ],
+        "heading": "今天还剩什么",
+        "list": [
+          "巨大的混凝土基座，如今是节拍器的平台",
+          "场地尺度：仅基座就解释了为何选这座高原",
+          "下方的滑板区，把基座坡道当实用场地使用"
+        ]
       },
       {
-        heading: '节拍器作为替代',
-        body: '1991 年节拍器被装上基座——含摆锤高约 25 米、重约 7 吨。纪念碑宣称永恒，节拍器则明确临时：它只是计时。这个反差正是作品的重点，也解释了为何这个旧址读起来像纪念物而非残留物。',
-      },
+        "heading": "节拍器作为替代",
+        "body": "Vratislav Karel Novák 设计的节拍器于 1991 年 5 月 15 日首次摆动。从捷克桥能看到河岸上方的阶梯、基座和雕塑全景。"
+      }
     ],
-    faq: [
+    "faq": [
       {
-        question: '布拉格斯大林纪念碑什么时候拆除？',
-        answer: '1962 年底，距 1955 年 5 月 1 日揭幕七年。',
+        "question": "布拉格斯大林纪念碑什么时候拆除？",
+        "answer": "1962 年底，距 1955 年 5 月 1 日揭幕七年。"
       },
       {
-        question: '莱特纳的斯大林纪念碑有多大？',
-        answer: '花岗岩雕像高 15.5 米，是当时世界最大的斯大林形象。',
+        "question": "莱特纳的斯大林纪念碑有多大？",
+        "answer": "花岗岩雕像高 15.5 米，是当时世界最大的斯大林形象。"
       },
       {
-        question: '现在纪念碑旧址上是什么？',
-        answer: '节拍器——1991 年安装于遗存混凝土基座上的动能雕塑。',
+        "question": "现在纪念碑旧址上是什么？",
+        "answer": "节拍器——1991 年安装于遗存混凝土基座上的动能雕塑。"
       },
+      {
+        "question": "地图搜什么？",
+        "answer": "搜 Pražský metronom。原群雕已拆除，搜 Letenská pláň 会定位到离河更远的平原。"
+      },
+      {
+        "question": "不爬河边台阶能看基座吗？",
+        "answer": "可以从捷克桥仰望，也可从公园高处接近。基座顶部有台阶和陡坡，通行受限。"
+      },
+      {
+        "question": "在哪里停下拍照比较安全？",
+        "answer": "站在步道边缘，避开滑板行进路线，给楼梯平台留出通道。"
+      }
     ],
-    related: ['metronome', 'history', 'velvet-revolution', 'skateboarding', 'viewpoints'],
-    sources: [
-      { label: '布拉格城市旅游——Letná without barriers', url: 'https://prague.eu/en/home/information/practical-information/accessible-prague/letna-without-barriers' },
+    "related": [
+      "metronome",
+      "history",
+      "velvet-revolution",
+      "skateboarding",
+      "viewpoints"
     ],
-    checked: '2026 年 10 月',
+    "sources": [
+      {
+        "label": "布拉格城市旅游——Letná without barriers",
+        "url": "https://prague.eu/en/home/information/practical-information/accessible-prague/letna-without-barriers"
+      },
+      {
+        "label": "Prague City Tourism – Metronom",
+        "url": "https://prague.eu/en/objevujte/metronome/"
+      }
+    ],
+    "checked": "2026 年 12 月"
   },
 
   'velvet-revolution': {
-    h1: '莱特纳与 1989 年天鹅绒革命',
-    metaTitle: '莱特纳公园与天鹅绒革命：1989 年示威',
-    metaDescription: '莱特纳平原在导致天鹅绒革命的 1989 年示威中扮演的角色，以及该旧址与改变捷克斯洛伐克事件的关联。',
-    intro: '莱特纳平原是 1989 年大规模示威的天然集结点——那场几周内推翻捷克斯洛伐克共产主义政府的抗议。\n\n本页只概述有据可查的部分并指向权威来源，不重复传说。',
-    sections: [
+    "h1": "莱特纳与 1989 年天鹅绒革命",
+    "metaTitle": "莱特纳公园与天鹅绒革命：1989 年示威",
+    "metaDescription": "莱特纳平原在导致天鹅绒革命的 1989 年示威中扮演的角色，以及该旧址与改变捷克斯洛伐克事件的关联。",
+    "intro": "1989 年 11 月 25 日和 26 日，示威人群聚集在莱特纳平原。走到体育场对面的开阔地，更容易体会当时的集会规模。",
+    "sections": [
       {
-        heading: '为什么用这片平原',
-        body: '莱特纳平原是城边一大片平坦开阔地，且有多个交通approach——正是大规模集会所需。1989 年 11 月示威期间，它成为挤满布拉格中心的人群的集会地之一。',
+        "heading": "为什么用这片平原",
+        "body": "莱特纳平原是城边一大片平坦开阔地，且有多个交通approach——正是大规模集会所需。1989 年 11 月示威期间，它成为挤满布拉格中心的人群的集会地之一。"
       },
       {
-        heading: '有据可查的部分',
-        list: [
-          '1989 年 11 月布拉格的大规模示威导致一党制终结',
-          '莱特纳平原是那几周中使用过的开阔集会地之一',
-          '总罢工与莱特纳的人群是革命标准叙述的一部分',
-        ],
+        "heading": "有据可查的部分",
+        "body": "瓦茨拉夫广场难以容纳不断增加的人群，周末集会转到莱特纳。随后在 11 月 27 日星期一举行了全国总罢工。"
       },
       {
-        heading: '今天如何读这个旧址',
-        body: '平原上没有纪念 1989 事件的单一纪念碑；景观本身就是记录。附近的节拍器——1991 年安装于斯大林基座——是对那个时期最直接的实体评注：革命后两年安装，在旧政权宣称永恒之处刻意非永久。',
+        "heading": "今天如何读这个旧址",
+        "body": "平原和节拍器是两处地点。往河边走可见 1962 年拆除的斯大林纪念碑留下的基座。节拍器于 1991 年才安装。"
       },
       {
-        heading: '延伸阅读',
-        body: '严肃叙述请从捷克国家博物馆与极权主义政权研究所开始，两者均藏 1989 年抗议的文献。布拉格城市旅游的莱特纳页面提供高原现代史的标准简短版本。',
-      },
+        "heading": "延伸阅读",
+        "body": "捷克广播电台国际台记录了集会从瓦茨拉夫广场转至莱特纳的经过。走向河岸前，可以对照当年的照片看看今天的平原。"
+      }
     ],
-    faq: [
+    "faq": [
       {
-        question: '1989 年莱特纳发生了什么？',
-        answer: '莱特纳平原是 1989 年 11 月示威的集会地之一，那场示威导致天鹅绒革命与共产主义统治终结。',
+        "question": "1989 年莱特纳发生了什么？",
+        "answer": "莱特纳平原是 1989 年 11 月示威的集会地之一，那场示威导致天鹅绒革命与共产主义统治终结。"
       },
       {
-        question: '莱特纳有天鹅绒革命纪念碑吗？',
-        answer: '平原上没有纪念 1989 事件的单一纪念碑；1991 年安装于斯大林基座的节拍器是最接近的实体参照。',
+        "question": "1989 年集会时已经有节拍器了吗？",
+        "answer": "没有。节拍器于 1991 年安装，集会地点在开阔的平原上。"
       },
+      {
+        "question": "查历史照片应搜哪两天？",
+        "answer": "搜 1989 年 11 月 25 日和 26 日的莱特纳集会。27 日的总罢工是另一场活动。"
+      },
+      {
+        "question": "坐电车到哪站看平原？",
+        "answer": "在 Sparta 下车，沿人行横道过 Milady Horákové 街往平原走。"
+      },
+      {
+        "question": "可以避开河边的台阶吗？",
+        "answer": "可从体育场一侧进入，平原就在高处，无需从捷克桥爬楼梯。"
+      },
+      {
+        "question": "节庆时能穿过平原吗？",
+        "answer": "部分区域可能围起，请走外围开放步道，并查看主办方出入口示意图。"
+      }
     ],
-    related: ['history', 'stalin-monument', 'metronome', 'letenska-plan', 'events'],
-    sources: [
-      { label: '布拉格城市旅游——Letná', url: 'https://prague.eu/en' },
+    "related": [
+      "history",
+      "stalin-monument",
+      "metronome",
+      "letenska-plan",
+      "events"
     ],
-    checked: '2026 年 10 月',
+    "sources": [
+      {
+        "label": "Radio Prague International – Letná",
+        "url": "https://english.radio.cz/places-velvet-revolution-3-wenceslas-square-and-letna-plain-8115621"
+      },
+      {
+        "label": "Prague City Tourism – Letenské sady",
+        "url": "https://prague.eu/en/objevujte/letna-parks-letenske-sady/"
+      }
+    ],
+    "checked": "2026 年 12 月"
   },
 
   events: {

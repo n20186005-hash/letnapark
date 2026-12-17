@@ -54,6 +54,11 @@ const visitMinutes = [
 ] as const;
 
 export function visitTime(locale: AppLocale, index: number) {
+  if (index === 6) return {
+    en: 'Allow only a brief exterior stop while the museum is closed.',
+    cs: 'Během uzavření počítejte jen s krátkou zastávkou venku.',
+    zh: '闭馆期间只需安排短暂停留，看看外观。',
+  }[locale];
   const [lower, upper] = visitMinutes[index];
   const range = lower + '–' + upper;
   const show = [4, 10, 11, 13, 16].includes(index);

@@ -185,17 +185,17 @@
     "operator": "Národní muzeum",
     "kind": "ticket",
     "tips": {
-      "en": "Find the separate museum entrance and look closely at the original stone carvings associated with Charles Bridge.",
-      "cs": "Najděte samostatný vchod muzea a prohlédněte si zblízka původní kamenná díla spojená s Karlovým mostem.",
-      "zh": "先找石雕馆的独立入口，进馆后近看与查理大桥有关的石雕原作。"
+      "en": "The Lapidarium is temporarily closed. If you are visiting Výstaviště, look for the façade from the public paths.",
+      "cs": "Lapidárium je dočasně uzavřeno. Při návštěvě Výstaviště si můžete z veřejných cest prohlédnout průčelí.",
+      "zh": "石雕馆暂时闭馆。若已到展览场，可从开放步道看看建筑外观。"
     },
     "map": "https://www.google.com/maps/search/?api=1&query=Lapid%C3%A1rium%20N%C3%A1rodn%C3%ADho%20muzea%2C%20Praha",
     "official": "https://www.nm.cz/en/visit-us/buildings/lapidarium-of-the-national-museum",
     "image": "/nearby/lapidarium.webp",
     "highlights": {
-      "en": "Original stonework is kept indoors here. Pair the museum with a later walk on Charles Bridge to compare the two settings.",
-      "cs": "Originální kamenická díla jsou tu chráněna pod střechou. Pro porovnání pak navštivte také Karlův most.",
-      "zh": "这里的石雕原作保存在室内。看完可再走一趟查理大桥，对照石雕在馆内和桥上的观看角度。"
+      "en": "The collection includes original sculptures from Charles Bridge. For a view of the figures in their city setting, walk across the bridge itself.",
+      "cs": "Ve sbírce jsou originály soch z Karlova mostu. Rozmístění soch nad řekou si prohlédnete při procházce po mostě.",
+      "zh": "馆藏包括查理大桥的雕塑原件。若想了解雕像在河面上方的排列方式，可直接走一趟查理大桥。"
     },
     "detailImage": {
       "image": "/nearby/lapidarium-detail.webp",
@@ -421,7 +421,7 @@
       "cs": "Vyjděte z Holešovic a odbočte na Štvanici, nebo přejděte přes řeku až do Karlína.",
       "zh": "从霍莱绍维采岸上桥，可下到什特瓦尼采岛，也可继续走到卡林。"
     },
-    "map": "https://www.google.com/maps/search/?api=1&query=L%C3%A1vka%20HolKa%2C%20Praha",
+    "map": "https://www.google.com/maps/search/?api=1&query=%C5%A0tvanice%20Footbridge%2C%20Prague",
     "official": "https://prague.eu/en/objevujte/the-holka-footbridge/",
     "image": "/nearby/holka-footbridge.webp",
     "highlights": {
@@ -653,8 +653,8 @@
       "cs": "Projděte nádvořími ke katedrále sv. Víta a zakončete návštěvu na východě, odkud se schází k Malostranské.",
       "zh": "穿过庭院走向圣维特主教座堂，再从东侧下山去 Malostranská。"
     },
-    "map": "https://www.google.com/maps/search/?api=1&query=Pra%C5%BEsk%C3%BD%20hrad%2C%20Praha",
-    "official": "https://www.hrad.cz/en/prague-castle-for-visitors/opening-hours",
+    "map": "https://www.google.com/maps/search/?api=1&query=Pra%C5%BEsk%C3%BD%20hrad%2C%20Praha%201",
+    "official": "https://prague.eu/en/objevujte/prague-castle-prazsky-hrad/",
     "image": "/nearby/prague-castle.webp",
     "highlights": {
       "en": "The tram approach takes you to the north side of the complex. Choose the buildings you want to see before buying a circuit ticket.",
@@ -741,7 +741,7 @@
       "zh": "从老城桥塔一端上桥，走到小城区一端再转身回看桥塔。"
     },
     "map": "https://www.google.com/maps/search/?api=1&query=Karl%C5%AFv%20most%2C%20Praha",
-    "official": "https://accessprague.com/charles-bridge/",
+    "official": "https://prague.eu/en/objevujte/charles-bridge-karluv-most/",
     "image": "/nearby/charles-bridge.webp",
     "highlights": {
       "en": "Early morning is a good time to stop for photos without obstructing people crossing. The bridge itself is free; tower admission is separate.",
@@ -828,7 +828,7 @@
       "zh": "从广场北侧较安静的街巷走去，分别留时间看石砌房间和中世纪雕刻。"
     },
     "map": "https://www.google.com/maps/search/?api=1&query=Kl%C3%A1%C5%A1ter%20sv.%20Ane%C5%BEky%20%C4%8Cesk%C3%A9%2C%20Praha",
-    "official": "https://www.ngprague.cz/en/about/admission",
+    "official": "https://www.ngprague.cz/en/about/buildings/convent-of-st-agnes-of-bohemia",
     "image": "/nearby/st-agnes-convent.webp",
     "highlights": {
       "en": "The Gothic rooms and the medieval collection reward different kinds of looking. Start with the building and leave enough time for the galleries.",
@@ -848,7 +848,7 @@
       "zh": "布拉格动物园"
     },
     "address": "U Trojského zámku 120/3",
-    "stop": "Zoologická zahrada",
+    "stop": "Zoo Praha – Troja",
     "operator": "Zoo Praha",
     "kind": "ticket",
     "tips": {
@@ -877,7 +877,7 @@
       "zh": "特罗亚宫"
     },
     "address": "U Trojského zámku 1/4",
-    "stop": "Zoologická zahrada",
+    "stop": "Zoo Praha – Troja",
     "operator": "Galerie hlavního města Prahy",
     "kind": "ticket",
     "tips": {
@@ -906,7 +906,7 @@
       "zh": "布拉格植物园"
     },
     "address": "Trojská 800/196",
-    "stop": "Botanická zahrada Troja",
+    "stop": "Botanická zahrada – Troja",
     "operator": "Botanická zahrada hl. m. Prahy",
     "kind": "ticket",
     "tips": {
@@ -915,7 +915,7 @@
       "zh": "按要走的山坡室外路线选择入口，也可以把 Fata Morgana 温室排在第一站。"
     },
     "map": "https://www.google.com/maps/search/?api=1&query=Botanick%C3%A1%20zahrada%20hl.%20m.%20Prahy%2C%20Praha",
-    "official": "https://www.botanicka.cz/en/for-visitors/basic-info/opening-hours",
+    "official": "https://www.botanicka.cz/en/for-visitors/basic-info/entrance-fees",
     "image": "/nearby/prague-botanical-garden.webp",
     "highlights": {
       "en": "The outdoor collections extend over sloping ground. Review the greenhouse schedule and ticket options separately before starting uphill.",

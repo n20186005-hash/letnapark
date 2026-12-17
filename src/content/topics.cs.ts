@@ -310,60 +310,84 @@ export const topicsCs: TopicContentMap = {
   },
 
   parking: {
-    h1: 'Parkování u Letné: zóny, parkoviště a park-and-ride',
-    metaTitle: 'Parkování u Letné: Zóny, Parkoviště a P+R',
-    metaDescription: 'Kde parkovat u Letenských sad v Praze: rezidentské modré zóny, placená parkoviště, která se plní první, park-and-ride, výluky při akcích a jak oficiálně zkontrolovat ceny.',
-    intro: 'Parkování je nejčastější praktická otázka u Letné a upřímná odpověď je krátká: na parkování v ulicích se nespoléhejte. Většina ulic na Letné a v Holešovicích je rezidentská modrá zóna s vymáháním ve všední dny a návštěvnických míst je málo.\n\nTuhle stránku použijte k volbě strategie před jízdou, ne k hledání místa na místě.',
-    sections: [
+    "h1": "Parkování u Letné: zóny, parkoviště a park-and-ride",
+    "metaTitle": "Parkování u Letné: Zóny, Parkoviště a P+R",
+    "metaDescription": "Kde parkovat u Letenských sad v Praze: rezidentské modré zóny, placená parkoviště, která se plní první, park-and-ride, výluky při akcích a jak oficiálně zkontrolovat ceny.",
+    "intro": "Před jízdou k parku ověřte provoz Garáží Letná v ulici Milady Horákové. Na delší výlet zvažte přestup na metro na P+R Letňany.",
+    "sections": [
       {
-        heading: 'Parkování v ulici: co zóny znamenají',
-        body: 'Modré zóny (modré zóny) na Letně a v Holešovicích jsou primárně pro rezidenty a vymáhají se ve všední dny. Návštěvníci mohou používat vyznačená místa s platným parkovacím kotoučem nebo platbou, ale kapacita je malá a místa mizí brzy. Sazby, časové limity a hranice zón nastavuje město a v průběhu roku se mění – vždy čtěte tabule na místě, ne žádný průvodce, včetně tohoto.',
+        "heading": "Parkování v ulici: co zóny znamenají",
+        "body": "Řiďte se značkou v daném úseku. V modré zóně mohou návštěvníci zaplatit online až za tři hodiny. Ověřte místní limit, registrační značku vozu a kód úseku."
       },
       {
-        heading: 'Placená parkoviště',
-        list: [
-          'Placená parkoviště u stadionu a Letenského náměstí jsou nejbližší volbou, ale v slunečné víkendy se plní rychle',
-          'V koncertní, ligový či festivalový den jsou plná dávno před začátkem akce',
-          'V největší akční dny počítejte s tím, že v docházkové vzdálenosti nejsou žádná místa',
-        ],
+        "heading": "Placená parkoviště",
+        "body": "Ke Garážím Letná přijíždějte z Milady Horákové proti ulici U Sparty. U vjezdu zkontrolujte sazbu a případná omezení."
       },
       {
-        heading: 'Park-and-ride: obvykle rychlejší celkově',
-        body: 'Nechte auto na P+R Nádraží Veleslavín nebo P+R Nádraží Holešovice a dokončete cestu metrem linky A nebo tramvají. Obě místa jsou určená k celodennímu parkování a napojují se přímo na linky, které obsluhují Letnou. Pro většinu návštěvníků je to nejméně stresující varianta, zvlášť s batohem nebo dětmi.',
+        "heading": "Od P+R Letňany metrem",
+        "body": "Z Letňan jeďte metrem C na Vltavskou. V PID vyhledejte navazující tramvaj na Letenské náměstí k muzeím nebo na Spartu k pláni."
       },
       {
-        heading: 'Jak oficiálně zkontrolovat sazby',
-        body: 'Praha zveřejňuje mapu parkovacích zón a aktuální sazby přes městský dopravní orgán; tabule v ulici mají vždy poslední slovo. Zkontrolujte obojí před odjezdem a pokud si nejste jistí, zvolte P+R – pokuta v modré zóně stojí mnohem víc než den park-and-ride.',
+        "heading": "Jak oficiálně zkontrolovat sazby",
+        "body": "Porovnejte cenu za celou dobu stání včetně zpáteční jízdy MHD. Pro stání přes noc si ověřte podmínky provozovatele."
       },
       {
-        heading: 'Akční dny',
-        body: 'Velké akce na Letenské pláni přinášejí dočasné výluky a řízení provozu kolem plošiny. V tyto dny pokládejte parkování v okolí za nepoužitelné, použijte P+R a počítejte s plnými tramvemi oběma směry.',
-        },
-      ],
-    faq: [
-      {
-        question: 'Je u Letné nějaké bezplatné parkování?',
-        answer: 'Ne spolehlivě. Většina okolních ulic je rezidentská modrá zóna vymáhaná ve všední dny a málo bezplatných míst se plní brzy. Praktickou odpovědí je obvykle P+R.',
-      },
-      {
-        question: 'Kolik parkování u Letné stojí?',
-        answer: 'Sazby placených parkovišť a návštěvnických míst nastavuje město a v roce se mění několikrát. Aktuální cenu zjistěte v oficiálních informacích o parkování v Praze nebo na tabuli na místě.',
-      },
-      {
-        question: 'Kde je nejlepší P+R na Letnou?',
-        answer: 'P+R Nádraží Veleslavín nebo P+R Nádraží Holešovice. Obě napojují na metro linky A nebo tramvaje, které dojedou na Letenské náměstí a Hradčanskou.',
-      },
-      {
-        question: 'Můžu na koncert na Letnu zaparkovat?',
-        answer: 'Počítejte s tím, že ne. Akční dny přinášejí výluky kolem Letenské pláně a nejbližší parkoviště jsou plná hodiny předem.',
-      },
+        "heading": "Akční dny",
+        "body": "Velké akce na Letenské pláni přinášejí dočasné výluky a řízení provozu kolem plošiny. V tyto dny pokládejte parkování v okolí za nepoužitelné, použijte P+R a počítejte s plnými tramvemi oběma směry."
+      }
     ],
-    related: ['getting-here', 'map', 'events', 'letenska-plan', 'accessibility'],
-    sources: [
-      { label: 'PID – informace o cestování', url: 'https://pid.cz/en/travel-information/pid-mobile-app/' },
-      { label: 'Google Maps – Letná Park', url: 'https://maps.app.goo.gl/ZbALGJAhPn7YohZaA' },
+    "faq": [
+      {
+        "question": "Je v neděli parkování zdarma?",
+        "answer": "Zkontrolujte provozní dobu na značce v daném úseku. Samotný víkend bezplatné stání nezaručuje."
+      },
+      {
+        "question": "Stačí v modré zóně parkovací kotouč?",
+        "answer": "Kotouč nenahrazuje úhradu. V provozní době zaplaťte online a dodržte časový limit."
+      },
+      {
+        "question": "Co zadat do navigace?",
+        "answer": "Vyhledejte Garáže Letná. Bod uprostřed parku vás může zavést k pěší cestě místo ke vjezdu."
+      },
+      {
+        "question": "Dá se z Letňan dojít na Letnou pěšky?",
+        "answer": "Jde o dvě různé části Prahy. Počítejte s metrem C na Vltavskou a přestupem na tramvaj."
+      },
+      {
+        "question": "Kde nechat auto na půl dne?",
+        "answer": "Porovnejte garáže s P+R. Čtyři hodiny už přesahují návštěvnický limit modré zóny v provozní době."
+      },
+      {
+        "question": "Co se mění při fotbale?",
+        "answer": "Zkontrolujte omezení u stadionu a zpáteční spoj v PID. Po zápase počítejte s frontami."
+      }
     ],
-    checked: 'říjen 2026',
+    "related": [
+      "getting-here",
+      "map",
+      "events",
+      "letenska-plan",
+      "accessibility"
+    ],
+    "sources": [
+      {
+        "label": "Parking Praha – P+R Letňany",
+        "url": "https://parking.praha.eu/en/parking-options-in-prague/pr-park-ride/letnany/"
+      },
+      {
+        "label": "Parking Praha – Modrá zóna",
+        "url": "https://parking.praha.eu/en/parking-options-in-prague/parking-in-zones/blue-zone/"
+      },
+      {
+        "label": "PID",
+        "url": "https://pid.cz/en/"
+      },
+      {
+        "label": "Google Maps – Garáže Letná",
+        "url": "https://www.google.com/maps/search/?api=1&query=Gar%C3%A1%C5%BEe%20Letn%C3%A1%2C%20Praha%207"
+      }
+    ],
+    "checked": "prosinec 2026"
   },
 
   'letenska-plan': {
@@ -617,7 +641,7 @@ export const topicsCs: TopicContentMap = {
     sources: [
       { label: 'Přes bariéry – přístup do sadů', url: 'https://www.presbariery.cz/cz/parky/item/9966-letenske-sady' },
       { label: 'Prague City Tourism – Letná without barriers', url: 'https://prague.eu/en/home/information/practical-information/accessible-prague/letna-without-barriers' },
-      { label: 'Prague City Tourism – Hanavský Pavilion', url: 'https://prague.eu/en/objevujte/hanavsky-pavilion-hanavsky-pavilion/' },
+      { label: 'Prague City Tourism – Hanavský Pavilion', url: 'https://prague.eu/en/objevujte/hanavsky-pavilion-hanavsky-pavilon/' },
     ],
     checked: 'prosinec 2026',
   },
@@ -851,7 +875,7 @@ export const topicsCs: TopicContentMap = {
           'Letenský kolotoč – provoz v sezóně (2026: 1. 5. až 28. 9.) v pátek, sobotu, neděli a svátky; jedna jízda 120 Kč, lístky jen na místě',
           'Národní technické muzeum – za vstupné, obvykle zavřeno v pondělí; aktuální časy na ntm.cz',
           'Národní zemědělské muzeum – za vstupné, viz nzm.cz',
-          'Restaurace Praha (pavilon Expo 58) – restaurace a galerie s vlastními časy',
+          'Expo 58 ART – ověřte termíny veřejných výstav',
         ],
       },
       {
@@ -899,56 +923,77 @@ export const topicsCs: TopicContentMap = {
   },
 
   facilities: {
-    h1: 'Zařízení na Letné: toalety, voda, hřiště a popelnice',
-    metaTitle: 'Zařízení na Letné: Toalety, Voda, Hřiště a Popelnice',
-    metaDescription: 'Kde jsou u Letenských sad toalety, hřiště, občerstvení a popelnice, co je sezónní a co si s sebou vzít.',
-    intro: 'Letná je městský park, ne řízená atrakce, takže zařízení jsou omezená a zčásti sezónní. Poctivé shrnutí: toalety a občerstvení jsou na dvou místech, hřiště je výborné a jinak moc nic – vodu si vezměte a odpad si odneste.',
-    sections: [
+    "h1": "Zařízení na Letné: toalety, voda, hřiště a popelnice",
+    "metaTitle": "Zařízení na Letné: Toalety, Voda, Hřiště a Popelnice",
+    "metaDescription": "Kde jsou u Letenských sad toalety, hřiště, občerstvení a popelnice, co je sezónní a co si s sebou vzít.",
+    "intro": "Letná je městský park, ne řízená atrakce, takže zařízení jsou omezená a zčásti sezónní. Poctivé shrnutí: toalety a občerstvení jsou na dvou místech, hřiště je výborné a jinak moc nic – vodu si vezměte a odpad si odneste.",
+    "sections": [
       {
-        heading: 'Toalety',
-        body: 'Veřejná toaleta v občerstvení Na Baště poblíž bašty sv. Tomáše je částečně bezbariérová (kabina asi 157 cm široká, skládací a pevná madla). Pivní zahrada a restaurace v zámečku mají vlastní zákaznické zázemí. S toaletami jinde na plošině nepočítejte, zvlášť v zimě.',
+        "heading": "Toalety",
+        "body": "Veřejná toaleta v občerstvení Na Baště poblíž bašty sv. Tomáše je částečně bezbariérová (kabina asi 157 cm široká, skládací a pevná madla). Pivní zahrada a restaurace v zámečku mají vlastní zákaznické zázemí. S toaletami jinde na plošině nepočítejte, zvlášť v zimě."
       },
       {
-        heading: 'Pitná voda',
-        body: 'V parku není spolehlivá síť pítek. V létě si vezměte vodu, zvlášště když půjde celý okruh nebo s dětmi, a doplňte ji v muzejní kavárně nebo zpátky ve městě.',
+        "heading": "Pitná voda",
+        "body": "Vodu si vezměte s sebou. Před cestou po hřebeni se na doplnění zeptejte v otevřeném občerstvení."
       },
       {
-        heading: 'Hřiště',
-        body: 'U křižovatky u bašty sv. Tomáše, podél rovné asfaltové silnice, je velké nápadité hřiště – vítaná zastávka pro rodiny na bezbariérové trase. Menší hřiště stojí vedle pivní zahrady kolem Letenského zámečku.',
+        "heading": "Hřiště",
+        "body": "U křižovatky u bašty sv. Tomáše, podél rovné asfaltové silnice, je velké nápadité hřiště – vítaná zastávka pro rodiny na bezbariérové trase. Menší hřiště stojí vedle pivní zahrady kolem Letenského zámečku."
       },
       {
-        heading: 'Občerstvení a popelnice',
-        list: [
-          'Na Baště – občerstvení s venkovní terasou poblíž bašty sv. Tomáše',
-          'Pivní zahrada a restaurace zámečku na východním konci parku',
-          'Kiosky podél hlavní promenády, většinou sezónní',
-          'Popelnice jsou v rušných bodech; v klidných časech si odpad vyneste',
-        ],
+        "heading": "Občerstvení a popelnice",
+        "list": [
+          "Na Baště – občerstvení s venkovní terasou poblíž bašty sv. Tomáše",
+          "Pivní zahrada a restaurace zámečku na východním konci parku",
+          "Kiosky podél hlavní promenády, většinou sezónní",
+          "Popelnice jsou v rušných bodech; v klidných časech si odpad vyneste"
+        ]
       },
       {
-        heading: 'Co si vzít',
-        body: 'Vodu, vrstvu na vítr na hřebeni a malé sáček na odpad. V zimě svítilnu – osvětlení alejí je spíše střední a na bočních cestách je park opravdu tmavý.',
-      },
+        "heading": "Co si vzít",
+        "body": "Vodu, vrstvu na vítr na hřebeni a malé sáček na odpad. V zimě svítilnu – osvětlení alejí je spíše střední a na bočních cestách je park opravdu tmavý."
+      }
     ],
-    faq: [
+    "faq": [
       {
-        question: 'Jsou na Letně toalety?',
-        answer: 'Ano – veřejná toaleta v Na Baště poblíž bašty sv. Tomáše je částečně bezbariérová a pivní zahrada a restaurace zámečku mají zákaznické zázemí.',
+        "question": "Jsou na Letně toalety?",
+        "answer": "Ano – veřejná toaleta v Na Baště poblíž bašty sv. Tomáše je částečně bezbariérová a pivní zahrada a restaurace zámečku mají zákaznické zázemí."
       },
       {
-        question: 'Je na Letně pitná voda?',
-        answer: 'Ne spolehlivě. Vezměte si vodu, zvlášť v létě, a doplňte ji v muzejní oblasti nebo zpátky ve městě.',
+        "question": "Je na Letně pitná voda?",
+        "answer": "Zvlášť v létě si vezměte vlastní vodu. Na možnost doplnění se zeptejte u otevřeného stánku."
       },
       {
-        question: 'Je na Letně hřiště?',
-        answer: 'Ano. Velké hřiště je u bašty sv. Tomáše a menší vedle pivní zahrady kolem Letenského zámečku.',
+        "question": "Je na Letně hřiště?",
+        "answer": "Ano. Velké hřiště je u bašty sv. Tomáše a menší vedle pivní zahrady kolem Letenského zámečku."
       },
+      {
+        "question": "Vejdu se na toaletu Na Baště s vozíkem?",
+        "answer": "Kabina je široká asi 157 cm a má madla. Příjezd vede přes nerovnou dlažbu. Předem ověřte prostor k otočení a přístup."
+      },
+      {
+        "question": "Koupím v zimě něco k jídlu?",
+        "answer": "Sezónní stánky mohou mít zavřeno. Svačinu si kupte u Letenského náměstí před vstupem do parku."
+      },
+      {
+        "question": "Kam s odpadem po pikniku?",
+        "answer": "Použijte koš, ve kterém je ještě místo. Když je plný, odneste zbytky i obaly, aby se k nim nedostala zvířata."
+      }
     ],
-    related: ['accessibility', 'with-kids', 'picnic', 'map', 'opening-hours-fees'],
-    sources: [
-      { label: 'Prague City Tourism – Letná without barriers', url: 'https://prague.eu/en/home/information/practical-information/accessible-prague/letna-without-barriers' },
+    "related": [
+      "accessibility",
+      "with-kids",
+      "picnic",
+      "map",
+      "opening-hours-fees"
     ],
-    checked: 'říjen 2026',
+    "sources": [
+      {
+        "label": "Prague City Tourism – Letná without barriers",
+        "url": "https://prague.eu/en/home/information/practical-information/accessible-prague/letna-without-barriers"
+      }
+    ],
+    "checked": "prosinec 2026"
   },
 
   'with-kids': {
@@ -1020,49 +1065,73 @@ export const topicsCs: TopicContentMap = {
   },
 
   picnic: {
-    h1: 'Piknik na Letně: kde se rozložit a co vědět',
-    metaTitle: 'Piknik na Letně: Nejlepší Trávníky, Pravidla a Zásoby',
-    metaDescription: 'Jak piknikovat v Letenských sadech: nejlepší trávníky, místní pravidla pro grilování a alkohol, odpad a kde koupit zásoby.',
-    intro: 'Piknik na trávě je to, k čemu Letná je – přinejmenším pro Pražany. V teplý večer se trávníky plní dekami a nikomu to nevadí, dokud dodržíte základní pravidla.\n\nTahle stránka řeší, kde se posadit, co je vlastně dovolené a jak to udělat, aniž byste se stali tím, na koho si každy stěžuje.',
-    sections: [
+    "h1": "Piknik na Letně: kde se rozložit a co vědět",
+    "metaTitle": "Piknik na Letně: Nejlepší Trávníky, Pravidla a Zásoby",
+    "metaDescription": "Piknik na Letné, nákup jídla cestou do parku, stín a pravidla Prahy 7 pro grilování.",
+    "intro": "Piknik na trávě je to, k čemu Letná je – přinejmenším pro Pražany. V teplý večer se trávníky plní dekami a nikomu to nevadí, dokud dodržíte základní pravidla.\n\nTahle stránka řeší, kde se posadit, co je vlastně dovolené a jak to udělat, aniž byste se stali tím, na koho si každy stěžuje.",
+    "sections": [
       {
-        heading: 'Kde se rozložit',
-        list: [
-          'Trávníky kolem promenády ve středu parku – nejblíž vyhlídkové zdi',
-          'Otevřená tráva Letenské pláně – víc prostoru, víc větru, ve všední dny míň lidí',
-          'Terasovitá oblast kolem Letenského zámečku – blízko hřiště a pivní zahrady',
-          'Vyhněte se sportovním plochám a skate areálu pod Metronomem',
-        ],
+        "heading": "Kde se rozložit",
+        "list": [
+          "Trávníky kolem promenády ve středu parku – nejblíž vyhlídkové zdi",
+          "Otevřená tráva Letenské pláně – víc prostoru, víc větru, ve všední dny míň lidí",
+          "Terasovitá oblast kolem Letenského zámečku – blízko hřiště a pivní zahrady",
+          "Vyhněte se sportovním plochám a skate areálu pod Metronomem"
+        ]
       },
       {
-        heading: 'Pravidla a etiketa',
-        body: 'Letenské sady jsou městská zeleň, takže platí běžná pravidla parku: žádné grilování ani otevřený oheň, žádné sklo na trávnících, kde to tabule zakazují, psi na vodítku tam, kde se to vyžaduje, a žádné poškozování stromů a trávníků. Hudbu si držte u sebe – celý kopec vás slyší. Místní zvyk je odnést každý kus odpadu nebo ho dát do nejbližší popelnice.',
+        "heading": "Pravidla a etiketa",
+        "body": "Letenské sady jsou městská zeleň, takže platí běžná pravidla parku: žádné grilování ani otevřený oheň, žádné sklo na trávnících, kde to tabule zakazují, psi na vodítku tam, kde se to vyžaduje, a žádné poškozování stromů a trávníků. Hudbu si držte u sebe – celý kopec vás slyší. Místní zvyk je odnést každý kus odpadu nebo ho dát do nejbližší popelnice."
       },
       {
-        heading: 'Zásoby',
-        body: 'Na plošině není žádný supermarket. Jídlo a pití si kupte před výstupem – obchody kolem Letenského náměstí a v Holešovicích jsou praktickou volbou – a vodu si vezměte, protože pítka v parku nejsou spolehlivá. Kiosky a pivní zahrada pokryjí základ, když na něco zapomenete.',
+        "heading": "Zásoby",
+        "body": "Nakupte u Letenského náměstí a vydejte se Oveneckou k parku. Vodu vezměte i v případě, že plánujete zastávku u stánku."
       },
       {
-        heading: 'Načasování',
-        body: 'Pozdní odpoledne je sladký bod: jednodenní návštěvníci jsou pryč, světlo je dobré a můžete zůstat na západ slunce. V teplé víkendy se nejlepší místa u zdi berou brzy, takže přijďte před 17:00 nebo vyrazte na Letenskou pláň kvůli prostoru.',
-      },
+        "heading": "Načasování",
+        "body": "Místo si vyberte za světla, ať vidíte na terén. Před západem slunce si nechte čas na sbalení a návrat k hlavním cestám."
+      }
     ],
-    faq: [
+    "faq": [
       {
-        question: 'Dá se na Letně piknikovat?',
-        answer: 'Ano – piknik na trávnících je jedním z hlavních využití parku. Jen žádné grilování ani otevřený oheň a odpad si odneste.',
+        "question": "Dá se na Letně piknikovat?",
+        "answer": "Ano – piknik na trávnících je jedním z hlavních využití parku. Jen žádné grilování ani otevřený oheň a odpad si odneste."
       },
       {
-        question: 'Kde je nejlepší místo na piknik na Letné?',
-        answer: 'Trávníky podél střední promenády kvůli výhledu, nebo otevřená tráva Letenské pláně, když chcete víc prostoru a míň lidí.',
+        "question": "Kde je nejlepší místo na piknik na Letné?",
+        "answer": "Trávníky podél střední promenády kvůli výhledu, nebo otevřená tráva Letenské pláně, když chcete víc prostoru a míň lidí."
       },
       {
-        question: 'Jsou u Letny obchody na piknikové zásoby?',
-        answer: 'Na plošině ne. Nakupujte kolem Letenského náměstí nebo v Holešovicích před výstupem a vezměte si vodu.',
+        "question": "Jsou u Letny obchody na piknikové zásoby?",
+        "answer": "Nakupte u Letenského náměstí před cestou do parku. Nechte si dost vody i na cestu zpět."
       },
+      {
+        "question": "Smím použít jednorázový gril?",
+        "answer": "Praha 7 v Letenských sadech grilování nepovoluje. Přineste si studené jídlo."
+      },
+      {
+        "question": "Kam si sednout v horku?",
+        "answer": "Hledejte stín na trávě u alejí. Na otevřené pláni je v poledne málo stínu."
+      },
+      {
+        "question": "Potřebuji deku?",
+        "answer": "Pokud chcete mít jistotu místa, vezměte ji. Společné stoly a lavičky už mohou být obsazené."
+      }
     ],
-    related: ['facilities', 'with-kids', 'viewpoints', 'seasons', 'letenska-plan'],
-    checked: 'říjen 2026',
+    "related": [
+      "facilities",
+      "with-kids",
+      "viewpoints",
+      "seasons",
+      "letenska-plan"
+    ],
+    "checked": "prosinec 2026",
+    "sources": [
+      {
+        "label": "Praha 7 – Pořádání pikniků",
+        "url": "https://www.praha7.cz/potrebuji-zaridit/poradani-akci/poradani-pikniku/"
+      }
+    ]
   },
 
   running: {
@@ -1503,48 +1572,72 @@ export const topicsCs: TopicContentMap = {
   },
 
   'expo-58': {
-    h1: 'Expo 58 na Letné: pavilon, který tu zůstal',
-    metaTitle: 'Pavilon Expo 58 (Letná): Bruselská Stavba ze Skla a Oceli',
-    metaDescription: 'Pavilon Expo 58 na Letně: bruselská oceněná skleněně-ocelová stavba z roku 1958, rozebraná a v Praze znovu postavená v roce 1959, dnes restaurace a galerie.',
-    intro: 'Na letenské straně řeky stojí jeden z nejvýznamnějších kousků české architektury 50. let: československý pavilon ze Světové výstavy Expo 58 v Bruselu, vítěz hlaví ceny veletrhu, po výstavě rozebraný a přestavěný právě tady.',
-    sections: [
+    "h1": "Expo 58 ART v bývalé Bruselské restauraci",
+    "metaTitle": "Expo 58 ART Praha – stavba, výstavy a přístup",
+    "metaDescription": "Kde v Letenských sadech najít bývalou restauraci z Expo 58, odkud si prohlédnout prosklené průčelí a kdy je přístupná galerie.",
+    "intro": "V prosklené budově nad Vltavou kdysi obědvali návštěvníci bruselské světové výstavy. Dnes tu na východě Letné najdete Expo 58 ART.",
+    "sections": [
       {
-        heading: 'Co v Bruselu vyhrálo',
-        body: 'Na Expo 58 v Bruselu – prvním Světovém veletrhu po druhé světové válce – byl československý pavilon tím, na co se všichni dívali. Návrh Františka Cubra, Josefa Hrubého a Zdeňka Pokorného, jeho skleněně-ocelová restaurace získala grand prix (Zlatou hvězdu) a dalších víc než tucet ocenění a se zhruba šesti miliony návštěvníků patřila k nejnavštěvovanějším pavilonům veletrhu. Stala se symbolem návratu československé architektury do mezinárodní modernity.',
+        "heading": "Restaurace na světové výstavě",
+        "body": "Československý areál pro Brusel v roce 1958 navrhli František Cubr, Josef Hrubý a Zdeněk Pokorný. Na Letné stojí jeho restaurační část."
       },
       {
-        heading: 'Z Bruselu na Letnou',
-        body: 'Pavilon byl navržen tak, aby se dal rozebrat. Po veletrhu byl převezen do Prahy a znovu postaven na Letné, kde stojí dodnes – neofunkcionalistická konstrukce ze skla a oceli ve dvou úrovních, s průhlednými stěnami otevírajícími výhledy k řece a městu. Pod ním se při rekonstrukci objevil renesanční sklep ze šestnáctého století, který je dnes částečně přístupný.',
+        "heading": "Z Bruselu na Letnou",
+        "body": "Po výstavě byla restaurace rozebrána a znovu sestavena nad řekou. Z veřejné cesty sledujte, jak prosklená stěna kopíruje svah."
       },
       {
-        heading: 'K čemu dnes slouží',
-        body: 'Budova a okolí dnes hostí restauraci a galerii – Restaurace Praha Expo 58 – s rotujícími výstavami českých i mezinárodních umělců, spolu s dalším využitím v komplexu pavilonu. Přístup do interiéru se mění podle programu restaurace a výstav, takže pokud jedete konkrétně kvůli galerii, ověřte si ji před cestou.',
+        "heading": "K čemu dnes slouží",
+        "body": "Expo 58 ART pořádá výstavy a předaukční přehlídky. U vybraného díla si ověřte termín a poslední den veřejné prohlídky."
       },
       {
-        heading: 'Návštěva',
-        body: 'Pavilon stojí na adrese Letenské sady 80, na letenské straně pod vlastním parkem – snadná chůze z vyhlídky, pokud už jste na plošině, nebo od holešovického nábřeží. Přirozeně se kombinuje s Národním technickým muzeem a muzejní čtvrtí na Kostelní ulici.',
-      },
+        "heading": "Návštěva",
+        "body": "Od kolotoče a Letenského zámečku pokračujte horními cestami na východ. Cílem jsou Letenské sady 1500/80."
+      }
     ],
-    faq: [
+    "faq": [
       {
-        question: 'Co je stavba Expo 58 v Praze?',
-        answer: 'Československý pavilon ze Světové výstavy Expo 58 v Bruselu – skleněně-ocelová stavba, která na veletrhu získala hlaví cenu a po výstavě byla přestavěna na Letně.',
+        "question": "Přestěhoval se sem celý pavilon?",
+        "answer": "Na Letné byla znovu sestavena jen restaurace z československého areálu."
       },
       {
-        question: 'Dá se pavilon Expo 58 navštívit?',
-        answer: 'V budově je restaurace a galerie (Restaurace Praha Expo 58). Přístup do interiéru závisí na aktuálním programu restaurace a výstav – před cestou si ho ověřte.',
+        "question": "Dá se tu poobědvat?",
+        "answer": "Název Bruselská restaurace připomíná původní využití. Na oběd si ověřte provoz nedalekého Letenského zámečku."
       },
       {
-        question: 'Kde pavilon Expo 58 stojí?',
-        answer: 'Na adrese Letenské sady 80, na letenské straně řeky, kousek od Letenských sad a muzejní čtvrti.',
+        "question": "Mohu dovnitř mezi výstavami?",
+        "answer": "Pokud galerie na daný den neuvádí veřejnou prohlídku, počítejte jen s exteriérem."
       },
+      {
+        "question": "Odkud vyfotit prosklení?",
+        "answer": "Z veřejné cesty zaberte oblouk ze strany a nechte volný vstup do galerie."
+      },
+      {
+        "question": "Jakou adresu zadat?",
+        "answer": "Letenské sady 1500/80, Praha 7. Pokud jste už nahoře, držte se cest v parku."
+      },
+      {
+        "question": "Co přidat ke krátké zastávce venku?",
+        "answer": "Vraťte se ke kolotoči a dál k muzeím v Kostelní. Předem ověřte jejich otevírací dobu."
+      }
     ],
-    related: ['history', 'national-technical-museum', 'letna-carousel', 'walking-route', 'getting-here'],
-    sources: [
-      { label: 'VisitCzechia – Expo 1958 Pavilion', url: 'https://www.visitczechia.com/en-us/things-to-do/places/landmarks/urban-architecture/c-prague-expo58-pavilion' },
-      { label: 'Mapa památek – Pavilon Expo 58', url: 'https://mapamatky.cz/en/seznam-mapamatek/pavilon-expo-58-2/' },
+    "related": [
+      "history",
+      "national-technical-museum",
+      "letna-carousel",
+      "walking-route",
+      "getting-here"
     ],
-    checked: 'říjen 2026',
+    "sources": [
+      {
+        "label": "Prague City Tourism – Expo 58 ART",
+        "url": "https://prague.eu/en/objevujte/expo-58-art/"
+      },
+      {
+        "label": "Expo 58 ART",
+        "url": "https://expo58art.cz/kontakt"
+      }
+    ],
+    "checked": "prosinec 2026"
   },
 
   'national-technical-museum': {
@@ -1617,91 +1710,141 @@ export const topicsCs: TopicContentMap = {
   },
 
   'national-agricultural-museum': {
-    h1: 'Národní zemědělské muzeum vedle Letné',
-    metaTitle: 'Národní Zemědělské Muzeum (Letná): Průvodce',
-    metaDescription: 'Národní zemědělské muzeum na Kostelní ulici, vedle Národního technického muzea a Letné: funkcionalistická budova, střešní terasa a jak navštívit.',
-    intro: 'Národní zemědělské muzeum je tišší dvojče Národního technického muzea vedle: stejný funkcionalistický architekt ze 30. let, stejná letenská adresa, zlomek návštěvníků – a střešní terasa s jedním z nejlepších výhledů v čtvrti.',
-    sections: [
+    "h1": "Národní zemědělské muzeum vedle Letné",
+    "metaTitle": "Národní Zemědělské Muzeum (Letná): Průvodce",
+    "metaDescription": "Národní zemědělské muzeum na Kostelní ulici, vedle Národního technického muzea a Letné: funkcionalistická budova, střešní terasa a jak navštívit.",
+    "intro": "Národní zemědělské muzeum v Kostelní 44 nabízí zemědělské stroje, expozice o potravinách a při otevřené střeše vyhlídku na Prahu.",
+    "sections": [
       {
-        heading: 'Budova a sbírka',
-        body: 'Muzeum zaujímá funkcionalistickou budovu z druhé poloviny 30. let od architekta Milana Babušky – stejného jako jeho technické dvojče naproti. Expozice pokrývají zemědělství, lesnictví, potravinářství a venkovský život v českých zemích, se solidní sbírkou strojů a pro zájemce o venkov opravdu užitečnou sítí poboček.',
+        "heading": "Budova a sbírka",
+        "body": "Muzeum zaujímá funkcionalistickou budovu z druhé poloviny 30. let od architekta Milana Babušky – stejného jako jeho technické dvojče naproti. Expozice pokrývají zemědělství, lesnictví, potravinářství a venkovský život v českých zemích, se solidní sbírkou strojů a pro zájemce o venkov opravdu užitečnou sítí poboček."
       },
       {
-        heading: 'Střešní terasa',
-        body: 'Na rozdíl od technického dvojčete nemá zemědělské muzeum pěknou kavárnu – má ale něco lepšího: prostornou, částečně travnatou střešní terasu s působivými výhledy na město, dosažitelnou výtahem. Je to jedna z nejméně navštěvovaných vyhlídek na celém letenském svahu a je bezbariérová.',
+        "heading": "Střešní terasa",
+        "body": "Na částečně zatravněnou střechu vede výtah. Zvlášť za špatného počasí se na recepci zeptejte, zda je terasa otevřená."
       },
       {
-        heading: 'Přístup',
-        body: 'K hlavnímu vchodu vede přístupové schodiště s čtyřdílnou rampou a ze zadní strany budovy je druhé upravené vstupové místo se svislou plošinou. Dva výtahy spojují sklep se střešní terasou a k dispozici jsou upravené toalety – jde o jednu z bezbariérovějších muzejních budův v Praze.',
+        "heading": "Přístup",
+        "body": "K hlavnímu vchodu vede přístupové schodiště s čtyřdílnou rampou a ze zadní strany budovy je druhé upravené vstupové místo se svislou plošinou. Dva výtahy spojují sklep se střešní terasou a k dispozici jsou upravené toalety – jde o jednu z bezbariérovějších muzejních budův v Praze."
       },
       {
-        heading: 'Spojení s Letnou',
-        body: 'Muzeum stojí na Kostelní ulici, pár kroků od Národního technického muzea a přímo pod dlážděnou chodnicí, která stoupá do Letenských sad. Hodina tady plus okruh po hřebenu dávají pohodlný, neuspěchaný půl dne.',
-      },
+        "heading": "Spojení s Letnou",
+        "body": "Z Letenského náměstí jděte Oveneckou do Kostelní. Cesta do parku proti muzeím prudce stoupá. Pro mírnější přístup do parku zvolte Korunovační."
+      }
     ],
-    faq: [
+    "faq": [
       {
-        question: 'Co je v Národním zemědělském muzeu?',
-        answer: 'Expozice o zemědělství, lesnictví, potravinářství a venkovském životě v českých zemích, ve funkcionalistické budově Milana Babušky z 30. let na Kostelní ulici, vedle Národního technického muzea.',
+        "question": "Co je v Národním zemědělském muzeu?",
+        "answer": "Expozice o zemědělství, lesnictví, potravinářství a venkovském životě v českých zemích, ve funkcionalistické budově Milana Babušky z 30. let na Kostelní ulici, vedle Národního technického muzea."
       },
       {
-        question: 'Má zemědělské muzeum vyhlídku?',
-        answer: 'Ano – prostornou, částečně travnatou střešní terasu se širokými výhledy na město, dosažitelnou výtahem. Patří k nejméně navštěvovaným vyhlídkám na letenském svahu.',
+        "question": "Má zemědělské muzeum vyhlídku?",
+        "answer": "Ze střechy je výhled na Prahu. Než vyjedete výtahem, ověřte na recepci, zda je otevřeno."
       },
       {
-        question: 'Je Národní zemědělské muzeum bezbariérové?',
-        answer: 'Do velké míry ano: ramponatý přístup, druhé upravené vstupní místo s plošinou, výtahy na střešní terasu a upravené toalety.',
+        "question": "Je Národní zemědělské muzeum bezbariérové?",
+        "answer": "Do velké míry ano: ramponatý přístup, druhé upravené vstupní místo s plošinou, výtahy na střešní terasu a upravené toalety."
       },
+      {
+        "question": "Jak rozeznám obě muzea?",
+        "answer": "Zemědělské sídlí v Kostelní 44. Sousední technické muzeum v čísle 42 má vlastní vstupenky."
+      },
+      {
+        "question": "Mohu přijít v pondělí?",
+        "answer": "Běžně je otevřeno od úterý do neděle od 9 do 17 hodin. Sváteční výjimky ověřte u pražské pobočky."
+      },
+      {
+        "question": "Co vybrat při krátké návštěvě s dětmi?",
+        "answer": "Zaměřte se na zemědělské stroje. Před zavírací dobou nechte rezervu na cestu výtahem dolů."
+      }
     ],
-    related: ['national-technical-museum', 'accessibility', 'half-day-itinerary', 'expo-58', 'map'],
-    sources: [
-      { label: 'Prague City Tourism – National Museum of Agriculture', url: 'https://prague.eu/en/objevujte/national-museum-of-agriculture-narodni-zemedelske-muzeum/' },
-      { label: 'Prague City Tourism – Letná without barriers', url: 'https://prague.eu/en/home/information/practical-information/accessible-prague/letna-without-barriers' },
+    "related": [
+      "national-technical-museum",
+      "accessibility",
+      "half-day-itinerary",
+      "expo-58",
+      "map"
     ],
-    checked: 'říjen 2026',
+    "sources": [
+      {
+        "label": "Prague City Tourism – National Museum of Agriculture",
+        "url": "https://prague.eu/en/objevujte/national-museum-of-agriculture-narodni-zemedelske-muzeum/"
+      },
+      {
+        "label": "Prague City Tourism – Letná without barriers",
+        "url": "https://prague.eu/en/home/information/practical-information/accessible-prague/letna-without-barriers"
+      },
+      {
+        "label": "NZM Praha",
+        "url": "https://www.nzm.cz/en/visit-us/tickets-and-entrance/nzm-prague"
+      }
+    ],
+    "checked": "prosinec 2026"
   },
 
   'to-stromovka': {
-    h1: 'Pěšky z Letny do Stromovky',
-    metaTitle: 'Z Letny do Stromovky: Pěší Trasa a Co Zhlédnout',
-    metaDescription: 'Jak dojít z Letenských sad do Stromovky (Královské obory): trasa přes Holešovice a výstaviště, vzdálenost, čas a čím se oba parky liší.',
-    intro: 'Stromovka – Královská obora – je druhý velký centrální pražský park a je blíž k Letně, než si většina návštěvníků myslí. Chůze mezi nimi překonává holešovickou stranu kopce a vede kolem výstaviště a Průmyslového paláce.',
-    sections: [
+    "h1": "Pěšky z Letny do Stromovky",
+    "metaTitle": "Z Letny do Stromovky: Pěší Trasa a Co Zhlédnout",
+    "metaDescription": "Pěšky z Kostelní přes Oveneckou do horní části Stromovky nebo od Výstaviště k rybníkům a planetáriu.",
+    "intro": "Nejprve vyberte cíl. Od letenských muzeí dojdete do horní části parku, od Výstaviště je blíž k planetáriu a dolním cestám.",
+    "sections": [
       {
-        heading: 'Trasa',
-        body: 'Z Letné se vydejte na sever a východ dolů do Holešovic, přejděte železniční a tramvajový koridor u výstaviště a pokračujte do Stromovky. Vzdálenost je zhruba 2 km a chůze trvá 20–25 minut lehkým tempem, převážně po rovině s krátkým sestupem z letenské plošiny.',
-        list: [
-          'Start: vyhlídková zeď nebo Letenské náměstí',
-          'Kolem: výstaviště a Průmyslový palác',
-          'Cíl: trávníky Stromovky a planetářní konec parku',
-          'Čas: 20–25 minut; 2 km',
-        ],
+        "heading": "Trasa",
+        "body": "Z Kostelní jděte Oveneckou na sever. Na Letenském náměstí přejděte koleje po přechodu a pokračujte Oveneckou do parku poblíž Místodržitelského letohrádku. K rybníkům sejděte po značených cestách."
       },
       {
-        heading: 'Čím se Stromovka liší',
-        body: 'Stromovka je údolní park – rovný, lesnatý, ohraničený řekou a železnicí – zatímco Letná je hřeben s výhledem. Stromovka je lepší na dlouhou stínovou procházku, planetárium a akvárium; Letná na panorama a západ slunce. Jsou to doplňky, ne náhrady.',
+        "heading": "Čím se Stromovka liší",
+        "body": "Stromovka je údolní park – rovný, lesnatý, ohraničený řekou a železnicí – zatímco Letná je hřeben s výhledem. Stromovka je lepší na dlouhou stínovou procházku, planetárium a akvárium; Letná na panorama a západ slunce. Jsou to doplňky, ne náhrady."
       },
       {
-        heading: 'Praktické poznámky',
-        body: 'Koridor mezi parky překonávají rušné silnice a tramvajové koleje, takže použijte vyznačené přechody. Výstaviště je během veletrhů ohraničené, což tlačí pěší trasu kolem objektu. Když chcete jet aspoň z části tramvají, podívejte se do plánovače PID.',
-      },
+        "heading": "Praktické poznámky",
+        "body": "Pro dolní přístup vyhledejte v PID tramvaj na Výstaviště. K planetáriu jděte parkem mimo oplocené plochy akcí."
+      }
     ],
-    faq: [
+    "faq": [
       {
-        question: 'Jak daleko je Stromovka od Letny?',
-        answer: 'Asi 2 kilometry – 20–25 minut chůze přes holešovickou stranu kopce.',
+        "question": "Kolik času si nechat?",
+        "answer": "Od muzeí k hornímu okraji parku si volným tempem vyhraďte asi půl hodiny. Připočtěte sestup k rybníkům."
       },
       {
-        question: 'Co je lepší, Letná nebo Stromovka?',
-        answer: 'Letná na vyhlídku a západ slunce; Stromovka na dlouhou stínovou procházku, planetárium a lesní atmosféru. Dají se zažít za jeden den.',
+        "question": "Musím přes železnici?",
+        "answer": "Oveneckou přijdete z jihu bez přecházení železnice."
       },
       {
-        question: 'Dá se z Letny dojít do Stromovky s kočárkem?',
-        answer: 'Po rovných úsecích většinou ano, ale koridor mezi parky zahrnuje rušné přechody a něktéré nezpevněné cesty – když chcete jednodušší variantu, jeďte tramvají.',
+        "question": "Kudy s kočárkem k rybníkům?",
+        "answer": "Od Výstaviště se vyhnete dlouhému klesání od horního okraje. Sledujte místní objížďky."
       },
+      {
+        "question": "Potřebuji vstupenku na výstaviště?",
+        "answer": "Veřejné cesty v parku jsou zdarma. U uzavřených bran se držte směrovek do Stromovky."
+      },
+      {
+        "question": "Kde skončit při západu slunce?",
+        "answer": "Pro výhled na řeku zakončete cestu na Letné. Od rybníků počítejte s časem na výstup."
+      },
+      {
+        "question": "Lze přidat akvárium?",
+        "answer": "Mořský svět je v areálu Výstaviště. Než odejdete z parku, ověřte poslední vstup a vstupné."
+      }
     ],
-    related: ['walking-route', 'cycling', 'running', 'prague-parks-comparison', 'map'],
-    checked: 'říjen 2026',
+    "related": [
+      "walking-route",
+      "cycling",
+      "running",
+      "prague-parks-comparison",
+      "map"
+    ],
+    "checked": "prosinec 2026",
+    "sources": [
+      {
+        "label": "Prague City Tourism – Stromovka",
+        "url": "https://prague.eu/en/objevujte/royal-game-reserve-stromovka/"
+      },
+      {
+        "label": "PID",
+        "url": "https://pid.cz/en/"
+      }
+    ]
   },
 
   'to-prague-castle': {
@@ -2023,144 +2166,227 @@ heading: 'Varianty',
   },
 
   history: {
-    h1: 'Historie Letny: z vinic na balkón města',
-    metaTitle: 'Historie Letny: Vinice, Stalin a Metronom',
-    metaDescription: 'Doložená časová osa Letenských sad: vinice mimo hradbami, výstava 1891, Stalinův pomník z roku 1955, jeho zboření v roce 1962, Metronom z roku 1991 a demonstrace 1989.',
-    intro: 'Letná je vytvořená krajina s neobvykle hutnou historií: během sta let se plošina posunula z vinic a křoví mimo hradbami přes výstavní půdu a stanoviště stalinistického pomníku až k parku, který Pražané považují za svůj balkon.',
-    sections: [
+    "h1": "Historie Letny: z vinic na balkón města",
+    "metaTitle": "Historie Letny: Vinice, Stalin a Metronom",
+    "metaDescription": "Doložená časová osa Letenských sad: vinice mimo hradbami, výstava 1891, Stalinův pomník z roku 1955, jeho zboření v roce 1962, Metronom z roku 1991 a demonstrace 1989.",
+    "intro": "Při procházce Letnou spojíte park z 19. století, místo někdejšího pomníku a pláň, kde se v roce 1989 scházeli demonstranti.",
+    "sections": [
       {
-        heading: 'Vinice a hradby',
-        body: 'Než se z Letenského náspu stal park, byla to vinice a otevřená půda mimo hradbami. Cenou byla pozice – skalnatý okraj zhruba čtyřicet metrů nad Vltavou, s výhledem napříč na Staré Město – a právě ona nakonec přiměla město, aby ji zveřejnilo.',
+        "heading": "Vinice a hradby",
+        "body": "Než se z Letenského náspu stal park, byla to vinice a otevřená půda mimo hradbami. Cenou byla pozice – skalnatý okraj zhruba čtyřicet metrů nad Vltavou, s výhledem napříč na Staré Město – a právě ona nakonec přiměla město, aby ji zveřejnilo."
       },
       {
-        heading: 'Park 19. století a výstava 1891',
-        body: 'Letná byla v 19. století vysázena jako veřejná zeleň a koncipována pro promenády: aleje podél hřebene, trávníky a dlažbená terasa následující opěrnou zeď nad řekou. Zemská jubilejní výstava 1891 přinesla litinový Hanavský pavilon, postavený Železárnou Komárov a historicky první pražskou stavbu z litiny a betonu. Dřevěný kolotoč, který v Letenských sadech jezdí dodnes, pochází ze stejné doby.',
+        "heading": "Park 19. století a výstava 1891",
+        "body": "Letná byla v 19. století vysázena jako veřejná zeleň a koncipována pro promenády: aleje podél hřebene, trávníky a dlažbená terasa následující opěrnou zeď nad řekou. Zemská jubilejní výstava 1891 přinesla litinový Hanavský pavilon, postavený Železárnou Komárov a historicky první pražskou stavbu z litiny a betonu. Dřevěný kolotoč, který v Letenských sadech jezdí dodnes, pochází ze stejné doby."
       },
       {
-        heading: 'Stalinův pomník a jeho zboření',
-        body: 'Největší stavbou, jaká kdy na plošině stála, byl Stalinův pomník: patnáctiapůlmetrová žulová socha Otakara Švece, odhalená 1. května 1955 po více než pěti letech práce a tehdy největší ztvárnění Stalina na světě. Byla zbořena koncem roku 1962 a zůstal jen obrovský betonový podstavec.',
+        "heading": "Stalinův pomník a jeho zboření",
+        "body": "Největší stavbou, jaká kdy na plošině stála, byl Stalinův pomník: patnáctiapůlmetrová žulová socha Otakara Švece, odhalená 1. května 1955 po více než pěti letech práce a tehdy největší ztvárnění Stalina na světě. Byla zbořena koncem roku 1962 a zůstal jen obrovský betonový podstavec."
       },
       {
-        heading: 'Metronom a moderní park',
-        body: 'V roce 1991 byl na zachovalý podstavec instalován Metronom Vratislava Karla Nováka – pohyblivý a záměrně dočasný objekt. Od té doby plošina hostí největší open-air koncerty v Praze, skate kulturu pod Metronomem a každodenní parkový život pikniků, běhání a venčení psů, který ji dnes definuje.',
+        "heading": "Metronom a moderní park",
+        "body": "Na Letenské pláni se konaly demonstrace 25. a 26. listopadu 1989. V květnu 1991 se na straně k řece nad podstavcem bývalého pomníku rozběhl Metronom Vratislava Karla Nováka."
       },
       {
-        heading: 'Zdroje a další čtení',
-        body: 'Hlavními prvotními odkazy pro tuto časovou osu jsou stránky Prague City Tourism o jednotlivých pamětihodnostech, Národní technické muzeum (provozovatel kolotoče) a standardní reference o Stalinově pomníku. Tam, kde jsou data sporná – například přesné pořadí staveb výstavy 1891 – se tento průvodce drží vyprávění Prague City Tourism.',
-      },
+        "heading": "Zdroje a další čtení",
+        "body": "Proměny parku popisuje Prague City Tourism. Radio Prague International připomíná víkendové demonstrace a přesun z centra na pláň."
+      }
     ],
-    faq: [
+    "faq": [
       {
-        question: 'Kdy vznikly Letenské sady?',
-        answer: 'Plošina byla vysázena jako veřejná zeleň v 19. století, na půdě, která byla dříve vinicí mimo hradbami.',
+        "question": "Kdy vznikly Letenské sady?",
+        "answer": "Plošina byla vysázena jako veřejná zeleň v 19. století, na půdě, která byla dříve vinicí mimo hradbami."
       },
       {
-        question: 'Co stálo na místě Metronomu dřív?',
-        answer: 'Stalinův pomník – patnáctiapůlmetrová žulová socha odhalená 1. května 1955 a zbořená koncem roku 1962. Z pomníku zůstal jen betonový podstavec.',
+        "question": "Co stálo na místě Metronomu dřív?",
+        "answer": "Stalinův pomník – patnáctiapůlmetrová žulová socha odhalená 1. května 1955 a zbořená koncem roku 1962. Z pomníku zůstal jen betonový podstavec."
       },
       {
-        question: 'Co se na Letně stalo v roce 1989?',
-        answer: 'Plošina hostila velké demonstrace během protestů roku 1989, které vedly k Sametové revoluci; podrobnosti najdete v samostatném průvodci.',
+        "question": "Co se na Letně stalo v roce 1989?",
+        "answer": "Plošina hostila velké demonstrace během protestů roku 1989, které vedly k Sametové revoluci; podrobnosti najdete v samostatném průvodci."
       },
+      {
+        "question": "Která stavba pochází z výstavy roku 1891?",
+        "answer": "Hanavský pavilon vznikl pro Jubilejní výstavu a později byl přenesen do západní části parku."
+      },
+      {
+        "question": "Stál tu kolotoč od začátku?",
+        "answer": "Z Vinohrad byl na Letnou přemístěn v roce 1894. Najdete ho u Letenského zámečku."
+      },
+      {
+        "question": "Jak spojit památky do jedné procházky?",
+        "answer": "Od kolotoče jděte na západ k Metronomu a dál k Hanavskému pavilonu. Pláň leží dál od řeky."
+      }
     ],
-    related: ['stalin-monument', 'velvet-revolution', 'metronome', 'hanavsky-pavilion', 'letna-carousel', 'expo-58'],
-    sources: [
-      { label: 'Prague City Tourism – Letná without barriers', url: 'https://prague.eu/en/home/information/practical-information/accessible-prague/letna-without-barriers' },
-      { label: 'Prague City Tourism – Hanavský Pavilion', url: 'https://prague.eu/en/objevujte/hanavsky-pavilion-hanavsky-pavilion/' },
+    "related": [
+      "stalin-monument",
+      "velvet-revolution",
+      "metronome",
+      "hanavsky-pavilion",
+      "letna-carousel",
+      "expo-58"
     ],
-    checked: 'říjen 2026',
+    "sources": [
+      {
+        "label": "Prague City Tourism – Letná without barriers",
+        "url": "https://prague.eu/en/home/information/practical-information/accessible-prague/letna-without-barriers"
+      },
+      {
+        "label": "Prague City Tourism – Hanavský Pavilion",
+        "url": "https://prague.eu/en/objevujte/hanavsky-pavilion-hanavsky-pavilon/"
+      },
+      {
+        "label": "Prague City Tourism – Letenské sady",
+        "url": "https://prague.eu/en/objevujte/letna-parks-letenske-sady/"
+      },
+      {
+        "label": "Radio Prague International – Letná",
+        "url": "https://english.radio.cz/places-velvet-revolution-3-wenceslas-square-and-letna-plain-8115621"
+      }
+    ],
+    "checked": "prosinec 2026"
   },
 
   'stalin-monument': {
-    h1: 'Místo Stalinova pomníku na Letné',
-    metaTitle: 'Stalinův Pomník Praha: Místo na Letné 1955–1962',
-    metaDescription: 'Stalinův pomník na Letné: patnáctiapůlmetrová žulová socha odhalená v roce 1955, její zboření v roce 1962, co dnes na podstavci zbývá a jak ho Metronom nahradil.',
-    intro: 'Největší věcí, jaká kdy na Letně stála, nebyl park. Sedm let nesla tato plošina největší ztvárnění Stalina na světě – a toto místo je dnes stále čitelné, když víte, na co se dívat.',
-    sections: [
+    "h1": "Místo Stalinova pomníku na Letné",
+    "metaTitle": "Stalinův Pomník Praha: Místo na Letné 1955–1962",
+    "metaDescription": "Stalinův pomník na Letné: patnáctiapůlmetrová žulová socha odhalená v roce 1955, její zboření v roce 1962, co dnes na podstavci zbývá a jak ho Metronom nahradil.",
+    "intro": "Největší věcí, jaká kdy na Letně stála, nebyl park. Sedm let nesla tato plošina největší ztvárnění Stalina na světě – a toto místo je dnes stále čitelné, když víte, na co se dívat.",
+    "sections": [
       {
-        heading: 'Co se postavilo',
-        body: 'Stalinův pomník byl patnáctiapůlmetrovou žulovou sochou sochaře Otakara Švece, odhalenou 1. května 1955 po více než pěti letech práce. Byla to tehdy největší reprezentace Stalina kdekoli na světě a stála na obrovském betonovém podstavci – základ, který v Letenských sadech stojí dodnes.',
+        "heading": "Co se postavilo",
+        "body": "Stalinův pomník byl patnáctiapůlmetrovou žulovou sochou sochaře Otakara Švece, odhalenou 1. května 1955 po více než pěti letech práce. Byla to tehdy největší reprezentace Stalina kdekoli na světě a stála na obrovském betonovém podstavci – základ, který v Letenských sadech stojí dodnes."
       },
       {
-        heading: 'Zboření',
-        body: 'Socha byla zbořena koncem roku 1962, ve vlně destalinizace, která následovala po Chruščovově tajném projevu. Demolice probíhala řízenými výbuchy a podstavec zůstal na místě – byl příliš velký a jako plošina příliš užitečný, než aby se odstranil.',
+        "heading": "Zboření",
+        "body": "V roce 1962 během destalinizace odstřelili dělníci sousoší trhavinami. Široký podstavec nad řekou zůstal."
       },
       {
-        heading: 'Co dodnes přežívá',
-        list: [
-          'Obrovský betonový podstavec, dnes plošina pro Metronom',
-          'Měřítko místa: už samotný podstavec vysvětluje, proč byla vybrána právě tahle plošina',
-          'Skate areál pod ním, který přístup k podstavci využívá jako funkční spot',
-        ],
+        "heading": "Co dodnes přežívá",
+        "list": [
+          "Obrovský betonový podstavec, dnes plošina pro Metronom",
+          "Měřítko místa: už samotný podstavec vysvětluje, proč byla vybrána právě tahle plošina",
+          "Skate areál pod ním, který přístup k podstavci využívá jako funkční spot"
+        ]
       },
       {
-        heading: 'Metronom jako náhrada',
-        body: 'V roce 1991 byl na podstavec instalován Metronom Vratislava Karla Nováka – s kyvným ramenem asi 25 metrů vysoký a kolem sedmi tun těžký. Tam, kde pomník hlásal věčnost, Metronom je výslovně pomíjivý: udává čas. Právě tento kontrast dává místu smysl a vysvětluje, proč to místo působí jako pomník, ne jako pozůstatek.',
-      },
+        "heading": "Metronom jako náhrada",
+        "body": "Metronom Vratislava Karla Nováka se tu poprvé rozběhl 15. května 1991. Z Čechova mostu uvidíte celé schodiště, podstavec i plastiku nad řekou."
+      }
     ],
-    faq: [
+    "faq": [
       {
-        question: 'Kdy byl Stalinův pomník v Praze zbořen?',
-        answer: 'Koncem roku 1962, sedm let po svém odhalení 1. května 1955.',
+        "question": "Kdy byl Stalinův pomník v Praze zbořen?",
+        "answer": "Koncem roku 1962, sedm let po svém odhalení 1. května 1955."
       },
       {
-        question: 'Jak velký byl Stalinův pomník na Letné?',
-        answer: 'Žulová socha měřila 15,5 metru a byla tehdy největším ztvárněním Stalina na světě.',
+        "question": "Jak velký byl Stalinův pomník na Letné?",
+        "answer": "Žulová socha měřila 15,5 metru a byla tehdy největším ztvárněním Stalina na světě."
       },
       {
-        question: 'Co dnes stojí na místě Stalinova pomníku?',
-        answer: 'Metronom, kinetická plastika instalovaná v roce 1991 na zachovaném betonovém podstavci.',
+        "question": "Co dnes stojí na místě Stalinova pomníku?",
+        "answer": "Metronom, kinetická plastika instalovaná v roce 1991 na zachovaném betonovém podstavci."
       },
+      {
+        "question": "Co zadat do mapy?",
+        "answer": "Hledejte Pražský metronom. Sousoší už nestojí a Letenská pláň je dál od řeky."
+      },
+      {
+        "question": "Uvidím podstavec bez stoupání po schodech od řeky?",
+        "answer": "Je vidět z Čechova mostu. Blíž se dostanete horní cestou parkem. Na podstavec vedou schody a prudká rampa."
+      },
+      {
+        "question": "Kde se bezpečně zastavit na fotku?",
+        "answer": "Zůstaňte na okraji promenády mimo dráhu skateboardistů a nechte volné podesty schodiště."
+      }
     ],
-    related: ['metronome', 'history', 'velvet-revolution', 'skateboarding', 'viewpoints'],
-    sources: [
-      { label: 'Prague City Tourism – Letná without barriers', url: 'https://prague.eu/en/home/information/practical-information/accessible-prague/letna-without-barriers' },
+    "related": [
+      "metronome",
+      "history",
+      "velvet-revolution",
+      "skateboarding",
+      "viewpoints"
     ],
-    checked: 'říjen 2026',
+    "sources": [
+      {
+        "label": "Prague City Tourism – Letná without barriers",
+        "url": "https://prague.eu/en/home/information/practical-information/accessible-prague/letna-without-barriers"
+      },
+      {
+        "label": "Prague City Tourism – Metronom",
+        "url": "https://prague.eu/en/objevujte/metronome/"
+      }
+    ],
+    "checked": "prosinec 2026"
   },
 
   'velvet-revolution': {
-    h1: 'Letná a Sametová revoluce 1989',
-    metaTitle: 'Letná a Sametová Revoluce: Demonstrace 1989',
-    metaDescription: 'Co se na Letenské pláni stalo během demonstrací roku 1989, které vedly k Sametové revoluci, a jak toto místo souvisí s událostmi, které změnily Československo.',
-    intro: 'Letenská pláň byla jedním z přirozených shromažďovacích bodů masových demonstrací roku 1989 – protestů, které během několika týdnů svrhly komunistickou vládu v Československu.\n\nTahle stránka shrnuje to, co je doložené, a odkazuje na autoritativní zdroje, místo aby opakovala mýty.',
-    sections: [
+    "h1": "Letná a Sametová revoluce 1989",
+    "metaTitle": "Letná a Sametová Revoluce: Demonstrace 1989",
+    "metaDescription": "Co se na Letenské pláni stalo během demonstrací roku 1989, které vedly k Sametové revoluci, a jak toto místo souvisí s událostmi, které změnily Československo.",
+    "intro": "Ve dnech 25. a 26. listopadu 1989 zaplnili demonstranti Letenskou pláň. Rozměry shromáždění si představíte na volné ploše naproti stadionu.",
+    "sections": [
       {
-        heading: 'Proč se používala právě tato pláň',
-        body: 'Letenská pláň je velká, rovná, otevřená plocha na okraji centra s několika dopravními přístupy – přesně to, co masové shromáždění potřebuje. Během listopadových demonstrací 1989 se stala jedním z míst, kde se scházely davy naplněné centrální Prahou.',
+        "heading": "Proč se používala právě tato pláň",
+        "body": "Letenská pláň je velká, rovná, otevřená plocha na okraji centra s několika dopravními přístupy – přesně to, co masové shromáždění potřebuje. Během listopadových demonstrací 1989 se stala jedním z míst, kde se scházely davy naplněné centrální Prahou."
       },
       {
-        heading: 'Co je dobře doložené',
-        list: [
-          'Masové demonstrace v Praze během listopadu 1989 vedly k ukončení vlády jedné strany',
-          'Letenská pláň patřila k otevřeným plochám, které se v těch týdnech používaly',
-          'Generální stávka a davy na Letné jsou součástí standardního líčení revoluce',
-        ],
+        "heading": "Co je dobře doložené",
+        "body": "Když už Václavské náměstí davům nestačilo, přesunuly se víkendové demonstrace na Letnou. V pondělí 27. listopadu následovala generální stávka."
       },
       {
-        heading: 'Jak toto místo čteme dnes',
-        body: 'Na pláni není žádný jednotlivý pomník událostí roku 1989; záznamem je samotná krajina. Nedaleký Metronom, instalovaný v roce 1991 na stalinistickém podstavci, je nejpřímější fyzický komentář k období – instalovaný dva roky po revoluci a záměrně pomíjivý tam, kde starý režim hlásal věčnost.',
+        "heading": "Jak toto místo čteme dnes",
+        "body": "Pláň a Metronom jsou dvě různá místa. Směrem k řece dojdete k podstavci Stalinova pomníku zbořeného v roce 1962. Metronom přibyl roku 1991."
       },
       {
-        heading: 'Kde se dočtete víc',
-        body: 'Pro seriózní vyprávění začněte u Národního muzea a Ústavu pro studium totalitních režimů, které drží dokumentaci protestů 1989. Stránky Prague City Tourism o Letné dávají standardní krátkou verzi moderních dějin plošiny.',
-      },
+        "heading": "Kde se dočtete víc",
+        "body": "Radio Prague International sleduje cestu demonstrací z Václavského náměstí na Letnou. Než zamíříte k řece, porovnejte dobové snímky s dnešní plání."
+      }
     ],
-    faq: [
+    "faq": [
       {
-        question: 'Co se na Letně stalo v roce 1989?',
-        answer: 'Letenská pláň byla použita k shromažďování během listopadových demonstrací 1989, které vedly k Sametové revoluci a konci komunistické vlády.',
+        "question": "Co se na Letně stalo v roce 1989?",
+        "answer": "Letenská pláň byla použita k shromažďování během listopadových demonstrací 1989, které vedly k Sametové revoluci a konci komunistické vlády."
       },
       {
-        question: 'Je na Letně pomník Sametové revoluce?',
-        answer: 'Na pláni není žádný jednotlivý pomník událostí 1989; Metronom instalovaný v roce 1991 na stalinistickém podstavci je nejbližší fyzický odkaz na to období.',
+        "question": "Stál tu v roce 1989 Metronom?",
+        "answer": "Ne, instalován byl v roce 1991. Místo shromáždění hledejte na otevřené pláni."
       },
+      {
+        "question": "Jaká data hledat u archivních fotografií?",
+        "answer": "Hledejte 25. a 26. listopad 1989. Generální stávka 27. listopadu byla samostatnou událostí."
+      },
+      {
+        "question": "Kde vystoupit u pláně?",
+        "answer": "Na zastávce Sparta přejděte po přechodu přes Milady Horákové směrem k pláni."
+      },
+      {
+        "question": "Dostanu se sem bez schodů od řeky?",
+        "answer": "Přijďte od stadionu. Pláň je nahoře, výstup od Čechova mostu tak vynecháte."
+      },
+      {
+        "question": "Lze přejít pláň během festivalu?",
+        "answer": "Část plochy může být oplocená. Držte se veřejných cest po obvodu a ověřte plán vstupů pořadatele."
+      }
     ],
-    related: ['history', 'stalin-monument', 'metronome', 'letenska-plan', 'events'],
-    sources: [
-      { label: 'Prague City Tourism – Letná', url: 'https://prague.eu/en' },
+    "related": [
+      "history",
+      "stalin-monument",
+      "metronome",
+      "letenska-plan",
+      "events"
     ],
-    checked: 'říjen 2026',
+    "sources": [
+      {
+        "label": "Radio Prague International – Letná",
+        "url": "https://english.radio.cz/places-velvet-revolution-3-wenceslas-square-and-letna-plain-8115621"
+      },
+      {
+        "label": "Prague City Tourism – Letenské sady",
+        "url": "https://prague.eu/en/objevujte/letna-parks-letenske-sady/"
+      }
+    ],
+    "checked": "prosinec 2026"
   },
 
   events: {

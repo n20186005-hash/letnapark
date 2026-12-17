@@ -4,19 +4,19 @@
       "tagline": "A clock tower, periscope and neighbourhood library",
       "note": "The tower stairs are the only way up. Use the courtyard entrance for step-free access to the annex.",
       "hours": "Courtyard daily 10:00–18:00. Tower Tue, Thu, Sat and Sun 14:00–18:00; cultural programmes and booked tours have their own times.",
-      "price": "Tower admission 75 CZK, reduced 50 CZK. The street view is free."
+      "price": "Tower admission 75 CZK, reduced 50 CZK. The street view is free. Pay in cash."
     },
     "cs": {
       "tagline": "Hodinová věž, periskop a sousedská knihovna",
       "note": "Do věže vedou pouze schody. Bez schodů se do přístavby dostanete ze dvora.",
       "hours": "Dvůr denně 10.00–18.00. Věž v úterý, čtvrtek, sobotu a neděli 14.00–18.00; programy a rezervované prohlídky mají vlastní čas.",
-      "price": "Věž 75 Kč, zlevněné vstupné 50 Kč. Pohled z ulice zdarma."
+      "price": "Věž 75 Kč, zlevněné vstupné 50 Kč. Pohled z ulice zdarma. Platí se v hotovosti."
     },
     "zh": {
       "tagline": "带塔钟、潜望镜与社区图书馆的旧水塔",
       "note": "登塔只能走楼梯。需要无台阶通行时，从院内进入附楼。",
       "hours": "院落每日 10:00–18:00。塔楼周二、周四、周六及周日 14:00–18:00，活动及预约导览另有安排。",
-      "price": "登塔成人 75 捷克克朗，优惠票 50 捷克克朗。街道观景免费。"
+      "price": "登塔成人 75 捷克克朗，优惠票 50 捷克克朗。街道观景免费。登塔请备现金。"
     }
   },
   "st-anthony-church": {
@@ -110,21 +110,21 @@
   "lapidarium": {
     "en": {
       "tagline": "Original Prague stone carvings brought indoors",
-      "note": "The museum lists partial step-free access and a pushchair entrance. Use its visitor page to plan the rooms you can reach.",
+      "note": "Check the National Museum notice before making a special trip. For an indoor stop nearby, check showtimes at the planetarium.",
       "hours": "The National Museum has temporarily closed the Lapidarium for technical reasons. Use the museum’s reopening notice before planning an interior visit.",
-      "price": "The museum lists 70 CZK for a standard adult ticket. Plan ticket purchase for after the building reopens."
+      "price": "There is no public admission during the closure. A ticket to another Výstaviště event does not grant museum access."
     },
     "cs": {
       "tagline": "Originální pražské kamenné plastiky pod střechou",
-      "note": "Muzeum uvádí částečný bezbariérový přístup a vstup s kočárkem. Dosažitelné sály si naplánujte podle pokynů muzea.",
+      "note": "Před samostatnou cestou vyhledejte oznámení Národního muzea. Pokud chcete zůstat pod střechou, ověřte si program blízkého planetária.",
       "hours": "Národní muzeum lapidárium dočasně uzavřelo z technických důvodů. Návštěvu interiéru naplánujte podle oznámení o znovuotevření.",
-      "price": "Muzeum uvádí běžné vstupné pro dospělého 70 Kč. Nákup naplánujte až po znovuotevření."
+      "price": "Po dobu uzavření se dovnitř nelze dostat ani se vstupenkou na jinou akci na Výstavišti."
     },
     "zh": {
       "tagline": "移入室内保存的布拉格石雕原作",
-      "note": "博物馆提供部分无障碍通行及婴儿车入口。参观前按博物馆说明安排可到达的展厅。",
+      "note": "专程前往前先看国家博物馆的复开通知。想在附近安排室内行程，可以查天文馆的放映场次。",
       "hours": "捷克国家博物馆因技术原因暂停开放石雕馆。安排馆内参观前请查看博物馆的恢复开放公告。",
-      "price": "博物馆公布成人标准票 70 捷克克朗，待恢复开放后再安排购票。"
+      "price": "闭馆期间无法入内，展览场其他活动的门票也不能用于参观石雕馆。"
     }
   },
   "sea-world": {
@@ -152,19 +152,19 @@
       "tagline": "Contemporary art beneath the Gulliver airship",
       "note": "For an event inside the airship, check its own listing and ticket. Use the regular gallery admission to plan the exhibitions below.",
       "hours": "Tue–Sun 11:00–19:00; Monday closed. Event schedules are separate.",
-      "price": "Standard gallery entry 330 CZK, reduced 180 CZK, family 660 CZK. Check each event separately."
+      "price": "Standard admission 360 CZK, students with ID and visitors aged 65+ 200 CZK, family ticket 720 CZK. Check event tickets separately."
     },
     "cs": {
       "tagline": "Současné umění pod vzducholodí Gulliver",
       "note": "U akce ve vzducholodi si otevřete její vlastní program a vstupenky. Výstavy pod ní plánujte podle běžného vstupného.",
       "hours": "Út–ne 11.00–19.00, v pondělí zavřeno. Akce mají vlastní program.",
-      "price": "Základní vstup do galerie 330 Kč, snížený 180 Kč a rodinný 660 Kč. Akce mají vlastní vstupné."
+      "price": "Základní vstupné 360 Kč, studenti s průkazem a senioři od 65 let 200 Kč, rodinné vstupné 720 Kč. U akcí ověřte cenu zvlášť."
     },
     "zh": {
       "tagline": "木制格列佛飞艇下的当代艺术",
       "note": "想去飞艇里参加活动，单独查对应活动与票务。楼下展厅按美术馆常规参观安排走。",
       "hours": "周二至周日 11:00–19:00，周一闭馆。活动另按节目安排。",
-      "price": "展厅成人 330、优惠 180、家庭票 660 捷克克朗。活动票另查。"
+      "price": "普通票 360 捷克克朗，持证学生和年满 65 岁的游客 200 克朗，家庭票 720 克朗。活动票价另查。"
     }
   },
   "holesovice-market": {
@@ -555,40 +555,40 @@
     "en": {
       "tagline": "A Baroque garden axis and staircase in Troja",
       "note": "Plan the painted hall and the outdoor garden as separate parts. The gallery lists step-free entry only to the ground floor.",
-      "hours": "The château has a seasonal interior schedule. Use the gallery’s current listing for the palace and garden separately.",
+      "hours": "The château interiors close for winter. The garden has separate winter hours and may close in frost. Check GHMP before travelling.",
       "price": "Adult palace admission 200 CZK, reduced 90 CZK for the listed categories, 50 CZK for children aged 6–10."
     },
     "cs": {
       "tagline": "Barokní zahradní osa a schodiště v Troji",
       "note": "Malovaný sál a venkovní zahradu plánujte odděleně. Galerie uvádí bezbariérový přístup pouze do přízemí.",
-      "hours": "Interiéry zámku mají sezónní provoz. Zámek a zahradu plánujte podle aktuálních údajů galerie zvlášť.",
+      "hours": "Interiéry zámku jsou přes zimu uzavřeny. Zahrada má vlastní zimní provoz a za mrazu může být zavřená. Před cestou ověřte provoz u GHMP.",
       "price": "Dospělý 200 Kč, zlevněné vstupné 90 Kč pro uvedené kategorie a 50 Kč za děti 6–10 let."
     },
     "zh": {
       "tagline": "特罗亚的巴洛克园林中轴与雕塑阶梯",
       "note": "壁画大厅和室外花园分开安排。美术馆公布的无障碍可达范围为底层。",
-      "hours": "宫殿室内按季节开放。花园和殿内的开放表分别以市立美术馆公布为准。",
+      "hours": "宫殿室内冬季关闭。花园另有冬季开放时间，遇霜冻可能关闭，出发前查布拉格市立美术馆公告。",
       "price": "殿内成人 200 捷克克朗，公布类别的优惠票 90 捷克克朗，6–10 岁儿童 50 捷克克朗。"
     }
   },
   "prague-botanical-garden": {
     "en": {
       "tagline": "Hillside collections and the Fata Morgana greenhouse",
-      "note": "Decide on the outdoor route or greenhouse before getting off the bus. They use different opening schedules, and the hillside walk takes extra time.",
+      "note": "Take bus 234 from Nádraží Holešovice for the upper entrance. For a visit starting near the vineyard, get off at Kovárna and allow time for the uphill walk.",
       "hours": "Outdoor exhibits and Fata Morgana use separate schedules. Outdoor exhibits publish 09:00–19:00 March–October, with winter and evening exhibition times listed separately.",
-      "price": "Standard adult admission: 180 CZK at the gate or 150 CZK online. Check coverage for special events."
+      "price": "Adult entry costs 240 CZK at the gate or 210 CZK online. Standard admission includes the outdoor gardens and Fata Morgana during their respective opening hours."
     },
     "cs": {
       "tagline": "Svahové sbírky a skleník Fata Morgana",
-      "note": "Ještě před vystoupením z autobusu si vyberte venkovní trasu či skleník. Mají odlišnou otevírací dobu a svah zabere více času.",
+      "note": "K hornímu vstupu jeďte autobusem 234 z Nádraží Holešovice. Pokud chcete začít u vinice, vystupte na Kovárně a počítejte se stoupáním.",
       "hours": "Venkovní expozice a Fata Morgana mají vlastní rozpis. Venkovní expozice uvádějí od března do října 9.00–19.00, zimní a večerní výstavy zvlášť.",
-      "price": "Běžné vstupné pro dospělého: 180 Kč na místě nebo 150 Kč online. U zvláštních akcí si ověřte rozsah vstupenky."
+      "price": "Dospělí zaplatí 240 Kč na pokladně nebo 210 Kč online. Běžná vstupenka platí do venkovních expozic i skleníku Fata Morgana v jejich otevírací době."
     },
     "zh": {
       "tagline": "坡地植物展区与 Fata Morgana 温室",
-      "note": "下公交前先决定走室外区或先去温室。两者开放时段不同，坡地步行要多留时间。",
+      "note": "从 Nádraží Holešovice 搭 234 路可到上方入口。若想从葡萄园一带开始，在 Kovárna 下车，留出上坡时间。",
       "hours": "室外展区和 Fata Morgana 温室使用不同的开放表。3–10 月室外区公布为 09:00–19:00，冬季和夜间展览另列。",
-      "price": "成人标准票现场 180 捷克克朗、网上 150 捷克克朗。特别活动按对应票种。"
+      "price": "成人现场购票 240 捷克克朗，网上购票 210 克朗。常规门票含户外园区与法塔莫尔加纳温室，两处开放时段不同。"
     }
   }
 }

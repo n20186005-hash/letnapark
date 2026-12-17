@@ -169,7 +169,7 @@
     "bus": "Autobus",
     "busDesc": "Při cestě autobusem zadejte do vyhledávače PID jako cíl konkrétní tramvajovou zastávku. Podle názvu parku můžete skončit dole u řeky.",
     "selfDrive": "Auto a parkování",
-    "selfDriveDesc": "Auto je nejslabší varianta: většina ulic na Letné spadá do modrých rezidentských zón s kontrolou ve všední dny. Placené alternativy najdete níže.",
+    "selfDriveDesc": "Před cestou na Letnou ověřte vjezd do garáže nebo zvolte P+R.",
     "walking": "Pěšky",
     "walkingDesc": "Ze Starého Města trvá cesta přes řeku nahoru 20–30 minut, z Malé Strany je to 15–20 minut stoupání.",
     "cycling": "Na kole",
@@ -181,12 +181,12 @@
     "title": "Parkování u Letné",
     "intro": "Parkování je nejčastější praktická otázka této oblasti a upřímná odpověď zní: nespoléhejte na parkování v ulicích.",
     "items": [
-      "Většina ulic na Letné a v Holešovicích patří do rezidentských modrých zón kontrolovaných ve všední dny; pro návštěvníky zbývá jen několik vyznačených míst",
-      "Několik placených parkovišť u stadionu a u Letenského náměstí se zaplní už během slunečných víkendů a při akcích na Letenské pláni",
-      "Rychlejší bývá záchytné parkoviště: nechte auto na P+R Nádraží Veleslavín nebo P+R Nádraží Holešovice a dojeďte metrem A či tramvají",
+      "V modré zóně ověřte značku a v provozní době zaplaťte online. Návštěvníci mohou stát nejvýše tři hodiny.",
+      "Vjezd do Garáží Letná je z Milady Horákové proti ulici U Sparty. Při zápasech ověřte obsazenost.",
+      "Z P+R Letňany jeďte metrem C na Vltavskou a v PID ověřte tramvaj na Letenské náměstí.",
       "V koncertní dny počítejte s uzavírkami a dopravními opatřeními – v okolí pláně tehdy nenajdete místo"
     ],
-    "note": "Záměrně neuvádíme ceny ani časové limity: pravidla zón a tarify město průběžně mění. Ověřte si je na značení u místa nebo v oficiální mapě pražských parkovacích zón."
+    "note": "Před úhradou zkontrolujte cenu i provozní dobu konkrétního úseku."
   },
   "events": {
     "title": "Akce na Letenské pláni",
@@ -309,7 +309,7 @@
       },
       {
         "question": "Kde u Letné zaparkovat?",
-        "answer": "Ulice na Letné jsou převážně rezidentské modré zóny kontrolované ve všední dny, takže na ně nelze spoléhat. Využijte placená parkoviště u stadionu a u Letenského náměstí, jsou-li volná, nebo zaparkujte na P+R Nádraží Veleslavín či P+R Nádraží Holešovice a dokončete cestu metrem nebo tramvají."
+        "answer": "Ověřte Garáže Letná v ulici Milady Horákové nebo jeďte z P+R Letňany metrem C na Vltavskou a přestupte na tramvaj. V ulicích platí místní značení."
       },
       {
         "question": "Co je Metronom a proč tu stojí?",

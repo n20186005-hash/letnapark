@@ -41,10 +41,10 @@ const details: Record<string, Detail> = {
     ['Head to the hall and door named on your event ticket, or turn back towards the stone sculpture museum.', 'Pokračujte ke vstupu uvedenému na vstupence, nebo se vraťte k lapidáriu.', '参加活动按票面找展厅与门号，外观参观结束可折返石雕馆。'],
   ],
   lapidarium: [
-    ['The National Museum keeps original stone sculptures here, including works associated with Charles Bridge and Prague buildings. The galleries let you compare carved faces and drapery at close range.', 'Národní muzeum tu uchovává původní kamenné plastiky, mimo jiné díla spojená s Karlovým mostem a pražskými stavbami. V sálech si lze prohlédnout tváře a drapérie zblízka.', '捷克国家博物馆在这里保存石雕原作，包括来自查理大桥和布拉格建筑的作品。馆内能在近处比较面部和衣褶雕刻。'],
-    ['Start with the museum façade for a clear landmark photo. Inside, follow the gallery’s photography rules.', 'Začněte snímkem průčelí muzea. V sálech dodržujte pravidla fotografování.', '先从展览场空地拍石雕馆正面，馆内再按各展厅的摄影规定取景。'],
-    ['Follow the Výstaviště signs to the museum’s own entrance rather than joining an exhibition queue.', 'Podle značení na Výstavišti jděte k samostatnému vchodu muzea.', '从展览场沿导览标志找石雕馆独立入口，避免走进其他活动的候场队伍。'],
-    ['Finish outside on the exhibition grounds, or save Charles Bridge for a separate walk to compare the setting.', 'Prohlídku zakončete na Výstavišti nebo si na porovnání později projděte Karlův most.', '出来后可绕展览场散步，也可另安排查理大桥，对照石雕原本所在的环境。'],
+    ["The museum preserves stonework from Prague buildings and bridges, where weathering threatened the originals.", "Muzeum chrání kamenické památky z pražských budov a mostů, které venku trpěly povětrnostními vlivy.", "石雕馆保存来自布拉格建筑和桥梁的石刻，让原作免受风雨侵蚀。"],
+    ["Frame the façade from an open path on the exhibition grounds. Keep outside any event barriers.", "Průčelí foťte z přístupné cesty na Výstavišti a zůstaňte před zábranami pořadatelů.", "从展览场开放步道拍摄正面，别跨越活动围栏。"],
+    ["From the Výstaviště stop, check the site plan at the entrance for public paths around the museum.", "Od zastávky Výstaviště dojděte k plánku u vstupu a vyhledejte přístupné cesty kolem muzea.", "在 Výstaviště 下车后，先看展览场入口的平面图，确认馆外哪些路段可以通行。"],
+    ["Continue into Stromovka for the ponds and tree-lined paths.", "Pokračujte do Stromovky k rybníkům a alejím.", "可继续走进斯特罗莫夫卡公园，沿池塘和林荫路散步。"],
   ],
   'sea-world': [
     ['Prague’s aquarium is housed in the Výstaviště complex. Its route takes visitors from large display windows to smaller tanks where habitats and fish can be examined at closer range.', 'Pražské akvárium sídlí v areálu Výstaviště. Prohlídka vede od velkých oken nádrží k menším expozicím, kde si lze ryby a jejich prostředí prohlédnout zblízka.', '布拉格水族馆设在展览场内。展线从大水槽的观景窗转向较小的展缸，适合近距离观察鱼群活动和水下环境。'],
@@ -175,7 +175,7 @@ const details: Record<string, Detail> = {
   'st-agnes-convent': [
     ['Founded in the 13th century by Agnes of Bohemia, the convent preserves an early Gothic setting for the National Gallery’s medieval art. Give the plain stone passages and the painted or carved exhibits separate time.', 'Klášter založila ve 13. století Anežka Česká. Raně gotické prostory dnes doplňuje středověké umění Národní galerie. Věnujte čas kamenným chodbám i malovaným a řezaným dílům.', '圣阿涅丝修道院由波希米亚的阿涅丝于 13 世纪创建。早期哥特式空间如今展示国立美术馆的中世纪馆藏，石砌回廊和绘画雕刻都值得分别停留。'],
     ['Use the courtyard for the exterior and look along the vaults where interior photography is permitted.', 'Na exteriér použijte dvůr a tam, kde je focení dovoleno, se podívejte podél kleneb.', '在院中拍建筑外观，馆内允许摄影的地方可沿拱顶纵向取景。'],
-    ['From Dlouhá třída, take the quieter streets towards U Milosrdných and find the gallery entrance.', 'Od Dlouhé třídy se klidnějšími ulicemi vydejte do U Milosrdných ke vstupu do galerie.', '从 Dlouhá třída 进入较安静的街巷，走到 U Milosrdných 的画廊入口。'],
+    ["From Dlouhá třída head towards Anežská. Visitor entrances are on Anežská and Na Františku. U Milosrdných is the postal address.", "Od zastávky Dlouhá třída zamiřte do Anežské. Vchody jsou z Anežské a z nábřeží Na Františku. U Milosrdných je poštovní adresa.", "从 Dlouhá třída 往 Anežská 走。游客入口在 Anežská 和 Na Františku 两侧，U Milosrdných 是通讯地址。"],
     ['Start with the building plan, then visit the medieval galleries and return towards Josefov on foot.', 'Začněte plánem budovy, projděte středověkou expozici a pěšky pokračujte k Josefovu.', '先看建筑平面，再逛中世纪展厅，离开后可步行去约瑟夫城。'],
   ],
   'prague-zoo': [
@@ -187,7 +187,7 @@ const details: Record<string, Detail> = {
   'troja-chateau': [
     ['The late-17th-century château uses a Baroque garden axis, a sculpted exterior staircase and a large painted hall. The staircase and façade were composed to be seen from the garden together.', 'Zámek z konce 17. století propojuje barokní osu zahrady, venkovní schodiště se sochami a velký malovaný sál. Schodiště i průčelí vystupují nejlépe při pohledu ze zahrady.', '特罗亚宫建于 17 世纪末，以巴洛克园林中轴、雕塑阶梯和壁画大厅为主要看点。从花园看，阶梯与正面立面原本就是一组构图。'],
     ['Stand on the garden axis for the complete façade, then move to one side to frame the stair sculptures without flattening their relief.', 'Na ose zahrady vyfoťte celé průčelí a potom ze strany zachyťte sochy schodiště s větší hloubkou.', '在花园中轴拍正面全景，再移到侧面拍阶梯雕像，保留立体层次。'],
-    ['From Zoologická zahrada bus stop, cross towards the château entrance and check the garden and interior arrangements separately.', 'Od zastávky Zoologická zahrada přejděte ke vstupu do zámku a zvlášť si ověřte přístup do zahrady i dovnitř.', '从 Zoologická zahrada 公交站过街到宫殿入口，分别确认花园与室内参观安排。'],
+    ['From Zoo Praha – Troja bus stop, cross towards the château entrance and check the garden and interior arrangements separately.', 'Od zastávky Zoo Praha – Troja přejděte ke vstupu do zámku a zvlášť si ověřte přístup do zahrady i dovnitř.', '从 Zoo Praha – Troja 公交站过街到宫殿入口，分别确认花园与室内参观安排。'],
     ['Walk up the garden axis to the staircase, visit the hall with the relevant admission and return through the garden.', 'Po ose zahrady dojděte ke schodišti, s příslušnou vstupenkou navštivte sál a vraťte se zahradou.', '沿花园中轴到阶梯，持对应门票看壁画大厅，再经花园折返。'],
   ],
   'prague-botanical-garden': [
