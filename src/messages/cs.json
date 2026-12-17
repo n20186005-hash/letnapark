@@ -32,8 +32,8 @@
     "aboutTitle": "O Letenských sadech (Letná Park)",
     "title": "Objevte Letenské sady",
     "breadcrumb": ["Letenské sady", "Praha 7", "Praha", "Česko"],
-    "equivalenceStatement": "<strong>Letenské sady</strong> – anglicky <strong>Letná Park</strong> – jsou terasovitý park na letenské plošině nad <strong>Vltavou</strong> v <strong>Praze 7</strong>. Západně na ně navazuje otevřená <strong>Letenská pláň</strong>, rovinatá plocha využívaná pro sport, trhy a koncerty pod širým nebem; návštěvníci obvykle vnímají obě části jako jeden celek zvaný Letná.",
-    "description": "Letenské sady leží na hraně letenské plošiny na levém břehu Vltavy a dívají se přes řeku na mosty Starého Města, Petřín a Pražský hrad. Protože park je zhruba 40 metrů nad hladinou, mají jeho terasy onen klasický pražský výhled – bez vstupného, bez výtahu a bez fronty.\n\nSamotná zeleň je síť stinných alejí, otevřených trávníků a promenád: místní piknikují na trávě, běžci využívají rovné cesty po hřbetu a rodiny míří na hřiště u Letenského náměstí. Na východním okraji stojí Letenská pivní zahrada, jejíž terasa sdílí stejné panorama jako vyhlídka.\n\nPlošině dominují dvě stavby. Hanavský pavilon je litinová výstavní budova z roku 1891. Metronom, kinetická socha z roku 1991, stojí na podstavci, který zůstal po Stalinově pomníku zbořeném v roce 1962. Vstup do parku je volný v kteroukoli hodinu, proto je Letná jednou z mála vyhlídek v centru Prahy přístupných i po setmění.",
+    "equivalenceStatement": "<strong>Letenské sady</strong> v Praze 7 najdete v anglických mapách také jako <strong>Letná Park</strong>. Nad Vltavou vedou parkové promenády, naproti stadionu se rozkládá Letenská pláň.",
+    "description": "Z Letenských sadů na levém břehu Vltavy se díváte na Staré Město. U zahradní restaurace na východě vykukují mezi stromy střechy. Od Metronomu vidíte přímo na Čechův most. Dál na západ u Hanavského pavilonu se mosty řadí za sebou.\n\nVstup na veřejné cesty je zdarma. Na krátkou procházku zvolte vstup nejblíž vybrané vyhlídce. Na pláni u Sparty se můžete sejít před cestou k řece.",
     "visitGuide": {
       "title": "Tipy na návštěvu",
       "items": [
@@ -76,7 +76,7 @@
         "coords": "Pražský metronom",
         "walk": "Od zastávky Korunovační za budovou ministerstva vnitra a dál k řece",
         "view": "Pohled přes řeku v ose Čechova mostu",
-        "bestTime": "Modrá hodina, kdy je rameno Metronomu nasvícené"
+        "bestTime": "Za soumraku vynikne obrys kyvadla proti obloze"
       },
       {
         "name": "Terasa Hanavského pavilonu",
@@ -102,12 +102,12 @@
       {
         "id": "history",
         "title": "Historické proměny",
-        "content": "Na Letné bývaly vinice a volná krajina za městskými hradbami; jako veřejná zeleň byla plošina upravena v 19. století. Největší stavbou, která tu kdy stála, byl Stalinův pomník odhalený roku 1955 a odstřelený v roce 1962. V roce 1991 byl na zbylém podstavci vztyčen Metronom sochaře Vratislava Karla Nováka, který měl místo vědomě překrýt něčím pomíjivým. Později se plošina stala i místem velkých shromáždění, včetně demonstrací roku 1989 předcházejících sametové revoluci, a největších koncertů pod širým nebem v Praze."
+        "content": "Park vznikal v 19. století na místě někdejších vinic. Stalinův pomník zde stál od roku 1955 do odstřelu v roce 1962. V listopadu 1989 se na Letenské pláni konala velká shromáždění. V roce 1991 byl na původní podstavec osazen Metronom Vratislava Karla Nováka."
       },
       {
         "id": "architecture",
         "title": "Krajinné rysy",
-        "content": "Letenské sady jsou koncipované k promenádám: stinné aleje vedou po hřbetu plošiny a otevírají se na trávníky a na dlážděnou terasu sledující opěrnou zeď nad řekou. Právě zhruba čtyřicetimetrový rozdíl výšky mezi terasou a hladinou dělá panorama tak působivým – díváte se přes řeku, ne nahoru. Hanavský pavilon, litinová a betonová stavba ze Zemské jubilejní výstavy 1891, stojí na skalním výběžku v jihozápadním rohu parku, pár minut za Metronomem, a je jeho jedinou výraznější historickou stavbou."
+        "content": "Aleje spojují Letenský zámeček s Metronomem a litinovým Hanavským pavilonem z Jubilejní výstavy v roce 1891. Veřejná vyhlídka je před pavilonem. Dovnitř vedou schody."
       },
       {
         "id": "culture",
@@ -117,7 +117,7 @@
       {
         "id": "experience",
         "title": "Základní zážitek",
-        "content": "Nejspolehlivější plán je projít se odpoledne z Letenského náměstí na terasu: projdete park, uvidíte postupně několik úhlů na mosty, zastavíte se u Metronomu a pak si vyberete mezi terasou pivní zahrady a otevřeným okrajem Letenské pláně pro západ slunce. Za pěkného počasí trvá celý okruh asi hodinu; se zastávkou na skleničku snadno zaplní celý večer."
+        "content": "Od zahradní restaurace pokračujte s řekou po levé ruce. U Metronomu se můžete otočit, nebo pokud vám nevadí svahy, pokračovat k pavilonu."
       }
     ]
   },
@@ -138,14 +138,14 @@
     "plusCode": "Plus kód",
     "plusCodeValue": "3CW8+94 Praha 7, Česko",
     "coordinates": "Souřadnice",
-    "coordinatesValue": "50,09599, 14,40576"
+    "coordinatesValue": "50,0959864 / 14,4152831"
   },
   "hours": {
     "title": "Otevírací doba",
     "outdoor": "Park a vyhlídková terasa",
     "outdoorTime": "Otevřeno 24 hodin denně, celoročně a zdarma",
     "beerGarden": "Letenská pivní zahrada",
-    "beerGardenTime": "Sezónně, zhruba od jara do podzimu, obvykle od dopoledne do 23:00. V zimě omezeno nebo zavřeno – ověřte na místě.",
+    "beerGardenTime": "Provoz zahrádky si ověřte u Letenského zámečku pro daný den. Restaurace má vlastní otevírací dobu.",
     "tip": "Terasu lze navštívit i po setmění; osvětlení alejí je slabší, vezměte si na odchod svítilnu."
   },
   "tickets": {
@@ -154,14 +154,14 @@
     "outdoorPrice": "Zdarma, bez vstupného a bez rezervace",
     "beerGarden": "Letenská pivní zahrada",
     "beerGardenPrice": "Vstup zdarma, platí se pouze za objednané občerstvení",
-    "note": "Na celé plošině se neplatí žádné vstupné. Útrata vzniká jen za občerstvení v kioscích nebo v pivní zahradě."
+    "note": "Cesty a veřejné vyhlídky jsou zdarma. Na zahrádku si vezměte hotovost. Muzea, kolotoč a placené akce mají vlastní vstupné."
   },
   "transport": {
     "title": "Jak se sem dostat",
     "airport": "Z letiště",
     "airportDesc": "Z letiště jeďte trolejbusem 59 na Nádraží Veleslavín a metrem A na Hradčanskou. Před výstupem si ověřte navazující tramvaj.",
     "intercity": "Z vlakových stanic",
-    "intercityDesc": "Z Prahy hlavního nádraží jeďte metrem C na Muzeum a přestupte na linku A na Hradčanskou. Tramvají z zastávek na nábřeží se dostanete také směrem na Letenské náměstí – aktuální linku si kvůli pravidelným opravám v centru ověřte v plánovači PID.",
+    "intercityDesc": "Z hlavního nádraží jeďte metrem C na Muzeum a trasou A na Hradčanskou. V PID vyhledejte tramvaj k vybranému vstupu.",
     "metro": "Metro a tramvaj",
     "metroDesc": "Na Hradčanské na trase A přestupte na tramvaj směrem na Spartu a Letenské náměstí. Na tabuli si ověřte, že spoj ve vaší zastávce staví.",
     "tram": "Tramvaj",
@@ -210,35 +210,35 @@
       "Vstup z Badeniho má malé převýšení, asfalt je však místy popraskaný a cesta má příčný sklon.",
       "Cesty jsou místem nezpevněné a po dešti blátivé",
       "Na otevřeném hřbetu fouká i v létě: přibalte vrstvu navíc",
-      "Veřejné toalety jsou u pivní zahrady"
+      "Předem ověřte provoz částečně přístupné toalety Na Baště u bašty sv. Tomáše."
     ]
   },
   "photoSpots": {
     "title": "Kde fotit",
     "spots": [
       {
-        "name": "Hlavní vyhlídka",
-        "desc": "Klasický záběr: vltavské mosty a staroměstské věže, jižněji hrad"
+        "name": "Promenáda nad řekou",
+        "desc": "Mezi stromy hledejte průhledy na Staré Město."
       },
       {
         "name": "Plošina Metronomu",
-        "desc": "Kinetická socha proti horizontu; po setmění lze pohyb paže zvýraznit delším časem"
+        "desc": "Od podstavce zaberte Čechův most v přímé ose."
       },
       {
         "name": "Terasa pivní zahrady",
-        "desc": "Výhled s popředím – užitečné, když je u hlavní zdi plno"
+        "desc": "Stromy a lavičky v popředí doplní střechy za řekou."
       },
       {
         "name": "Hanavský pavilon",
-        "desc": "Litinová architektura jako rám pro zhuštěné městské záběry"
+        "desc": "Z veřejné cesty se podívejte podél oblouku řeky na řadu mostů."
       },
       {
         "name": "Okraj Letenské pláně",
-        "desc": "Široký prázdný obzor nad stadionem – nejlepší místo pro čisté panorama"
+        "desc": "Volná obloha naproti stadionu, dál od vyhlídek na řeku."
       }
     ],
     "tips": "Fotografické tipy",
-    "tipsContent": "Panorama je spíše široké než vertikální: objektiv 24–70 mm pokryje skupinu mostů, krátký teleobjektiv oddělí hrad. Všední dopoledne dává nejčistší vzduch i nejméně lidí. Park leží v kontrolovaném vzdušném prostoru centra – drony se zde nesmí pouštět."
+    "tipsContent": "U pavilonu najděte mosty nejprve v širokém záběru a potom přibližte. Ověřte čas západu slunce a nechte volný průchod."
   },
   "stay": {
     "title": "Kde se ubytovat u Letné",
@@ -254,7 +254,7 @@
       },
       {
         "name": "Staré Město",
-        "desc": "Vše v docházkové vzdálenosti, ale nejrušnější varianta. Dvě tramvajové zastávky nebo 20–30 minut chůze na Letnou."
+        "desc": "Přes Čechův most vystoupáte přímo k Metronomu. Schodům se vyhnete cestou MHD."
       },
       {
         "name": "Podél trasy metra A",
@@ -293,7 +293,7 @@
     "items": [
       {
         "question": "Jaký je rozdíl mezi Letenskými sady, Letnou a Letenskou plání?",
-        "answer": "Letenské sady jsou český název terasovitého parku nad Vltavou, který většina návštěvníků označuje jako Letná Park. Letenská pláň je rozlehlá rovinatá plocha hned západně od nich, využívaná pro sport, trhy a koncerty pod širým nebem. Obě části leží na stejném kopci vedle sebe a obvykle se vnímají jako jedno území zvané Letná."
+        "answer": "Letenské sady jsou park nad řekou, anglicky Letná Park. Letenská pláň je volná plocha proti stadionu u zastávky Sparta. Za výhledy pokračujte do sadů."
       },
       {
         "question": "Je vstup do parku zdarma?",
@@ -443,7 +443,7 @@
   },
   "topics": {
     "title": "Tématické průvodce",
-    "intro": "Čtyřicet průvodců, z nichž každý odpovídá na jednu otázku o Letenských sadech: vyhlídky, doprava, pamětihodnosti, trasy, praktické informace a historie. Vyberte si to, co potřebujete – každá stránka stojí sama a odkazuje na související.",
+    "intro": "Vyberte si průvodce vyhlídkami, dopravou, pěšími trasami, službami nebo historií Letenských sadů.",
     "groups": {
       "viewpoints": "Vyhlídky a fotografie",
       "transport": "Doprava a mapy",

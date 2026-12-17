@@ -84,55 +84,67 @@ export const topicsCs: TopicContentMap = {
     h1: 'Západ slunce v Letenských sadech: kdy přijít a kde stát',
     metaTitle: 'Západ slunce na Letné: Místa, Období a Časy',
     metaDescription: 'Kdy a kde sledovat západ slunce na Letné: jak se slunce pohybuje v průběhu roku, kterou terasu zvolit, co s sebou a jak se po setmění vrátit.',
-    intro: 'Letná je jednou z mála bezplatných vyhlídek v centru Prahy, která zůstává použitelná i po setmění – proto je výchozím místem města pro západ slunce. Háček je v tom, že výhled směřuje na jihovýchod, takže sluno samo je před vámi jen část roku.\n\nVšechno níže je o tom, jak ke správné části hřebene vybrat roční období.',
+    intro: 'Na Letné si vyberte, zda chcete vidět samotný západ slunce, nebo mosty ve večerním světle. S obloukem řeky se mění i směr pohledu. K Hanavskému pavilonu přijďte ještě za světla, ať si prohlédnete cestu.',
     sections: [
       {
         heading: 'Kam slunce zapadá',
-        body: 'Na jaře a na podzim zapadá zhruba na jihozápad, blízko siluety Pražského hradu, takže máte slunce padající za hrad a město před vámi zlátnoucí. Ve vrcholu léta zapadá na severozápad – za vyhlídku – takže v rámečku není žádné slunce, ale město svítí mnohem déle a terasa vydrží teplá do večera. V zimě zapadá brzy a jižně a terasa se po jeho zániku rychně prázdní.',
+        body: 'Kolem rovnodennosti slunce zapadá přibližně na západě, v létě severozápadně a v zimě jihozápadně. Za stromy nebo domy může zmizet dřív. Ze stejného místa se mosty a slunce do záběru vždy nevejdou.',
         list: [
-          'Jaro/podzim: slunce zapadá k hradu – celkově nejlepší',
-          'Léto: slunce za vámi; přijďte na dlouhé světlo a pozdní světla města',
-          'Zima: časný západ, vítr na hřebeni, velmi málo lidí',
+          'Kolem rovnodennosti se z vybrané cesty podívejte na západní obzor.',
+          'V létě sledujte teplé světlo na střechách za řekou.',
+          'V zimě si vyberte cestu zpět ještě za světla.',
         ],
       },
       {
         heading: 'Kdy přijít',
-        body: 'Zeď u pivního zámečku se za jasných víkendů plní zhruba 30–45 minut před západem. Chcete-li prostor, přijďte hodinu předem, nebo zvolte západní okraj Letenské pláně, kde je obzor dost dlouhý na to, aby i pozdní příchozí našli místo. V zimě přijďte dřív, než se vám zdá: světlo na mostech zmizí do dvaceti minut po dotyku slunce s horizontem.',
+        body: 'Zjistěte si čas západu slunce v Praze pro daný den. Na vyhlídku dorazte s předstihem 30 až 45 minut. Na procházku od zahradní restaurace na západ s focením si předtím nechte dalších 60 až 90 minut.',
       },
       {
-        heading: 'Kde stát podle ročního období',
+        heading: 'Co mít v popředí',
         list: [
-          'Jaro a podzim: hlavní zeď nebo terasa pavilonu – slunce i město',
-          'Léto: okraj Letenské pláně, po západu směrem ke světlům města',
-          'Podzimní modré tóny: plošina Metronomu pro nejranější barvy na hradní straně',
-          'Zamračení: přeskočte zeď a jděte přímo na světla mostů',
+          'Řada mostů: veřejná vyhlídka před Hanavským pavilonem.',
+          'Střechy mezi stromy: promenáda u Letenského zámečku.',
+          'Čechův most v přímé ose: cesta u Metronomu.',
+          'Volná obloha u stadionu: Letenská pláň dál od řeky.',
         ],
       },
       {
         heading: 'Návrat po setmění',
-        body: 'Parkové cesty jsou otevřené celou noc, ale osvětlení alejí je spíše střední než silné. Vraťte se po hlavní promenádě k Letenskému náměstí, ne po bočních cestách, a v zimě si vemte svítilnu. Tramvaje z Letenského náměstí jezdí i v noci – před odjezdem si ověřte časy v plánovači PID, zvlášť o víkendech.',
+        body: 'Před setměním ověřte zpáteční spoj v PID. Od pavilonu zamiřte přes Badeniho na Chotkovy sady. Od zámečku se vraťte přes Kostelní a Oveneckou na Letenské náměstí. Mokrá dlažba na svahu může klouzat.',
       },
     ],
     faq: [
       {
         question: 'V kolik hodin je na Letné západ slunce?',
-        answer: 'V Praze se posouvá zhruba o čtyři hodiny za rok, od kolem 16:20 na konci prosince do kolem 20:20 na konci června. Zjistěte čas pro své datum a přijďte o 45–60 minut dřív.',
+        answer: 'Vyhledejte západ slunce pro Prahu na konkrétní den v místním čase. Za stromy může slunce zmizet dříve. Počítejte i s cestou zpět.',
       },
       {
         question: 'Dá se v létě na Letné sledovat západ slunce?',
-        answer: 'Ano, ale v létě slunce zapadá za vyhlídku. Přijďte spíše na dlouhé večerní světlo a rozsvícené město než na slunce samotné.',
+        answer: 'Ano. V létě slunce zapadá na severozápadě, takže při pohledu přes řeku můžete zachytit hlavně odražené světlo.',
       },
       {
         question: 'Je Letná v noci bezpečná?',
-        answer: 'Hlavní promenáda a terasa se po setmění používají a běžně jsou v pořádku. Držte se osvětlených cest, vyhněte se nezpevněným zkratkám a na zdi dávejte běžný pozor na telefony a foťáky.',
+        answer: 'Cestu si projděte za světla. Držte se osvětlených cest, vynechte prudké zkratky a na pozdní návrat si vezměte světlo.',
       },
       {
         question: 'Potřebuji na západ slunce na Letné vstupenku?',
         answer: 'Ne. Park, cesty i všechny vyhlídky jsou zdarma v kteroukoli hodinu.',
       },
+      {
+        question: 'Zapadá slunce vždy za Hradem?',
+        answer: 'Ne. Ověřte datum i směr z konkrétního místa. Stačí popojít a poloha vůči Hradu se změní.',
+      },
+      {
+        question: 'Odkud fotit světla mostů?',
+        answer: 'Přijďte k vyhlídce před Hanavským pavilonem před soumrakem a prohlédněte si svah na zpáteční cestě.',
+      },
     ],
-    related: ['viewpoints', 'photography', 'at-night', 'seasons', 'getting-here'],
-    checked: 'říjen 2026',
+    related: ['viewpoints', 'photography', 'at-night', 'seasons', 'getting-here', 'walking-route'],
+    sources: [
+      { label: 'Čas a směr západu slunce v Praze', url: 'https://www.timeanddate.com/sun/czech-republic/prague' },
+      { label: 'Prague City Tourism – trasa parkem', url: 'https://prague.eu/en/home/information/practical-information/accessible-prague/letna-without-barriers/' },
+    ],
+    checked: 'prosinec 2026',
   },
 
   map: {
@@ -358,7 +370,7 @@ export const topicsCs: TopicContentMap = {
     h1: 'Letenská pláň: k čemu plochá plocha vedle Letenských sad slouží',
     metaTitle: 'Letenská pláň Vysvětlena: Rozdíl od Letenských sad',
     metaDescription: 'Co je Letenská pláň a čím se liší od Letenských sad: rovná otevřená plocha pro sport, trhy a open-air koncerty a jak jsou obě oblasti spojené pěšky.',
-    intro: 'Když hledáte „letenská pláň“, najdete stejný kopec jako u Letenských sad – ale ne stejné místo. Letenské sady jsou terasovitý park podél útesu; Letenská pláň je velká rovná otevřená plocha bezprostředně západně od něj.\n\nVětšina návštěvníků prožívá obojí jako jeden souvislý areál Letná, a přesně proto se jména pletou.',
+    intro: 'Letenská pláň je volná plocha naproti stadionu. Letenské sady jsou park nad řekou. Před výběrem zastávky se domluvte na konkrétním místě srazu.',
     sections: [
       {
         heading: 'Rozdíl v jedné větě',
@@ -369,13 +381,13 @@ export const topicsCs: TopicContentMap = {
         list: [
           'Open-air koncerty a festivaly, většinou v létě',
           'Sezónní trhy a pouťové akce',
-          'Sportovní plochy a skate areál pod Metronomem',
+          'Volná plocha pro sport, směrem k řece je u Metronomu samostatný prostor pro skateboardisty',
           'Každodenní využití: venčení psů, draci, běh, neoficiální fotbal',
         ],
       },
       {
         heading: 'Jak jsou obě propojeny',
-        body: 'Od vyhlídkové zdi jděte západně po levé promenádě a pláň se vám otevře po pravé straně. Terén je rovný, povrch asfalt nebo tráva, takže přechod je snadný oběma směry. Nejbližší zastávka k severnímu okraji pláně je Chotkovy sady (tramvaje 2, 12, 18, 20, 97); metro Hradčanská je z festivalového areálu asi dvanáct minut chůze.',
+        body: 'Od Sparty přejděte na pláň naproti stadionu. Směrem k řece dojdete k cestám za Metronomem. Na samotný podstavec vedou schody nebo velmi strmá rampa.',
       },
       {
         heading: 'Co čekat v akční den',
@@ -385,85 +397,111 @@ export const topicsCs: TopicContentMap = {
     faq: [
       {
         question: 'Je Letenská pláň stejná jako Letný park?',
-        answer: 'Ne. Letenská pláň je rovná otevřená plocha západně od Letenských sad. Leží vedle sebe na stejném kopci a obvykle se navštěvují společně, ale jsou to oddělené oblasti s různým využitím.',
+        answer: 'Sousedí spolu. Pláň leží u stadionu, z promenády v sadech je výhled na řeku.',
       },
       {
         question: 'Proč je Letenská pláň známá?',
-        answer: 'Je to hlavní pražské místo pro venkovní akce – open-air koncerty, festivaly a trhy – a hostila Stalinův pomník, než byl na podstavci instalován Metronom.',
+        answer: 'Konala se tu velká shromáždění včetně demonstrací v listopadu 1989. Na podstavci někdejšího Stalinova pomníku dnes stojí Metronom.',
       },
       {
         question: 'Kde přesně je Letenská pláň?',
-        answer: 'Bezprostředně západně od Letenských sad, na letenské plošině v Praze 7, mezi parkem a strahovskou stranou kopce.',
+        answer: 'V Praze 7 proti stadionu u zastávky Sparta. Za výhledem na řeku pokračujte do Letenských sadů.',
+      },
+      {
+        question: 'Kde vystoupit na sraz u stadionu?',
+        answer: 'Zvolte Spartu a domluvte se na straně ulice.',
+      },
+      {
+        question: 'Kudy z pláně za výhledem na řeku?',
+        answer: 'Jděte k Metronomu a dál k promenádě nad řekou.',
+      },
+      {
+        question: 'Jsou všechny festivalové vstupy u Sparty?',
+        answer: 'Ne. Ověřte bránu na vstupence, zvlášť u akcí poblíž Hanavského pavilonu.',
       },
     ],
-    related: ['metronome', 'events', 'letni-letna', 'skateboarding', 'parking', 'viewpoints'],
+    related: ['metronome', 'events', 'letni-letna', 'skateboarding', 'parking', 'viewpoints', 'map'],
     sources: [
       { label: 'Prague City Tourism – Letná without barriers', url: 'https://prague.eu/en/home/information/practical-information/accessible-prague/letna-without-barriers' },
       { label: 'Letní Letná – praktické informace (areál a zastávky)', url: 'https://letniletna.cz/en/practical-frequently-asked-questions/' },
     ],
-    checked: 'říjen 2026',
+    checked: 'prosinec 2026',
   },
 
   'beer-garden': {
     h1: 'Pivní zahrada na Letné: terasa s pražskou panoramou',
-    metaTitle: 'Pivní Zahrada na Letné: Terasa, Sezóna a Co Čekat',
-    metaDescription: 'Co čekat v pivní zahradě na Letné: kde leží, výhled, sezónní otevírání, objednávka u pultu a poctivé alternativy, když je zavřená nebo plná.',
-    intro: 'Pivní zahrada na Letné je důvod, proč sem mnozí přicházejí večer: velká venkovní terasa kolem Letenského zámečku na východním konci Letenských sad, sdílející stejné jihovýchodové panorama jako vyhlídková zeď.',
+    metaTitle: 'Zahrádka na Letné – tramvaj, platba v hotovosti a výhled',
+    metaDescription: 'Jak dojít od tramvaje k zahradní restauraci u Letenského zámečku, čím zaplatit a kde se projít, když jsou stoly obsazené.',
+    intro: 'Zahradní restaurace je u Letenského zámečku na východě sadů. Mezi stromy zahlédnete střechy za řekou. Za výhledem na několik mostů za sebou pokračujte na západ až za Metronom.',
     sections: [
       {
         heading: 'Kde je a co dostanete',
-        body: 'Zahrada obepíná novorenesanční Letenský zámeček (Letenské sady 341), v jehož přízemí je i restaurace. Sezení je na lavicích pod stromy; výhled vede přes Vltavu na mosty Starého Města. Vstupné se neplatí – u pultu zaplatíte jen to, co si objednáte.',
+        body: 'Do mapy zadejte Letenský zámeček, Letenské sady 341. Venkovní zahrádka a restaurace v přízemí mají odlišný provoz. Po veřejné promenádě se můžete projít i bez objednávky.',
         list: [
-          'Asi pět minut po rovině od Letenského náměstí',
+          'Z Letenského náměstí jděte Oveneckou k muzeím a z Kostelní vystoupejte po krátké dlážděné cestě kolem kolotoče.',
           'Přízemí zámečku je částečně bezbariérové; vyšší patra jen schody',
           'Vedle terasy je dětské hřiště',
         ],
       },
       {
         heading: 'Otevírací doba a sezóna',
-        body: 'Provoz je sezónní a závisí na počasí – hrubě od jara do začátku podzimu, v zimě zkráceno nebo zavřeno. Přesné časy určuje provozovatel a v sezóně se mění, takže jakýkoli zveřejněný seznam považujte za orientační a ověřte si ho na místě u provozovatele nebo podle tabulí.',
+        body: 'Před cestou si ověřte provoz přímo na stránce zahrádky. I v otevřeném parku může být výčep zavřený. Otevírací doba restaurace se nemusí shodovat s provozem zahrádky.',
       },
       {
         heading: 'Praktické tipy',
         list: [
           'Místa s nejlepším výhledem se v teplé víkendy berou první – přijďte před západem',
-          'Karta i hotovost jsou obvyklé, ale u kiosků mějte s sebou hotovost',
+          'Vezměte si hotovost. Podle provozovatele lze na zahrádce platit pouze hotově.',
           'V rušných večerech se stoly sdílejí; je to pivní zahrada, ne restaurace',
           'Odpad odevzdejte do popelnic – trávníky jsou obývákem okolí',
         ],
       },
       {
         heading: 'Alternativy v okolí',
-        body: 'Když je zahrada zavřená nebo plná, občerstvení Na Baště poblíž bašty sv. Tomáše má dál v parku venkovní terasu a kiosky podél promenády pokryjí kávu a svačinu. Vyhlídková zeď je pro každého, kdo si chce jen usednout na trávu s vlastním pitím.',
+        body: 'Pokud je plno, vydejte se po veřejné cestě s řekou po levé ruce. U Metronomu uvidíte Čechův most, od Hanavského pavilonu řadu mostů. Závěr cesty k pavilonu je prudký.',
       },
     ],
     faq: [
       {
         question: 'Kde je pivní zahrada na Letné?',
-        answer: 'Kolem Letenského zámečku (Letenské sady 341) na východním konci Letenských sad, asi pět minut od zastávky Letenské náměstí.',
+        answer: 'U Letenského zámečku ve východní části sadů. Od tramvaje na Letenském náměstí jděte Oveneckou k muzeím.',
       },
       {
         question: 'Je pivní zahrada na Letné v zimě otevřená?',
-        answer: 'Obvykle ne, nebo s velmi omezenou dobou. Terasa je sezónní; v chladných měsících se před cestou obraťte na provozovatele.',
+        answer: 'Pro konkrétní den se informujte u provozovatele. I ze sousední veřejné cesty je výhled na řeku, pokud má výčep zavřeno.',
       },
       {
         question: 'Stojí vstup do pivní zahrady na Letné něco?',
         answer: 'Ne. Vstup je zdarma a platíte jen za to, co si u pultu objednáte.',
       },
+      {
+        question: 'Mohu na zahrádce platit kartou?',
+        answer: 'Provozovatel uvádí na zahrádce pouze hotovost. Připravte si ji předem.',
+      },
+      {
+        question: 'Uvidím řeku i bez místa u stolu?',
+        answer: 'Ano. Z veřejné promenády vedle zahrádky se podívejte mezi stromy.',
+      },
+      {
+        question: 'Jak se vyhnout svahu u kolotoče?',
+        answer: 'Vstupte od Korunovační za ministerstvem a k zámečku pokračujte středem parku.',
+      },
     ],
-    related: ['viewpoints', 'sunset', 'letensky-chateau', 'opening-hours-fees', 'facilities'],
+    related: ['viewpoints', 'sunset', 'letensky-chateau', 'opening-hours-fees', 'facilities', 'getting-here', 'accessibility'],
     sources: [
+      { label: 'Letenský zámeček – zahrádky', url: 'https://www.letenskyzamecek.cz/en/zahradky' },
+      { label: 'Přes bariéry – přístup do sadů', url: 'https://www.presbariery.cz/cz/parky/item/9966-letenske-sady' },
       { label: 'Letenský zámeček – stránky provozovatele', url: 'https://www.letenskyzamecek.cz/' },
       { label: 'Prague City Tourism – Letná without barriers', url: 'https://prague.eu/en/home/information/practical-information/accessible-prague/letna-without-barriers' },
     ],
-    checked: 'říjen 2026',
+    checked: 'prosinec 2026',
   },
 
   metronome: {
     h1: 'Pražský Metronom na Letné: historie a současnost',
     metaTitle: 'Metronom v Praze (Letná): Historie, Rozměry a Návštěva',
     metaDescription: 'Metronom v Letenských sadech: kinetická plastika z roku 1991 na podstavci Stalinova pomníku, její rozměry, skate areál pod ní a jak se na plošinu dostat.',
-    intro: 'Metronom je největší stavbou, jaká kdy na letenském hřebeni stála – a postavil se, aby nahradil ještě větší. Stojí na betonovém podstavci Stalinova pomníka zbořeného v roce 1962 a dnes je to jedna z nejznámějších bezplatných vyhlídek i skate spotů Prahy.',
+    intro: 'Pražský metronom stojí nad Čechovým mostem na podstavci někdejšího Stalinova pomníku. Z parkové cesty se díváte přímo v ose mostu. Ke kyvadlu vás čeká ještě výstup.',
     sections: [
       {
         heading: 'Co to je',
@@ -476,10 +514,10 @@ export const topicsCs: TopicContentMap = {
       {
         heading: 'Návštěva plošiny',
         list: [
-          'Nahoru vedou ze všech stran schody nebo velmi strmé rampy – plošina není bezbariérová',
+          'Od řeky u Čechova mostu vede dlouhé schodiště. Od Korunovační se do sadů dostanete po rovině za budovou ministerstva vnitra.',
           'Prostor pod ní je fungující skate spot, takže počítejte s deskami, koly a diváky',
-          'Výhled vede na jihozápad podél zatáčky řeky k siluetě Pražského hradu',
-          'Nejlepší světlo je v modré hodině, kdy je kyvné rameno nasvícené',
+          'Na podstavec vedou schody nebo velmi strmá rampa. Obejdete ho zezadu po cestě na straně Letenské pláně.',
+          'Za řadou mostů pokračujte na západ k Hanavskému pavilonu. U vyhlídky se sklon cesty zvětšuje.',
         ],
       },
       {
@@ -500,20 +538,33 @@ export const topicsCs: TopicContentMap = {
         question: 'Dá se vystoupit na plošinu Metronomu?',
         answer: 'Ano, ale nahoru vedou ze všech stran schody nebo velmi strmé rampy, takže pro invalidní vozík či kočárek není vhodná. Vyhlídku pod ní lze sledovat volně.',
       },
+      {
+        question: 'Který most je přímo pod Metronomem?',
+        answer: 'Čechův most. Schodiště spojuje nábřeží s parkem nad mostem.',
+      },
+      {
+        question: 'Jak se vyhnu schodům od nábřeží?',
+        answer: 'Začněte nahoře na Korunovační a jděte asfaltovou cestou za ministerstvem do sadů.',
+      },
+      {
+        question: 'Kudy odtud k pavilonu?',
+        answer: 'Na západ s řekou vlevo. Před vyhlídkou počítejte s prudším svahem.',
+      },
     ],
-    related: ['stalin-monument', 'viewpoints', 'skateboarding', 'history', 'sunset'],
+    related: ['stalin-monument', 'viewpoints', 'skateboarding', 'history', 'sunset', 'accessibility', 'map'],
     sources: [
+      { label: 'Přes bariéry – přístup do sadů', url: 'https://www.presbariery.cz/cz/parky/item/9966-letenske-sady' },
       { label: 'Prague City Tourism – Letná without barriers', url: 'https://prague.eu/en/home/information/practical-information/accessible-prague/letna-without-barriers' },
       { label: 'Prague City Tourism – Letná', url: 'https://prague.eu/en' },
     ],
-    checked: 'říjen 2026',
+    checked: 'prosinec 2026',
   },
 
   'hanavsky-pavilion': {
     h1: 'Hanavský pavilon: litinový vyhled na Letné',
     metaTitle: 'Hanavský Pavilon (Letná): Historie, Terasa a Přístup',
     metaDescription: 'Hanavský pavilon v Letenských sadech: litinová výstavní hala z roku 1891, terasa před ní, jak strmé jsou přístupy a jaké očekávat přístupnosti.',
-    intro: 'Hanavský pavilon je jedinou významnější historickou stavbou uvnitř Letenských sad – litinová a betonová výstavní hala z roku 1891, stojící na skalním výběžku v jihozápadním rohu parku, s malou terasou, kterou Prague City Tourism řadí k nejkrásnějším výhledům z letenské strany.',
+    intro: 'Hanavský pavilon stojí západně od Metronomu. Z veřejné vyhlídky před ním se otevírá pohled na oblouk Vltavy s několika mosty za sebou. Kvůli fotografii nemusíte dovnitř.',
     sections: [
       {
         heading: 'Stavba',
@@ -521,13 +572,13 @@ export const topicsCs: TopicContentMap = {
       },
       {
         heading: 'Terasa',
-        body: 'Malá terasa před pavilonem hledí na Staré Město a část Malé Strany. Stromy ji rámují z obou stran, což z ní dělá nejlepší místo na plošině pro komprimované teleobjektivové snímky města – a jedno z nejtišších, protože většina návštěvníků zastaví u hlavní zdi.',
+        body: 'Dívejte se podél řeky. V širším záběru najděte mosty mezi stromy a pak výřez zužte. Pro pohled přímo v ose Čechova mostu jděte na východ k Metronomu.',
       },
       {
         heading: 'Přístup a stoupání',
         list: [
-          'Od Metronomu: dlážděná cesta se zhruba dvojnásobným stoupáním než od muzejského přístupu',
-          'Od muzejní strany: asi stometrová dlážděná chodník stoupající zhruba o šest procent',
+          'Cesta od Metronomu je strmější, má téměř dvojnásobný sklon oproti přístupu z druhé strany.',
+          'Od zastávky Chotkovy sady vstupte z Badeniho ulice. Zpočátku je převýšení malé, ale asfalt je popraskaný a má příčný sklon. I mírnější přístup u pavilonu má sklon kolem 6 %.',
           'K pavilonu samému vedou schody; terasa před ním je dosažitelná z chodníku',
         ],
       },
@@ -547,82 +598,111 @@ export const topicsCs: TopicContentMap = {
       },
       {
         question: 'Je Hanavský pavilon bezbariérový?',
-        answer: 'Dlouhá chodníková cesta od muzejní strany stoupá asi o šest procent a je dlážděná, ale k pavilonu samému vedou schody. Přístup od Metronomu je zhruba dvakrát strmější.',
+        answer: 'Do budovy vedou schody a i k venkovní vyhlídce vede svah. Pokud jsou prudší úseky překážkou, zvolte promenádu od Korunovační a před pavilonem se vraťte.',
+      },
+      {
+        question: 'Jaký název zadat do mapy?',
+        answer: 'Hledejte Hanavský pavilon v Praze 7. Vyhlídka na mosty je před budovou.',
+      },
+      {
+        question: 'Která zastávka se hodí pro přístup od západu?',
+        answer: 'Vystupte na Chotkových sadech a vstupte z Badeniho ulice. Zpáteční spoj ověřte zvlášť.',
+      },
+      {
+        question: 'Dojdu odtud k zahradní restauraci u zámečku?',
+        answer: 'Ano. Jděte na východ kolem Metronomu s řekou vpravo. Počítejte se svahem u pavilonu.',
       },
     ],
-    related: ['viewpoints', 'photography', 'metronome', 'accessibility', 'history'],
+    related: ['viewpoints', 'photography', 'metronome', 'accessibility', 'history', 'map'],
     sources: [
+      { label: 'Přes bariéry – přístup do sadů', url: 'https://www.presbariery.cz/cz/parky/item/9966-letenske-sady' },
       { label: 'Prague City Tourism – Letná without barriers', url: 'https://prague.eu/en/home/information/practical-information/accessible-prague/letna-without-barriers' },
       { label: 'Prague City Tourism – Hanavský Pavilion', url: 'https://prague.eu/en/objevujte/hanavsky-pavilion-hanavsky-pavilion/' },
     ],
-    checked: 'říjen 2026',
+    checked: 'prosinec 2026',
   },
 
   'walking-route': {
-    h1: 'Pěší trasa po Letné: jeden okruh, 3 km, 60–90 minut',
-    metaTitle: 'Pěší Trasa po Letné: 3 km Okruh s Vzdálenostmi',
-    metaDescription: 'Kompletní pěší trasa po Letenských sadech: start na Letenském náměstí, vyhlídková zeď, Metronom, Hanavský pavilon a pivní zahrada, se vzdálenostmi, stoupáním a zkrácenou variantou.',
-    intro: 'Toto je okruh, který funguje pro skoro všechny: přijďte tramvají, přejděte park na vyhlídku, projděte hřeben ke Metronomu, vraťte se kolem pavilonu a zakončete v pivní zahradě. Je to zhruba tři kilometry po parkových cestách a 60–90 minut chůze.\n\nTrasa je převážně rovná. Jediné opravdové stoupání přichází, když začnete u metra Hradčanská místo tramvaje.',
+    h1: 'Procházka Letnou od zámečku k vyhlídce na mosty',
+    metaTitle: 'Pěšky Letnou – zámeček, Metronom a vyhlídka na mosty',
+    metaDescription: 'Od Letenského zámečku na západ k Hanavskému pavilonu za 60 až 90 minut se zastávkami. Kratší procházku můžete otočit u Metronomu.',
+    intro: 'Od zahradní restaurace jděte k pavilonu s Vltavou po levé ruce. Můžete skončit u zastávky Chotkovy sady nebo se vrátit stejnou cestou. Vyberte si návrat předem, zvlášť pokud se chcete vyhnout prudkým svahům.',
     sections: [
       {
         heading: 'Trasa krok za krokem',
         list: [
-          'Start: tramvajová zastávka Letenské náměstí – vstup hlavní alejí (0 min)',
-          'Přechod Letenskými sady na vyhlídkovou terasu nad opěrnou zdí (5 min, rovina)',
-          'Po hřebeni západně a dolů k plošině Metronomu (10 min)',
-          'Návrat spodní cestou kolem Hanavského pavilonu a jeho terasy (5 min)',
-          'Zastávka na terase pivní zahrady kolem Letenského zámečku (10 min)',
-          'Přechod na Letenskou pláň kvůli širokému otevřenému obzoru (5 min)',
-          'Poslední půlhodinu před západem zpátky na vyhlídkové zdi',
-          'Cíl: sestoupení do Malé Strany nebo zpátky k tramvaji',
+          'Vystupte na Letenském náměstí a jděte Oveneckou k muzeím.',
+          'Přejděte Kostelní a vystoupejte krátkým dlážděným svahem u kolotoče.',
+          'U Letenského zámečku se od zahrádky podívejte mezi stromy přes řeku.',
+          'Po horní promenádě pokračujte na západ k Metronomu nad Čechovým mostem.',
+          'Strmou rampu a schody obejděte za podstavcem ze strany pláně.',
+          'Pokračujte na západ k Hanavskému pavilonu. Před posledním úsekem zvažte sklon cesty.',
+          'Z veřejné cesty před pavilonem se podívejte podél řeky na řadu mostů.',
+          'Přes Badeniho dojděte k tramvaji na Chotkovy sady, nebo se vraťte s řekou po pravé ruce.',
         ],
       },
       {
-        heading: 'Vzdálenosti, čas a náročnost',
-        body: 'Asi tři kilometry parkových cest, téměř vše zpevněné, s kumulativním stoupáním do padesáti metrů, když přijedete tramvají. Když se nezastavujete, dejte 60 minut, s drinkem 90 a se čekáním na západ slunce klidně celý večer. Hřeben je exponovaný a větrný – i v létě si vemte vrstvu oblečení.',
+        heading: 'Čas a náročnost',
+        body: 'Od zahradní restaurace k pavilonu si s focením nechte 60 až 90 minut. Připočtěte příchod od tramvaje, cestu zpět a případnou návštěvu muzea.',
       },
       {
         heading: 'Zkrácené varianty',
         list: [
-          '30 minut: tramvají na Letenské náměstí, rovnou na vyhlídkovou zeď a zpět',
-          '60 minut: výše uvedený okruh bez prodloužení na Letenskou pláň',
+          'Jedna vyhlídka: k pavilonu vstupte z Badeniho a počítejte se závěrečným svahem.',
+          'Krátká procházka: u Metronomu se před prudším úsekem k pavilonu vraťte.',
           'Půl dne: přidejte Národní technické muzeum na Kostelní ulici a kolotoč',
         ],
       },
       {
         heading: 'Povrchy a počasí',
-        body: 'Hlavní promenády jsou z asfaltu nebo mozaikové dlažby; některé boční cesty jsou nezpevněné a po dešti zablácené. Celá trasa se dá používat i v zimě, ale exponované úseky jsou chladné a světla ubývá brzy – naplánujte odchod z hřebene před soumrakem.',
+        body: 'Hlavní cesty mají asfaltový povrch nebo mozaikovou dlažbu. Po dešti pozor na kluzkou dlažbu ve svahu z Kostelní a na rozblácené zkratky. Před sestupem k řece zkontrolujte stav cesty.',
       },
     ],
     faq: [
       {
         question: 'Jak dlouhá je pěší trasa po Letné?',
-        answer: 'Asi tři kilometry po parkových cestách, včetně zastávek 60–90 minut.',
+        answer: 'Na cestu jedním směrem se zastávkami si nechte 60 až 90 minut. Návrat pěšky zabere další čas.',
       },
       {
         question: 'Je chůze po Letné náročná?',
-        answer: 'Ne. Pokud přijedete tramvají na Letenské náměstí, je okruh převážně rovný a zpevněný. Jen plošina Metronomu a pavilon zahrnují schody nebo strmé rampy.',
+        answer: 'Prostřední část je mírnější. Počítejte se stoupáním u muzeí a prudší cestou od Metronomu k pavilonu.',
       },
       {
         question: 'Dá se Letná projet s kočárkem?',
-        answer: 'Ano, po hlavní promenádě z Letenského náměstí. Plošina Metronomu a některé boční cesty jsou nevhodné – vraťte se spodní trasou.',
+        answer: 'Začněte na Korunovační a jděte po rovné asfaltové cestě za ministerstvem vnitra. Projděte část hlavní promenády a vraťte se stejnou cestou.',
+      },
+      {
+        question: 'Kde začít procházku nad řekou?',
+        answer: 'Jako první bod zadejte Letenský zámeček. Na západ půjdete s řekou po levé ruce.',
+      },
+      {
+        question: 'Musím vystoupat na podstavec?',
+        answer: 'Ne. Obejděte ho ze strany pláně a pokračujte na západ.',
+      },
+      {
+        question: 'Kde skončit bez návratu stejnou cestou?',
+        answer: 'Od pavilonu vyjděte do Badeniho ulice a ověřte tramvaje ze zastávky Chotkovy sady.',
       },
     ],
-    related: ['map', 'running', 'accessibility', 'half-day-itinerary', 'to-prague-castle', 'to-stromovka'],
-    checked: 'říjen 2026',
+    related: ['map', 'running', 'accessibility', 'half-day-itinerary', 'to-prague-castle', 'to-stromovka', 'viewpoints'],
+    sources: [
+      { label: 'Přes bariéry – přístup do sadů', url: 'https://www.presbariery.cz/cz/parky/item/9966-letenske-sady' },
+      { label: 'Prague City Tourism – trasa parkem', url: 'https://prague.eu/en/home/information/practical-information/accessible-prague/letna-without-barriers/' },
+    ],
+    checked: 'prosinec 2026',
   },
 
   'from-old-town': {
     h1: 'Ze Starého Města do Letenských sad pěšky',
     metaTitle: 'Staré Město na Letnou: Pěší Trasa a Doprava',
     metaDescription: 'Jak se dostat z pražského Starého Města na Letnou: pěší trasa přes řeku a nahoru, jak dlouho trvá a rychlejší alternativy tramvají a metrem.',
-    intro: 'Letná leží na levém břehu severně od Starého Města, takže cesta tam znamená přechod Vltavy a výstup asi čtyřiceti metrů. Pěšky je to opravdu příjemných 20–30 minut s výhledem na řeku po celé cestě – a jediný přístup, který ukáže, proč park je právě tam.',
+    intro: 'Ze Staroměstského náměstí vede přímá cesta k Metronomu přes Čechův most a dlouhé schodiště. Pro pohodlnější vstup jeďte MHD nahoru na Letnou.',
     sections: [
       {
         heading: 'Pěší trasa',
-        body: 'Vydejte se ze Starého Města k řece a přejděte po jednom z centrálních mostů – Karlův most je jasná volba, pokud už jste poblíž. Na druhém břehu pokračujte Malou Stranou směrem k hradní straně a pak stoupejte severovýchodně nahoru na plošinu. Poslední výstup ulicemi pod Letnou je spíš setrvačný než strmý a vyjdete u pivní zahrady na východním konci parku.',
+        body: 'Ze Staroměstského náměstí jděte Pařížskou přes Čechův most. Schody přímo před vámi vedou k Metronomu. Nahoře jděte na západ k Hanavskému pavilonu nebo na východ k zahradní restauraci.',
         list: [
-          'Vzdálenost: zhruba 2,5 km',
+          'Začátek: Staroměstské náměstí, dále Pařížskou',
           'Čas: 20–30 minut běžným tempem, se zastávkami víc',
           'Výstup: asi 40 m od hladiny na terasu',
           'Povrch: městské ulice a schody – pohodlná obuv, ne podpatky',
@@ -630,37 +710,50 @@ export const topicsCs: TopicContentMap = {
       },
       {
         heading: 'Dopravní alternativy',
-        body: 'Pokud nechcete chodit, jeďte metrem linky A ze Staroměstské nebo Můstku na Hradčanskou či Malostranskou a pojďte nahoru, nebo tramvají na Letenské náměstí. Aktuální trasu si v den cesty ověřte v plánovači PID – zastávky ve Starém Městě se kvůli opravám často mění.',
+        body: 'Ze Staroměstské nebo Můstku jeďte metrem A na Hradčanskou. V PID vyhledejte tramvaj směrem na Spartu a Korunovační, vyhnete se schodům od řeky.',
       },
       {
         heading: 'Načasování chůze',
-        body: 'Nejlepší verzí této chůze je pozdní odpoledne: přejděte most, dokud je ještě dobré světlo, vystoupejte ve stínu ulic a na terasu přijďte na poslední hodinu před západem. V zimě vyjděte dřív – světlo zmizí, ještě když stoupáte.',
+        body: 'Schody projděte pokud možno za světla. Před západem slunce se rozhodněte, zda zůstat u Metronomu, nebo pokračovat na západ k vyhlídce na mosty.',
       },
       {
         heading: 'Spojení s hradem',
-        body: 'Chůze Malou Stranou vás přivede na hradní stranu kopce, takže se do stejného odpoledne snadno přidají Pražský hrad nebo hradní zahrady. Pokud chcete pokračovat pěšky tímto směrem, podívejte se na samostatný průvodce spojením Letna–hrad.',
+        body: 'Pražský hrad i Letná jsou na stejném břehu. Ze západní části sadů pokračujte po lávce k Chotkovým sadům, Vltavu znovu přecházet nemusíte.',
       },
     ],
     faq: [
       {
-        question: 'Jak daleko je ze Starého Města na Letnou?',
-        answer: 'Asi 2,5 kilometru – 20–30 minut chůze přes řeku a nahoru na plošinu.',
+        question: 'Kolik času si nechat ze Staroměstského náměstí?',
+        answer: 'Ze Staroměstského náměstí přes Čechův most počítejte zhruba s 20 až 30 minutami, se zastávkami či pomalejším výstupem déle.',
       },
       {
-        question: 'Jaká je nejrychlejší cesta ze Starého Města na Letnou?',
-        answer: 'Metro linky A ze Staroměstské nebo Můstku na Hradčanskou a pak deset minut nahoru; nebo tramvají na Letenské náměstí.',
+        question: 'Jak spojit metro a tramvaj ze Starého Města?',
+        answer: 'Jeďte metrem A na Hradčanskou, pak tramvají na Korunovační pro střed sadů nebo na Letenské náměstí k muzeím.',
       },
       {
         question: 'Dá se z Karlova mostu dojít na Letnou?',
         answer: 'Ano. Přejděte Karlův most, pokračujte Malou Stranou a stoupejte severovýchodně na plošinu – dejte tomu asi 30 minut.',
       },
+      {
+        question: 'Který most vede ke schodům?',
+        answer: 'Z Pařížské přejděte Čechův most ke schodům pod Metronomem.',
+      },
+      {
+        question: 'Kam nahoře za výhledem na více mostů?',
+        answer: 'Jděte na západ k Hanavskému pavilonu. Před vyhlídkou je svah.',
+      },
+      {
+        question: 'Mohu se vrátit bez sestupu po schodech?',
+        answer: 'Ano. Vyhledejte spoj z Korunovační zpět do centra.',
+      },
     ],
     related: ['getting-here', 'lesser-town-walk', 'to-prague-castle', 'walking-route', 'map'],
     sources: [
-      { label: 'PID – plánovač jízd', url: 'https://pid.cz/en/travel-information/pid-mobile-app/' },
+      { label: 'Prague City Tourism – Chotkovy sady', url: 'https://prague.eu/en/objevujte/chotek-gardens-chotkovy-sady/' },
+      { label: 'PID – plánovač jízd', url: 'https://pid.cz/en/' },
       { label: 'Prague City Tourism – Karlův most', url: 'https://prague.eu/cs/objekt/mista/93/karluv-most' },
     ],
-    checked: 'říjen 2026',
+    checked: 'prosinec 2026',
   },
 
   accessibility: {
@@ -744,7 +837,7 @@ export const topicsCs: TopicContentMap = {
   'opening-hours-fees': {
     h1: 'Otevírací doba a vstupné na Letně, rozdělené podle zařízení',
     metaTitle: 'Otevírací Doba a Vstupné na Letně (2026)',
-    metaDescription: 'Co je na Letně zdarma a co ne: park a vyhlídky jsou otevřené 24 hodin zdarma, pivní zahrada, kolotoč a muzea mají vlastní časy a jízdné.',
+    metaDescription: 'Veřejné cesty a vyhlídky jsou zdarma. Provoz zahrádky, muzeí a kolotoče ověřte zvlášť.',
     intro: 'Letná není jedno místo s jednou otevírací dobou a pochopit to před návštěvou je nejužitečnější. Park se nikdy nezavírá a nikdy nic nestojí; věci na něm a kolem něj mají každý svého provozovatele, časy a ceny.',
     sections: [
       {
@@ -754,7 +847,7 @@ export const topicsCs: TopicContentMap = {
       {
         heading: 'Věci, které časy a ceny mají',
         list: [
-          'Pivní zahrada na Letné – sezónní terasa, bez vstupného, platíte za objednávku',
+          'Zahrádka u Letenského zámečku: za objednávku zaplatíte hotově. Provoz si ověřte u obsluhy.',
           'Letenský kolotoč – provoz v sezóně (2026: 1. 5. až 28. 9.) v pátek, sobotu, neděli a svátky; jedna jízda 120 Kč, lístky jen na místě',
           'Národní technické muzeum – za vstupné, obvykle zavřeno v pondělí; aktuální časy na ntm.cz',
           'Národní zemědělské muzeum – za vstupné, viz nzm.cz',
@@ -777,7 +870,7 @@ export const topicsCs: TopicContentMap = {
       },
       {
         question: 'Je Letná zdarma?',
-        answer: 'Vstup do parku ano. Platíte jen za to, co spotřebujete – pivní zahrada, kolotoč, muzea a akce jsou samostatné placená zařízení.',
+        answer: 'Veřejná promenáda je zdarma. Na zahrádce platíte za objednávku. Ceny kolotoče, muzeí a akcí ověřte zvlášť.',
       },
       {
         question: 'Kdy je Letenský kolotoč v provozu?',
@@ -785,15 +878,24 @@ export const topicsCs: TopicContentMap = {
       },
       {
         question: 'Je na Letně v noci něco otevřeno?',
-        answer: 'Park ano a terasa je oblíbené noční místo. Pivní zahrada, kolotoč a muzea jsou denní zařízení.',
+        answer: 'Ano, venkovní cesty zůstávají otevřené. Ověřte zpáteční spoj a nespoléhejte se na pozdní občerstvení.',
+      },
+      {
+        question: 'Bere zahrádka karty?',
+        answer: 'Provozovatel zahrádky uvádí platbu pouze v hotovosti.',
+      },
+      {
+        question: 'Může akce ovlivnit přístup?',
+        answer: 'Ano. U oplocených částí pláně sledujte vyznačené obchůzky.',
       },
     ],
-    related: ['beer-garden', 'letna-carousel', 'national-technical-museum', 'facilities', 'events'],
+    related: ['beer-garden', 'letna-carousel', 'national-technical-museum', 'facilities', 'events', 'getting-here'],
     sources: [
+      { label: 'Letenský zámeček – zahrádky', url: 'https://www.letenskyzamecek.cz/en/zahradky' },
       { label: 'NTM – Letenský kolotoč (časy a jízdné)', url: 'https://www.ntm.cz/en/for-visitors/admission/the-letna-carousel' },
       { label: 'NTM – otevírací doba', url: 'https://www.ntm.cz/' },
     ],
-    checked: 'říjen 2026',
+    checked: 'prosinec 2026',
   },
 
   facilities: {
@@ -853,20 +955,20 @@ export const topicsCs: TopicContentMap = {
     h1: 'Letná s dětmi: hřiště, kočárky a tempo',
     metaTitle: 'Letná s Dětmi: Hřiště, Kočárky a Tipy',
     metaDescription: 'Návštěva Letenských sad s dětmi: dvě hřiště, trasa vhodná pro kočárek, kolotoč, toalety a jak rozvrhnout rodinné odpoledne.',
-    intro: 'Letná s dětmi funguje, protože je otevřená, na správných místech rovná a zdarma. Klíč je použít východní konec parku – hřiště, terasu pivní zahrady a kolotoč – a s kočárkem přeskočit plošinu Metronomu.',
+    intro: 'S dětmi si vyberte mezi kolotočem u muzeí a mírnější cestou do středu sadů od Korunovační. S kočárkem můžete vynechat výstup k Metronomu.',
     sections: [
       {
-        heading: 'Rodinný okruh',
-        body: 'Přijeďte tramvají na Letenské náměstí, jděte na hřiště u bašty sv. Tomáše na první vypumpování energie, pokračujte k pivní zahradě kolem Letenského zámečku na drink a druhé hřiště a pak vyjděte na otevřenou trávu Letenské pláně pro běhání. Celý tento okruh je rovný a zpevněný.',
+        heading: 'Procházka se dvěma hřišti na výběr',
+        body: 'Ke kolotoči a hřišti u zámečku jděte přes Oveneckou a Kostelní. S kočárkem zvažte vstup od Korunovační a krátkou procházku ke hřišti u občerstvení Na Baště.',
         list: [
-          'Vzdálenost: asi 2 km při celém okruhu',
-          'Povrch: asfalt a mozaiková dlažba, na této trase žádné schody',
+          'Před odpoledním spánkem si vyberte jen jedno hřiště.',
+          'Na nerovné dlažbě a ve svazích počítejte s časovou rezervou.',
           'Toalety: v Na Baště (částečně bezbariérové) a v restauraci zámečku',
         ],
       },
       {
         heading: 'S kočárkem ano i ne',
-        body: 'Promenáda z Letenského náměstí na vyhlídkovou zeď je bez schodů a rovná, takže pro kočárky i invalidní vozíky je v pořádku. Plošina Metronomu zahrnuje ze všech stran schody nebo velmi strmé rampy a některé boční cesty jsou nezpevněné a po dešti zablácené. Když tlačíte, vraťte se spodní trasou.',
+        body: 'Z Korunovační vede rovná asfaltová cesta za ministerstvem vnitra. Vstup z Kostelní u muzeí má krátké prudké stoupání. Schody a rampu obejděte za podstavcem Metronomu.',
       },
       {
         heading: 'Kolotoč',
@@ -885,23 +987,36 @@ export const topicsCs: TopicContentMap = {
     faq: [
       {
         question: 'Jsou Letenské sady dobré pro děti?',
-        answer: 'Ano. Dvě hřiště, otevřená tráva pro běhání, sezónní kolotoč a rovná zpevněná trasa od zastávky Letenské náměstí.',
+        answer: 'Ano. U zámečku spojíte hřiště s kolotočem, od středních cest můžete zamířit ke hřišti u občerstvení Na Baště.',
       },
       {
         question: 'Můžu s kočárkem na letenskou vyhlídku?',
-        answer: 'Ano, z Letenského náměstí je trasa bez schodů. Vyhněte se plošině Metronomu, kam vedou ze všech stran schody nebo strmé rampy.',
+        answer: 'Z Korunovační se držte hlavních cest a před prudkým úsekem k pavilonu se vraťte. Na podstavec Metronomu nemusíte.',
       },
       {
         question: 'Kdy je Letenský kolotoč v provozu?',
         answer: 'V sezóně 2026 od 1. 5. do 28. 9., v pátek, sobotu, neděli a svátky; 120 Kč za jízdu, zaplacení na místě.',
       },
+      {
+        question: 'Které hřiště spojit s kolotočem?',
+        answer: 'Zvolte hřiště u Letenského zámečku na východě.',
+      },
+      {
+        question: 'Kde si naplánovat zastávku na toaletu?',
+        answer: 'Ověřte provoz toalety Na Baště u bašty sv. Tomáše.',
+      },
+      {
+        question: 'Mohou děti sledovat skateboardisty z cesty?',
+        answer: 'S dětmi zůstaňte na kraji mimo rozjezd a dopad.',
+      },
     ],
     related: ['facilities', 'accessibility', 'letna-carousel', 'picnic', 'map'],
     sources: [
+      { label: 'Přes bariéry – přístup do sadů', url: 'https://www.presbariery.cz/cz/parky/item/9966-letenske-sady' },
       { label: 'NTM – Letenský kolotoč', url: 'https://www.ntm.cz/en/for-visitors/admission/the-letna-carousel' },
       { label: 'Prague City Tourism – Letná without barriers', url: 'https://prague.eu/en/home/information/practical-information/accessible-prague/letna-without-barriers' },
     ],
-    checked: 'říjen 2026',
+    checked: 'prosinec 2026',
   },
 
   picnic: {
@@ -952,22 +1067,22 @@ export const topicsCs: TopicContentMap = {
 
   running: {
     h1: 'Běh na Letně: trasy, povrchy a stoupání',
-    metaTitle: 'Běh na Letně: Okruhy, Vzdálenosti a Povrchy',
-    metaDescription: 'Kde běhat kolem Letenských sad: rovný okruh po hřebeni, vzdálenosti a povrchy, výstup z Hradčanské a jak sdílet cesty s chodci a skejťáky.',
-    intro: 'Letná je spíš funkční běžecké místo pro Pražany než vyhrazený běžecký park: rovné cesty podél hřebene, promenády a otevřená pláň dávají kompaktní okruh s výhledem a když přijedete tramvají, stoupání jsou mírná.',
+    metaTitle: 'Běh na Letné – trasy, povrchy a svahy',
+    metaDescription: 'Naplánujte běh po promenádě, najděte rovný vstup od Korunovační a zvažte stoupání u Hanavského pavilonu.',
+    intro: 'Pro lehký běh začněte na Korunovační a držte se středních cest. Pro větší převýšení přidejte úsek u Hanavského pavilonu na západě. I po příjezdu tramvají na Letenské náměstí vás u muzeí čeká svah.',
     sections: [
       {
-        heading: 'Standardní okruh',
-        body: 'Z Letenského náměstí přejděte park na vyhlídkovou zeď, běžte západně po hřebeni ke Metronomu a vraťte se spodní cestou. To je zhruba 3 km, převážně zpevněné, s kumulovaným stoupáním do 50 m. Prodloužení na Letenskou pláň přidává delší a prázdnější kolo.',
+        heading: 'Kde se otočit',
+        body: 'Začněte za ministerstvem vnitra u Korunovační. Běžte středem sadů k Metronomu, oběhněte podstavec zezadu a pro lehčí trasu se otočte před svahem u pavilonu.',
         list: [
-          'Krátká verze: 2 km – vyhlídková zeď tam a zpět',
-          'Standardní okruh: 3 km – hřeben, Metronom, pavilon, návrat',
-          'Dlouhá verze: 5 km+ – přidejte Letenskou pláň a ulice muzejní čtvrti',
+          'Krátká trasa: po střední promenádě tam a zpět.',
+          'Kopce: je-li cesta volná, pokračujte k Hanavskému pavilonu.',
+          'Delší trasa: pokud se nekoná akce, přidejte pláň u Sparty.',
         ],
       },
       {
         heading: 'Povrchy a stoupání',
-        body: 'Hlavní promenády jsou z asfaltu nebo mozaikové dlažby a sedí do nich běžecké boty. Boční cesty jsou místy nezpevněné a po dešti zablácené. Jediné strmé úseky jsou výstup od metra Hradčanská, použijete-li ho jako start, a rampy pod Metronomem.',
+        body: 'Střídá se asfalt a mozaiková dlažba. Pozor na mokré kameny u Kostelní a prudší úsek západně od Metronomu k pavilonu.',
       },
       {
         heading: 'Sdílení prostoru',
@@ -986,7 +1101,7 @@ export const topicsCs: TopicContentMap = {
     faq: [
       {
         question: 'Dá se na Letně běhat?',
-        answer: 'Ano. Cesty po hřebeni a promenády jsou veřejné a otevřené 24 hodin; standardní okruh měří asi 3 km a je převážně zpevněný.',
+        answer: 'Ano. Držte se hlavních cest a u vyhlídek i rušných křížení zpomalte.',
       },
       {
         question: 'Je Letná dobrá na běh?',
@@ -996,9 +1111,25 @@ export const topicsCs: TopicContentMap = {
         question: 'Kam si dám vodu nebo batoh při běhu na Letné?',
         answer: 'Není tu žádný úschovna. Jeďte na lehko, nebo využijte obchody a kavárny kolem Letenského náměstí před a po.',
       },
+      {
+        question: 'Kde začít bez stoupání?',
+        answer: 'Využijte asfaltovou cestu od Korunovační za ministerstvem.',
+      },
+      {
+        question: 'Kde přidat kopec?',
+        answer: 'Cesta od Metronomu k pavilonu je u vyhlídky prudší.',
+      },
+      {
+        question: 'Kde zpomalit?',
+        answer: 'Zpomalte u křížení cest, skateboardistů a na rušných vyhlídkách.',
+      },
     ],
-    related: ['walking-route', 'cycling', 'map', 'seasons', 'getting-here'],
-    checked: 'říjen 2026',
+    related: ['walking-route', 'cycling', 'map', 'seasons', 'getting-here', 'accessibility'],
+    sources: [
+      { label: 'Přes bariéry – přístup do sadů', url: 'https://www.presbariery.cz/cz/parky/item/9966-letenske-sady' },
+      { label: 'Prague City Tourism – trasa parkem', url: 'https://prague.eu/en/home/information/practical-information/accessible-prague/letna-without-barriers/' },
+    ],
+    checked: 'prosinec 2026',
   },
 
   cycling: {
@@ -1013,7 +1144,7 @@ export const topicsCs: TopicContentMap = {
       },
       {
         heading: 'Stoupání',
-        body: 'Výstup od řeky na terasu je místy prudký a dlážděná chodnice z Kostelní ulice (oproti Národnímu technickému muzeu) stoupá asi o šest procent na zhruba dvaceti metrech. Většina lidí kolo v nejhorších stoupáních vede, zvlášť když je kolem provoz.',
+        body: 'Nábřežní trasa vede pod schody u Čechova mostu. Výjezd si vyberte v cyklomapě. Pěší přístup z Kostelní má krátký prudký úsek.',
       },
       {
         heading: 'Cyklistika v parku',
@@ -1031,15 +1162,31 @@ export const topicsCs: TopicContentMap = {
       },
       {
         question: 'Jak strmé je stoupání na Letnu na kole?',
-        answer: 'Od řeky asi čtyřicet metrů, místy prudké; dlážděná chodnice z Kostelní ulice stoupá asi o šest procent na dvaceti metrech.',
+        answer: 'Nábřeží leží hluboko pod promenádou. Od Čechova mostu vedou schody a cesta u muzeí v Kostelní je místy prudká.',
       },
       {
         question: 'Jsou u Letny sdílená kola?',
         answer: 'Ano, sdílená kola fungují po celé centrální Praze a po nábřežních trasách. Případné parkovací zóny u Letenského náměstí si před dokončením jízdy ověřte v mapě provozovatele.',
       },
+      {
+        question: 'Vyjedu přímo od Čechova mostu?',
+        answer: 'Přímo před vámi jsou schody. Předem zvolte značenou cyklotrasu.',
+      },
+      {
+        question: 'Kde při focení sesednout?',
+        answer: 'Sesedněte před rušnou vyhlídkou a ponechte volný průchod.',
+      },
+      {
+        question: 'Je u muzeí mírný nájezd?',
+        answer: 'Ne. Pěší cesta u kolotoče je krátká a strmá.',
+      },
     ],
-    related: ['running', 'getting-here', 'map', 'walking-route', 'to-stromovka'],
-    checked: 'říjen 2026',
+    related: ['running', 'getting-here', 'map', 'walking-route', 'to-stromovka', 'accessibility'],
+    sources: [
+      { label: 'Přes bariéry – přístup do sadů', url: 'https://www.presbariery.cz/cz/parky/item/9966-letenske-sady' },
+      { label: 'Prague City Tourism – trasa parkem', url: 'https://prague.eu/en/home/information/practical-information/accessible-prague/letna-without-barriers/' },
+    ],
+    checked: 'prosinec 2026',
   },
 
   skateboarding: {
@@ -1063,7 +1210,7 @@ export const topicsCs: TopicContentMap = {
       },
       {
         heading: 'Jak se tam dostat',
-        body: 'Jděte po hřebeni západně od vyhlídkové zdi, nebo přístup od Letenské pláně. Nahoru na plošinu Metronomu vedou ze všech stran schody nebo velmi strmá rampa, ale skate areál samotný je v úrovni terénu a dosažitelný po ploché cestě pod ním.',
+        body: 'Přijďte od Letenské pláně za podstavec nebo od zámečku po promenádě na západ. Zastavte se u kraje plochy pro skateboardisty. Na podstavec vedou schody nebo prudká rampa.',
       },
       {
         heading: 'Etiketa sledování',
@@ -1073,7 +1220,7 @@ export const topicsCs: TopicContentMap = {
     faq: [
       {
         question: 'Kde je letenský skate spot?',
-        answer: 'Přímo pod Metronomem, na přístupu k podstavci bývalého Stalinova pomníku na západním konci Letenských sad.',
+        answer: 'Pod Metronomem nad Čechovým mostem, mezi zahradní restaurací na východě a Hanavským pavilonem na západě.',
       },
       {
         question: 'Můžou na Letně skejťat i začátečníci?',
@@ -1083,59 +1230,88 @@ export const topicsCs: TopicContentMap = {
         question: 'Můžou návštěvníci skejťáky sledovat?',
         answer: 'Ano, z perimetru. Držte se mimo rampy a jízdní linky, zvlášť když právě někdo jede.',
       },
+      {
+        question: 'Kudy z pláně ke skateboardistům?',
+        answer: 'Jděte za podstavec Metronomu a přistupte k okraji plochy.',
+      },
+      {
+        question: 'Vede průchozí cesta přes horní plošinu?',
+        answer: 'Ne. Cesta za podstavcem obchází schody i rampu.',
+      },
+      {
+        question: 'Odkud fotit most mimo dráhu jezdců?',
+        answer: 'Z promenády proti Čechovu mostu mimo dráhu jezdců.',
+      },
     ],
-    related: ['metronome', 'letenska-plan', 'photography', 'walking-route', 'at-night'],
+    related: ['metronome', 'letenska-plan', 'photography', 'walking-route', 'at-night', 'getting-here'],
     sources: [
       { label: 'Prague City Tourism – Letná without barriers', url: 'https://prague.eu/en/home/information/practical-information/accessible-prague/letna-without-barriers' },
     ],
-    checked: 'říjen 2026',
+    checked: 'prosinec 2026',
   },
 
   photography: {
     h1: 'Fotografování na Letné: pozice, objektivy a světlo',
     metaTitle: 'Fotografie na Letné: Místa, Objektivy a Nejlepší Světlo',
-    metaDescription: 'Kde fotit v Letenských sadech: zeď, terasa pavilonu, Metronom a pláň, s volbou objektivu, směrem světla a poctivými poznámkami o dronech a davech.',
+    metaDescription: 'Vyfoťte mosty od Hanavského pavilonu a Čechův most od Metronomu. Jak zvolit ohnisko a pracovat se světlem na Letné.',
     intro: 'Letná je spíš široké panorama než vertikála: fotíte napříč řekou do města. To znamená, že užitečné vybavení je standardní zoom a krátký teleobjektiv a užitečná dovednost je vybrat pro dané světlo správnou část hřebene.',
     sections: [
       {
         heading: 'Pozice',
         list: [
-          'Hlavní vyhlídková zeď – klasický rámeček: mosty přes Vltavu a věže Starého Města, hrad dál na jihu',
-          'Terasa Hanavského pavilonu – stromy snímek rámují; nejlepší pro komprimované teleobjektivy',
-          'Plošina Metronomu – kinetická plastika proti obzoru; po setmění rozostřené rameno',
-          'Terasa pivní zahrady – stoly v popředí, užitečné, když je hlavní zeď plná',
-          'Okraj Letenské pláně – široký prázdný obzor nad střechou stadionu',
+          'Východ: zarámujte střechy mezi stromy u Letenského zámečku.',
+          'Západ: z veřejné cesty před Hanavským pavilonem zachytíte několik mostů najednou.',
+          'U Metronomu srovnejte střed záběru s osou Čechova mostu. Nechte prostor bruslařům.',
+          'U zahrádky zkuste do popředí zahrnout lavičku. Nezataraste cestu.',
+          'Letenská pláň: otevřená obloha u stadionu, dál od vyhlídek na mosty.',
         ],
       },
       {
         heading: 'Objektivy a nastavení',
-        body: '24–70 mm pokryje skupinu mostů; krátký teleobjektiv (70–135 mm) izoluje hrad a komprimuje zatáčku řeky. Pro Metronom po setmění stačí závěrka kolem sekundy nebo déle, aby se rameno změnilo v oblouk – použijte stativ nebo se opřete o zábradlí. Ráno dává nejčistší vzduch a nejmíň lidí.',
+        body: 'Nejprve do širokého záběru zahrňte oblouk řeky. U pavilonu delším ohniskem vynechte blízké větve. Na telefonu před digitálním přiblížením porovnejte základní fotoaparát a teleobjektiv.',
       },
       {
         heading: 'Směr světla',
-        body: 'Terasy směřují na jihovýchod, takže město se rozsvítí ráno a mosty jsou při západu protislunečně. Na jaře a na podzim slunce zapadá směrem k hradu, ve vrcholu léta zapadá za vámi. V horkých odpoledních hodinách se hromadí mlha, která zjemňuje vzdálený hrad – nejsoustředěnější je čas brzy ráno.',
+        body: 'S řekou se stáčí i cesta. Předem si zjistěte směr západu slunce pro daný den. Pokud mosty splývají v protisvětle, popojděte nebo počkejte, až vyniknou světla mostů.',
       },
       {
         heading: 'Drony a etiketa',
-        body: 'Park leží v řízeném vzdušném prostoru centra města, takže tu drony nelétají. Při focení lidí dodržujte odstup – trávníky jsou místo, kde místní tráví večery, ne filmové platoviště.',
+        body: 'Nechte volné cesty i podesty. Před leteckým fotografováním ověřte místo a datum v oficiální aplikaci DroneMap a zjistěte, jaká povolení potřebujete.',
       },
     ],
     faq: [
       {
         question: 'Kde se na Letné nejlépe fotí?',
-        answer: 'Na hlavní vyhlídkové zdi je klasické panorama a na terase Hanavského pavilonu najdete tišší, stromovou verzi téhož výhledu.',
+        answer: 'Řadu mostů vyfotíte před Hanavským pavilonem. Přímo na Čechův most se dívejte od Metronomu.',
       },
       {
         question: 'Dá se na Letné létat s dronem?',
-        answer: 'Ne. Park leží v řízeném vzdušném prostoru centra Prahy a létání dronů není povoleno.',
+        answer: 'Vstup do parku nezakládá právo létat. Ověřte aktuální zóny a podmínky v DroneMap. Pokud si oprávnění neověříte, fotografujte ze země.',
       },
       {
         question: 'Jaký objektiv je na Letnou nejlepší?',
-        answer: 'Standardní zoom (24–70 mm) na panorama a krátký teleobjektiv (70–135 mm) na izolaci hradu a kompresi zatáčky řeky.',
+        answer: 'Na zákrut řeky stačí běžný zoom. U pavilonu zkuste kratší teleobjektiv pro těsnější záběr mostů.',
+      },
+      {
+        question: 'Vyfotím most i bez výstupu na podstavec?',
+        answer: 'Ano. Zkuste cestu pod Metronomem proti Čechovu mostu a nechte volný prostor pro skateboardisty.',
+      },
+      {
+        question: 'Jak zachytit oblouk řeky mobilem?',
+        answer: 'U pavilonu začněte hlavním fotoaparátem. Popojděte, aby větve nekryly mosty, a pak záběr zužte.',
+      },
+      {
+        question: 'Kde začít s večerním focením?',
+        answer: 'Máte-li málo času, začněte u pavilonu kvůli mostům. S rezervou foťte nejdřív střechy u zahrádky a jděte na západ.',
       },
     ],
-    related: ['viewpoints', 'sunset', 'at-night', 'metronome', 'hanavsky-pavilion'],
-    checked: 'říjen 2026',
+    related: ['viewpoints', 'sunset', 'at-night', 'metronome', 'hanavsky-pavilion', 'walking-route'],
+    sources: [
+      { label: 'Čas a směr západu slunce v Praze', url: 'https://www.timeanddate.com/sun/czech-republic/prague' },
+      { label: 'Řízení letového provozu – DroneMap', url: 'https://aim.rlp.cz/index.php?lang=en&p=uas-drones' },
+      { label: 'Prague City Tourism – trasa parkem', url: 'https://prague.eu/en/home/information/practical-information/accessible-prague/letna-without-barriers/' },
+    ],
+    checked: 'prosinec 2026',
   },
 
   'at-night': {
@@ -1146,12 +1322,12 @@ export const topicsCs: TopicContentMap = {
     sections: [
       {
         heading: 'Jak to vypadá',
-        body: 'Po soumraku se na druhém břehu rozsvítí město a mosty se stanou předmětem, ne rámem. V modré hodině je Metronom nasvícený a v dlouhé expozici se kyvné rameno čte jako pruh. Později je z levé promenády vidět horizont s komplexem Pankrác.',
+        body: 'Za soumraku zkuste pohled od Metronomu v ose Čechova mostu. Most je výrazným motivem, i když se kyvadlo nehýbe nebo nesvítí.',
       },
       {
         heading: 'Které cesty jsou osvětlené',
         list: [
-          'Hlavní promenáda z Letenského náměstí na vyhlídkovou zeď – osvětlená, rušná, ta pravá',
+          'Od zámečku se vraťte po dlážděném svahu do Kostelní a Oveneckou na Letenské náměstí.',
           'Cesta po hřebeni ke Metronomu – střední osvětlení, míň lidí',
           'Boční cesty a nezpevněné zkratky – temné; v noci se jim vyhněte',
           'Letenská pláň – otevřená a exponovaná, téměř bez osvětlení',
@@ -1159,7 +1335,7 @@ export const topicsCs: TopicContentMap = {
       },
       {
         heading: 'Cesta domů',
-        body: 'Vraťte se po hlavní promenádě na Letenské náměstí a jeďte tramvají. Noční spoje jezdí, ale frekvence klesá – než se na ně spolehnete, ověřte si je v plánovači PID a mějte jako zálohu pěší cestu do centra (20–30 minut).',
+        body: 'Od západní vyhlídky vyhledejte v PID Chotkovy sady, od střední promenády Korunovační. Před odchodem ověřte spoj i nástupiště.',
       },
       {
         heading: 'Rozumná opatření',
@@ -1177,14 +1353,26 @@ export const topicsCs: TopicContentMap = {
       },
       {
         question: 'Jak se dostanu z Letny v noci zpět?',
-        answer: 'Pěšky na Letenské náměstí a tramvají (linky 1, 8, 12, 25, 26). Noční frekvence klesá, poslední spojení si ověřte v PID.',
+        answer: 'V PID zadejte čas a směr návratu. Od zahrádky vyhledejte Letenské náměstí, od pavilonu Chotkovy sady.',
+      },
+      {
+        question: 'Která zastávka je u západního východu?',
+        answer: 'Z Badeniho ověřte odjezdy ze zastávky Chotkovy sady.',
+      },
+      {
+        question: 'Musím kvůli večerním fotkám nahoru na podstavec?',
+        answer: 'Ne. Zkuste osu mostu z cesty pod Metronomem.',
+      },
+      {
+        question: 'Bude ještě otevřená zahrádka?',
+        answer: 'Před pozdní návštěvou si zvlášť ověřte provoz výčepu.',
       },
     ],
     related: ['sunset', 'photography', 'viewpoints', 'metronome', 'getting-here'],
     sources: [
-      { label: 'PID – informace o cestování', url: 'https://pid.cz/en/travel-information/pid-mobile-app/' },
+      { label: 'PID – informace o cestování', url: 'https://pid.cz/en/' },
     ],
-    checked: 'říjen 2026',
+    checked: 'prosinec 2026',
   },
 
   'letensky-chateau': {
@@ -1201,14 +1389,14 @@ export const topicsCs: TopicContentMap = {
         heading: 'Co tu dnes je',
         list: [
           'Restaurace v přízemí – částečně bezbariérová, s přístupnou zahradou',
-          'Velká pivní zahrada – sezónní, bez vstupného, platíte za objednávku',
+          'Venkovní zahrádka: vezměte si hotovost a ověřte si provoz zvlášť.',
           'Dětské hřiště vedle terasy',
           'Budova je také oblíbeným místem pro svatby a soukromé akce',
         ],
       },
       {
         heading: 'Návštěva',
-        body: 'Zámeček stojí na adrese Letenské sady 341, asi pět minut po rovině od zastávky Letenské náměstí. Areál je veřejný a zdarma; jen vstup do restaurace nebo účast na akci znamená provozovatele. Aktuální otevírací dobu, která se mění se sezónou i soukromými rezervacemi, si ověřte na stránkách provozovatele.',
+        body: 'Z Letenského náměstí jděte Oveneckou k muzeím. Přejděte Kostelní a vystoupejte kolem kolotoče k zámečku na adrese Letenské sady 341. Mírnější přístup vede od Korunovační středem sadů.',
       },
       {
         heading: 'Proč na parku záleží',
@@ -1228,13 +1416,27 @@ export const topicsCs: TopicContentMap = {
         question: 'Je pivní zahrada na Letně u zámečku?',
         answer: 'Velká panoramatická pivní zahrada na Letně je právě ta kolem Letenského zámečku na východním konci parku.',
       },
+      {
+        question: 'Kudy od tramvaje k zámečku?',
+        answer: 'Z Letenského náměstí jděte Oveneckou do Kostelní ke kolotoči.',
+      },
+      {
+        question: 'Kde je hřiště?',
+        answer: 'Vedle zahrádky ve východní části parku.',
+      },
+      {
+        question: 'Kudy k Metronomu?',
+        answer: 'Po promenádě na západ s řekou po levé ruce.',
+      },
     ],
     related: ['beer-garden', 'viewpoints', 'with-kids', 'accessibility', 'history'],
     sources: [
+      { label: 'Letenský zámeček – zahrádky', url: 'https://www.letenskyzamecek.cz/en/zahradky' },
+      { label: 'Přes bariéry – přístup do sadů', url: 'https://www.presbariery.cz/cz/parky/item/9966-letenske-sady' },
       { label: 'Letenský zámeček – stránky provozovatele', url: 'https://www.letenskyzamecek.cz/' },
       { label: 'Prague City Tourism – Letenský Chateau', url: 'https://prague.eu/en/objevujte/letensky-chateau-letensky-zamecek/' },
     ],
-    checked: 'říjen 2026',
+    checked: 'prosinec 2026',
   },
 
   'letna-carousel': {
@@ -1262,7 +1464,7 @@ export const topicsCs: TopicContentMap = {
       },
       {
         heading: 'Kde ho najdete',
-        body: 'Stojí v Letenských sadech na levé straně dlážděné chodníku, který stoupá z Kostelní ulice naproti muzeu – zhruba dvacetimetrové stoupání asi o šest procent. Když přijedete tramvají na Letenské náměstí, jděte na jih přes vyhlídku a pak kolem parku.',
+        body: 'Z Letenského náměstí jděte Oveneckou k muzeím. Kolotoč stojí u krátké strmé dlážděné cesty do parku přes Kostelní naproti Národnímu technickému muzeu.',
       },
     ],
     faq: [
@@ -1278,13 +1480,26 @@ export const topicsCs: TopicContentMap = {
         question: 'Jak starý je Letenský kolotoč?',
         answer: 'Dřevěný kolotoč pochází z roku 1892 a na Letně je od roku 1894; považuje se za nejstarší zachovaný kolotoč v Evropě.',
       },
+      {
+        question: 'Které muzeum je proti cestě ke kolotoči?',
+        answer: 'Národní technické muzeum v Kostelní.',
+      },
+      {
+        question: 'Je od muzea stoupání?',
+        answer: 'Ano. U kolotoče je krátký prudký dlážděný úsek.',
+      },
+      {
+        question: 'Kam s dětmi, když se nejezdí?',
+        answer: 'Pokračujte ke hřišti u Letenského zámečku.',
+      },
     ],
     related: ['with-kids', 'national-technical-museum', 'accessibility', 'opening-hours-fees', 'letensky-chateau'],
     sources: [
+      { label: 'Přes bariéry – přístup do sadů', url: 'https://www.presbariery.cz/cz/parky/item/9966-letenske-sady' },
       { label: 'NTM – Letenský kolotoč (sezóna, dny, cena)', url: 'https://www.ntm.cz/en/for-visitors/admission/the-letna-carousel' },
       { label: 'Prague City Tourism – The Letná Carousel', url: 'https://prague.eu/en/objevujte/the-letna-carousel-letensky-kolotoc' },
     ],
-    checked: 'říjen 2026',
+    checked: 'prosinec 2026',
   },
 
   'expo-58': {
@@ -1353,23 +1568,23 @@ export const topicsCs: TopicContentMap = {
       },
       {
         heading: 'Chůze mezi muzeem a parkem',
-        body: 'Z Kostelní ulice naproti muzeu stoupá dlážděná chodnice do Letenských sad na zhruba dvaceti metrech asi o šest procent – stejné stoupání jako na městské bezbariérové trase. Nahoře je to pár minut na vyhlídkovou zeď a asi deset až patnáct minut západně ke Metronomu.',
+        body: 'Přejděte Kostelní ke kolotoči. Krátký dlážděný svah vede k Letenskému zámečku. Potřebujete-li mírnější cestu, zvažte vstup za ministerstvem vnitra od Korunovační.',
       },
       {
         heading: 'Reálný půl dne',
         list: [
           'Příjezd metrem A na Hradčanskou nebo tramvají na Letenské náměstí',
           'Nejprve muzeum, v brzkém odpoledni (dejte 2 hodiny)',
-          'Výstup do Letenských sad a chůze po hřebeni ke Metronomu',
-          'Pivní zahrada nebo piknik, dokud je dobré světlo',
-          'Zůstaňte na západ slunce na vyhlídkové zdi',
+          'Kolem kolotoče vystoupejte k zahradní restauraci.',
+          'Po promenádě pokračujte na západ k Metronomu.',
+          'Pokud zbývá čas a světlo, pokračujte k vyhlídce u Hanavského pavilonu.',
         ],
       },
     ],
     faq: [
       {
         question: 'Je Národní technické muzeum blízko Letné?',
-        answer: 'Ano – stojí přímo před parkem na Kostelní ulici a spojuje ho s ním dlážděná chodnice, která stoupá asi dvacet metrů do Letenských sad.',
+        answer: 'Ano. Vstup do parku u kolotoče je přes Kostelní. Krátká dlážděná cesta je strmá.',
       },
       {
         question: 'Je Národní technické muzeum v pondělí zavřené?',
@@ -1379,13 +1594,26 @@ export const topicsCs: TopicContentMap = {
         question: 'Dá se muzeum a Letná zažít za jeden den?',
         answer: 'Pohodlně. Dvě hodiny v muzeu plus chůze po hřebeni a západ slunce dávají přirozený půl dne.',
       },
+      {
+        question: 'Kterou zastávku zvolit k muzeu?',
+        answer: 'Z Letenského náměstí jděte Oveneckou do Kostelní.',
+      },
+      {
+        question: 'Je výstup do sadů mírný?',
+        answer: 'U kolotoče počítejte s prudším dlážděným úsekem.',
+      },
+      {
+        question: 'Kterou vyhlídku zvolit po muzeu při nedostatku času?',
+        answer: 'Začněte u zámečku s výhledem na řeku. Pavilon je dál na západ za Metronomem.',
+      },
     ],
     related: ['national-agricultural-museum', 'letna-carousel', 'half-day-itinerary', 'accessibility', 'expo-58'],
     sources: [
+      { label: 'Přes bariéry – přístup do sadů', url: 'https://www.presbariery.cz/cz/parky/item/9966-letenske-sady' },
       { label: 'NTM – oficiální stránky', url: 'https://www.ntm.cz/' },
       { label: 'Prague City Tourism – National Technical Museum', url: 'https://prague.eu/en/objevujte/national-technical-museum-narodni-technicke-muzeum/' },
     ],
-    checked: 'říjen 2026',
+    checked: 'prosinec 2026',
   },
 
   'national-agricultural-museum': {
@@ -1479,76 +1707,90 @@ export const topicsCs: TopicContentMap = {
   'to-prague-castle': {
     h1: 'Pěšky z Letny na Pražský hrad',
     metaTitle: 'Z Letny na Pražský Hrad: Pěší Trasa a Čas',
-    metaDescription: 'Jak dojít z Letenských sad na Pražský hrad: varianty trasy, vzdálenost a čas, dvě stoupání, místa k odpočinku a načasování návštěvy hradu.',
-    intro: 'Letná i Pražský hrad leží na stejném břehu Vltavy, dělí je malostranský svah – takže chůze mezi nimi je jedna dlouhá otázka stoupání. Přímo pod Letnou nestojí žádný most a to ovlivňuje každou variantu trasy.\n\nPěšky je to zhruba 2,5–3 km a 40–55 minut, se dvěma stoupáními, na která je dobré plánovat.',
+    metaDescription: 'Z Letné přes lávku do Chotkových sadů a dál k Pražskému hradu. Ověřte si přístup do zahrad i možnost dojet tramvají.',
+    intro: 'Pražský hrad a Letná leží na stejném břehu Vltavy. Ze západní části Letenských sadů můžete pokračovat po výšině. Nemusíte sestupovat k řece ani přecházet Karlův most.',
     sections: [
       {
         heading: 'Pěší trasa',
-        body: 'Z vyhlídky jděte po hřebeni západně přes Letenské sady a Letenskou pláň, pak sestupte k řece na malostranské straně. Přejeďte Vltavu na jednom z centrálních mostů a vystupte Malou Stranou na hrad. Sestup z letenské plošiny je asi čtyřicet metrů; výstup od řeky Malou Stranou na hradní nádvoří je dalších zhruba sto metrů.',
+        body: 'Od zahradní restaurace jděte na západ kolem Metronomu. Pokračujte k Badeniho ulici a přejděte po lávce do Chotkových sadů. Zamiřte ke Královskému letohrádku a ověřte, které vstupy do hradu jsou otevřené.',
         list: [
-          'Vzdálenost: zhruba 2,5–3 km',
-          'Čas: 40–55 minut chůze',
-          'Sestup: asi 40 m z terasy k řece',
-          'Výstup: zhruba 100 m Malou Stranou na hrad',
+          'První orientační bod: Chotkovy sady',
+          'Další bod: Královský letohrádek',
+          'Vstup do zahrad závisí na sezoně a otevírací době.',
+          'Při zavřených zahradách ověřte přístup od zastávky Pražský hrad.',
         ],
       },
       {
         heading: 'Varianty trasy',
         list: [
-          'Přes Karlův most: klasická, nejrušnější verze – přejít a vystoupit Malou Stranou',
-          'Přes západní mosty: tišší přechod, delší přístup k hradu',
-          'Po hřebeni na západ: zůstaňte na letenské straně déle a sestupte směrem ke Strahovu',
+          'Za snímkem mostů odbočte před lávkou k Hanavskému pavilonu. Počítejte se svahem.',
+          'Pro kratší cestu začněte na západě Letné u Badeniho ulice.',
+          'Karlův most si můžete přidat až po návštěvě hradu cestou přes Malou Stranu.',
         ],
       },
       {
         heading: 'Odpočívadla a tempo',
-        body: 'Pivní zahrada a terasa jsou dobrou první zastávkou před odchodem z Letny; malostranské kavárny a hradní zahrady druhou. Projděte hřeben v pozdním odpoledni a příchod na hrad naplánujte na poslední vstupní hodinu – pak se u vás rozsvítí celé město.',
+        body: 'Než se zdržíte na vyhlídkách, ověřte si poslední vstup do vybraného objektu. Areál hradu a jednotlivé budovy mají různé otevírací doby.',
       },
       {
         heading: 'Dopravní alternativa',
-        body: 'Když nechcete jít celou trasu pěšky, metro linky A z Hradčanské nebo Malostranské vás vysadí pod hradem a tramvaje z Letenského náměstí se na obě stanice napojují. Aktuální spoje a případné obchůzky kvůli opravám najdete v plánovači PID.',
+        body: 'V PID vyhledejte spoj do zastávky Pražský hrad. Odtud se řiďte značením k druhému nádvoří.',
       },
     ],
     faq: [
       {
-        question: 'Jak daleko je z Letny na Pražský hrad?',
-        answer: 'Pěšky zhruba 2,5–3 kilometru, včetně výstupu Malou Stranou 40–55 minut.',
+        question: 'Jak odhadnout čas cesty na hrad?',
+        answer: 'Zadejte skutečný výchozí bod, Chotkovy sady a otevřený vstup. Od zahradní restaurace navíc projdete park, od Badeniho už jste u lávky.',
       },
       {
         question: 'Dá se z Letny dojít na Pražský hrad?',
-        answer: 'Ano – jsou na stejném břehu Vltavy. Jděte po hřebeni na západ, sestupte k řece, přejděte centrální most a vystupte Malou Stranou.',
+        answer: 'Ano. Přes lávku do Chotkových sadů zůstanete na stejném břehu Vltavy.',
       },
       {
         question: 'Je chůze z Letny na hrad náročná?',
-        answer: 'Je to střední náročnost: 40 metrů sestupu z plošiny a zhruba 100 metrů výstupu na hrad, po městských ulicích a schodech, ne na horských cestách.',
+        answer: 'Horní trasa se vyhne sestupu k řece. U Badeniho je nerovný povrch a odbočka k pavilonu je strmější.',
+      },
+      {
+        question: 'Kterou lávku hledat?',
+        answer: 'Hledejte lávku přes silnici mezi Letenskými a Chotkovými sady.',
+      },
+      {
+        question: 'Co když je Královská zahrada zavřená?',
+        answer: 'Ověřte přístup od zastávky Pražský hrad směrem k druhému nádvoří.',
+      },
+      {
+        question: 'Má smysl odbočit k pavilonu?',
+        answer: 'Kvůli mostům ano. Máte-li pevný čas vstupu na hrad, svažitou odbočku vynechte.',
       },
     ],
-    related: ['walking-route', 'lesser-town-walk', 'half-day-itinerary', 'from-old-town', 'getting-here'],
+    related: ['walking-route', 'lesser-town-walk', 'half-day-itinerary', 'from-old-town', 'getting-here', 'map'],
     sources: [
+      { label: 'Prague City Tourism – Chotkovy sady', url: 'https://prague.eu/en/objevujte/chotek-gardens-chotkovy-sady/' },
+      { label: 'Pražský hrad – vstupy', url: 'https://www.hrad.cz/en/prague-castle-for-visitors/how-to-get-to-castle' },
       { label: 'Pražský hrad – oficiální stránky', url: 'https://www.hrad.cz/en' },
-      { label: 'PID – plánovač jízd', url: 'https://pid.cz/en/travel-information/pid-mobile-app/' },
+      { label: 'PID – plánovač jízd', url: 'https://pid.cz/en/' },
     ],
-    checked: 'říjen 2026',
+    checked: 'prosinec 2026',
   },
 
   'from-prague-airport': {
     h1: 'Z letiště Praha do Letenských sad',
     metaTitle: 'Letiště Praha na Letnou: Dopravní Průvodce',
     metaDescription: 'Jak se dostat z Letiště Václava Havla Praha do Letenských sad: trolejbus a metro, doba přepravy, poznámky k batožině a poslední úsek pěšky.',
-    intro: 'Letiště leží hodně na západ od centra, ale spojení na Letnou je jednoduché, protože obojí končí na lince A. Na cestu od dveří na terasu si dejte 45–60 minut podle provozu a podle toho, kolik výstupu chcete jít pěšky.',
+    intro: 'Cestu si rozdělte na trolejbus, metro a tramvaj k vybrané části Letné. Připočtěte čas na zavazadla a závěrečnou pěší cestu.',
     sections: [
       {
         heading: 'Městskou hromadnou dopravou',
-        body: 'Z Letiště Václava Havla Praha jeďte trolejbusem 59 (nebo autobusem 119) na Nádraží Veleslavín, přestupte na metro linky A, jeďte na Hradčanskou a pak do kopce parkem – asi deset minut na vyhlídku. Případně jeďte o stanici dál na Malostranskou pro kratší, ale strmější výstup.',
+        body: 'Jeďte trolejbusem 59 na Nádraží Veleslavín a metrem A na Hradčanskou. Hledejte tramvaj směrem na Spartu. Před nástupem ověřte zastávku Korunovační nebo Letenské náměstí.',
         list: [
-          'Doba přepravy: asi 45–55 minut',
-          'Přestupy: jeden (bus na metro)',
-          'Poslední chůze: deset minut do kopce z Hradčanské',
+          'V PID zadejte příletový terminál a cílovou zastávku tramvaje.',
+          'Přestupy: Nádraží Veleslavín a Hradčanská',
+          'K muzeím vystupte na Letenském náměstí a jděte Oveneckou.',
         ],
       },
       {
         heading: 'S batožinou',
-        body: 'Výstup z Hradčanské je slabým místem, když máte zavazadla: je to asi deset minut do kopce po parkových cestách a některé boční cesty jsou nezpevněné. Když máte těžkou batožinu, jeďte z Nádraží Veleslavín raději tramvají na Letenské náměstí – ten přístup je rovný a asi čtyři minuty od terasy – nebo zavazadla nejdřív uložte.',
+        body: 'S kufrem na kolečkách se cestou od Korunovační vyhnete prudké dlažbě u kolotoče. Ověřte výtahy v metru a přístup na nástupiště ve vašem směru.',
       },
       {
         heading: 'Taxíkem a ridesharem',
@@ -1562,42 +1804,56 @@ export const topicsCs: TopicContentMap = {
     faq: [
       {
         question: 'Jak se dostanu z letiště Praha na Letnou?',
-        answer: 'Trolejbus 59 nebo autobus 119 na Nádraží Veleslavín, pak metro linky A na Hradčanskou a deset minut do kopce parkem.',
+        answer: 'Trolejbusem 59 na Nádraží Veleslavín, metrem A na Hradčanskou a dál tramvají k vybranému vstupu.',
       },
       {
         question: 'Jak dlouho trvá cesta z letiště na Letnou?',
-        answer: 'MHD asi 45–55 minut, taxíkem podle provozu 30–45 minut.',
+        answer: 'V PID zadejte čas příletu. Připočtěte výdej zavazadel a chůzi od poslední zastávky na vyhlídku.',
       },
       {
         question: 'Můžu na Letnou vzít batožinu z letiště?',
-        answer: 'Můžete, ale výstup z Hradčanské vede do kopce. S těžkou batožinou jeďte tramvají na Letenské náměstí, které je rovný přístup, nebo batožinu nejdřív uložte.',
+        answer: 'S kufrem zvolte asfaltovou cestu od Korunovační za ministerstvem vnitra. Vyhněte se schodům od řeky.',
+      },
+      {
+        question: 'Jaký cíl zadat pro cestu k zahrádce?',
+        answer: 'Zadejte Letenské náměstí a pokračujte Oveneckou k muzeím a ke kolotoči.',
+      },
+      {
+        question: 'Jede metro A od terminálu?',
+        answer: 'Ne. Na metro A přestoupíte z trolejbusu 59 na Nádraží Veleslavín.',
+      },
+      {
+        question: 'Co ověřit při pozdním příletu?',
+        answer: 'Zadejte do PID čas po vyzvednutí kufrů a ověřte poslední spoj zpět z parku.',
       },
     ],
     related: ['getting-here', 'from-main-station', 'from-old-town', 'map', 'accessibility'],
     sources: [
-      { label: 'PID – informace o cestování', url: 'https://pid.cz/en/travel-information/pid-mobile-app/' },
+      { label: 'PID – letiště a nádraží', url: 'https://pid.cz/informace-k-cestovani/doprava-letiste-nadrazi/' },
+      { label: 'Přes bariéry – přístup do sadů', url: 'https://www.presbariery.cz/cz/parky/item/9966-letenske-sady' },
+      { label: 'PID – informace o cestování', url: 'https://pid.cz/en/' },
     ],
-    checked: 'říjen 2026',
+    checked: 'prosinec 2026',
   },
 
   'from-main-station': {
     h1: 'Z hlavního nádraží Praha na Letnou',
     metaTitle: 'Hlavní Nádraží Praha na Letnou: Dopravní Průvodce',
     metaDescription: 'Jak se dostat z Praha hlavní nádraží do Letenských sad: varianty metrem a tramvají, pěší trasa, časy přepravy a co dělat se sestupem na konci.',
-    intro: 'Praha hlavní nádraží stojí na východní straně centra, takže cesta na Letnou je krátká jízda metrem plus rozhodnutí: jít od stanice nahoru, nebo jet tramvají, která vás vysadí u vchodu do parku.',
+    intro: 'Z hlavního nádraží porovnejte v PID nejbližší spoj s cestou metrem přes Muzeum. Jako cíl zadejte zastávku u vybraného vstupu.',
     sections: [
       {
-        heading: 'Nejrychlejší varianta',
-        body: 'Jeďte metrem linky C z Hlavního nádraží na Muzeum, přestupte na linku A a jeďte na Hradčanskou. Odtud je to asi deset minut do kopce Letenskými sady na vyhlídku. Celková doba přepravy: asi 25–30 minut.',
+        heading: 'Metrem a tramvají',
+        body: 'Jeďte metrem C na Muzeum, pak trasou A na Hradčanskou. Přestupte na tramvaj směrem na Spartu a ověřte cílovou zastávku na tabuli.',
         list: [
-          'Přestupy: jeden (linka C na linku A)',
-          'Poslední chůze: deset minut do kopce',
+          'Přestupy: Muzeum a Hradčanská',
+          'K muzeím: z Letenského náměstí pěšky Oveneckou',
           'Vhodné pro: příchod meziměstským vlakem s lehkým batůžkem',
         ],
       },
       {
-        heading: 'Rovinná varianta',
-        body: 'Když se chcete vyhnout výstupu, jeďte tramvají z zastávek na nábřeží poblíž nádraží směrem na Letenské náměstí, odkud je to asi čtyři minuty po rovině na terasu. Trasy a zastávky v této části centra se kvůli opravám mění, takže si v den cesty v plánovači PID ověřte aktuální linku a zastávku.',
+        heading: 'S kufrem',
+        body: 'Z Korunovační vede rovná asfaltová cesta za ministerstvem vnitra. Od Letenského náměstí přes muzea vás čeká krátké prudké stoupání po dlažbě.',
       },
       {
         heading: 'Pěšky',
@@ -1605,28 +1861,42 @@ export const topicsCs: TopicContentMap = {
       },
       {
         heading: 'S batožinou',
-        body: 'Hlavní nádraží má úschovnu zavazadel, pokud přijedete před ubytováním. Pro samotný přesun je rovinná tramvajová varianta na Letenské náměstí nejpřívětivější, metro plus výstup do kopce je proveditelné, ale únavné.',
+        body: 'S těžkými zavazadly si na nádraží ověřte možnost úschovy. S kufrem na kolečkách se vyhněte schodům u Čechova mostu.',
       },
     ],
     faq: [
       {
         question: 'Jak se dostanu z Hlavního nádraží na Letnou?',
-        answer: 'Metrem linky C na Muzeum, přestup na linku A na Hradčanskou a pak asi deset minut do kopce parkem – celkem 25–30 minut.',
+        answer: 'Jeďte trasou C na Muzeum a A na Hradčanskou. Dál tramvají na Korunovační pro promenádu nebo na Letenské náměstí k muzeím.',
       },
       {
         question: 'Je z hlavního nádraží přímá tramvaj na Letnou?',
-        answer: 'Tramvaje z nábřežních zastávek se připojují směrem na Letenské náměstí, ale trasy se kvůli opravám mění – aktuální linku a zastávku si ověřte v PID.',
+        answer: 'Zadejte do PID Hlavní nádraží a cílovou zastávku. Ověřte, zda je spoj přímý a kterým východem se dostanete na nástupiště.',
       },
       {
         question: 'Jak daleko je pěšky z hlavního nádraží na Letnou?',
         answer: 'Asi 3 kilometry, 35–45 minut, včetně výstupu na plošinu.',
       },
+      {
+        question: 'Kde přestoupím mezi linkami metra?',
+        answer: 'Na Muzeu přestupte z C na A směrem na Hradčanskou. Na tramvaj přestoupíte až tam.',
+      },
+      {
+        question: 'Kde vystoupit s kufrem na kolečkách?',
+        answer: 'Zvažte Korunovační kvůli rovné asfaltové cestě a ověřte si přístup na nástupiště.',
+      },
+      {
+        question: 'Stihnu procházku mezi vlaky?',
+        answer: 'Ověřte oba spoje v PID, nechte si čas na nástupiště a při krátkém přestupu zvolte jednu vyhlídku.',
+      },
     ],
     related: ['getting-here', 'from-prague-airport', 'from-old-town', 'map'],
     sources: [
-      { label: 'PID – plánovač jízd', url: 'https://pid.cz/en/travel-information/pid-mobile-app/' },
+      { label: 'PID – letiště a nádraží', url: 'https://pid.cz/informace-k-cestovani/doprava-letiste-nadrazi/' },
+      { label: 'Přes bariéry – přístup do sadů', url: 'https://www.presbariery.cz/cz/parky/item/9966-letenske-sady' },
+      { label: 'PID – plánovač jízd', url: 'https://pid.cz/en/' },
     ],
-    checked: 'říjen 2026',
+    checked: 'prosinec 2026',
   },
 
   'lesser-town-walk': {
@@ -1654,7 +1924,7 @@ export const topicsCs: TopicContentMap = {
       },
       {
         heading: 'Když nechcete stoupat',
-        body: 'Metro linky A z Malostranské na Hradčanskou a deset minut chůze, nebo tramvají na Letenské náměstí, obojí vás zbaví stoupání úplně. Aktuální spoje najdete v plánovači PID.',
+        body: 'Z Malostranské jeďte metrem A na Hradčanskou a ověřte tramvaj na Korunovační. Asfaltová cesta za ministerstvem se vyhne výstupu od řeky.',
       },
     ],
     faq: [
@@ -1668,37 +1938,50 @@ export const topicsCs: TopicContentMap = {
       },
       {
         question: 'Můžu se vyhnout výstupu z Malé Strany na Letnou?',
-        answer: 'Ano: metrem linky A z Malostranské na Hradčanskou, nebo tramvají na Letenské náměstí.',
+        answer: 'Ano. Zvolte spoj na Korunovační ke střednímu vstupu. Při cestě přes Letenské náměstí čekejte svah u muzeí.',
+      },
+      {
+        question: 'Přecházím z Malé Strany Vltavu?',
+        answer: 'Ne. Obě místa leží na levém břehu.',
+      },
+      {
+        question: 'Kde vystoupit pro začátek na západě?',
+        answer: 'Vyhledejte Chotkovy sady a vstupte z Badeniho ulice.',
+      },
+      {
+        question: 'Je přístup k pavilonu po rovině?',
+        answer: 'Ne. I mírnější strana má u vyhlídky svah.',
       },
     ],
     related: ['from-old-town', 'to-prague-castle', 'getting-here', 'walking-route', 'accessibility'],
     sources: [
-      { label: 'PID – plánovač jízd', url: 'https://pid.cz/en/travel-information/pid-mobile-app/' },
+      { label: 'Přes bariéry – přístup do sadů', url: 'https://www.presbariery.cz/cz/parky/item/9966-letenske-sady' },
+      { label: 'PID – plánovač jízd', url: 'https://pid.cz/en/' },
     ],
-    checked: 'říjen 2026',
+    checked: 'prosinec 2026',
   },
 
   'half-day-itinerary': {
     h1: 'Letná za půl dne: reálný itinerář',
     metaTitle: 'Letná za Půl Dne: Muzeum, Hřeben a Západ Slunce',
-    metaDescription: 'Půldenní itinerář pro Letenské sady: muzeum nebo kolotoč v odpoledni, chůze po hřebeni, pivní zahrada a západ slunce na vyhlídkové zdi, s časy.',
-    intro: 'Letná se vyplácí spíš na půl dne než na hodinu: máte čas udělat jednu věc v interiéru, pořádně projít hřeben a zůstat na večerní světlo. Itinerář předpokládá, že přijedete v brzkém odpoledni a odcházíte po západu slunce.',
+    metaDescription: 'Naplánujte si muzeum, posezení u zámečku a procházku kolem Metronomu na západ k vyhlídce na mosty podle času západu slunce.',
+    intro: 'Plánujte od času západu slunce zpět. Na promenádu s focením počítejte s 60 až 90 minutami a podle otevírací doby vyberte muzeum nebo kolotoč.',
     sections: [
       {
         heading: 'Itinerář',
         list: [
-          '14:00 – Příjezd tramvají na Letenské náměstí nebo metrem na Hradčanskou',
-          '14:15 – Národní technické muzeum (asi 2 hodiny), s dětmi kolotoč a muzejní čtvrť',
-          '16:30 – Výstup do Letenských sad a chůze po hřebeni ke Metronomu',
-          '17:30 – Terasa Hanavského pavilonu a návrat spodní cestou',
-          '18:00 – Pivní zahrada nebo piknik u Letenského zámečku',
-          '19:00–20:00 – Západ slunce na vyhlídkové zdi',
-          'Po něm – sestup do Malé Strany nebo zpátky k tramvaji',
+          'Jeďte tramvají na Letenské náměstí a jděte Oveneckou k muzeím.',
+          'Vyberte si jedno muzeum nebo ověřte provoz kolotoče.',
+          'Z Kostelní vystoupejte k zahrádce u Letenského zámečku.',
+          'Po promenádě jděte na západ k Metronomu s výhledem na Čechův most.',
+          'Pokud vám sklon vyhovuje, pokračujte za výhledem na mosty k Hanavskému pavilonu.',
+          'Ještě za světla si vyberte místo na večer.',
+          'Ověřte tramvaj ze zastávky Chotkovy sady nebo se vraťte stejnou cestou.',
         ],
       },
       {
 heading: 'Varianty',
-        body: 'Deštivý den: vyměňte hřeben za dvě muzea a pavilon Expo 58 a na terasu se jděte jen na chvíli mezi přeháňkami. S dětmi: začněte na hřišti u bašty sv. Tomáše, přidejte kolotoč (v sezóně) a zakončete na trávě. Pro fotografy: přijďte v 16:00 a hřeben projděte dvakrát – jednou na naplánování a jednou na světlo.',
+        body: 'Za deště zůstaňte déle uvnitř. S kočárkem začněte na Korunovační a držte se středních cest. Při focení si předem vyberte závěr u Metronomu nebo pavilonu.',
       },
       {
         heading: 'Co je potřeba zarezervovat nebo ověřit',
@@ -1718,9 +2001,25 @@ heading: 'Varianty',
         question: 'Dá se muzeum a Letná zažít za jeden den?',
         answer: 'Ano, pohodlně – dvě hodiny v muzeu plus chůze po hřebeni a západ slunce dávají přirozený půl dne.',
       },
+      {
+        question: 'Co vynechat za krátkého zimního odpoledne?',
+        answer: 'Vyberte jeden objekt a jednu vyhlídku. Vyjděte ještě za světla.',
+      },
+      {
+        question: 'Kde se s dětmi otočit?',
+        answer: 'U Metronomu se vraťte na východ ke hřišti u zámečku.',
+      },
+      {
+        question: 'Kudy odejít po focení mostů?',
+        answer: 'Od pavilonu jděte přes Badeniho na Chotkovy sady a ověřte tramvaj v PID.',
+      },
     ],
     related: ['walking-route', 'national-technical-museum', 'sunset', 'beer-garden', 'with-kids'],
-    checked: 'říjen 2026',
+    sources: [
+      { label: 'Čas a směr západu slunce v Praze', url: 'https://www.timeanddate.com/sun/czech-republic/prague' },
+      { label: 'Prague City Tourism – trasa parkem', url: 'https://prague.eu/en/home/information/practical-information/accessible-prague/letna-without-barriers/' },
+    ],
+    checked: 'prosinec 2026',
   },
 
   history: {
@@ -1881,7 +2180,7 @@ heading: 'Varianty',
       },
       {
         heading: 'Kde je festivalový areál',
-        body: 'Velké akce se konají na Letenské pláni, rovné otevřené ploše přiléhající k parku. U hlavního letního festivalu běží ohrazená plocha mezi Kramářovou vilou a Hanavským pavilonem. Nejbližší zastávky jsou Chotkovy sady (tramvaje 2, 12, 18, 20 a 97, asi pět minut chůze) a Hradčanská (metro linky A, asi dvanáct minut).',
+        body: 'Pláň naproti stadionu a festivalový areál u Hanavského pavilonu mají různé přístupy. Před výběrem zastávky ověřte vstup na vstupence.',
       },
       {
         heading: 'Co akční den s parkem dělá',
@@ -1889,7 +2188,7 @@ heading: 'Varianty',
       },
       {
         heading: 'Vstupenky a plánování',
-        body: 'Většina velkých akcí je předprodejová a populární festivaly se vyprodávají měsíce dopředu. Kupujte jen u oficiálního pořadatele a návaznou dopravu si naplánujte před koncem akce: tramvajové zastávky na Letenském náměstí a Chotkových sadech jsou praktické výstupy a budou plné.',
+        body: 'Před představením si podle mapy vstupů pořadatele naplánujte návrat. V PID ověřte změny zastávek při odchodu diváků.',
       },
     ],
     faq: [
@@ -1899,20 +2198,32 @@ heading: 'Varianty',
       },
       {
         question: 'Kde je festivalový areál na Letné?',
-        answer: 'Na Letenské pláni, rovné otevřené ploše přiléhající k parku; u hlavního letního festivalu běží ohrazená plocha mezi Kramářovou vilou a Hanavským pavilonem.',
+        answer: 'Ověřte název místa. Pro Letenskou pláň hledejte Spartu, pro Letní Letnou aktuální mapu vstupů u Hanavského pavilonu od pořadatele.',
       },
       {
         question: 'Můžu za akce navštívit Letenské sady?',
         answer: 'Obvykle ano – park sám zůstává otevřený – ale části pláně se zavírají, tramvaje jsou plné a hluk se nese celým kopcem.',
       },
+      {
+        question: 'Kde si dát sraz u pláně?',
+        answer: 'U Sparty si upřesněte stranu stadionu nebo parku.',
+      },
+      {
+        question: 'Pojede tramvaj obvyklou trasou?',
+        answer: 'Před cestou zkontrolujte v PID výluky v den akce.',
+      },
+      {
+        question: 'Jak se vyhnout davu při odchodu?',
+        answer: 'Ověřte značené východy a vyberte zastávku mimo oplocený areál.',
+      },
     ],
-    related: ['letni-letna', 'letenska-plan', 'parking', 'getting-here', 'velvet-revolution'],
+    related: ['letni-letna', 'letenska-plan', 'parking', 'getting-here', 'velvet-revolution', 'map'],
     sources: [
       { label: 'Letní Letná – praktické informace (areál a zastávky)', url: 'https://letniletna.cz/en/practical-frequently-asked-questions/' },
       { label: 'Prague City Tourism', url: 'https://prague.eu/en' },
-      { label: 'PID – informace o cestování', url: 'https://pid.cz/en/travel-information/pid-mobile-app/' },
+      { label: 'PID – informace o cestování', url: 'https://pid.cz/en/' },
     ],
-    checked: 'říjen 2026',
+    checked: 'prosinec 2026',
   },
 
   'letni-letna': {
@@ -1927,7 +2238,7 @@ heading: 'Varianty',
       },
       {
         heading: 'Místo a doprava',
-        body: 'Festival se koná v Letenských sadech mezi Kramářovou vilou a Hanavským pavilonem, nejbližší ulice jsou Gogolova a Na Baště Sv. Tomáše. Nejbližší zastávky jsou Chotkovy sady (tramvaje 2, 12, 18, 20 a 97 – asi pět minut chůze) a Hradčanská (metro linky A, asi dvanáct minut).',
+        body: 'Areál leží mezi Kramářovou vilou a Hanavským pavilonem. Ověřte mapu vstupů u pořadatele a v PID vyhledejte spoj na Chotkovy sady nebo Hradčanskou.',
       },
       {
         heading: 'Vstupenky a plánování',
@@ -1954,15 +2265,27 @@ heading: 'Varianty',
       },
       {
         question: 'Jak se dostanu na Letní Letnou?',
-        answer: 'Tramvají na Chotkovy sady (linky 2, 12, 18, 20, 97) na pět minut chůze, nebo metrem linky A na Hradčanskou na asi dvanáct minut.',
+        answer: 'Na den představení porovnejte v PID Chotkovy sady a Hradčanskou. Ke vstupu podle vstupenky pokračujte po festivalovém značení.',
+      },
+      {
+        question: 'Je Sparta vždy správná zastávka?',
+        answer: 'Ne. Areál je u pavilonu. Vstup ověřte na festivalové mapě.',
+      },
+      {
+        question: 'Stihnu před představením vyfotit mosty?',
+        answer: 'Před frontou počítejte se svahem u pavilonu a případnými obchůzkami.',
+      },
+      {
+        question: 'Jak naplánovat pozdní návrat?',
+        answer: 'V PID zadejte předpokládaný konec a ověřte východ u zastávky.',
       },
     ],
-    related: ['events', 'letenska-plan', 'hanavsky-pavilion', 'parking', 'getting-here'],
+    related: ['events', 'letenska-plan', 'hanavsky-pavilion', 'parking', 'getting-here', 'map'],
     sources: [
       { label: 'Letní Letná – oficiální stránky', url: 'https://letniletna.cz/' },
       { label: 'Letní Letná – praktické informace', url: 'https://letniletna.cz/en/practical-frequently-asked-questions/' },
     ],
-    checked: 'říjen 2026',
+    checked: 'prosinec 2026',
   },
 
   seasons: {
@@ -1973,15 +2296,15 @@ heading: 'Varianty',
     sections: [
       {
         heading: 'Jaro (březen–květen)',
-        body: 'Nejčistší výhledy roku a pohodlné teploty na chůzi. Slunce zapadá směrem k hradu, takže při západu funguje celý hřeben. Pivní zahrada a kolotoč se otevírají během května – sezóna kolotoče začíná 1. května. Na trávnících kvete a ve víkendových večerech je rušno.',
+        body: 'Kolem jarní rovnodennosti slunce zapadá přibližně na západě. Ověřte si směr pro konkrétní den. Na začátku jara zvlášť zkontrolujte provoz kolotoče a zahrádky.',
       },
       {
         heading: 'Léto (červen–srpen)',
-        body: 'Dlouhé večery a plná pivní zahrada, ale v horkých odpoledních hodinách se hromadí mlha a slunce zapadá za vyhlídku. Přijďte pozdě: terasa je nejlepší po 18:00 a světlo na mostech vydrží hodně přes 20:00. V srpnu část kopce zabere festival Letní Letná.',
+        body: 'V létě slunce zapadá na severozápadě. Mosty ve večerním světle uvidíte od Hanavského pavilonu. V srpnu ověřte festivalové uzavírky.',
       },
       {
         heading: 'Podzim (září–říjen)',
-        body: 'Sladký bod: čistý vzduch, zlaté světlo, slunce zpátky ke hradu při západu a po letních prázdninách slabší davy. Sezóna kolotoče končí na konci září a pivní zahrada se zavírá, takže když na tom záleží, ověřte si zařízení.',
+        body: 'Večery se rychle zkracují. Před návštěvou muzea ověřte západ slunce a nechte si čas na sestup za světla.',
       },
       {
         heading: 'Zima (listopad–únor)',
@@ -1994,14 +2317,14 @@ heading: 'Varianty',
           'Nejdelší večery: červen a červenec',
           'Nejmíň lidí: zimní všední rána',
           'Nejvíce otevřených zařízení: květen až září',
-          'Nejlepší západ se sluncem v záběru: jaro a podzim',
+          'Slunce v záběru: ověřte směr pro konkrétní den a vyhlídku.',
         ],
       },
     ],
     faq: [
       {
         question: 'Jaký měsíc je na Letnu nejlepší?',
-        answer: 'Květen, září nebo začátek října – čistý vzduch, pohodlné teploty a slunce zapadající směrem k hradu.',
+        answer: 'Na procházku za mírnějšího počasí zkuste květen nebo září. Pro dlouhé večery zvolte červen a ověřte západ slunce.',
       },
       {
         question: 'Vyplatí se Letná v zimě?',
@@ -2009,11 +2332,28 @@ heading: 'Varianty',
       },
       {
         question: 'Kdy je pivní zahrada na Letné otevřená?',
-        answer: 'Hrubě od jara do začátku podzimu, podle počasí. Přesné časy si ověřte na stránkách provozovatele nebo podle tabule v den návštěvy.',
+        answer: 'Provoz venkovního výčepu ověřte u Letenského zámečku pro konkrétní den. Zahrádka a restaurace mohou mít odlišnou otevírací dobu.',
+      },
+      {
+        question: 'Uvidím na podzim západ přímo za Hradem?',
+        answer: 'Záleží na datu a místě. Ověřte si směr západu.',
+      },
+      {
+        question: 'Kudy po dešti?',
+        answer: 'Zkuste střední asfaltové cesty a pozor na kluzkou dlažbu u muzeí.',
+      },
+      {
+        question: 'Jak plánovat procházku při srpnových akcích?',
+        answer: 'Před cestou k pavilonu ověřte festivalové vstupy a výluky tramvají.',
       },
     ],
-    related: ['sunset', 'viewpoints', 'opening-hours-fees', 'beer-garden', 'photography'],
-    checked: 'říjen 2026',
+    related: ['sunset', 'viewpoints', 'opening-hours-fees', 'beer-garden', 'photography', 'getting-here'],
+    sources: [
+      { label: 'Letenský zámeček – zahrádky', url: 'https://www.letenskyzamecek.cz/en/zahradky' },
+      { label: 'Čas a směr západu slunce v Praze', url: 'https://www.timeanddate.com/sun/czech-republic/prague' },
+      { label: 'Prague City Tourism – trasa parkem', url: 'https://prague.eu/en/home/information/practical-information/accessible-prague/letna-without-barriers/' },
+    ],
+    checked: 'prosinec 2026',
   },
 
   'prague-parks-comparison': {
@@ -2025,14 +2365,14 @@ heading: 'Varianty',
       {
         heading: 'Vedle sebe',
         list: [
-          'Letná – hřeben nad Vltavou; bezplatné panorama, rovina od zastávky, nejrušnější při západu slunce',
+          'Letná: výhledy nad Vltavou zdarma a rovný vstup od Korunovační',
           'Stromovka – rovný údolní park; dlouhé stínové procházky, planetárium, bez panoramatu',
           'Petřín – zalesněný kopec s věží a lanovkou; skutečný výstup, placená věž, zahrady',
         ],
       },
       {
         heading: 'Doprava a stoupání',
-        body: 'Letná je nejjednodušší ze tří pěšky: tramvají na Letenské náměstí a čtyři minuty po rovině na vyhlídku. Stromovka je zcela rovná. Petřín zahrnuje nejstrmější stoupání a je to jediná, kde je lanovka opravdu užitečná.',
+        body: 'Pro mírný začátek na Letné zvolte Korunovační. Od Letenského náměstí cesta u muzeí stoupá. Stromovka nabízí delší cesty v údolí, Petřín leží ve svahu.',
       },
       {
         heading: 'Výhledy',
@@ -2042,7 +2382,7 @@ heading: 'Varianty',
         heading: 'Volba podle návštěvníka',
         list: [
           'První návštěvníci, kteří chtějí výhled z pohlednic: Letná',
-          'Rodiny s kočárkem: Letná (od tramvaje) nebo Stromovka',
+          'S kočárkem: střední cesty od Korunovační nebo údolní cesty ve Stromovce',
           'Fotografové v zlaté hodině: Letná',
           'Dlouhá klidná procházka: Stromovka',
           'Zahrady, věž a skutečný výstup: Petřín',
@@ -2062,9 +2402,25 @@ heading: 'Varianty',
         question: 'Který pražský park je nejlepší při západu slunce?',
         answer: 'Letná – je jednou z mála centrálních vyhlídek, která zůstává otevřená i po setmění, a je zdarma.',
       },
+      {
+        question: 'Kde začít na Letné s kočárkem?',
+        answer: 'Zvolte rovný vstup od Korunovační za ministerstvem.',
+      },
+      {
+        question: 'Ze kterého parku uvidím řadu mostů?',
+        answer: 'Z Letné od Hanavského pavilonu.',
+      },
+      {
+        question: 'Který park spojit pěšky s Hradem?',
+        answer: 'Ze západní Letné přejděte lávku do Chotkových sadů a ověřte vstupy na hrad.',
+      },
     ],
     related: ['viewpoints', 'to-stromovka', 'walking-route', 'seasons', 'accessibility'],
-    checked: 'říjen 2026',
+    sources: [
+      { label: 'Prague City Tourism – Chotkovy sady', url: 'https://prague.eu/en/objevujte/chotek-gardens-chotkovy-sady/' },
+      { label: 'Prague City Tourism – trasa parkem', url: 'https://prague.eu/en/home/information/practical-information/accessible-prague/letna-without-barriers/' },
+    ],
+    checked: 'prosinec 2026',
   },
 
   'where-to-stay': {
@@ -2078,7 +2434,7 @@ heading: 'Varianty',
         body: 'Obytná čtvrť pár minut od parku, s kavárnami a tramvají na Letenském náměstí. Nejlepší volba, když je Letná hlavním důvodem vaší cesty: na západ slunce se můžete vyjít a zase sejít. Kompromis je, že zbytek centra je 20–30 minut chůze nebo krátká jízda tramvají.',
         list: [
           'Chůze do parku: 5–15 minut',
-          'Kopec, který je potřeba zdolat: žádný, když použijete zastávku',
+          'Pro rovný vstup hledejte Korunovační.',
           'Nejvhodnější pro: opakované návštěvy, fotografy, delší pobyty',
         ],
       },
@@ -2088,11 +2444,11 @@ heading: 'Varianty',
       },
       {
         heading: 'Staré Město',
-        body: 'Všechno v docházkové vzdálenosti, ale nejrušnější a nejhlučnější varianta. Dvě tramvajové zastávky nebo 20–30 minut chůze na Letnou. Nejlepší volba na krátkou první návštěvu, když chcete pamětihodnosti na dosah.',
+        body: 'Ze Starého Města jděte přes Čechův most, pokud vám nevadí schody. Jinak si vyhledejte tramvaj k hornímu vstupu.',
       },
       {
         heading: 'Podél koridoru metra A',
-        body: 'Ubytování dál na lince A se dostane na Hradčanskou bez přestupu – obvykle nejlepší poměr ceny a kvality, pokud jste na kopci jen na večer. Přidejte deset minut chůze do kopce od metra, nebo přestup na tramvaj na Letenské náměstí.',
+        body: 'Z ubytování u trasy A přestupte na Hradčanské na tramvaj směrem na Spartu. Pro rovný vstup zvolte Korunovační, k muzeím Letenské náměstí.',
       },
       {
         heading: 'Hluk a akční noci',
@@ -2112,8 +2468,23 @@ heading: 'Varianty',
         question: 'Je ubytování u Letné hlučné?',
         answer: 'Bývá, když na Letenské pláni jsou koncerty nebo festivaly, většinou v létě. Při rezervaci si ověřte termíny akcí.',
       },
+      {
+        question: 'Jakou zastávku ověřit pro ranní focení?',
+        answer: 'Pro snímek mostů vyhledejte Chotkovy sady a vstup z Badeniho.',
+      },
+      {
+        question: 'Kudy s kufrem bez schodů od řeky?',
+        answer: 'Hledejte ubytování nahoře u Korunovační a ověřte vstup do budovy.',
+      },
+      {
+        question: 'Co ověřit před rezervací u stadionu?',
+        answer: 'Ověřte termíny akcí, večerní tramvaje a orientaci pokoje.',
+      },
     ],
     related: ['getting-here', 'seasons', 'events', 'from-old-town', 'map'],
-    checked: 'říjen 2026',
+    sources: [
+      { label: 'Prague City Tourism – trasa parkem', url: 'https://prague.eu/en/home/information/practical-information/accessible-prague/letna-without-barriers/' },
+    ],
+    checked: 'prosinec 2026',
   },
 };

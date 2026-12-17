@@ -32,8 +32,8 @@
     "aboutTitle": "About Letná Park (Letenské sady)",
     "title": "Discover Letná Park",
     "breadcrumb": ["Letná Park (Letenské sady)", "Prague 7", "Prague", "Czechia"],
-    "equivalenceStatement": "<strong>Letná Park</strong> — in Czech <strong>Letenské sady</strong> — is the terraced park on the Letná plateau above the <strong>Vltava</strong> in <strong>Prague 7</strong>. The large open ground immediately west of it, <strong>Letenská pláň</strong>, is a separate flat area used for sport, markets and open-air concerts; most visitors experience the two as one continuous Letná area.",
-    "description": "Letná Park occupies the clifftop edge of the Letná plateau on the left bank of the Vltava, looking across the river towards the Old Town bridges, Petřín Hill and Prague Castle. Because the park sits roughly 40 metres above the water, its terraces deliver the classic postcard view of Prague without a ticket, a lift or a queue.\n\nThe green space itself is a grid of shaded allées, open lawns and promenades: locals picnic on the grass, runners use the flat paths along the ridge and families head for the playgrounds near Letenské náměstí. On the eastern edge stands Letná Beer Garden, whose terrace shares the same panorama as the viewpoint.\n\nTwo landmarks anchor the plateau. The Hanavský Pavilion is a cast-iron exhibition hall from the 1891 Jubilee Exhibition. The Metronome, a kinetic sculpture installed in 1991, stands on the plinth left behind by the Stalin Monument that was demolished in 1962. Visiting Letná Park is free at any hour, which is why it is one of the few central viewpoints in Prague that stays accessible after dark.",
+    "equivalenceStatement": "<strong>Letná Park</strong> is the English name for <strong>Letenské sady</strong>, the park above the Vltava in Prague 7. Letenská pláň is the adjoining open ground opposite the stadium.",
+    "description": "From the left bank of the Vltava, Letná Park looks across to Prague’s Old Town. The view changes along the promenade. In the east, rooftops appear between the trees beside the beer garden. At the Metronome you face Čechův most. Farther west, several bridges line up below Hanavský Pavilion.\n\nThe public paths are free. For a short outing, choose the entrance nearest the view you want. The open ground by Sparta is a useful meeting place before walking towards the river.",
     "visitGuide": {
       "title": "Visit Tips",
       "items": [
@@ -76,7 +76,7 @@
         "coords": "Pražský metronom",
         "walk": "From Korunovační behind the Ministry of the Interior, then towards the river",
         "view": "The river directly in line with Čechův most",
-        "bestTime": "Blue hour, when the moving arm is lit"
+        "bestTime": "Blue hour for the outline of the pendulum against the sky"
       },
       {
         "name": "Hanavský Pavilion terrace",
@@ -102,12 +102,12 @@
       {
         "id": "history",
         "title": "Historical Changes",
-        "content": "The Letná plateau was vineyards and open land outside the city walls before it was planted as public grounds in the 19th century. The largest structure ever built here was the Stalin Monument, unveiled in 1955 and demolished by controlled explosions in 1962. In 1991 the Metronome by sculptor Vratislav Karel Novák was installed on the surviving plinth, deliberately covering the site with something impermanent. Since then the plateau has also been the setting for large public gatherings, including the 1989 demonstrations before the Velvet Revolution and, later, the biggest open-air concerts held in Prague."
+        "content": "The park took shape in the 19th century on land once used for vineyards. The Stalin Monument stood here from 1955 until its demolition in 1962. In November 1989 crowds gathered on Letenská pláň. In 1991 Vratislav Karel Novák’s Metronome was installed on the old plinth."
       },
       {
         "id": "architecture",
         "title": "Landscape Features",
-        "content": "Letenské sady is laid out for promenading: tree-lined allées run along the ridge, opening onto lawns and onto a paved terrace that follows the retaining wall above the river. The drop of roughly 40 metres from the terrace to the water is what makes the panorama work — you look across, not up. The Hanavský Pavilion, a cast-iron structure from the 1891 Jubilee Territorial Exhibition, stands on an outcrop at the south-western corner of the park, a few minutes beyond the Metronome, and is the park's only significant historic landmark."
+        "content": "Tree-lined paths link Letenský zámeček with the Metronome and the cast-iron Hanavský Pavilion, built for the 1891 Jubilee Exhibition. The public lookout is outside the pavilion. Steps lead into the building."
       },
       {
         "id": "culture",
@@ -117,7 +117,7 @@
       {
         "id": "experience",
         "title": "Core Experience",
-        "content": "The most reliable experience is a walk from Letenské náměstí to the terrace in the late afternoon: cross the park, take in successive angles of the bridges, stop at the Metronome, then choose between the beer garden terrace and the open edge of Letenská pláň for sunset. In good weather the whole loop takes about an hour; with a stop for a drink it easily fills an evening."
+        "content": "Start near the beer garden and follow the promenade with the river on your left. Turn back at the Metronome for a shorter walk or continue towards the pavilion if you are comfortable on slopes."
       }
     ]
   },
@@ -138,14 +138,14 @@
     "plusCode": "Plus Code",
     "plusCodeValue": "3CW8+94 Prague 7, Czechia",
     "coordinates": "Coordinates",
-    "coordinatesValue": "50.09599, 14.40576"
+    "coordinatesValue": "50.0959864, 14.4152831"
   },
   "hours": {
     "title": "Opening Hours",
     "outdoor": "Park & viewpoint terrace",
     "outdoorTime": "Open 24 hours, year-round, free of charge",
     "beerGarden": "Letná Beer Garden",
-    "beerGardenTime": "Seasonal, roughly spring to autumn; typically late morning until around 23:00. Closed or limited in winter — check on site.",
+    "beerGardenTime": "Check outdoor service with Letenský zámeček for your date. The restaurant has separate hours.",
     "tip": "The terraces stay open after dark; lighting along the allées is moderate, so bring a torch if you are leaving late."
   },
   "tickets": {
@@ -154,14 +154,14 @@
     "outdoorPrice": "Free, no ticket and no reservation",
     "beerGarden": "Letná Beer Garden",
     "beerGardenPrice": "No admission charge; you pay for what you order",
-    "note": "Nothing on the plateau costs an entry fee. Any charge applies only to what you order at the kiosks or beer garden."
+    "note": "Public paths and lookouts are free. Bring cash for beer garden orders. Museums, carousel rides and ticketed events have separate charges."
   },
   "transport": {
     "title": "How to Get Here",
     "airport": "From the Airport",
     "airportDesc": "From the airport, take trolleybus 59 to Nádraží Veleslavín and metro A to Hradčanská. Check the onward tram before leaving the station.",
     "intercity": "From Train Stations",
-    "intercityDesc": "From Praha hlavní nádraží take Metro C to Muzeum and change to Metro A for Hradčanská. Trams from the embankment stops also run towards Letenské náměstí — check the current line on the PID journey planner, because routes around the centre change with construction.",
+    "intercityDesc": "From Praha hlavní nádraží take metro C to Muzeum and A to Hradčanská. Check PID for the tram to your chosen entrance.",
     "metro": "Metro and tram",
     "metroDesc": "At Hradčanská on line A, look for a tram east towards Sparta and Letenské náměstí. Check that your stop appears on the departure board.",
     "tram": "Tram",
@@ -210,35 +210,35 @@
       "The Badeniho entrance has little elevation change, but the asphalt is cracked in places and slopes sideways.",
       "Paths are unpaved in places and can be muddy after rain",
       "The exposed ridge is windy: bring a layer even in summer",
-      "Public toilets are available near the beer garden"
+      "Check the partially accessible toilet at Na Baště near the St Thomas bastion before relying on it."
     ]
   },
   "photoSpots": {
     "title": "Photo Spots",
     "spots": [
       {
-        "name": "Main viewpoint terrace",
-        "desc": "The classic frame: Vltava bridges and Old Town towers with the castle further south"
+        "name": "Riverside promenade",
+        "desc": "Look for openings in the trees towards the Old Town."
       },
       {
         "name": "Metronome platform",
-        "desc": "Kinetic sculpture against the skyline; the moving arm adds motion blur after dark"
+        "desc": "Frame Čechův most straight ahead from the path by the plinth."
       },
       {
         "name": "Beer garden terrace",
-        "desc": "Elevated view with foreground tables — useful when the main wall is busy"
+        "desc": "Frame the roofs across the river with trees and benches."
       },
       {
         "name": "Hanavský Pavilion",
-        "desc": "Cast-iron architecture as a foreground frame for compressed city shots"
+        "desc": "Look along the river bend from the public path for the row of bridges."
       },
       {
         "name": "Edge of Letenská pláň",
-        "desc": "Wide, empty horizon above the stadium — best for empty skyline compositions"
+        "desc": "Open sky opposite the stadium, away from the riverside lookouts."
       }
     ],
     "tips": "Photography Tips",
-    "tipsContent": "The panorama is wide rather than vertical: a 24–70 mm covers the bridge group, and a short telephoto isolates the castle. Weekday mornings give the cleanest air and the fewest people. The park is inside controlled airspace for the city centre, so do not fly drones here."
+    "tipsContent": "Start wide at the pavilion to locate the bridges, then zoom in. Check sunset for your date and keep the path clear when setting up."
   },
   "stay": {
     "title": "Where to stay near Letná Park",
@@ -254,7 +254,7 @@
       },
       {
         "name": "Old Town (Staré Město)",
-        "desc": "Everything within walking distance, but the busiest option. Two tram stops or a 20–30 minute walk to Letná."
+        "desc": "Walk via Čechův most for a direct climb to the Metronome, or use public transport to avoid the stairs."
       },
       {
         "name": "Along the Metro A corridor",
@@ -293,7 +293,7 @@
     "items": [
       {
         "question": "What is the difference between Letná Park, Letenské sady and Letenská pláň?",
-        "answer": "Letenské sady is the Czech name for the terraced park above the Vltava that most visitors call Letná Park. Letenská pláň is the large, flat open ground immediately west of it, used for sport, markets and open-air concerts. They sit next to each other on the same hill and are usually experienced as one area."
+        "answer": "Letenské sady is the Czech name for Letná Park. Letenská pláň is the open ground opposite the stadium near Sparta. For the river views, continue into the park."
       },
       {
         "question": "Is Letná Park free to enter?",
@@ -443,7 +443,7 @@
   },
   "topics": {
     "title": "Topic guides",
-    "intro": "Forty guides, each answering one question about Letná Park: viewpoints, transport, landmarks, routes, practical details and history. Pick the one that matches what you need — every page stands on its own and links to the related ones.",
+    "intro": "Choose a guide to the viewpoints, tram connections, walking routes, facilities or history of Letná Park.",
     "groups": {
       "viewpoints": "Viewpoints & photography",
       "transport": "Getting there & maps",

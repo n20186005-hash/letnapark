@@ -84,55 +84,67 @@ export const topicsEn: TopicContentMap = {
     h1: 'Sunset at Letná Park: when to come and where to stand',
     metaTitle: 'Letná Park Sunset: Best Spots, Season & Timing Guide',
     metaDescription: 'When and where to watch sunset at Letná Park: how the sun moves through the year, which terrace to choose, what to bring and how to get back down after dark.',
-    intro: 'Letná is one of the few free viewpoints in central Prague that stays open after dark, which makes it the default sunset spot for the city. The catch is that the view faces south-east, so the sun itself is only in front of you for part of the year.\n\nEverything below is about matching the season to the right part of the ridge.',
+    intro: 'On Letná, decide whether you want the sun itself or the bridges in evening light. The sightline changes as the river bends. For the bridge panorama, start near Hanavský Pavilion while there is still daylight to check the path.',
     sections: [
       {
         heading: 'Which way the sun goes',
-        body: 'In spring and autumn the sun sets roughly south-west, close to the Prague Castle silhouette, so you get the sun dropping behind the castle while the city in front of you turns golden. In high summer it sets in the north-west — behind the viewpoint — so there is no sun in the frame at all, but the city lights come on much later and the terrace stays warm into the evening. In winter the sun sets early and to the south, and the terrace empties quickly once it is gone.',
+        body: 'Around the equinoxes the sun sets near due west. It moves towards the northwest in summer and southwest in winter. Trees, buildings and your position affect when it disappears. A view of the bridges does not guarantee the sun will be in the frame.',
         list: [
-          'Spring/autumn: sun sets towards the castle — best overall',
-          'Summer: sun behind you; come for the long light and late city lights',
-          'Winter: early sunset, cold wind on the ridge, very few people',
+          'Near the equinoxes, check the western horizon from your chosen path.',
+          'Summer: look for warm light on rooftops across the river.',
+          'Winter: choose your exit before daylight fades.',
         ],
       },
       {
         heading: 'Timing your arrival',
-        body: 'The wall next to the beer garden fills up roughly 30–45 minutes before sunset on clear weekends. If you want space, arrive an hour before, or take the western edge of Letenská pláň instead, where the horizon is long enough that late arrivals still find room. In winter, arrive earlier than you think: the light on the bridges is gone within twenty minutes of the sun touching the horizon.',
+        body: 'Check the Prague sunset time for your date, then aim to reach your chosen spot 30–45 minutes earlier. If you plan to walk west from the beer garden, allow another 60–90 minutes for the promenade and photo stops.',
       },
       {
-        heading: 'Where to stand by season',
+        heading: 'Choose a foreground',
         list: [
-          'Spring and autumn: main wall or the pavilion terrace for sun plus city',
-          'Summer: edge of Letenská pláň, facing the city lights after the sun drops',
-          'Winter: Metronome platform for the earliest colours on the castle side',
-          'Cloudy evenings: skip the wall and go straight for the bridge lights',
+          'Bridges in a row: the public lookout outside Hanavský Pavilion.',
+          'Roofs between the trees: the promenade beside Letenský zámeček.',
+          'Čechův most head-on: the path by the Metronome.',
+          'Open sky near the stadium: Letenská pláň, away from the river edge.',
         ],
       },
       {
         heading: 'Getting back after dark',
-        body: 'The park paths are open all night, but lighting along the allées is moderate rather than bright. Walk back to Letenské náměstí on the main promenade rather than side paths, and take a torch if you leave late in winter. Trams from Letenské náměstí run into the night; check current times on the PID journey planner before you set off, especially at weekends.',
+        body: 'Check the return in PID before dusk. From the pavilion, head towards Badeniho for Chotkovy sady. Near the château, return via Kostelní and Ovenecká to Letenské náměstí. The paved slope can be slippery when wet.',
       },
     ],
     faq: [
       {
         question: 'What time is sunset at Letná Park?',
-        answer: 'It shifts by about four hours across the year in Prague, from around 16:20 in late December to around 20:20 in late June. Check the time for your date and arrive 45–60 minutes earlier.',
+        answer: 'Look up Prague for your exact date in local time. Allow for an earlier disappearance behind trees and leave time to walk back before dark.',
       },
       {
         question: 'Can you watch the sunset at Letná Park in summer?',
-        answer: 'Yes, but the sun sets behind the viewpoint in summer. Come for the long evening light and the city turning on rather than for the sun itself.',
+        answer: 'Yes. In summer the sun sets northwest, so a camera aimed across the river may catch reflected light instead of the sun itself.',
       },
       {
         question: 'Is Letná Park safe at night?',
-        answer: 'The main promenades and the terrace are used after dark and are generally considered fine. Stick to lit paths, avoid the unpaved shortcuts, and use normal big-city caution with phones and cameras on the wall.',
+        answer: 'Check the path in daylight. Use lit routes, avoid steep shortcuts and carry a light if you expect to return after dusk.',
       },
       {
         question: 'Do I need a ticket for sunset at Letná?',
         answer: 'No. The park, the paths and all viewpoints are free at any hour.',
       },
+      {
+        question: 'Can I count on sunset behind Prague Castle?',
+        answer: 'No. Check the date and bearing from your exact spot. Even a short walk changes the alignment.',
+      },
+      {
+        question: 'Where should I go for bridge lights?',
+        answer: 'Reach the lookout outside Hanavský Pavilion before dusk so you can inspect the sloping return path.',
+      },
     ],
-    related: ['viewpoints', 'photography', 'at-night', 'seasons', 'getting-here'],
-    checked: 'October 2026',
+    related: ['viewpoints', 'photography', 'at-night', 'seasons', 'getting-here', 'walking-route'],
+    sources: [
+      { label: 'Prague sunset times and directions', url: 'https://www.timeanddate.com/sun/czech-republic/prague' },
+      { label: 'Prague City Tourism – park route', url: 'https://prague.eu/en/home/information/practical-information/accessible-prague/letna-without-barriers/' },
+    ],
+    checked: 'December 2026',
   },
 
   map: {
@@ -358,7 +370,7 @@ export const topicsEn: TopicContentMap = {
     h1: 'Letenská pláň: what the flat plain next to Letná Park is used for',
     metaTitle: 'Letenská pláň Explained: Letná Park vs the Open Plain',
     metaDescription: 'What Letenská pláň is and how it differs from Letenské sady: the flat open ground used for sport, markets and open-air concerts, and how the two areas connect on foot.',
-    intro: 'Search for "letenská pláň" and you will find the same hill as Letná Park — but not the same place. Letenské sady is the terraced park along the cliff; Letenská pláň is the large, flat open ground immediately west of it.\n\nMost visitors experience the two as one continuous Letná area, which is exactly why the names get mixed up.',
+    intro: 'Letenská pláň is the open ground opposite the stadium. Letenské sady is the park along the river. For a meeting, agree on a landmark before choosing a tram stop.',
     sections: [
       {
         heading: 'The difference in one line',
@@ -369,13 +381,13 @@ export const topicsEn: TopicContentMap = {
         list: [
           'Open-air concerts and festivals, mostly in summer',
           'Seasonal markets and funfair-style events',
-          'Sport fields and the skate area below the Metronome',
+          'Open space for sport, with a separate skate spot by the Metronome towards the river',
           'Everyday use: dog walking, kites, running, informal football',
         ],
       },
       {
         heading: 'How the two connect',
-        body: 'From the viewpoint wall, walk west along the left-hand promenade and the plain opens up on your right. The ground is flat and the surface is asphalt or grass, so the transition is easy in both directions. The nearest tram stop to the northern edge of the plain is Chotkovy Sady (trams 2, 12, 18, 20, 97); Hradčanská metro is about a twelve-minute walk from the festival area.',
+        body: 'From Sparta head onto the open ground opposite the stadium. Continue towards the river for the paths behind the Metronome. The upper platform has its own stairs or very steep ramp.',
       },
       {
         heading: 'What to expect on event days',
@@ -385,85 +397,111 @@ export const topicsEn: TopicContentMap = {
     faq: [
       {
         question: 'Is Letenská pláň the same as Letná Park?',
-        answer: 'No. Letenská pláň is the flat open ground west of Letenské sady. They sit next to each other on the same hill and are usually visited together, but they are separate areas with different uses.',
+        answer: 'They are adjacent. The plain is by the stadium, while the park promenade overlooks the river.',
       },
       {
         question: 'Why is Letenská pláň famous?',
-        answer: 'It is Prague’s main outdoor event ground — open-air concerts, festivals and markets — and it hosted the Stalin Monument before the Metronome was installed on the surviving plinth.',
+        answer: 'Large gatherings, including the demonstrations of November 1989, took place here. The former Stalin Monument stood on the plinth now occupied by the Metronome.',
       },
       {
         question: 'Where exactly is Letenská pláň?',
-        answer: 'Immediately west of Letenské sady, on the Letná plateau in Prague 7, between the park and the Strahov side of the hill.',
+        answer: 'In Prague 7 opposite the stadium by the Sparta stop. For a river view continue into Letenské sady.',
+      },
+      {
+        question: 'Which stop is best for a stadium meeting?',
+        answer: 'Use Sparta and agree on the side of the road.',
+      },
+      {
+        question: 'Where are the river views from the plain?',
+        answer: 'Head towards the Metronome and continue to the riverside promenade.',
+      },
+      {
+        question: 'Is every festival entrance by Sparta?',
+        answer: 'No. Check the gate on your ticket, especially for events near Hanavský Pavilion.',
       },
     ],
-    related: ['metronome', 'events', 'letni-letna', 'skateboarding', 'parking', 'viewpoints'],
+    related: ['metronome', 'events', 'letni-letna', 'skateboarding', 'parking', 'viewpoints', 'map'],
     sources: [
       { label: 'Prague City Tourism — Letná without barriers', url: 'https://prague.eu/en/home/information/practical-information/accessible-prague/letna-without-barriers' },
       { label: 'Letní Letná — practical information (festival area and stops)', url: 'https://letniletna.cz/en/practical-frequently-asked-questions/' },
     ],
-    checked: 'October 2026',
+    checked: 'December 2026',
   },
 
   'beer-garden': {
     h1: 'Letná Beer Garden: the terrace with the Prague panorama',
-    metaTitle: 'Letná Beer Garden: Terrace, Season & What to Expect',
-    metaDescription: 'What to expect at the beer garden on Letná: where it sits, the view, seasonal opening, ordering at the kiosk, and honest alternatives if it is closed or full.',
-    intro: 'The beer garden on Letná is the reason many people come up here in the evening: a large open-air terrace around Letná Château, at the eastern end of Letenské sady, sharing the same south-east panorama as the viewpoint wall.',
+    metaTitle: 'Letná Beer Garden – Tram Stop, Cash Payment and River Views',
+    metaDescription: 'Reach Letná Beer Garden from the tram, check cash payment and opening before you go, and find the riverside promenade if the tables are full.',
+    intro: 'The beer garden is beside Letenský zámeček at the eastern end of the park. Choose it for a seat under the trees and glimpses of the roofs across the river. For the row of bridges, continue west beyond the Metronome.',
     sections: [
       {
         heading: 'Where it is and what you get',
-        body: 'The garden wraps around the Neo-Renaissance Letná Château (Letenské sady 341), which also houses a restaurant on the ground floor. Seating is on long benches under the trees; the view runs across the Vltava to the Old Town bridges. There is no admission charge — you pay for what you order at the counter.',
+        body: 'Use Letenský zámeček, Letenské sady 341, as your walking destination. The outdoor tables and the ground-floor restaurant are separate. You can also follow the public promenade without ordering.',
         list: [
-          'About five minutes on flat ground from Letenské náměstí',
+          'From Letenské náměstí follow Ovenecká past the museums and climb the short paved slope from Kostelní by the carousel.',
           'Ground floor of the château is partially accessible; upper floors by stairs only',
           'Children’s playground next to the terrace',
         ],
       },
       {
         heading: 'Opening and season',
-        body: 'Operation is seasonal and weather-dependent — broadly spring into early autumn, with reduced hours or closure in winter. Exact opening times are set by the operator and change during the season, so treat any published list as indicative and check the operator’s own site or the signs on the day.',
+        body: 'Check the operator’s beer garden page for current service before making a special trip. The park can be open when the outdoor counter is closed. Restaurant hours do not establish when the garden serves drinks.',
       },
       {
         heading: 'Practical tips',
         list: [
           'Seats with the best view go first on warm weekends — arrive before sunset',
-          'Card and cash are both common, but keep some cash for kiosks',
+          'Bring cash. The operator lists cash-only payment in the beer garden.',
           'Tables are shared on busy evenings; it is a beer garden, not a restaurant',
           'Take your rubbish to the bins provided — the lawns are the local living room',
         ],
       },
       {
         heading: 'Alternatives nearby',
-        body: 'If the garden is closed or full, the Na Baště refreshment house near the bastion of St Thomas has an outdoor terrace further along the park, and the kiosks along the promenade cover coffee and snacks. The viewpoint wall itself is free for anyone who just wants to sit on the grass with their own drink.',
+        body: 'If the tables are full, walk along the public path with the river on your left. Stop at the Metronome for Čechův most or continue to Hanavský Pavilion for the bridge panorama. The last approach is steep.',
       },
     ],
     faq: [
       {
         question: 'Where is the Letná Park beer garden?',
-        answer: 'Around Letná Château (Letenské sady 341) at the eastern end of Letenské sady, about five minutes from the Letenské náměstí tram stop.',
+        answer: 'At Letenský zámeček, on the eastern side of the park. From the tram at Letenské náměstí walk towards the museums on Ovenecká.',
       },
       {
         question: 'Is the Letná beer garden open in winter?',
-        answer: 'Usually not, or with very limited hours. The terrace is seasonal; check with the operator before travelling in the cold months.',
+        answer: 'Check the operator for the day you plan to visit. If the counter is closed, the adjacent public path still gives a river view.',
       },
       {
         question: 'Does the Letná beer garden cost anything to enter?',
         answer: 'No. Entry is free and you pay only for what you order at the counter.',
       },
+      {
+        question: 'Can I pay by card outside?',
+        answer: 'The operator specifies cash only for the beer garden. Bring cash before joining the queue.',
+      },
+      {
+        question: 'Can I see the river without a table?',
+        answer: 'Yes. Use the public promenade beside the garden and look through the trees.',
+      },
+      {
+        question: 'How can I avoid the climb by the carousel?',
+        answer: 'Enter from Korunovační behind the ministry and approach the château from the central paths.',
+      },
     ],
-    related: ['viewpoints', 'sunset', 'letensky-chateau', 'opening-hours-fees', 'facilities'],
+    related: ['viewpoints', 'sunset', 'letensky-chateau', 'opening-hours-fees', 'facilities', 'getting-here', 'accessibility'],
     sources: [
+      { label: 'Letenský zámeček – beer garden', url: 'https://www.letenskyzamecek.cz/en/zahradky' },
+      { label: 'Přes bariéry – park access', url: 'https://www.presbariery.cz/cz/parky/item/9966-letenske-sady' },
       { label: 'Letenský zámeček — operator site', url: 'https://www.letenskyzamecek.cz/' },
       { label: 'Prague City Tourism — Letná without barriers', url: 'https://prague.eu/en/home/information/practical-information/accessible-prague/letna-without-barriers' },
     ],
-    checked: 'October 2026',
+    checked: 'December 2026',
   },
 
   metronome: {
     h1: 'The Prague Metronome on Letná: history and what it is now',
     metaTitle: 'Prague Metronome (Letná): History, Size & How to Visit',
     metaDescription: 'The Metronome on Letná Park: the 1991 kinetic sculpture standing on the Stalin Monument plinth, its measurements, the skate area below, and how to reach the platform.',
-    intro: 'The Metronome is the largest structure ever built on the Letná ridge — and it was built to replace an even larger one. It stands on the concrete plinth of the Stalin Monument, demolished in 1962, and it is now one of Prague’s most recognisable free viewpoints and skate spots.',
+    intro: 'The Prague Metronome stands on the former Stalin Monument plinth above Čechův most. From the park path you can see the bridge straight ahead. Going up to the pendulum is a separate climb.',
     sections: [
       {
         heading: 'What it is',
@@ -476,10 +514,10 @@ export const topicsEn: TopicContentMap = {
       {
         heading: 'Visiting the platform',
         list: [
-          'Steps or very steep ramps lead up from every side — the platform is not step-free',
+          'From the river at Čechův most, expect a long staircase. From Korunovační the level path behind the Ministry of the Interior brings you into the park.',
           'The area below is a working skate spot, so expect boards, bikes and spectators',
-          'The view runs south-west along the river bend to the Prague Castle silhouette',
-          'Blue hour is the best light, when the moving arm is lit',
+          'The upper platform has steps or a very steep ramp. To bypass it, follow the path behind the plinth on the Letenská pláň side.',
+          'For a line of bridges, continue west towards Hanavský Pavilion. The path steepens near the lookout.',
         ],
       },
       {
@@ -500,20 +538,33 @@ export const topicsEn: TopicContentMap = {
         question: 'Can you go up to the Metronome platform?',
         answer: 'Yes, but steps or very steep ramps lead up from all sides, so it is not suitable for wheelchairs or pushchairs. The viewpoint below it is freely accessible.',
       },
+      {
+        question: 'Which bridge faces the Metronome?',
+        answer: 'Čechův most. The staircase connects the riverbank with the park above it.',
+      },
+      {
+        question: 'How can I avoid the river stairs?',
+        answer: 'Start on the plateau at Korunovační and follow the asphalt path behind the ministry towards the park.',
+      },
+      {
+        question: 'Which way is the pavilion from here?',
+        answer: 'Head west with the river on your left. Expect a steep section before the lookout.',
+      },
     ],
-    related: ['stalin-monument', 'viewpoints', 'skateboarding', 'history', 'sunset'],
+    related: ['stalin-monument', 'viewpoints', 'skateboarding', 'history', 'sunset', 'accessibility', 'map'],
     sources: [
+      { label: 'Přes bariéry – park access', url: 'https://www.presbariery.cz/cz/parky/item/9966-letenske-sady' },
       { label: 'Prague City Tourism — Letná without barriers', url: 'https://prague.eu/en/home/information/practical-information/accessible-prague/letna-without-barriers' },
       { label: 'Prague City Tourism — Letná (overview)', url: 'https://prague.eu/en' },
     ],
-    checked: 'October 2026',
+    checked: 'December 2026',
   },
 
   'hanavsky-pavilion': {
     h1: 'Hanavský Pavilion: the cast-iron lookout on Letná',
     metaTitle: 'Hanavský Pavilion Letná: History, Terrace & Access',
     metaDescription: 'The Hanavský Pavilion on Letná Park: an 1891 cast-iron exhibition hall, the terrace in front of it, how steep the approaches are, and what access to expect.',
-    intro: 'The Hanavský Pavilion is the only significant historic building inside Letenské sady — a cast-iron and concrete exhibition hall from 1891, standing on an outcrop at the south-western corner of the park with a small terrace that Prague City Tourism counts among the best views from the Letná side.',
+    intro: 'Hanavský Pavilion stands west of the Metronome. The public lookout in front gives a view along the bend of the Vltava, with several bridges lined up. You can take the photograph without going inside.',
     sections: [
       {
         heading: 'The building',
@@ -521,13 +572,13 @@ export const topicsEn: TopicContentMap = {
       },
       {
         heading: 'The terrace',
-        body: 'The small terrace in front of the pavilion looks over the Old Town and part of Malá Strana. Trees frame the view on both sides, which makes it the best spot on the plateau for compressed telephoto shots of the city — and one of the quietest, since most visitors stop at the main wall.',
+        body: 'Look along the river rather than straight across. Start wide to find the bridges between the trees, then tighten the frame. If you want a single bridge head-on, walk east to the Metronome above Čechův most.',
       },
       {
         heading: 'Getting there and gradients',
         list: [
-          'From the Metronome direction: a paved walkway with roughly double the gradient of the museum approach',
-          'From the museum side: a paved walkway of about a hundred metres climbing at roughly six per cent',
+          'The approach from the Metronome is the steeper one, almost twice the gradient of the opposite approach.',
+          'From Chotkovy sady enter via Badeniho. The initial stretch has little elevation change but cracked asphalt and a cross slope. Even the gentler approach near the pavilion reaches about 6%.',
           'Steps lead up to the pavilion itself; the terrace in front can be reached from the walkway',
         ],
       },
@@ -547,82 +598,111 @@ export const topicsEn: TopicContentMap = {
       },
       {
         question: 'Is the Hanavský Pavilion wheelchair accessible?',
-        answer: 'The long walkway from the museum side climbs at about six per cent and is paved, but steps lead up to the pavilion itself. The Metronome-side approach is roughly twice as steep.',
+        answer: 'The building has steps. The outside lookout also requires a slope. If steep grades are a barrier, use the central promenade from Korunovační and turn back before the pavilion.',
+      },
+      {
+        question: 'What name should I use on a Czech map?',
+        answer: 'Search for Hanavský pavilon in Prague 7. The bridge lookout is outside the building.',
+      },
+      {
+        question: 'Which tram stop serves the western approach?',
+        answer: 'Use Chotkovy sady and walk in from Badeniho. Check the return departure separately.',
+      },
+      {
+        question: 'Can I walk from here to the beer garden?',
+        answer: 'Yes. Go east past the Metronome with the river on your right. Allow for the slope near the pavilion.',
       },
     ],
-    related: ['viewpoints', 'photography', 'metronome', 'accessibility', 'history'],
+    related: ['viewpoints', 'photography', 'metronome', 'accessibility', 'history', 'map'],
     sources: [
+      { label: 'Přes bariéry – park access', url: 'https://www.presbariery.cz/cz/parky/item/9966-letenske-sady' },
       { label: 'Prague City Tourism — Letná without barriers', url: 'https://prague.eu/en/home/information/practical-information/accessible-prague/letna-without-barriers' },
       { label: 'Prague City Tourism — Hanavský Pavilion', url: 'https://prague.eu/en/objevujte/hanavsky-pavilion-hanavsky-pavilion/' },
     ],
-    checked: 'October 2026',
+    checked: 'December 2026',
   },
 
   'walking-route': {
-    h1: 'Letná Park walking route: one loop, 3 km, 60–90 minutes',
-    metaTitle: 'Letná Park Walking Route: 3 km Loop with Distances',
-    metaDescription: 'A complete walking route around Letná Park: start at Letenské náměstí, the viewpoint wall, Metronome, Hanavský Pavilion and beer garden, with distances, gradients and a short version.',
-    intro: 'This is the loop that works for almost everyone: arrive by tram, cross the park to the viewpoint, walk the ridge to the Metronome, come back past the pavilion and finish at the beer garden. It is roughly three kilometres on park paths and takes 60–90 minutes at a walking pace.\n\nThe route is mostly level. The only real climb is if you start from Hradčanská metro instead of the tram.',
+    h1: 'Walking through Letná Park from the beer garden to the bridges',
+    metaTitle: 'Letná Park Walk – Beer Garden, Metronome and Bridge Views',
+    metaDescription: 'Follow the river west from Letenský zámeček to Hanavský Pavilion. Allow 60–90 minutes with stops, or turn back at the Metronome to shorten the walk.',
+    intro: 'Walk with the Vltava on your left from the beer garden to the pavilion. You can finish at Chotkovy sady or retrace your steps. Choose your exit before setting out, especially if you need to avoid steep paths.',
     sections: [
       {
         heading: 'The route, step by step',
         list: [
-          'Start: Letenské náměstí tram stop — enter through the main alley (0 min)',
-          'Cross Letenské sady to the viewpoint terrace above the retaining wall (5 min, flat)',
-          'Follow the ridge west and down towards the Metronome platform (10 min)',
-          'Return along the lower path past the Hanavský Pavilion and its terrace (5 min)',
-          'Stop at the beer garden terrace around Letná Château (10 min)',
-          'Cross onto Letenská pláň for the wide open horizon (5 min)',
-          'Take the last half hour before sunset back on the viewpoint wall',
-          'Finish: walk downhill to Malá Strana, or return to your tram',
+          'Leave the tram at Letenské náměstí and follow Ovenecká to the museums.',
+          'Cross Kostelní and climb the short paved slope beside the carousel.',
+          'At Letenský zámeček look across the river through the trees by the beer garden.',
+          'Follow the upper promenade west to the Metronome facing Čechův most.',
+          'Skip the steep ramp and stairs by passing behind the plinth on the side facing the plain.',
+          'Continue west towards Hanavský pavilon. Check the slope before you commit to the last stretch.',
+          'Look along the river from the public path in front of the pavilion for the line of bridges.',
+          'Follow Badeniho to Chotkovy sady for a tram, or turn back with the river on your right.',
         ],
       },
       {
-        heading: 'Distances, time and effort',
-        body: 'About three kilometres of park paths, almost all paved, with a cumulative climb of under fifty metres if you arrive by tram. Allow 60 minutes if you keep moving, 90 if you stop for a drink, and a half evening if you wait for sunset. The ridge is exposed and windy — bring a layer even in summer.',
+        heading: 'Time and effort',
+        body: 'Set aside 60–90 minutes from the beer garden to the pavilion with photo stops. Add time for the approach from the tram, the return walk and any visit inside a museum.',
       },
       {
         heading: 'Shortened versions',
         list: [
-          '30 minutes: tram to Letenské náměstí, straight to the viewpoint wall and back',
-          '60 minutes: the loop above without the Letenská pláň extension',
+          'One view: enter via Badeniho for the pavilion, allowing for the final slope.',
+          'Short outing: turn back at the Metronome before the steep approach to the pavilion.',
           'Half day: add the National Technical Museum on Kostelní street and the carousel',
         ],
       },
       {
         heading: 'Surfaces and weather',
-        body: 'The main promenades are asphalt or mosaic paving; some side paths are unpaved and turn muddy after rain. The whole route stays usable in winter, but the exposed sections are cold and the light goes early — plan to be off the ridge by sunset.',
+        body: 'Main paths include asphalt and mosaic paving. After rain, watch for slippery paving on the slope from Kostelní and avoid muddy shortcuts. Check surface conditions before descending towards the river.',
       },
     ],
     faq: [
       {
         question: 'How long is the Letná Park walking route?',
-        answer: 'About three kilometres on park paths, taking 60–90 minutes including stops.',
+        answer: 'Allow 60–90 minutes for the one-way promenade with stops. Returning on foot adds a second leg.',
       },
       {
         question: 'Is the Letná Park walk difficult?',
-        answer: 'No. The loop is mostly flat and paved if you arrive by tram at Letenské náměstí. Only the Metronome platform and the pavilion involve steps or steep ramps.',
+        answer: 'The middle section is gentler. Watch for the climb by the museums and the steeper path approaching the pavilion from the Metronome.',
       },
       {
         question: 'Can I do Letná Park with a pushchair?',
-        answer: 'Yes, on the main promenade from Letenské náměstí. The Metronome platform and some side paths are unsuitable — take the lower route back.',
+        answer: 'Start at Korunovační and follow the level asphalt path behind the Ministry of the Interior. Use the central promenade and return the same way.',
+      },
+      {
+        question: 'Where do I start the riverside walk?',
+        answer: 'Set Letenský zámeček as your first waypoint. From there the river stays on your left as you head west.',
+      },
+      {
+        question: 'Do I need to climb the plinth?',
+        answer: 'No. Pass behind it on the side facing the plain and rejoin the westbound path.',
+      },
+      {
+        question: 'Where can I finish without backtracking?',
+        answer: 'From the pavilion take the Badeniho exit and check trams at Chotkovy sady.',
       },
     ],
-    related: ['map', 'running', 'accessibility', 'half-day-itinerary', 'to-prague-castle', 'to-stromovka'],
-    checked: 'October 2026',
+    related: ['map', 'running', 'accessibility', 'half-day-itinerary', 'to-prague-castle', 'to-stromovka', 'viewpoints'],
+    sources: [
+      { label: 'Přes bariéry – park access', url: 'https://www.presbariery.cz/cz/parky/item/9966-letenske-sady' },
+      { label: 'Prague City Tourism – park route', url: 'https://prague.eu/en/home/information/practical-information/accessible-prague/letna-without-barriers/' },
+    ],
+    checked: 'December 2026',
   },
 
   'from-old-town': {
     h1: 'From the Old Town to Letná Park on foot',
     metaTitle: 'Old Town to Letná Park: Walking Route & Transport Options',
     metaDescription: 'How to get from Prague’s Old Town to Letná Park: the walking route across the river and up, how long it takes, and the faster tram and metro alternatives.',
-    intro: 'Letná sits on the left bank, north of the Old Town, so getting there means crossing the Vltava and climbing about forty metres. On foot that is a genuinely pleasant 20–30 minute walk with river views the whole way — and it is the only approach that shows you why the park is where it is.',
+    intro: 'From Old Town Square, the direct walk to the Metronome crosses Čechův most and climbs a long staircase. For an easier arrival take public transport to the plateau.',
     sections: [
       {
         heading: 'The walking route',
-        body: 'Leave the Old Town towards the river and cross on one of the central bridges — Charles Bridge is the obvious choice if you are already near it. On the far side, continue through Malá Strana towards the castle side, then climb north-east up to the plateau. The final climb through the streets below Letná is steady rather than steep, and you emerge near the beer garden at the eastern end of the park.',
+        body: 'From Old Town Square walk along Pařížská and cross Čechův most. The stairs straight ahead lead up to the Metronome area. At park level, go west for Hanavský Pavilion or east for the beer garden.',
         list: [
-          'Distance: roughly 2.5 km',
+          'Start: Old Town Square, via Pařížská',
           'Time: 20–30 minutes at a normal pace, more with stops',
           'Climb: about 40 m from the river to the terrace',
           'Surface: city streets and steps — comfortable shoes, not heels',
@@ -630,37 +710,50 @@ export const topicsEn: TopicContentMap = {
       },
       {
         heading: 'Transport alternatives',
-        body: 'If you would rather not walk, take metro line A from Staroměstská or Můstek to Hradčanská or Malostranská and walk up, or ride a tram to Letenské náměstí. Check the current routing on the PID journey planner on the day — Old Town tram stops are frequently reshuffled for construction.',
+        body: 'From Staroměstská or Můstek take metro A to Hradčanská. Check PID for an onward tram towards Sparta and Korunovační to avoid the river stairs.',
       },
       {
         heading: 'Timing the walk',
-        body: 'The best version of this walk is late afternoon: cross the bridge while the light is still good, climb in the shade of the streets, and arrive on the terrace for the last hour before sunset. In winter start earlier, because the light goes while you are still climbing.',
+        body: 'Walk the stairs in daylight if possible. Before sunset, decide whether to stay at the Metronome or continue west to the bridge lookout.',
       },
       {
         heading: 'Combining it with the castle',
-        body: 'Walking up through Malá Strana puts you on the castle side of the hill, so it is easy to add Prague Castle or the castle gardens on the same afternoon. See the separate guide for the Letná-to-castle connection if you want to walk that direction afterwards.',
+        body: 'Prague Castle and Letná are on the same bank. From the western end of the park, use the footbridge towards Chotkovy sady without recrossing the Vltava.',
       },
     ],
     faq: [
       {
-        question: 'How far is it from the Old Town to Letná Park?',
-        answer: 'About 2.5 kilometres — a 20–30 minute walk across the river and up the plateau.',
+        question: 'How long should I allow from Old Town Square?',
+        answer: 'Allow roughly 20–30 minutes from Old Town Square via Čechův most, longer for the stairs or photo stops.',
       },
       {
-        question: 'What is the fastest way from the Old Town to Letná Park?',
-        answer: 'Metro line A from Staroměstská or Můstek to Hradčanská, then a ten-minute walk uphill; or a tram to Letenské náměstí.',
+        question: 'How can I combine metro and tram from the Old Town?',
+        answer: 'Take metro A to Hradčanská, then a tram to Korunovační for the central paths or Letenské náměstí for the museums.',
       },
       {
         question: 'Can I walk from Charles Bridge to Letná Park?',
         answer: 'Yes. Cross Charles Bridge, continue through Malá Strana and climb north-east to the plateau — allow about 30 minutes.',
       },
+      {
+        question: 'Which bridge leads to the stairs?',
+        answer: 'From Pařížská cross Čechův most to the stairs below the Metronome.',
+      },
+      {
+        question: 'Where do I go at the top for multiple bridges?',
+        answer: 'Walk west to Hanavský Pavilion and expect a slope before the lookout.',
+      },
+      {
+        question: 'Can I return without descending the staircase?',
+        answer: 'Yes. Check a tram connection from Korunovační back towards the centre.',
+      },
     ],
     related: ['getting-here', 'lesser-town-walk', 'to-prague-castle', 'walking-route', 'map'],
     sources: [
-      { label: 'PID — journey planner', url: 'https://pid.cz/en/travel-information/pid-mobile-app/' },
+      { label: 'Prague City Tourism – Chotek Gardens', url: 'https://prague.eu/en/objevujte/chotek-gardens-chotkovy-sady/' },
+      { label: 'PID — journey planner', url: 'https://pid.cz/en/' },
       { label: 'Prague City Tourism — Charles Bridge', url: 'https://prague.eu/en/objevujte/charles-bridge-karluv-most/' },
     ],
-    checked: 'October 2026',
+    checked: 'December 2026',
   },
 
   accessibility: {
@@ -744,7 +837,7 @@ export const topicsEn: TopicContentMap = {
   'opening-hours-fees': {
     h1: 'Letná Park opening hours and fees, separated by facility',
     metaTitle: 'Letná Park Opening Hours & Entrance Fees (2026)',
-    metaDescription: 'What is free at Letná Park and what is not: the park and viewpoints are open 24 hours free of charge, while the beer garden, carousel and museums each have their own hours and tickets.',
+    metaDescription: 'Public paths and lookouts are free. Check the beer garden, museum and carousel schedules separately before planning your day.',
     intro: 'Letná is not one venue with one opening time, and that is the single most useful thing to understand before you visit. The park itself never closes and never charges; the things on and around it each have their own operator, hours and tariffs.',
     sections: [
       {
@@ -754,7 +847,7 @@ export const topicsEn: TopicContentMap = {
       {
         heading: 'Things that do have hours and prices',
         list: [
-          'Letná Beer Garden — seasonal terrace, no entry fee, you pay for what you order',
+          'Beer garden by Letenský zámeček: pay for orders in cash. Check outdoor service with the operator.',
           'Letná Carousel — operates in season (2026: 1 May to 28 September) on Fridays, Saturdays, Sundays and public holidays; one ride 120 CZK, tickets on the spot only',
           'National Technical Museum — ticketed, typically closed Mondays; check ntm.cz for current hours',
           'National Museum of Agriculture — ticketed, check nzm.cz',
@@ -777,7 +870,7 @@ export const topicsEn: TopicContentMap = {
       },
       {
         question: 'Is Letná Park free?',
-        answer: 'Entering the park is free. You pay only for things you consume — the beer garden, the carousel, the museums and events are separate paid facilities.',
+        answer: 'The public promenade is free. Pay for orders at the beer garden and check ticket prices separately for rides, museums and events.',
       },
       {
         question: 'When is the Letná Carousel open?',
@@ -785,15 +878,24 @@ export const topicsEn: TopicContentMap = {
       },
       {
         question: 'Is anything at Letná open at night?',
-        answer: 'The park itself is, and the terrace is a popular after-dark spot. The beer garden, carousel and museums are daytime facilities.',
+        answer: 'Yes, the outdoor paths remain open. Check return transport and do not count on refreshments being available late.',
+      },
+      {
+        question: 'Can I pay by card in the beer garden?',
+        answer: 'The outdoor operator specifies cash only.',
+      },
+      {
+        question: 'Can an event change my access?',
+        answer: 'Yes. Follow posted diversions around fenced areas on the plain.',
       },
     ],
-    related: ['beer-garden', 'letna-carousel', 'national-technical-museum', 'facilities', 'events'],
+    related: ['beer-garden', 'letna-carousel', 'national-technical-museum', 'facilities', 'events', 'getting-here'],
     sources: [
+      { label: 'Letenský zámeček – beer garden', url: 'https://www.letenskyzamecek.cz/en/zahradky' },
       { label: 'NTM — The Letná Carousel (hours and tickets)', url: 'https://www.ntm.cz/en/for-visitors/admission/the-letna-carousel' },
       { label: 'NTM — opening hours', url: 'https://www.ntm.cz/' },
     ],
-    checked: 'October 2026',
+    checked: 'December 2026',
   },
 
   facilities: {
@@ -853,20 +955,20 @@ export const topicsEn: TopicContentMap = {
     h1: 'Letná Park with kids: playgrounds, pushchairs and pacing',
     metaTitle: 'Letná Park with Kids: Playgrounds, Pushchairs & Tips',
     metaDescription: 'Visiting Letná Park with children: the two playgrounds, the pushchair-friendly route, the carousel, toilets, and how to pace a family afternoon.',
-    intro: 'Letná works well with children because it is open, flat in the right places and free. The trick is to use the eastern end of the park — the playgrounds, the beer garden terrace and the carousel — and to skip the Metronome platform with a pushchair.',
+    intro: 'For a family outing, choose between the carousel near the museums and a gentler approach to the central paths from Korunovační. With a pushchair you can skip the raised platform at the Metronome.',
     sections: [
       {
-        heading: 'The family loop',
-        body: 'Arrive by tram at Letenské náměstí, walk to the playground by the bastion of St Thomas for the first energy burn, continue to the beer garden around Letná Château for a drink and a second playground, then walk out to the open grass of Letenská pláň for running around. Everything on this loop is flat and paved.',
+        heading: 'A walk with two playground options',
+        body: 'For the carousel and playground by Letenský zámeček, approach via Ovenecká and Kostelní. With a pushchair, consider the central entrance at Korunovační and a shorter outing towards the playground near Na Baště.',
         list: [
-          'Distance: about 2 km if you do the full loop',
-          'Surface: asphalt and mosaic paving, no steps on this route',
+          'Pick one playground if you need to return before nap time.',
+          'Allow extra time on uneven paving and slopes.',
           'Toilets: at Na Baště (partially accessible) and the château restaurant',
         ],
       },
       {
         heading: 'Pushchair-friendly and not',
-        body: 'The promenade from Letenské náměstí to the viewpoint wall is step-free and level, so pushchairs and wheelchair users are fine there. The Metronome platform involves steps or a very steep ramp from every side, and some side paths are unpaved and muddy after rain. Take the lower route back if you are pushing.',
+        body: 'From Korunovační follow the level asphalt path behind the Ministry of the Interior. The museum entrance on Kostelní has a short, steep rise. Stay behind the Metronome base to avoid its stairs and ramp.',
       },
       {
         heading: 'The carousel',
@@ -885,23 +987,36 @@ export const topicsEn: TopicContentMap = {
     faq: [
       {
         question: 'Is Letná Park good for children?',
-        answer: 'Yes. There are two playgrounds, open grass for running, a seasonal carousel and a flat, paved route from the Letenské náměstí tram stop.',
+        answer: 'Yes. Choose the château playground for the carousel or the Na Baště side for a shorter outing from the central paths.',
       },
       {
         question: 'Can I take a pushchair to the Letná viewpoint?',
-        answer: 'Yes, from Letenské náměstí the route is step-free. Avoid the Metronome platform, which is reached by steps or steep ramps.',
+        answer: 'Use the central paths from Korunovační and turn back before the steep stretch towards the pavilion. The high Metronome platform is optional.',
       },
       {
         question: 'When is the Letná Carousel open?',
         answer: 'In the 2026 season from 1 May to 28 September, on Fridays, Saturdays, Sundays and public holidays; 120 CZK per ride, paid on the spot.',
       },
+      {
+        question: 'Which playground pairs with the carousel?',
+        answer: 'Use the one by Letenský zámeček at the eastern end.',
+      },
+      {
+        question: 'Where can we plan a toilet break?',
+        answer: 'Check Na Baště near the St Thomas bastion before relying on it.',
+      },
+      {
+        question: 'Can children watch skaters from the path?',
+        answer: 'Stay at the edge with children and leave the run-up and landing clear.',
+      },
     ],
     related: ['facilities', 'accessibility', 'letna-carousel', 'picnic', 'map'],
     sources: [
+      { label: 'Přes bariéry – park access', url: 'https://www.presbariery.cz/cz/parky/item/9966-letenske-sady' },
       { label: 'NTM — The Letná Carousel', url: 'https://www.ntm.cz/en/for-visitors/admission/the-letna-carousel' },
       { label: 'Prague City Tourism — Letná without barriers', url: 'https://prague.eu/en/home/information/practical-information/accessible-prague/letna-without-barriers' },
     ],
-    checked: 'October 2026',
+    checked: 'December 2026',
   },
 
   picnic: {
@@ -952,22 +1067,22 @@ export const topicsEn: TopicContentMap = {
 
   running: {
     h1: 'Running at Letná Park: routes, surfaces and gradients',
-    metaTitle: 'Running at Letná Park: Loop Distances & Surface Guide',
-    metaDescription: 'Where to run around Letná Park: the flat ridge loop, distances and surfaces, the climb from Hradčanská, and how to share the paths with walkers and skaters.',
-    intro: 'Letná is a working running venue for Praguers rather than a marked running park: the flat paths along the ridge, the promenades and the open plain give you a compact loop with a view, and the gradients are gentle if you arrive by tram.',
+    metaTitle: 'Running at Letná Park – Routes, Surfaces and Hills',
+    metaDescription: 'Plan a run on the central promenade, find the level entrance at Korunovační and decide whether to add the hill near Hanavský Pavilion.',
+    intro: 'Start at Korunovační for an easy run along the central paths. For more climbing, add the western approach to Hanavský Pavilion. A tram ride to Letenské náměstí still leaves a hill by the museums.',
     sections: [
       {
-        heading: 'The standard loop',
-        body: 'From Letenské náměstí, cross the park to the viewpoint wall, run west along the ridge to the Metronome, and return on the lower path. That is roughly 3 km, mostly paved, with a cumulative climb under 50 m. Add the Letenská pláň extension for a longer, emptier lap.',
+        heading: 'Choose a turnaround',
+        body: 'Start behind the Ministry of the Interior at Korunovační. Follow the central paths towards the Metronome, pass behind the base and turn back before the pavilion slope for an easier run.',
         list: [
-          'Short version: 2 km — viewpoint wall and back',
-          'Standard loop: 3 km — ridge, Metronome, pavilion, return',
-          'Long version: 5 km+ — add Letenská pláň and the museum quarter streets',
+          'Short run: use the central promenade in both directions.',
+          'Hill option: continue towards Hanavský Pavilion if the path is clear.',
+          'Longer run: add the open ground by Sparta when events permit.',
         ],
       },
       {
         heading: 'Surfaces and gradients',
-        body: 'The main promenades are asphalt or mosaic paving and suit road shoes. Side paths are unpaved in places and muddy after rain. The only steep sections are the climb up from Hradčanská metro if you use it as a start, and the ramps below the Metronome.',
+        body: 'Asphalt and mosaic paving alternate. Watch your footing on wet stones by Kostelní and expect a steeper section west of the Metronome towards the pavilion.',
       },
       {
         heading: 'Sharing the space',
@@ -986,7 +1101,7 @@ export const topicsEn: TopicContentMap = {
     faq: [
       {
         question: 'Can you run at Letná Park?',
-        answer: 'Yes. The ridge paths and promenades are public and open 24 hours; the standard loop is about 3 km and mostly paved.',
+        answer: 'Yes. Use the main park paths and slow down near lookout points and busy crossings.',
       },
       {
         question: 'Is Letná Park good for running?',
@@ -996,9 +1111,25 @@ export const topicsEn: TopicContentMap = {
         question: 'Where can I store water or bags while running at Letná?',
         answer: 'There are no lockers. Travel light, or use the shops and cafés around Letenské náměstí before and after.',
       },
+      {
+        question: 'Where can I start without a hill?',
+        answer: 'Use the asphalt path from Korunovační behind the ministry.',
+      },
+      {
+        question: 'Which stretch adds a hill?',
+        answer: 'The path from the Metronome towards the pavilion steepens near the lookout.',
+      },
+      {
+        question: 'Where should I slow down?',
+        answer: 'Slow at crossings, the skate area and crowded photo spots.',
+      },
     ],
-    related: ['walking-route', 'cycling', 'map', 'seasons', 'getting-here'],
-    checked: 'October 2026',
+    related: ['walking-route', 'cycling', 'map', 'seasons', 'getting-here', 'accessibility'],
+    sources: [
+      { label: 'Přes bariéry – park access', url: 'https://www.presbariery.cz/cz/parky/item/9966-letenske-sady' },
+      { label: 'Prague City Tourism – park route', url: 'https://prague.eu/en/home/information/practical-information/accessible-prague/letna-without-barriers/' },
+    ],
+    checked: 'December 2026',
   },
 
   cycling: {
@@ -1013,7 +1144,7 @@ export const topicsEn: TopicContentMap = {
       },
       {
         heading: 'The climb',
-        body: 'The rise from the river to the terrace is steep in places, and the paved walkway from Kostelní street (opposite the National Technical Museum) climbs at about six per cent for roughly twenty metres. Most people walk the bike on the worst gradients, especially with traffic around.',
+        body: 'The riverside path passes below the stairs at Čechův most. Plan a separate ascent using a cycling map. The paved pedestrian approach from Kostelní has a short steep section.',
       },
       {
         heading: 'Cycling in the park',
@@ -1031,15 +1162,31 @@ export const topicsEn: TopicContentMap = {
       },
       {
         question: 'How steep is the cycle up to Letná?',
-        answer: 'About forty metres from the river, steep in places; the paved walkway from Kostelní street climbs at roughly six per cent for twenty metres.',
+        answer: 'The riverside is well below the promenade. The direct route at Čechův most has stairs and the museum path on Kostelní is steep in places.',
       },
       {
         question: 'Are there shared bikes near Letná Park?',
         answer: 'Yes, shared bikes operate across central Prague and the riverside routes. Check the operator’s map for permitted parking near Letenské náměstí before finishing your ride.',
       },
+      {
+        question: 'Can I ride straight up from Čechův most?',
+        answer: 'There are stairs ahead. Choose a signed cycle route before arriving.',
+      },
+      {
+        question: 'Where should I dismount for photos?',
+        answer: 'Dismount before the busy lookout and keep the path open.',
+      },
+      {
+        question: 'Is the museum path a gentle ramp?',
+        answer: 'No. The pedestrian approach beside the carousel is short and steep.',
+      },
     ],
-    related: ['running', 'getting-here', 'map', 'walking-route', 'to-stromovka'],
-    checked: 'October 2026',
+    related: ['running', 'getting-here', 'map', 'walking-route', 'to-stromovka', 'accessibility'],
+    sources: [
+      { label: 'Přes bariéry – park access', url: 'https://www.presbariery.cz/cz/parky/item/9966-letenske-sady' },
+      { label: 'Prague City Tourism – park route', url: 'https://prague.eu/en/home/information/practical-information/accessible-prague/letna-without-barriers/' },
+    ],
+    checked: 'December 2026',
   },
 
   skateboarding: {
@@ -1063,7 +1210,7 @@ export const topicsEn: TopicContentMap = {
       },
       {
         heading: 'Getting there',
-        body: 'Walk west along the ridge from the viewpoint wall, or approach from Letenská pláň. Steps or a very steep ramp lead up to the Metronome platform from every side, but the skate area itself is at ground level and reachable on the flat path beneath it.',
+        body: 'Approach from Letenská pláň behind the plinth or follow the promenade west from the château. Stop at the edge of the skate area. The raised platform has stairs or a steep ramp.',
       },
       {
         heading: 'Watching etiquette',
@@ -1073,7 +1220,7 @@ export const topicsEn: TopicContentMap = {
     faq: [
       {
         question: 'Where is the Letná skate spot?',
-        answer: 'Directly below the Metronome, on the old Stalin Monument plinth approach at the western end of Letenské sady.',
+        answer: 'Below the Metronome above Čechův most, between the beer garden to the east and Hanavský Pavilion to the west.',
       },
       {
         question: 'Can beginners skate at Letná?',
@@ -1083,59 +1230,88 @@ export const topicsEn: TopicContentMap = {
         question: 'Can visitors watch the skaters at Letná?',
         answer: 'Yes, from the perimeter. Stay off the ramps and out of the riding lines, especially when a run is in progress.',
       },
+      {
+        question: 'How do I reach the spot from the plain?',
+        answer: 'Walk towards the rear of the Metronome plinth and approach the edge of the skate area.',
+      },
+      {
+        question: 'Is the upper platform on the through path?',
+        answer: 'No. The path behind the base avoids the steps and ramp.',
+      },
+      {
+        question: 'Where can I photograph the bridge away from skaters?',
+        answer: 'Use the promenade facing Čechův most outside the skating lines.',
+      },
     ],
-    related: ['metronome', 'letenska-plan', 'photography', 'walking-route', 'at-night'],
+    related: ['metronome', 'letenska-plan', 'photography', 'walking-route', 'at-night', 'getting-here'],
     sources: [
       { label: 'Prague City Tourism — Letná without barriers', url: 'https://prague.eu/en/home/information/practical-information/accessible-prague/letna-without-barriers' },
     ],
-    checked: 'October 2026',
+    checked: 'December 2026',
   },
 
   photography: {
     h1: 'Photography at Letná Park: positions, lenses and light',
     metaTitle: 'Letná Park Photography: Spots, Lenses & Best Light',
-    metaDescription: 'Where to photograph Letná Park: the wall, the pavilion terrace, the Metronome and the plain, with lens choices, light direction and honest notes on drones and crowds.',
+    metaDescription: 'Photograph the Vltava bridges by Hanavský Pavilion, frame Čechův most at the Metronome and plan for changing light along the Letná promenade.',
     intro: 'Letná is a wide panorama rather than a vertical one: you are shooting across a river at a city. That means the useful kit is a standard zoom and a short telephoto, and the useful skill is choosing the right part of the ridge for the light you have.',
     sections: [
       {
         heading: 'The positions',
         list: [
-          'Main viewpoint wall — the classic frame: Vltava bridges and Old Town towers with the castle further south',
-          'Hanavský Pavilion terrace — trees frame the shot; best for compressed telephoto work',
-          'Metronome platform — kinetic sculpture against the skyline; motion blur after dark',
-          'Beer garden terrace — foreground tables, useful when the main wall is busy',
-          'Edge of Letenská pláň — wide, empty horizon above the stadium roof',
+          'East: frame roofs through the trees beside Letenský zámeček.',
+          'West: use the public path outside Hanavský Pavilion for several bridges in one frame.',
+          'At the Metronome, align the centre of the frame with Čechův most. Keep clear of skaters.',
+          'At the beer garden, include a bench in the foreground without blocking the path.',
+          'Letenská pláň: open sky on the stadium side, away from the bridge panorama.',
         ],
       },
       {
         heading: 'Lenses and settings',
-        body: 'A 24–70 mm covers the bridge group; a short telephoto (70–135 mm) isolates the castle and compresses the river bend. For the Metronome after dark, a shutter speed of a second or more turns the arm into a moving arc — take a tripod-compatible stance or brace on the railing. Sunrise gives the cleanest air and the fewest people.',
+        body: 'Start with a wide frame to locate the river bend. At the pavilion try a longer focal length to crop out the nearby branches. On a phone, compare the normal and telephoto cameras before using digital zoom.',
       },
       {
         heading: 'Light direction',
-        body: 'The terraces face south-east, so the city lights up in the morning and the bridges are backlit at sunset. In spring and autumn the sun sets towards the castle; in high summer it goes down behind you. Haze builds on hot afternoons, which softens the distant castle — early morning is the sharpest time of day.',
+        body: 'The path changes direction as it follows the river. Check the sunset bearing for your date before choosing a spot. If glare obscures the bridges, shift along the path or wait until the sky darkens and the bridge lights stand out.',
       },
       {
         heading: 'Drones and etiquette',
-        body: 'The park sits inside controlled airspace for the city centre, so do not fly drones here. When photographing people, keep a respectful distance — the lawns are where locals spend their evenings, not a film set.',
+        body: 'Keep paths and stair landings clear. For aerial photography consult the official Czech DroneMap for the exact location and date, and check all applicable permissions before flying.',
       },
     ],
     faq: [
       {
         question: 'What is the best photo spot at Letná Park?',
-        answer: 'The main viewpoint wall for the classic panorama, and the Hanavský Pavilion terrace for a quieter, tree-framed version of the same view.',
+        answer: 'For the bridges in a row, use the public lookout outside Hanavský Pavilion. For a straight view across Čechův most, stop by the Metronome.',
       },
       {
         question: 'Can you fly a drone at Letná Park?',
-        answer: 'No. The park is inside controlled airspace for Prague’s city centre, and drone flying is not permitted.',
+        answer: 'Park access does not grant flight permission. Check the current zones and conditions in DroneMap. If you cannot confirm permission, shoot from the path.',
       },
       {
         question: 'What lens is best for Letná Park?',
-        answer: 'A standard zoom (24–70 mm) for the panorama and a short telephoto (70–135 mm) to isolate the castle and compress the river bend.',
+        answer: 'A standard zoom works for the river bend. Try a short telephoto at the pavilion to fill the frame with the bridges.',
+      },
+      {
+        question: 'Can I take a bridge photo without climbing the plinth?',
+        answer: 'Yes. Try the path below the Metronome facing Čechův most and keep the skate area clear.',
+      },
+      {
+        question: 'How should I photograph the bend with a phone?',
+        answer: 'Start with the main camera at the pavilion. Move until branches clear the bridges, then try a tighter crop.',
+      },
+      {
+        question: 'Which end should I visit first for evening photos?',
+        answer: 'If time is short, start at the pavilion for bridges. With a longer lead, start at the beer garden for rooftops and walk west.',
       },
     ],
-    related: ['viewpoints', 'sunset', 'at-night', 'metronome', 'hanavsky-pavilion'],
-    checked: 'October 2026',
+    related: ['viewpoints', 'sunset', 'at-night', 'metronome', 'hanavsky-pavilion', 'walking-route'],
+    sources: [
+      { label: 'Prague sunset times and directions', url: 'https://www.timeanddate.com/sun/czech-republic/prague' },
+      { label: 'Czech Air Navigation Services – DroneMap', url: 'https://aim.rlp.cz/index.php?lang=en&p=uas-drones' },
+      { label: 'Prague City Tourism – park route', url: 'https://prague.eu/en/home/information/practical-information/accessible-prague/letna-without-barriers/' },
+    ],
+    checked: 'December 2026',
   },
 
   'at-night': {
@@ -1146,12 +1322,12 @@ export const topicsEn: TopicContentMap = {
     sections: [
       {
         heading: 'What it looks like',
-        body: 'After sunset the city lights come on across the river and the bridges become the subject rather than the frame. The Metronome is lit in blue hour, when the moving arm reads as a streak in long exposures. Later, the skyline over Pankrác on the horizon is visible from the left-hand promenade.',
+        body: 'As the sky darkens, try the view along Čechův most near the Metronome. The bridge gives you a clear subject even if the pendulum is still or unlit.',
       },
       {
         heading: 'Which routes are lit',
         list: [
-          'The main promenade from Letenské náměstí to the viewpoint wall — lit, busy, the route to use',
+          'From the château, return via the paved slope to Kostelní and follow Ovenecká to Letenské náměstí.',
           'The ridge path towards the Metronome — moderate lighting, fewer people',
           'Side paths and the unpaved shortcuts — dark; avoid them at night',
           'Letenská pláň — open and exposed, almost no lighting',
@@ -1159,7 +1335,7 @@ export const topicsEn: TopicContentMap = {
       },
       {
         heading: 'Getting home',
-        body: 'Walk back to Letenské náměstí on the main promenade and take a tram. Night services run, but frequencies drop — check the PID journey planner for the last useful connection before you rely on it, and have a walking route back to the city centre as a fallback (20–30 minutes).',
+        body: 'From the western lookout check Chotkovy sady in PID. Near the central promenade look up Korunovační. Check the actual departure and platform before leaving the park.',
       },
       {
         heading: 'Sensible precautions',
@@ -1177,14 +1353,26 @@ export const topicsEn: TopicContentMap = {
       },
       {
         question: 'How do I get back from Letná Park at night?',
-        answer: 'Walk to Letenské náměstí and take a tram (lines 1, 8, 12, 25, 26). Night frequencies drop, so check the PID planner for the last connection.',
+        answer: 'Check PID for the return time and direction. Near the beer garden use Letenské náměstí, near the pavilion check Chotkovy sady.',
+      },
+      {
+        question: 'Which stop is near the western exit?',
+        answer: 'From Badeniho check departures at Chotkovy sady.',
+      },
+      {
+        question: 'Do I need the high platform for evening photos?',
+        answer: 'No. Try the bridge axis from the path below the Metronome.',
+      },
+      {
+        question: 'Will the beer garden still serve drinks?',
+        answer: 'Check the outdoor counter separately before planning a late stop.',
       },
     ],
     related: ['sunset', 'photography', 'viewpoints', 'metronome', 'getting-here'],
     sources: [
-      { label: 'PID — travel information', url: 'https://pid.cz/en/travel-information/pid-mobile-app/' },
+      { label: 'PID — travel information', url: 'https://pid.cz/en/' },
     ],
-    checked: 'October 2026',
+    checked: 'December 2026',
   },
 
   'letensky-chateau': {
@@ -1201,14 +1389,14 @@ export const topicsEn: TopicContentMap = {
         heading: 'What is there today',
         list: [
           'Ground-floor restaurant — partially accessible, with an accessible garden',
-          'Large beer garden — seasonal, no entry fee, pay for what you order',
+          'Outdoor beer garden: bring cash and check service separately.',
           'Children’s playground next to the terrace',
           'The building is also a popular venue for weddings and private events',
         ],
       },
       {
         heading: 'Visiting',
-        body: 'The château stands at Letenské sady 341, about five minutes on flat ground from the Letenské náměstí tram stop. The grounds are public and free; only entering the restaurant or attending an event involves the operator. Check the operator’s own site for current opening times, which change with the season and with private bookings.',
+        body: 'From Letenské náměstí follow Ovenecká to the museums. Cross Kostelní and climb beside the carousel to Letenský zámeček, Letenské sady 341. For a gentler entrance use Korunovační and approach from the central paths.',
       },
       {
         heading: 'Why it matters to the park',
@@ -1228,13 +1416,27 @@ export const topicsEn: TopicContentMap = {
         question: 'Is the beer garden at Letná Château?',
         answer: 'The large panoramic beer garden on Letná is the one around Letná Château, at the eastern end of the park.',
       },
+      {
+        question: 'Which street leads here from the tram?',
+        answer: 'Follow Ovenecká from Letenské náměstí to Kostelní and the carousel.',
+      },
+      {
+        question: 'Where is the playground?',
+        answer: 'Beside the garden in the eastern part of the park.',
+      },
+      {
+        question: 'Which way is the Metronome?',
+        answer: 'Follow the promenade west with the river on your left.',
+      },
     ],
     related: ['beer-garden', 'viewpoints', 'with-kids', 'accessibility', 'history'],
     sources: [
+      { label: 'Letenský zámeček – beer garden', url: 'https://www.letenskyzamecek.cz/en/zahradky' },
+      { label: 'Přes bariéry – park access', url: 'https://www.presbariery.cz/cz/parky/item/9966-letenske-sady' },
       { label: 'Letenský zámeček — operator site', url: 'https://www.letenskyzamecek.cz/' },
       { label: 'Prague City Tourism — Letenský Chateau', url: 'https://prague.eu/en/objevujte/letensky-chateau-letensky-zamecek/' },
     ],
-    checked: 'October 2026',
+    checked: 'December 2026',
   },
 
   'letna-carousel': {
@@ -1262,7 +1464,7 @@ export const topicsEn: TopicContentMap = {
       },
       {
         heading: 'Finding it',
-        body: 'It stands in Letenské sady on the left side of the paved walkway that climbs from Kostelní street opposite the museum — a rise of roughly twenty metres at about six per cent. If you arrive by tram at Letenské náměstí instead, walk south past the viewpoint and around through the park.',
+        body: 'From Letenské náměstí take Ovenecká to the museums. The carousel is beside the short, steep paved path into the park across Kostelní from the National Technical Museum.',
       },
     ],
     faq: [
@@ -1278,13 +1480,26 @@ export const topicsEn: TopicContentMap = {
         question: 'How old is the Letná Carousel?',
         answer: 'The wooden carousel dates from 1892 and has been at Letná since 1894; it is considered the oldest preserved carousel in Europe.',
       },
+      {
+        question: 'Which museum is opposite the carousel path?',
+        answer: 'The National Technical Museum on Kostelní.',
+      },
+      {
+        question: 'Is there a slope from the museum?',
+        answer: 'Yes. Expect a short, steep paved section by the carousel.',
+      },
+      {
+        question: 'What can families do if rides are closed?',
+        answer: 'Continue to the playground by Letenský zámeček.',
+      },
     ],
     related: ['with-kids', 'national-technical-museum', 'accessibility', 'opening-hours-fees', 'letensky-chateau'],
     sources: [
+      { label: 'Přes bariéry – park access', url: 'https://www.presbariery.cz/cz/parky/item/9966-letenske-sady' },
       { label: 'NTM — The Letná Carousel (season, days, price)', url: 'https://www.ntm.cz/en/for-visitors/admission/the-letna-carousel' },
       { label: 'Prague City Tourism — The Letná Carousel', url: 'https://prague.eu/en/objevujte/the-letna-carousel-letensky-kolotoc' },
     ],
-    checked: 'October 2026',
+    checked: 'December 2026',
   },
 
   'expo-58': {
@@ -1353,23 +1568,23 @@ export const topicsEn: TopicContentMap = {
       },
       {
         heading: 'The walk between museum and park',
-        body: 'From Kostelní street opposite the museum, a paved walkway climbs into Letenské sady in a roughly twenty-metre section at about six per cent — the same rise used by the city’s barrier-free route. From the top, it is a few minutes to the viewpoint wall, and about ten to fifteen minutes west to the Metronome.',
+        body: 'Cross Kostelní towards the carousel. The short paved climb leads towards Letenský zámeček. If you need a gentler route, check the alternative entry behind the Ministry of the Interior at Korunovační.',
       },
       {
         heading: 'A workable half day',
         list: [
           'Arrive by metro line A at Hradčanská or by tram to Letenské náměstí',
           'Museum first, in the early afternoon (allow 2 hours)',
-          'Climb into the park, walk the ridge to the Metronome',
-          'Beer garden or picnic while the light is good',
-          'Stay for sunset on the viewpoint wall',
+          'Walk up by the carousel towards the beer garden.',
+          'Follow the promenade west to the Metronome.',
+          'If time and daylight allow, continue to the bridge lookout at Hanavský Pavilion.',
         ],
       },
     ],
     faq: [
       {
         question: 'Is the National Technical Museum close to Letná Park?',
-        answer: 'Yes — it stands directly in front of the park on Kostelní street, connected by a paved walkway that climbs about twenty metres into Letenské sady.',
+        answer: 'Yes. The park entrance by the carousel is across Kostelní. The short paved approach is steep.',
       },
       {
         question: 'Is the National Technical Museum closed on Mondays?',
@@ -1379,13 +1594,26 @@ export const topicsEn: TopicContentMap = {
         question: 'Can you do the museum and Letná Park in one day?',
         answer: 'Easily. Two hours in the museum plus an afternoon and sunset on the ridge makes a comfortable half day.',
       },
+      {
+        question: 'Which stop serves the museum entrance?',
+        answer: 'From Letenské náměstí follow Ovenecká to Kostelní.',
+      },
+      {
+        question: 'Is the climb into the park gentle?',
+        answer: 'Do not assume so. The path by the carousel includes a steep paved stretch.',
+      },
+      {
+        question: 'Which viewpoint fits a short visit after the museum?',
+        answer: 'Start near the château for river views. The pavilion is farther west beyond the Metronome.',
+      },
     ],
     related: ['national-agricultural-museum', 'letna-carousel', 'half-day-itinerary', 'accessibility', 'expo-58'],
     sources: [
+      { label: 'Přes bariéry – park access', url: 'https://www.presbariery.cz/cz/parky/item/9966-letenske-sady' },
       { label: 'NTM — official site', url: 'https://www.ntm.cz/' },
       { label: 'Prague City Tourism — National Technical Museum', url: 'https://prague.eu/en/objevujte/national-technical-museum-narodni-technicke-muzeum/' },
     ],
-    checked: 'October 2026',
+    checked: 'December 2026',
   },
 
   'national-agricultural-museum': {
@@ -1479,76 +1707,90 @@ export const topicsEn: TopicContentMap = {
   'to-prague-castle': {
     h1: 'Walking from Letná Park to Prague Castle',
     metaTitle: 'Letná Park to Prague Castle: Walking Route & Time',
-    metaDescription: 'How to walk from Letná Park to Prague Castle: route options, distance and time, the two climbs, rest points, and how to time the visit with castle entry.',
-    intro: 'Letná and Prague Castle sit on the same bank of the Vltava, separated by the Malá Strana slope — so the walk between them is one long question of gradients. There is no bridge directly below Letná, and that shapes every route option.\n\nOn foot it is roughly 2.5–3 km and 40–55 minutes, with two climbs worth planning around.',
+    metaDescription: 'Walk west from Letná through Chotkovy sady towards Prague Castle. Find the footbridge, check garden access and choose a tram alternative.',
+    intro: 'Prague Castle and Letná are on the same bank of the Vltava. From the western part of Letenské sady you can stay on the high ground. There is no need to descend to the river or cross Charles Bridge.',
     sections: [
       {
         heading: 'The walking route',
-        body: 'From the viewpoint, walk west along the ridge through Letenské sady and Letenská pláň, then descend towards the river on the Malá Strana side. Cross the Vltava at one of the central bridges, then climb through Malá Strana to the castle. The descent from the Letná plateau is about forty metres; the climb from the river through Malá Strana to the castle courtyard is a further hundred metres or so.',
+        body: 'From the beer garden walk west past the Metronome. Continue towards the Badeniho side of the park and take the footbridge to Chotkovy sady. Head towards Královský letohrádek and check which castle entrances are open.',
         list: [
-          'Distance: roughly 2.5–3 km',
-          'Time: 40–55 minutes at a walking pace',
-          'Descent: about 40 m from the terrace to the river',
-          'Climb: roughly 100 m through Malá Strana to the castle',
+          'First waypoint: Chotkovy sady',
+          'Next waypoint: Královský letohrádek',
+          'Garden access depends on the season and opening hours.',
+          'Check the approach from Pražský hrad if the garden gates are closed.',
         ],
       },
       {
         heading: 'Route options',
         list: [
-          'Via Charles Bridge: the classic, busiest version — cross, then climb through Malá Strana',
-          'Via the western bridges: quieter crossing, longer approach to the castle',
-          'Via the ridge west: stay on the Letná side longer and descend towards Strahov',
+          'For bridge photos, detour to Hanavský Pavilion before the footbridge. Expect a slope.',
+          'For a shorter trip, start on the western side of Letná near Badeniho.',
+          'If you also want to see Charles Bridge, plan it after the castle via Malá Strana.',
         ],
       },
       {
         heading: 'Rest points and pacing',
-        body: 'The beer garden and the terrace make a good first stop before you leave Letná; Malá Strana’s cafés and the castle gardens make good second ones. Walk the ridge in the late afternoon and time your arrival at the castle for the last admission hour — then the city lights come on while you are up there.',
+        body: 'Check the last admission for the building you want to visit before lingering at the lookouts. The castle grounds and individual buildings have different schedules.',
       },
       {
         heading: 'Transport alternative',
-        body: 'If you would rather not walk the whole way, metro line A from Hradčanská or Malostranská drops you below the castle, and trams from Letenské náměstí connect to both stations. The PID journey planner gives current connections and any construction diversions.',
+        body: 'In PID look up a connection to Pražský hrad. From the stop follow the signs towards the Second Courtyard.',
       },
     ],
     faq: [
       {
-        question: 'How far is it from Letná Park to Prague Castle?',
-        answer: 'Roughly 2.5–3 kilometres on foot, taking 40–55 minutes including the climb through Malá Strana.',
+        question: 'How should I estimate walking time to the castle?',
+        answer: 'Route from your actual starting point via Chotkovy sady to the open entrance. Starting at the beer garden adds the crossing of the park compared with starting by Badeniho.',
       },
       {
         question: 'Can you walk from Letná Park to Prague Castle?',
-        answer: 'Yes — they are on the same bank of the Vltava. Walk west along the ridge, descend to the river, cross a central bridge and climb through Malá Strana.',
+        answer: 'Yes. Use the footbridge to Chotkovy sady and stay on the same side of the Vltava.',
       },
       {
         question: 'Is the walk from Letná to Prague Castle difficult?',
-        answer: 'It is moderate: a 40 m descent from the plateau and a roughly 100 m climb up to the castle, on city streets and steps rather than mountain paths.',
+        answer: 'The upper route avoids a descent to the river. Allow for uneven paving by Badeniho and a steeper detour if you visit the pavilion.',
+      },
+      {
+        question: 'Which footbridge should I look for?',
+        answer: 'Use the link between Letenské sady and Chotkovy sady above the road.',
+      },
+      {
+        question: 'What if the Royal Garden is closed?',
+        answer: 'Check the entrance from the Pražský hrad stop towards the Second Courtyard.',
+      },
+      {
+        question: 'Should I stop at the pavilion on the way?',
+        answer: 'For bridge views, yes. Skip the sloping detour if you have a timed castle entry.',
       },
     ],
-    related: ['walking-route', 'lesser-town-walk', 'half-day-itinerary', 'from-old-town', 'getting-here'],
+    related: ['walking-route', 'lesser-town-walk', 'half-day-itinerary', 'from-old-town', 'getting-here', 'map'],
     sources: [
+      { label: 'Prague City Tourism – Chotek Gardens', url: 'https://prague.eu/en/objevujte/chotek-gardens-chotkovy-sady/' },
+      { label: 'Prague Castle – entrances', url: 'https://www.hrad.cz/en/prague-castle-for-visitors/how-to-get-to-castle' },
       { label: 'Prague Castle — official site', url: 'https://www.hrad.cz/en' },
-      { label: 'PID — journey planner', url: 'https://pid.cz/en/travel-information/pid-mobile-app/' },
+      { label: 'PID — journey planner', url: 'https://pid.cz/en/' },
     ],
-    checked: 'October 2026',
+    checked: 'December 2026',
   },
 
   'from-prague-airport': {
     h1: 'From Prague Airport to Letná Park',
     metaTitle: 'Prague Airport to Letná Park: Transport Guide',
     metaDescription: 'How to get from Václav Havel Airport Prague to Letná Park: trolleybus and metro connections, journey time, luggage notes, and the last stretch on foot.',
-    intro: 'The airport sits well west of the city, but the connection to Letná is simple because both end up on metro line A. Budget about 45–60 minutes door to terrace, depending on traffic and how much uphill walking you want to do.',
+    intro: 'Plan the trip in three stages: trolleybus, metro and a tram to the part of Letná you want to visit. Allow extra time for luggage and the final walk.',
     sections: [
       {
         heading: 'By public transport',
-        body: 'From Václav Havel Airport take trolleybus 59 (or bus 119) to Nádraží Veleslavín, change to metro line A, ride to Hradčanská, then walk up through the park — about ten minutes to the viewpoint. Alternatively ride one stop further to Malostranská for a shorter but steeper climb.',
+        body: 'Take trolleybus 59 to Nádraží Veleslavín, then metro A to Hradčanská. Look for a tram towards Sparta. Check the stop list for Korunovační or Letenské náměstí before boarding.',
         list: [
-          'Journey time: about 45–55 minutes',
-          'Changes: one (bus to metro)',
-          'Final walk: ten minutes uphill from Hradčanská',
+          'Check PID from your arrival terminal to the final tram stop.',
+          'Changes: Nádraží Veleslavín and Hradčanská',
+          'For the museums, use Letenské náměstí and walk along Ovenecká.',
         ],
       },
       {
         heading: 'With luggage',
-        body: 'The climb from Hradčanská is the weak point with bags: it is uphill on park paths for about ten minutes, and some side paths are unpaved. If you have heavy luggage, take the tram from Nádraží Veleslavín to Letenské náměstí instead — that approach is flat and about four minutes from the terrace — or drop bags at your accommodation first.',
+        body: 'With wheeled luggage, the central path from Korunovační avoids the steep paving beside the carousel. Check lifts on the metro route and platform access in your direction.',
       },
       {
         heading: 'Taxi and rideshare',
@@ -1562,42 +1804,56 @@ export const topicsEn: TopicContentMap = {
     faq: [
       {
         question: 'How do I get from Prague Airport to Letná Park?',
-        answer: 'Trolleybus 59 or bus 119 to Nádraží Veleslavín, then metro line A to Hradčanská and a ten-minute walk uphill through the park.',
+        answer: 'Use trolleybus 59 to Nádraží Veleslavín and metro A to Hradčanská, then take a tram for your chosen entrance.',
       },
       {
         question: 'How long does it take from the airport to Letná Park?',
-        answer: 'About 45–55 minutes by public transport, or 30–45 minutes by taxi depending on traffic.',
+        answer: 'Use PID for the time your flight arrives. Add baggage collection and the walk from the last stop to the viewpoint.',
       },
       {
         question: 'Can I take luggage to Letná Park from the airport?',
-        answer: 'You can, but the climb from Hradčanská is uphill. With heavy bags, use the tram to Letenské náměstí for a flat approach, or store luggage first.',
+        answer: 'For a suitcase, use the asphalt path behind the Ministry of the Interior from Korunovační. Avoid the stairs from the river.',
+      },
+      {
+        question: 'Which stop should I enter for the beer garden?',
+        answer: 'Search for Letenské náměstí, then follow Ovenecká to the museums and the path beside the carousel.',
+      },
+      {
+        question: 'Can I take metro A directly from the terminal?',
+        answer: 'No. The transfer to metro A is at Nádraží Veleslavín after trolleybus 59.',
+      },
+      {
+        question: 'What should I check for a late arrival?',
+        answer: 'Enter the actual time after baggage collection in PID and check the last connection back from the park.',
       },
     ],
     related: ['getting-here', 'from-main-station', 'from-old-town', 'map', 'accessibility'],
     sources: [
-      { label: 'PID — travel information', url: 'https://pid.cz/en/travel-information/pid-mobile-app/' },
+      { label: 'PID – airport and stations', url: 'https://pid.cz/informace-k-cestovani/doprava-letiste-nadrazi/' },
+      { label: 'Přes bariéry – park access', url: 'https://www.presbariery.cz/cz/parky/item/9966-letenske-sady' },
+      { label: 'PID — travel information', url: 'https://pid.cz/en/' },
     ],
-    checked: 'October 2026',
+    checked: 'December 2026',
   },
 
   'from-main-station': {
     h1: 'From Prague’s main station to Letná Park',
     metaTitle: 'Prague Main Station to Letná Park: Transport Guide',
     metaDescription: 'How to get from Praha hlavní nádraží to Letná Park: metro and tram options, the walking route, journey times and what to do about the climb at the end.',
-    intro: 'Praha hlavní nádraží sits on the east side of the centre, so the trip to Letná is a short metro ride plus a decision: walk up from the metro, or take a tram that lands you at the park entrance.',
+    intro: 'From Praha hlavní nádraží, compare the next departure in PID with the metro connection via Muzeum. Use the stop closest to your chosen entrance as the destination.',
     sections: [
       {
-        heading: 'The quickest option',
-        body: 'Take metro line C from Hlavní nádraží to Muzeum, change to line A, and ride to Hradčanská. From there it is about ten minutes uphill through Letenské sady to the viewpoint. Total journey: about 25–30 minutes.',
+        heading: 'By metro and tram',
+        body: 'Take metro C to Muzeum, then A to Hradčanská. Change to a tram towards Sparta and confirm your chosen stop on the departure board.',
         list: [
-          'Changes: one (line C to line A)',
-          'Final walk: ten minutes uphill',
+          'Changes: Muzeum and Hradčanská',
+          'For the museums: Letenské náměstí via Ovenecká on foot',
           'Good for: arriving by intercity train with light day bags',
         ],
       },
       {
-        heading: 'The flat option',
-        body: 'If you want to avoid the climb, take a tram from the embankment stops near the station towards Letenské náměstí, which puts you about four flat minutes from the terrace. Routes and stops in this part of the centre change with construction, so check the PID journey planner for the current tram line and stop on your travel date.',
+        heading: 'With a suitcase',
+        body: 'At Korunovační, use the level asphalt path behind the Ministry of the Interior. At Letenské náměstí, the way via the museums includes a short, steep paved climb.',
       },
       {
         heading: 'Walking',
@@ -1605,28 +1861,42 @@ export const topicsEn: TopicContentMap = {
       },
       {
         heading: 'With luggage',
-        body: 'Hlavní nádraží has left-luggage facilities if you arrive before check-in. For the trip itself, the flat tram option to Letenské náměstí is the friendliest with bags; the metro plus uphill walk is workable but tiring.',
+        body: 'Check station luggage storage before leaving with heavy bags. With rolling luggage, avoid the riverside steps at Čechův most.',
       },
     ],
     faq: [
       {
         question: 'How do I get from Hlavní nádraží to Letná Park?',
-        answer: 'Metro line C to Muzeum, change to line A to Hradčanská, then walk about ten minutes uphill through the park — about 25–30 minutes in total.',
+        answer: 'Take C to Muzeum and A to Hradčanská. Continue by tram to Korunovační for the central promenade or Letenské náměstí for the museums.',
       },
       {
         question: 'Is there a tram from the main station to Letná Park?',
-        answer: 'Trams from the embankment stops connect towards Letenské náměstí, but routes change with construction — check the PID planner for the current line and stop.',
+        answer: 'Search PID from Hlavní nádraží to the stop you need. Check whether the selected journey is direct and which station exit leads to the boarding point.',
       },
       {
         question: 'How far is the walk from the main station to Letná Park?',
         answer: 'About 3 kilometres, 35–45 minutes, including a climb to the plateau.',
       },
+      {
+        question: 'Where do I change metro lines?',
+        answer: 'At Muzeum change from C to A towards Hradčanská. The onward tram is a separate transfer.',
+      },
+      {
+        question: 'Which stop is easier with rolling bags?',
+        answer: 'Try Korunovační for the level asphalt path and check platform access before you board.',
+      },
+      {
+        question: 'Can I fit in a walk between trains?',
+        answer: 'Check both journeys in PID, allow time to find your platform and choose a single lookout if time is tight.',
+      },
     ],
-    related: ['getting-here', 'from-prague-airport', 'from-old-town', 'map', 'getting-here'],
+    related: ['getting-here', 'from-prague-airport', 'from-old-town', 'map'],
     sources: [
-      { label: 'PID — journey planner', url: 'https://pid.cz/en/travel-information/pid-mobile-app/' },
+      { label: 'PID – airport and stations', url: 'https://pid.cz/informace-k-cestovani/doprava-letiste-nadrazi/' },
+      { label: 'Přes bariéry – park access', url: 'https://www.presbariery.cz/cz/parky/item/9966-letenske-sady' },
+      { label: 'PID — journey planner', url: 'https://pid.cz/en/' },
     ],
-    checked: 'October 2026',
+    checked: 'December 2026',
   },
 
   'lesser-town-walk': {
@@ -1654,7 +1924,7 @@ export const topicsEn: TopicContentMap = {
       },
       {
         heading: 'If you would rather not climb',
-        body: 'Metro line A from Malostranská to Hradčanská and a ten-minute walk, or a tram to Letenské náměstí, both avoid the climb entirely. Check current connections on the PID journey planner.',
+        body: 'From Malostranská take metro A to Hradčanská and check trams to Korunovační. The asphalt path behind the ministry avoids the riverside climb.',
       },
     ],
     faq: [
@@ -1668,37 +1938,50 @@ export const topicsEn: TopicContentMap = {
       },
       {
         question: 'Can I avoid the climb from Malá Strana to Letná?',
-        answer: 'Yes: metro line A from Malostranská to Hradčanská, or a tram to Letenské náměstí.',
+        answer: 'Yes. Use a connection to Korunovační for the central entrance. The alternative via Letenské náměstí has a slope near the museums.',
+      },
+      {
+        question: 'Do I cross the Vltava from Malá Strana?',
+        answer: 'No. Both places are on the left bank.',
+      },
+      {
+        question: 'Which tram stop suits a western start?',
+        answer: 'Check Chotkovy sady and walk in from Badeniho.',
+      },
+      {
+        question: 'Is the approach to the pavilion level?',
+        answer: 'No. Even the gentler side has a slope near the lookout.',
       },
     ],
     related: ['from-old-town', 'to-prague-castle', 'getting-here', 'walking-route', 'accessibility'],
     sources: [
-      { label: 'PID — journey planner', url: 'https://pid.cz/en/travel-information/pid-mobile-app/' },
+      { label: 'Přes bariéry – park access', url: 'https://www.presbariery.cz/cz/parky/item/9966-letenske-sady' },
+      { label: 'PID — journey planner', url: 'https://pid.cz/en/' },
     ],
-    checked: 'October 2026',
+    checked: 'December 2026',
   },
 
   'half-day-itinerary': {
     h1: 'Letná in half a day: a workable itinerary',
     metaTitle: 'Letná Park Half-Day Itinerary: Museum, Ridge & Sunset',
-    metaDescription: 'A half-day itinerary for Letná Park: museum or carousel in the afternoon, the ridge walk, the beer garden and sunset on the viewpoint wall, with timings.',
-    intro: 'Letná rewards a half day more than an hour: enough time to do one indoor thing, walk the ridge properly, and stay for the evening light. This itinerary assumes you arrive in the early afternoon and leave after sunset.',
+    metaDescription: 'Plan a museum stop, a break at the beer garden and a walk west past the Metronome to the bridges, timed around sunset in Prague.',
+    intro: 'Plan backwards from local sunset. Allow 60–90 minutes for the promenade with photo stops, then choose a museum or the carousel according to opening hours.',
     sections: [
       {
         heading: 'The itinerary',
         list: [
-          '14:00 — Arrive by tram at Letenské náměstí or metro at Hradčanská',
-          '14:15 — National Technical Museum (about 2 hours), or the carousel and the museum quarter if you are with children',
-          '16:30 — Climb into Letenské sady and walk the ridge west to the Metronome',
-          '17:30 — Hanavský Pavilion terrace, then back along the lower path',
-          '18:00 — Beer garden or picnic near Letná Château',
-          '19:00–20:00 — Sunset from the viewpoint wall',
-          'After — Walk down to Malá Strana or back to the tram',
+          'Take a tram to Letenské náměstí and walk down Ovenecká to the museums.',
+          'Choose one museum or check whether the carousel is running.',
+          'Climb from Kostelní to the beer garden beside Letenský zámeček.',
+          'Follow the promenade west to the Metronome for Čechův most.',
+          'Continue to Hanavský Pavilion for the bridges if the slope suits you.',
+          'Choose your evening viewpoint before the light fades.',
+          'Check the return tram at Chotkovy sady or retrace your route.',
         ],
       },
       {
         heading: 'Variations',
-        body: 'Rainy day: swap the ridge for the two museums and the Expo 58 pavilion, then a short visit to the terrace between showers. With children: start at the playground by the St Thomas bastion, add the carousel (in season) and finish on the grass. Photographers: arrive at 16:00, walk the ridge twice — once for planning, once for the light.',
+        body: 'In rain, spend longer indoors. With a pushchair, start at Korunovační and use the central paths. For photography, decide first whether to finish at the Metronome or at the pavilion.',
       },
       {
         heading: 'What to book or check',
@@ -1718,9 +2001,25 @@ export const topicsEn: TopicContentMap = {
         question: 'Can I visit Letná Park and the National Technical Museum in one day?',
         answer: 'Yes, comfortably — two hours in the museum plus the ridge walk and sunset makes a natural half day.',
       },
+      {
+        question: 'What should I skip on a short winter afternoon?',
+        answer: 'Pick one indoor stop and one lookout. Head outside before dusk to see the path.',
+      },
+      {
+        question: 'Where can I turn back with children?',
+        answer: 'Stop at the Metronome and return east to the playground near the château.',
+      },
+      {
+        question: 'Which exit works after the bridge panorama?',
+        answer: 'From the pavilion, head via Badeniho to Chotkovy sady and check the tram in PID.',
+      },
     ],
     related: ['walking-route', 'national-technical-museum', 'sunset', 'beer-garden', 'with-kids'],
-    checked: 'October 2026',
+    sources: [
+      { label: 'Prague sunset times and directions', url: 'https://www.timeanddate.com/sun/czech-republic/prague' },
+      { label: 'Prague City Tourism – park route', url: 'https://prague.eu/en/home/information/practical-information/accessible-prague/letna-without-barriers/' },
+    ],
+    checked: 'December 2026',
   },
 
   history: {
@@ -1881,7 +2180,7 @@ export const topicsEn: TopicContentMap = {
       },
       {
         heading: 'Where the festival area is',
-        body: 'Large events take place on Letenská pláň, the flat open ground adjoining the park. For the main summer festival the fenced area runs between the Kramář Villa and the Hanavský Pavilion. The nearest public transport stops are Chotkovy Sady (trams 2, 12, 18, 20 and 97, about a five-minute walk) and Hradčanská (metro line A, about twelve minutes).',
+        body: 'The open plain opposite the stadium and the festival site by Hanavský Pavilion have different approaches. Check your ticket for the entrance before choosing a tram stop.',
       },
       {
         heading: 'What an event day does to the park',
@@ -1889,7 +2188,7 @@ export const topicsEn: TopicContentMap = {
       },
       {
         heading: 'Tickets and planning',
-        body: 'Most large events are ticketed in advance, and popular festivals sell out months ahead. Buy from the official organiser only, and plan your transport home before the event ends: the tram stops at Letenské náměstí and Chotkovy Sady are the practical exits, and they are busy.',
+        body: 'Use the organiser’s gate information to plan your return before the show. Check PID for changes to nearby stops when crowds leave.',
       },
     ],
     faq: [
@@ -1899,20 +2198,32 @@ export const topicsEn: TopicContentMap = {
       },
       {
         question: 'Where is the festival area on Letná?',
-        answer: 'On Letenská pláň, the flat open ground adjoining the park; for the main summer festival the fenced area runs between the Kramář Villa and the Hanavský Pavilion.',
+        answer: 'Check the named site. For Letenská pláň look up Sparta. For Letní Letná use the organiser’s current entrance map near Hanavský Pavilion.',
       },
       {
         question: 'Can I still visit Letná Park during an event?',
         answer: 'Usually yes — the park itself stays open — but sections of the plain close, trams are crowded and noise carries across the hill.',
       },
+      {
+        question: 'Where should we meet for the open plain?',
+        answer: 'Use Sparta and specify the stadium or park side.',
+      },
+      {
+        question: 'Will the usual tram route operate?',
+        answer: 'Check PID for event-day diversions before boarding.',
+      },
+      {
+        question: 'How do I avoid the crowd at departure?',
+        answer: 'Check the signed exits first and choose a return stop outside the fenced area.',
+      },
     ],
-    related: ['letni-letna', 'letenska-plan', 'parking', 'getting-here', 'velvet-revolution'],
+    related: ['letni-letna', 'letenska-plan', 'parking', 'getting-here', 'velvet-revolution', 'map'],
     sources: [
       { label: 'Letní Letná — practical information (area and stops)', url: 'https://letniletna.cz/en/practical-frequently-asked-questions/' },
       { label: 'Prague City Tourism', url: 'https://prague.eu/en' },
-      { label: 'PID — travel information', url: 'https://pid.cz/en/travel-information/pid-mobile-app/' },
+      { label: 'PID — travel information', url: 'https://pid.cz/en/' },
     ],
-    checked: 'October 2026',
+    checked: 'December 2026',
   },
 
   'letni-letna': {
@@ -1927,7 +2238,7 @@ export const topicsEn: TopicContentMap = {
       },
       {
         heading: 'Venue and getting there',
-        body: 'The festival takes place in Letenské sady between the Kramář Villa and the Hanavský Pavilion, with the nearest streets Gogolova and Na Baště Sv. Tomáše. The closest stops are Chotkovy Sady (trams 2, 12, 18, 20 and 97 — about a five-minute walk) and Hradčanská (metro line A, about twelve minutes).',
+        body: 'The festival site is between Kramář Villa and Hanavský Pavilion. Check the organiser’s entrance map, then use PID to plan the trip to Chotkovy sady or Hradčanská.',
       },
       {
         heading: 'Tickets and planning',
@@ -1954,15 +2265,27 @@ export const topicsEn: TopicContentMap = {
       },
       {
         question: 'How do I get to Letní Letná?',
-        answer: 'Tram to Chotkovy Sady (lines 2, 12, 18, 20, 97) for a five-minute walk, or metro line A to Hradčanská for about twelve minutes.',
+        answer: 'Compare Chotkovy sady and Hradčanská in PID for the performance date. Follow festival signs to your ticketed entrance.',
+      },
+      {
+        question: 'Is Sparta always the right stop?',
+        answer: 'No. The festival site is near the pavilion. Check your entrance against the festival map.',
+      },
+      {
+        question: 'Can I add a bridge photograph before the show?',
+        answer: 'Allow for the slope at the pavilion and any temporary diversions before queuing.',
+      },
+      {
+        question: 'How do I plan a late return?',
+        answer: 'Search PID for the expected finish time and check the exit nearest your stop.',
       },
     ],
-    related: ['events', 'letenska-plan', 'hanavsky-pavilion', 'parking', 'getting-here'],
+    related: ['events', 'letenska-plan', 'hanavsky-pavilion', 'parking', 'getting-here', 'map'],
     sources: [
       { label: 'Letní Letná — official site', url: 'https://letniletna.cz/' },
       { label: 'Letní Letná — practical information', url: 'https://letniletna.cz/en/practical-frequently-asked-questions/' },
     ],
-    checked: 'October 2026',
+    checked: 'December 2026',
   },
 
   seasons: {
@@ -1973,15 +2296,15 @@ export const topicsEn: TopicContentMap = {
     sections: [
       {
         heading: 'Spring (March–May)',
-        body: 'The clearest views of the year and comfortable walking temperatures. The sun sets towards the castle, so the whole ridge works at sunset. The beer garden and carousel open through May — the carousel’s 2026 season starts on 1 May. Expect blossom on the lawns and busy weekend evenings.',
+        body: 'Around the spring equinox, sunset is near due west. Look up the bearing for your date. Check the carousel and garden separately when planning an early spring visit.',
       },
       {
         heading: 'Summer (June–August)',
-        body: 'Long evenings and the full beer garden experience, but haze builds on hot afternoons and the sun sets behind the viewpoint. Come late: the terrace is best after 18:00, and the light on the bridges lasts well past 20:00. The Letní Letná festival takes over part of the hill in August.',
+        body: 'Summer sunsets are towards the northwest. For the bridges in evening light, look along the river from Hanavský Pavilion. In August check for festival diversions.',
       },
       {
         heading: 'Autumn (September–October)',
-        body: 'The sweet spot: clear air, golden light, the sun back towards the castle at sunset, and thinner crowds after the summer holidays. The carousel season ends in late September and the beer garden winds down, so check facilities if that matters to you.',
+        body: 'The evenings shorten quickly. Check sunset before adding a museum stop, and allow time to get down the slope before dark.',
       },
       {
         heading: 'Winter (November–February)',
@@ -1994,14 +2317,14 @@ export const topicsEn: TopicContentMap = {
           'Longest evenings: June and July',
           'Fewest people: winter weekday mornings',
           'Most facilities open: May to September',
-          'Best sunset with sun in frame: spring and autumn',
+          'Sun in frame: check the direction for your exact date and viewpoint.',
         ],
       },
     ],
     faq: [
       {
         question: 'What is the best month to visit Letná Park?',
-        answer: 'May, September or early October — clear air, comfortable temperatures and the sun setting towards the castle.',
+        answer: 'For a walk in milder weather try May or September. For longer evenings choose June and check sunset for your travel date.',
       },
       {
         question: 'Is Letná Park worth visiting in winter?',
@@ -2009,11 +2332,28 @@ export const topicsEn: TopicContentMap = {
       },
       {
         question: 'When is the beer garden at Letná open?',
-        answer: 'Broadly spring into early autumn, weather permitting. Check the operator’s site or the signs on the day for exact times.',
+        answer: 'Check outdoor counter service directly with Letenský zámeček for your date. The restaurant and garden can keep different hours.',
+      },
+      {
+        question: 'Will I see the sun behind the castle in autumn?',
+        answer: 'The alignment changes by date and viewpoint. Check the bearing first.',
+      },
+      {
+        question: 'Which path should I take after rain?',
+        answer: 'Try the central asphalt paths and watch for slippery paving by the museums.',
+      },
+      {
+        question: 'How should I plan for August events?',
+        answer: 'Check festival gates and tram diversions before heading to the pavilion.',
       },
     ],
-    related: ['sunset', 'viewpoints', 'opening-hours-fees', 'beer-garden', 'photography'],
-    checked: 'October 2026',
+    related: ['sunset', 'viewpoints', 'opening-hours-fees', 'beer-garden', 'photography', 'getting-here'],
+    sources: [
+      { label: 'Letenský zámeček – beer garden', url: 'https://www.letenskyzamecek.cz/en/zahradky' },
+      { label: 'Prague sunset times and directions', url: 'https://www.timeanddate.com/sun/czech-republic/prague' },
+      { label: 'Prague City Tourism – park route', url: 'https://prague.eu/en/home/information/practical-information/accessible-prague/letna-without-barriers/' },
+    ],
+    checked: 'December 2026',
   },
 
   'prague-parks-comparison': {
@@ -2025,14 +2365,14 @@ export const topicsEn: TopicContentMap = {
       {
         heading: 'Side by side',
         list: [
-          'Letná — ridge above the Vltava; free panorama, flat from the tram stop, busiest at sunset',
+          'Letná: free views above the Vltava and a level entrance at Korunovační',
           'Stromovka — flat valley park; long shaded walks, planetarium, no skyline view',
           'Petřín — wooded hill with the tower and funicular; real climb, paid tower, gardens',
         ],
       },
       {
         heading: 'Transport and gradients',
-        body: 'Letná is the easiest of the three on foot: a tram to Letenské náměstí puts you four flat minutes from the viewpoint. Stromovka is completely flat. Petřín involves the steepest gradients and is the only one where a funicular is genuinely useful.',
+        body: 'For a gentle start at Letná use Korunovační. The approach from Letenské náměstí climbs near the museums. Stromovka offers longer valley paths, while Petřín is a hillside park.',
       },
       {
         heading: 'Views',
@@ -2042,7 +2382,7 @@ export const topicsEn: TopicContentMap = {
         heading: 'Choosing by visitor',
         list: [
           'First-time visitors wanting the postcard view: Letná',
-          'Families with a pushchair: Letná (from the tram) or Stromovka',
+          'Pushchairs: central Letná paths from Korunovační or the valley paths in Stromovka',
           'Photographers at golden hour: Letná',
           'A long, quiet walk: Stromovka',
           'Gardens, the tower and a real climb: Petřín',
@@ -2062,9 +2402,25 @@ export const topicsEn: TopicContentMap = {
         question: 'Which Prague park is best for sunset?',
         answer: 'Letná — it is one of the few central viewpoints that stays open after dark and it is free.',
       },
+      {
+        question: 'Where should I start with a pushchair at Letná?',
+        answer: 'Choose the level entrance at Korunovační behind the ministry.',
+      },
+      {
+        question: 'Which park has the view along the bridges?',
+        answer: 'Letná, from the public path by Hanavský Pavilion.',
+      },
+      {
+        question: 'Which park pairs well with Prague Castle on foot?',
+        answer: 'From western Letná cross the footbridge towards Chotkovy sady and check the castle entrances.',
+      },
     ],
     related: ['viewpoints', 'to-stromovka', 'walking-route', 'seasons', 'accessibility'],
-    checked: 'October 2026',
+    sources: [
+      { label: 'Prague City Tourism – Chotek Gardens', url: 'https://prague.eu/en/objevujte/chotek-gardens-chotkovy-sady/' },
+      { label: 'Prague City Tourism – park route', url: 'https://prague.eu/en/home/information/practical-information/accessible-prague/letna-without-barriers/' },
+    ],
+    checked: 'December 2026',
   },
 
   'where-to-stay': {
@@ -2078,7 +2434,7 @@ export const topicsEn: TopicContentMap = {
         body: 'Residential streets a few minutes from the park, with cafés and the tram at Letenské náměstí. Best if Letná is your main reason to visit: you can walk up for sunset and walk back down. The trade-off is that the rest of the centre is a 20–30 minute walk or a short tram ride away.',
         list: [
           'Walk to the park: 5–15 minutes',
-          'Hill to climb: none if you use the tram stop',
+          'For a level park entrance look for Korunovační.',
           'Best for: repeat visitors, photographers, longer stays',
         ],
       },
@@ -2088,11 +2444,11 @@ export const topicsEn: TopicContentMap = {
       },
       {
         heading: 'Old Town (Staré Město)',
-        body: 'Everything within walking distance, but the busiest and noisiest option. Two tram stops or a 20–30 minute walk to Letná. Best if this is a short first visit and you want the sights on your doorstep.',
+        body: 'From the Old Town walk via Čechův most if the staircase suits you. Otherwise plan a tram connection to the upper side of the park.',
       },
       {
         heading: 'Along the Metro A corridor',
-        body: 'Accommodation further out on line A reaches Hradčanská without changes — usually the best value if you are only on the hill for an evening. Add the ten-minute uphill walk from the metro, or change to a tram at Letenské náměstí.',
+        body: 'From accommodation along metro A, change at Hradčanská to a tram towards Sparta. Use Korunovační for a level entrance or Letenské náměstí for the museums.',
       },
       {
         heading: 'Noise and event nights',
@@ -2112,8 +2468,23 @@ export const topicsEn: TopicContentMap = {
         question: 'Is accommodation near Letná Park noisy?',
         answer: 'It can be during concerts and festivals on Letenská pláň, mostly in summer. Check event dates when booking.',
       },
+      {
+        question: 'Which stop should I check for an early photo walk?',
+        answer: 'For the bridge panorama look up Chotkovy sady and the Badeniho entrance.',
+      },
+      {
+        question: 'How can I avoid stairs with a suitcase?',
+        answer: 'Look for accommodation on the plateau near Korunovační and verify the building entrance separately.',
+      },
+      {
+        question: 'What should I check before booking near the stadium?',
+        answer: 'Check event dates, evening tram connections and which way the room faces.',
+      },
     ],
     related: ['getting-here', 'seasons', 'events', 'from-old-town', 'map'],
-    checked: 'October 2026',
+    sources: [
+      { label: 'Prague City Tourism – park route', url: 'https://prague.eu/en/home/information/practical-information/accessible-prague/letna-without-barriers/' },
+    ],
+    checked: 'December 2026',
   },
 };
