@@ -1,4 +1,8 @@
-import { setRequestLocale } from 'next-intl/server';
+import PageSchema from '@/components/PageSchema';
+import { buildPark } from '@/lib/schema';
+import { localizedPath, type AppLocale } from '@/data/site';
+import type { TopicFaq } from '@/content/topics-types';
+import { getTranslations, setRequestLocale } from 'next-intl/server';
 import Header from '@/components/Header';
 import Hero from '@/components/Hero';
 import Intro from '@/components/Intro';
@@ -29,9 +33,18 @@ export default async function HomePage({
 }) {
   const { locale } = await params;
   setRequestLocale(locale);
+  const t = await getTranslations({ locale });
+  const faq = t.raw('faq.items') as TopicFaq[];
+  const description = t('meta.description');
+  const lang = locale as AppLocale;
 
   return (
     <>
+      <PageSchema
+        locale={lang} url={localizedPath(locale)} name={t('hero.title')}
+        description={description} place={buildPark(lang, description)}
+        faq={faq} faqTitle={t('faq.title')}
+      />
       <Header />
       <main>
         <Hero />
@@ -50,7 +63,7 @@ export default async function HomePage({
         <StaySection />
         <Gallery />
         <Reviews />
-        <FaqSection />
+        <FaqSection items={faq} />
         <TopicLinks locale={locale} />
       </main>
       <Footer />

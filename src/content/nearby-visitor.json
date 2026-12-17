@@ -62,29 +62,41 @@
   "stromovka": {
     "en": {
       "tagline": "Pond paths and broad lawns in the former royal reserve",
-      "note": "For a stroller, stay on the lower pond paths and return the same way. The climb towards the summer residence adds a steeper leg."
+      "note": "For a stroller, stay on the lower pond paths and return the same way. The climb towards the summer residence adds a steeper leg.",
+      "hours": "The park paths are public. For a walk around the ponds, leave enough daylight to return to Výstaviště.",
+      "price": "Walking in Stromovka is free. A dome show at the nearby planetarium requires its own ticket."
     },
     "cs": {
       "tagline": "Rybníky a louky v bývalé královské oboře",
-      "note": "S kočárkem zůstaňte na dolních cestách u rybníků a vraťte se stejnou trasou. K letohrádku vede strmější úsek."
+      "note": "S kočárkem zůstaňte na dolních cestách u rybníků a vraťte se stejnou trasou. K letohrádku vede strmější úsek.",
+      "hours": "Parkové cesty jsou veřejné. Při procházce kolem rybníků si nechte dost světla na návrat k Výstavišti.",
+      "price": "Vstup do Stromovky je zdarma. Na projekci v blízkém planetáriu si kupte vlastní vstupenku."
     },
     "zh": {
       "tagline": "皇家猎苑旧址的池塘与草地",
-      "note": "推婴儿车可选池塘低处步道原路返回。接着去总督夏宫会多走一段上坡。"
+      "note": "推婴儿车可选池塘低处步道原路返回。接着去总督夏宫会多走一段上坡。",
+      "hours": "公园步道向公众开放。若绕池塘散步，记得留出天黑前走回 Výstaviště 的时间。",
+      "price": "斯特罗莫夫卡公园免费入园，附近天文馆的穹幕放映需另购票。"
     }
   },
   "prague-planetarium": {
     "en": {
       "tagline": "A full-dome screening beside Stromovka",
-      "note": "Check the show language and age recommendation when booking. Reach the entrance before the screening time on the ticket."
+      "note": "Check the show language and age recommendation when booking. Reach the entrance before the screening time on the ticket.",
+      "hours": "Plan around the start time of your dome show. Arrive early enough for the walk from Výstaviště and ticket checks.",
+      "price": "Choose a ticket for a specific screening. Check the language and recommended age before paying."
     },
     "cs": {
       "tagline": "Projekce v kopuli u Stromovky",
-      "note": "Při rezervaci zkontrolujte jazyk a doporučený věk. Ke vstupu dorazte před časem projekce na vstupence."
+      "note": "Při rezervaci zkontrolujte jazyk a doporučený věk. Ke vstupu dorazte před časem projekce na vstupence.",
+      "hours": "Řiďte se začátkem vybrané projekce. Počítejte s cestou od zastávky Výstaviště i s kontrolou vstupenek.",
+      "price": "Kupte vstupenku na konkrétní projekci. Před zaplacením ověřte jazyk a doporučený věk."
     },
     "zh": {
       "tagline": "斯特罗莫夫卡公园旁的穹幕放映",
-      "note": "订票时查看放映语种和建议年龄，按票面场次提前到达入口。"
+      "note": "订票时查看放映语种和建议年龄，按票面场次提前到达入口。",
+      "hours": "按所选穹幕影片的开场时间安排行程，预留从 Výstaviště 站步行和检票的时间。",
+      "price": "按具体放映场次购票，付款前确认语言和建议观看年龄。"
     }
   },
   "industrial-palace": {
@@ -190,15 +202,21 @@
   "cross-club": {
     "en": {
       "tagline": "Welded machinery and late-night live music",
-      "note": "Save the room and event name alongside the address. Before the show, look up your late return from Nádraží Holešovice."
+      "note": "Save the room and event name alongside the address. Before the show, look up your late return from Nádraží Holešovice.",
+      "hours": "Use the door time on the event listing for your room. Check the night connection from Nádraží Holešovice before the show.",
+      "price": "Admission depends on the event. Match the room and date on the club programme before buying a ticket."
     },
     "cs": {
       "tagline": "Svařované stroje a noční živá hudba",
-      "note": "K adrese si uložte název sálu i akce. Před koncertem si najděte noční spoj od Nádraží Holešovice."
+      "note": "K adrese si uložte název sálu i akce. Před koncertem si najděte noční spoj od Nádraží Holešovice.",
+      "hours": "Čas otevření sálu najdete u konkrétní akce. Před začátkem si ověřte noční spoj z Nádraží Holešovice.",
+      "price": "Vstupné závisí na akci. Před nákupem zkontrolujte sál a datum v programu klubu."
     },
     "zh": {
       "tagline": "焊接机械装置与夜间现场音乐",
-      "note": "把演出厅和活动名称与地址一起存好。开演前查好从 Nádraží Holešovice 出发的夜间回程。"
+      "note": "把演出厅和活动名称与地址一起存好。开演前查好从 Nádraží Holešovice 出发的夜间回程。",
+      "hours": "查看所选演出厅的当晚入场时间，开场前先查 Nádraží Holešovice 站的夜间返程班次。",
+      "price": "票价按演出而定，购票前核对俱乐部节目表中的日期和场地。"
     }
   },
   "la-fabrika": {
@@ -264,29 +282,41 @@
   "holka-footbridge": {
     "en": {
       "tagline": "A riverside crossing via Štvanice island",
-      "note": "Keep the centre clear for people crossing and use the island or riverbank for photos. Decide at the junction whether to enter Štvanice or carry on to Karlín."
+      "note": "Keep the centre clear for people crossing and use the island or riverbank for photos. Decide at the junction whether to enter Štvanice or carry on to Karlín.",
+      "hours": "HolKa is a public crossing for pedestrians and cyclists. In daylight it is easier to spot the turnoff for Štvanice.",
+      "price": "Both the crossing to Karlín and the turnoff onto Štvanice are free."
     },
     "cs": {
       "tagline": "Přechod přes Vltavu s odbočkou na Štvanici",
-      "note": "Střed lávky nechte průchozí a foťte z ostrova či nábřeží. Na odbočce si vyberte Štvanici nebo pokračování do Karlína."
+      "note": "Střed lávky nechte průchozí a foťte z ostrova či nábřeží. Na odbočce si vyberte Štvanici nebo pokračování do Karlína.",
+      "hours": "HolKa je veřejná lávka pro pěší a cyklisty. Za světla snáze najdete odbočku na Štvanici.",
+      "price": "Za přechod do Karlína ani za odbočení na Štvanici se neplatí."
     },
     "zh": {
       "tagline": "经什特瓦尼采岛连接河岸两区的步桥",
-      "note": "留出桥面通道，想停拍就下岛或到河岸。在分岔处选什特瓦尼采岛支线或继续走向卡林。"
+      "note": "留出桥面通道，想停拍就下岛或到河岸。在分岔处选什特瓦尼采岛支线或继续走向卡林。",
+      "hours": "HolKa 桥供行人和骑车者通行。白天更容易辨认通往 Štvanice 岛的岔口。",
+      "price": "过桥前往卡林区或中途转入 Štvanice 岛都免费。"
     }
   },
   "cech-bridge": {
     "en": {
       "tagline": "Art Nouveau figures on a bridge between Letná and Josefov",
-      "note": "Stay on the pavement when crossing. For the metal arches, take the riverbank detour instead of stopping beside traffic."
+      "note": "Stay on the pavement when crossing. For the metal arches, take the riverbank detour instead of stopping beside traffic.",
+      "hours": "The bridge pavement is public. Choose daylight if you plan to continue up the river stairs to the Metronome.",
+      "price": "There is no charge to walk over Čech Bridge. A tram ride across the river requires a valid fare unless you qualify for free travel."
     },
     "cs": {
       "tagline": "Secesní postavy na mostě mezi Letnou a Josefovem",
-      "note": "Přecházejte po chodníku. Kovové oblouky si prohlédněte z nábřeží mimo provoz."
+      "note": "Přecházejte po chodníku. Kovové oblouky si prohlédněte z nábřeží mimo provoz.",
+      "hours": "Chodník na mostě je veřejný. Na výstup po schodech k Metronomu si nechte denní světlo.",
+      "price": "Pěšky přejdete Čechův most zdarma. V tramvaji potřebujete platný jízdní doklad, pokud nemáte nárok na bezplatnou přepravu."
     },
     "zh": {
       "tagline": "连接莱特纳与约瑟夫城的新艺术桥梁",
-      "note": "过桥走人行道。想看金属桥拱就绕到河岸，别在车流旁停留。"
+      "note": "过桥走人行道。想看金属桥拱就绕到河岸，别在车流旁停留。",
+      "hours": "桥上人行道向公众开放。若接着走台阶上节拍器，建议趁天亮上山。",
+      "price": "步行过捷克桥免费。搭电车过河则需有效车票，享有免票资格的乘客除外。"
     }
   },
   "rudolfinum": {
@@ -313,17 +343,20 @@
     "en": {
       "tagline": "Glass, textiles and design in a Neo-Renaissance museum",
       "note": "Pick the main museum on 17. listopadu when you check hours. The museum also operates other buildings with separate schedules.",
-      "hours": "Main building Tue 10:00–20:00, Wed–Sun 10:00–18:00, Mon closed. See the museum’s holiday hours."
+      "hours": "Main building Tue 10:00–20:00, Wed–Sun 10:00–18:00, Mon closed. See the museum’s holiday hours.",
+      "price": "Check the admission listing for the main building on 17. listopadu and the exhibition you want to see before buying."
     },
     "cs": {
       "tagline": "Sklo, textil a design v novorenesančním muzeu",
       "note": "Při kontrole otevírací doby vyberte hlavní budovu v ulici 17. listopadu. Další objekty muzea mají vlastní rozpis.",
-      "hours": "Hlavní budova v úterý 10.00–20.00, st–ne 10.00–18.00, pondělí zavřeno. Svátky podle muzea."
+      "hours": "Hlavní budova v úterý 10.00–20.00, st–ne 10.00–18.00, pondělí zavřeno. Svátky podle muzea.",
+      "price": "Před nákupem zkontrolujte vstupné pro hlavní budovu v ulici 17. listopadu a vybranou výstavu."
     },
     "zh": {
       "tagline": "新文艺复兴博物馆里的玻璃、织物与设计",
       "note": "查开放时间时选 17. listopadu 街的主楼。博物馆的其他馆舍有各自开放安排。",
-      "hours": "主楼周二 10:00–20:00，周三至周日 10:00–18:00，周一闭馆。节假日按博物馆日历。"
+      "hours": "主楼周二 10:00–20:00，周三至周日 10:00–18:00，周一闭馆。节假日按博物馆日历。",
+      "price": "购票前请核对 17. listopadu 街主馆和所选展览的票价。"
     }
   },
   "old-jewish-cemetery": {
@@ -350,20 +383,20 @@
     "en": {
       "tagline": "Moorish Revival patterns and Jewish history in Josefov",
       "note": "Keep the central aisle clear. View the upper decoration before turning to the exhibition so you have time for both.",
-      "hours": "Opens at 09:00 on regular visiting days. The Jewish Museum sets closing time by season and closes on Saturdays and Jewish holidays.",
-      "price": "Included in the Jewish Town circuit ticket. The published adult circuit price is 600 CZK."
+      "hours": "On visiting days the Spanish Synagogue opens at 09:00. Check the seasonal closing time for Vězeňská. Closed Saturdays and Jewish holidays.",
+      "price": "The Spanish Synagogue is included in the 600 CZK adult Jewish Town circuit. Check your ticket before buying another for the same route."
     },
     "cs": {
       "tagline": "Maurské vzory a židovské dějiny v Josefově",
       "note": "Ponechte střední uličku průchozí. Nejprve si prohlédněte výzdobu nahoře a potom věnujte čas výstavě.",
-      "hours": "V běžných návštěvních dnech otevřeno od 9.00. Muzeum stanoví čas zavření podle sezóny, v sobotu a o židovských svátcích je zavřeno.",
-      "price": "Vstup je součástí okruhu Židovské Město. Zveřejněné základní vstupné je 600 Kč."
+      "hours": "Španělská synagoga ve Vězeňské otevírá v návštěvní dny v 9 hodin. Zavírací doba je sezónní. V sobotu a o židovských svátcích je zavřeno.",
+      "price": "Španělská synagoga je součástí okruhu Židovským městem za 600 Kč pro dospělé. Pokud již máte vstupenku, ověřte její rozsah."
     },
     "zh": {
       "tagline": "约瑟夫城的摩尔复兴建筑与犹太历史",
       "note": "给中央过道留出通行位置。先看上方装饰，再留一段时间阅读展陈。",
-      "hours": "常规参观日 09:00 开门，闭馆时间按犹太博物馆的季节日历。周六及犹太节日关闭。",
-      "price": "纳入犹太城联票，公布的成人联票价格为 600 捷克克朗。"
+      "hours": "西班牙犹太会堂在开放日 09:00 开门，闭馆时间按季节调整，周六和犹太节日关闭。",
+      "price": "西班牙犹太会堂包含在 600 捷克克朗的犹太区成人联票中。已有联票可先核对适用范围，避免重复购票。"
     }
   },
   "old-new-synagogue": {
@@ -390,20 +423,20 @@
     "en": {
       "tagline": "A synagogue and memorial in Prague’s Jewish Quarter",
       "note": "Read the names at a quiet pace and leave time in your circuit for the memorial before the cemetery.",
-      "hours": "Opens at 09:00 on regular visiting days. The Jewish Museum sets closing time by season and closes on Saturdays and Jewish holidays.",
-      "price": "Included in the Jewish Town circuit ticket. The published adult circuit price is 600 CZK."
+      "hours": "The memorial opens at 09:00 on visiting days. Check seasonal closing before continuing to the cemetery. Closed Saturdays and Jewish holidays.",
+      "price": "The adult Jewish Town circuit ticket covers the Pinkas memorial and the Old Jewish Cemetery. The listed circuit price is 600 CZK."
     },
     "cs": {
       "tagline": "Synagoga a památník v pražském Židovském Městě",
       "note": "Jména čtěte v klidu a v okruhu si vyhraďte čas na památník před hřbitovem.",
-      "hours": "V běžných návštěvních dnech otevřeno od 9.00. Muzeum stanoví čas zavření podle sezóny, v sobotu a o židovských svátcích je zavřeno.",
-      "price": "Vstup je součástí okruhu Židovské Město. Zveřejněné základní vstupné je 600 Kč."
+      "hours": "Památník otevírá v návštěvní dny v 9 hodin. Před cestou na hřbitov ověřte sezónní zavírací dobu. V sobotu a o židovských svátcích je zavřeno.",
+      "price": "Dospělí zaplatí za okruh Židovským městem 600 Kč. Zahrnuje památník v Pinkasově synagoze i Starý židovský hřbitov."
     },
     "zh": {
       "tagline": "布拉格犹太区的会堂与纪念空间",
       "note": "慢慢读纪念墙上的姓名，接着去墓园时也为纪念展留足时间。",
-      "hours": "常规参观日 09:00 开门，闭馆时间按犹太博物馆的季节日历。周六及犹太节日关闭。",
-      "price": "纳入犹太城联票，公布的成人联票价格为 600 捷克克朗。"
+      "hours": "纪念馆在开放日 09:00 开门，周六和犹太节日关闭。若接着参观公墓，请先查当季闭馆时间。",
+      "price": "犹太区成人联票标价 600 捷克克朗，包含平卡斯犹太会堂纪念馆和老犹太公墓。"
     }
   },
   "prague-castle": {
@@ -466,29 +499,41 @@
   "charles-bridge": {
     "en": {
       "tagline": "Stone arches, bridge towers and riverside views",
-      "note": "Cross early for a quieter walk. Cobblestones and crowded pinch points slow the route, especially near the towers."
+      "note": "Cross early for a quieter walk. Cobblestones and crowded pinch points slow the route, especially near the towers.",
+      "hours": "Charles Bridge is a public pedestrian crossing. Early morning is a good time to see the statues before the busiest hours.",
+      "price": "Walking across Charles Bridge is free. Check separate admission if you plan to climb a bridge tower."
     },
     "cs": {
       "tagline": "Kamenné oblouky, věže a výhledy od řeky",
-      "note": "Přejděte brzy ráno, kdy je klidněji. Dlažba a úzká místa s davem zpomalují cestu hlavně u věží."
+      "note": "Přejděte brzy ráno, kdy je klidněji. Dlažba a úzká místa s davem zpomalují cestu hlavně u věží.",
+      "hours": "Karlův most je veřejně přístupný pěším. Brzy ráno si můžete prohlédnout sochy před největším náporem návštěvníků.",
+      "price": "Přechod Karlova mostu je zdarma. Pro výstup na mosteckou věž si ověřte samostatné vstupné."
     },
     "zh": {
       "tagline": "石拱、桥塔与伏尔塔瓦河景",
-      "note": "清早过桥人少些。石铺桥面和狭窄处会放慢脚步，尤其是桥塔附近。"
+      "note": "清早过桥人少些。石铺桥面和狭窄处会放慢脚步，尤其是桥塔附近。",
+      "hours": "查理大桥向行人开放。想在人多之前看桥上雕像，可安排清晨过桥。",
+      "price": "步行过查理大桥免费，若计划登桥塔，请另查塔楼门票。"
     }
   },
   "old-town-square": {
     "en": {
       "tagline": "A historic market square framed by towers and civic buildings",
-      "note": "Viewing the clock from the square is free. For the tower or historic rooms, plan a separate visit to the Old Town Hall."
+      "note": "Viewing the clock from the square is free. For the tower or historic rooms, plan a separate visit to the Old Town Hall.",
+      "hours": "The square is public. The Old Town Hall interiors and tower have separate visiting hours.",
+      "price": "You can see the astronomical clock from the square for free. A visit inside the town hall is ticketed separately."
     },
     "cs": {
       "tagline": "Historické tržiště mezi věžemi a městskými stavbami",
-      "note": "Pohled na orloj z náměstí je zdarma. Na věž či do historických sálů si naplánujte samostatnou návštěvu radnice."
+      "note": "Pohled na orloj z náměstí je zdarma. Na věž či do historických sálů si naplánujte samostatnou návštěvu radnice.",
+      "hours": "Náměstí je veřejně přístupné. Interiéry a věž Staroměstské radnice mají vlastní návštěvní dobu.",
+      "price": "Orloj si z náměstí prohlédnete zdarma. Prohlídka interiérů radnice má vlastní vstupné."
     },
     "zh": {
       "tagline": "被教堂双塔与历史市政建筑围合的老城广场",
-      "note": "在广场看天文钟免费。想登塔或参观历史厅室，另安排老城市政厅参观。"
+      "note": "在广场看天文钟免费。想登塔或参观历史厅室，另安排老城市政厅参观。",
+      "hours": "老城广场向公众开放，老市政厅室内与塔楼另有参观时间。",
+      "price": "在广场看天文钟免费，进入市政厅内部参观需另购票。"
     }
   },
   "museum-kampa": {

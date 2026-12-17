@@ -13,7 +13,7 @@ export const ATTRACTION = {
   // Main entity: Letná Park, in Czech "Letenské sady".
   name: 'Letná Park',
   nameLocal: 'Letenské sady',
-  alternateNames: ['Letenské sady', 'Letná Park', 'Letenská pláň', 'Letna Park', 'Letná Park Prague'],
+  alternateNames: ['Letenské sady', 'Letná Park', '莱特纳公园', 'Letna Park', 'Letná Park Prague'],
   // Neighbouring open ground that is often searched as a separate entity.
   adjacentArea: 'Letenská pláň',
   slugName: 'letnapark',

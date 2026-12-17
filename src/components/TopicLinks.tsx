@@ -43,7 +43,7 @@ export default async function TopicLinks({ locale }: { locale: string }) {
           {TOPIC_GROUPS.map((group) => {
             const topics = getTopicsByGroup(group);
             return (
-              <div key={group}>
+              <div key={group} id={'topics-' + group} className="scroll-mt-20">
                 <h3 className="font-display text-xl font-semibold mb-2" style={{ color: 'var(--text-primary)' }}>
                   {t(`groups.${group}`)}
                 </h3>

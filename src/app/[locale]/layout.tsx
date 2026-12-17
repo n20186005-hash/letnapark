@@ -12,7 +12,6 @@ import {
   SITE_URL,
   localizedPath,
 } from '@/data/site';
-import { buildAttractionJsonLd } from '@/lib/schema';
 
 type LocaleParam = { params: Promise<{ locale: string }> };
 
@@ -80,17 +79,9 @@ export default async function LocaleLayout({
 
   setRequestLocale(locale);
   const messages = await getMessages();
-  const t = await getTranslations({ locale, namespace: 'meta' });
-
-  const attractionJsonLd = buildAttractionJsonLd(locale, t('description'));
-
   return (
     <html lang={HTML_LANG[locale as keyof typeof HTML_LANG] || 'en'} suppressHydrationWarning>
       <head>
-        <script
-          type="application/ld+json"
-          dangerouslySetInnerHTML={{ __html: JSON.stringify(attractionJsonLd) }}
-        />
         <script
           dangerouslySetInnerHTML={{
             __html: `

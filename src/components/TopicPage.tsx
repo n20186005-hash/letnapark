@@ -1,3 +1,4 @@
+import type { Crumb } from '@/lib/schema';
 import { routeNotes, nearbyAreas } from '@/content/routes';
 import { planningLabels } from '@/content/nearby-planning';
 import { nearbyLabels } from '@/content/nearby';
@@ -12,13 +13,13 @@ export default function TopicPage({
   topic,
   content,
   labels,
+  crumbs,
 }: {
   locale: string;
   topic: TopicMeta;
   content: TopicContent;
+  crumbs: Crumb[];
   labels: {
-    home: string;
-    group: string;
     faqTitle: string;
     relatedTitle: string;
     sourcesTitle: string;
@@ -100,18 +101,15 @@ export default function TopicPage({
           {labels.backToHome}
         </a>
 
-        <nav aria-label={labels.breadcrumb} className="text-sm mb-6" style={{ color: 'var(--text-muted)' }}>
-          <a href={`/${locale}`} className="underline" style={{ color: 'var(--text-muted)' }}>{labels.home}</a>
-          <span className="mx-2">›</span>
-          {topic.slug !== 'nearby' && (
-            <>
-              {guide ? (
-                <a href={'/' + locale + '/nearby'} className="underline">{t.nearby}</a>
-              ) : <span>{labels.group}</span>}
-              <span className="mx-2">›</span>
-            </>
-          )}
-          <span style={{ color: 'var(--text-secondary)' }}>{content.h1}</span>
+        <nav id="breadcrumb" aria-label={labels.breadcrumb} className="text-sm mb-6" style={{ color: 'var(--text-muted)' }}>
+          {crumbs.map(({ name, href }, index) => (
+            <span key={href}>
+              {index > 0 && <span aria-hidden="true" className="mx-2">›</span>}
+              {index === crumbs.length - 1
+                ? <span aria-current="page" style={{ color: 'var(--text-secondary)' }}>{name}</span>
+                : <a href={href} className="underline">{name}</a>}
+            </span>
+          ))}
         </nav>
 
         <h1 className="font-display text-3xl sm:text-4xl font-bold mb-6" style={{ color: 'var(--text-primary)' }}>
@@ -221,7 +219,7 @@ export default function TopicPage({
         )}
 
         {content.faq.length > 0 && (
-          <section className="mt-12">
+          <section id="faq" className="mt-12 scroll-mt-20">
             <h2 className="font-display text-xl sm:text-2xl font-semibold mb-6" style={{ color: 'var(--text-primary)' }}>
               {labels.faqTitle}
             </h2>

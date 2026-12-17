@@ -1,7 +1,8 @@
+import PageSchema from '@/components/PageSchema';
 import { getTranslations, setRequestLocale } from 'next-intl/server';
 import type { Metadata } from 'next';
 import CookieSettingsClient from './CookieSettingsClient';
-import { LOCALES, HREFLANG, localizedPath } from '@/data/site';
+import { type AppLocale, LOCALES, HREFLANG, localizedPath } from '@/data/site';
 
 const PAGE_SUFFIX = '/cookie-settings';
 
@@ -42,5 +43,12 @@ export default async function CookiePage({
 }) {
   const { locale } = await params;
   setRequestLocale(locale);
-  return <CookieSettingsClient />;
+  const t = await getTranslations({ locale, namespace: 'cookieSettings' });
+  return (
+    <>
+      <PageSchema locale={locale as AppLocale} url={localizedPath(locale, PAGE_SUFFIX)}
+        name={t('title')} description={t('metaDescription')} />
+      <CookieSettingsClient />
+    </>
+  );
 }

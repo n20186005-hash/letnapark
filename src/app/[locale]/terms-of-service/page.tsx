@@ -1,7 +1,8 @@
+import PageSchema from '@/components/PageSchema';
 import { getTranslations, setRequestLocale } from 'next-intl/server';
 import { useTranslations, useLocale, useMessages } from 'next-intl';
 import type { Metadata } from 'next';
-import { LOCALES, HREFLANG, localizedPath } from '@/data/site';
+import { type AppLocale, LOCALES, HREFLANG, localizedPath } from '@/data/site';
 
 const PAGE_SUFFIX = '/terms-of-service';
 
@@ -88,5 +89,12 @@ export default async function TermsPage({
 }) {
   const { locale } = await params;
   setRequestLocale(locale);
-  return <TermsContent />;
+  const t = await getTranslations({ locale, namespace: 'terms' });
+  return (
+    <>
+      <PageSchema locale={locale as AppLocale} url={localizedPath(locale, PAGE_SUFFIX)}
+        name={t('title')} description={t('metaDescription')} />
+      <TermsContent />
+    </>
+  );
 }

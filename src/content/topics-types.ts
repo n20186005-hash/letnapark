@@ -36,6 +36,7 @@ export interface TopicContent {
   /** Verification note shown on the page, e.g. "October 2026". */
   checked?: string;
   visit?: {
+    placeName: string;
     address: string;
     operator?: string;
     hours?: string;

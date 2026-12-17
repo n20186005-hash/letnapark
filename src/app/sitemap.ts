@@ -6,7 +6,10 @@ const LAST_MODIFIED = new Date('2026-12-17');
 
 function alternates(path: string) {
   return {
-    languages: Object.fromEntries(LOCALES.map((l) => [HREFLANG[l], localizedPath(l, path)])),
+    languages: {
+      ...Object.fromEntries(LOCALES.map((l) => [HREFLANG[l], localizedPath(l, path)])),
+      'x-default': localizedPath('en', path),
+    },
   };
 }
 

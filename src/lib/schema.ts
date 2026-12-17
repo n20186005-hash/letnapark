@@ -1,21 +1,20 @@
-import type { TopicContent } from '@/content/topics-types';
-import { ATTRACTION, OFFICIAL_LINKS, RATING_SNAPSHOT, SITE_URL, localizedPath } from '@/data/site';
+import type { TopicContent, TopicFaq } from '@/content/topics-types';
+import { ATTRACTION, HTML_LANG, SITE_URL, type AppLocale } from '@/data/site';
 
-// All three locales point at the same @id so Google treats them as one entity.
-// No aggregateRating / Review is emitted: ratings shown on the page are a Google Maps
-// snapshot and must not be republished as the site's own review data.
-export function buildAttractionJsonLd(locale: string, description: string) {
+const parkId = SITE_URL + '#attraction';
+
+export type Crumb = { name: string; href: string };
+
+export function buildPark(locale: AppLocale, description: string) {
+  const name = { en: ATTRACTION.name, cs: ATTRACTION.nameLocal, zh: '莱特纳公园' }[locale];
   return {
-    '@context': 'https://schema.org',
     '@type': ['TouristAttraction', 'Park'],
-    '@id': `${SITE_URL}#attraction`,
-    name: locale === 'cs' ? ATTRACTION.nameLocal : ATTRACTION.name,
-    alternateName: locale === 'cs'
-      ? ['Letná Park', ATTRACTION.adjacentArea, 'Letná Park Prague']
-      : [ATTRACTION.nameLocal, ATTRACTION.adjacentArea, 'Letná Park Prague'],
+    '@id': parkId,
+    name,
+    alternateName: ATTRACTION.alternateNames.filter(alias => alias !== name),
     description,
-    url: localizedPath(locale),
-    image: [`${SITE_URL}${ATTRACTION.heroImage}`],
+    url: SITE_URL + '/' + locale,
+    image: SITE_URL + ATTRACTION.heroImage,
     isAccessibleForFree: ATTRACTION.isAccessibleForFree,
     address: {
       '@type': 'PostalAddress',
@@ -31,95 +30,67 @@ export function buildAttractionJsonLd(locale: string, description: string) {
       longitude: ATTRACTION.longitude,
     },
     hasMap: ATTRACTION.mapsShareUrl,
-    sameAs: [
-      ATTRACTION.mapsShareUrl,
-      OFFICIAL_LINKS.pragueCityTourism,
-      OFFICIAL_LINKS.czechTourism,
-    ],
   };
 }
 
-export function buildFaqJsonLd(items: Array<{ question: string; answer: string }>) {
+export function buildPlace(slug: string, visit: NonNullable<TopicContent['visit']>) {
   return {
-    '@context': 'https://schema.org',
-    '@type': 'FAQPage',
-    mainEntity: items.map((item) => ({
-      '@type': 'Question',
-      name: item.question,
-      acceptedAnswer: {
-        '@type': 'Answer',
-        text: item.answer,
-      },
-    })),
+    '@type': 'TouristAttraction',
+    // The three translations describe the same physical place.
+    '@id': SITE_URL + '/en/' + slug + '#place',
+    name: visit.placeName,
+    address: visit.address,
+    hasMap: visit.map,
+    image: visit.image ? new URL(visit.image, SITE_URL).href : undefined,
   };
 }
 
-export function ratingLabelParts(countFormatted: string, syncedAt: string) {
-  return {
-    value: RATING_SNAPSHOT.value,
-    maxValue: RATING_SNAPSHOT.maxValue,
-    countFormatted,
-    source: RATING_SNAPSHOT.source,
-    syncedAt,
-  };
-}
+export type PageData = {
+  locale: AppLocale;
+  url: string;
+  name: string;
+  description: string;
+  place?: ReturnType<typeof buildPark> | ReturnType<typeof buildPlace>;
+  parkGuide?: boolean;
+  crumbs?: Crumb[];
+  faq?: TopicFaq[];
+  faqTitle?: string;
+};
 
-// BreadcrumbList for a topic guide: Home → optional nearby directory → topic.
-export function buildTopicBreadcrumbJsonLd(locale: string, slug: string, name: string, directory?: string) {
-  return {
-    '@context': 'https://schema.org',
+export function buildPageGraph({ locale, url, name, description, place, parkGuide, crumbs, faq, faqTitle }: PageData) {
+  const inLanguage = HTML_LANG[locale];
+  const pageId = url + '#webpage';
+  const breadcrumb = crumbs?.length ? {
     '@type': 'BreadcrumbList',
-    itemListElement: [
-      {
-        '@type': 'ListItem',
-        position: 1,
-        name: 'Letná Park',
-        item: localizedPath(locale),
-      },
-      ...(directory ? [{
-        '@type': 'ListItem',
-        position: 2,
-        name: directory,
-        item: localizedPath(locale, '/nearby'),
-      }] : []),
-      {
-        '@type': 'ListItem',
-        position: directory ? 3 : 2,
-        name,
-        item: localizedPath(locale, `/${slug}`),
-      },
-    ],
+    '@id': url + '#breadcrumb',
+    itemListElement: crumbs.map((crumb, i) => ({
+      '@type': 'ListItem', position: i + 1, name: crumb.name, item: SITE_URL + crumb.href,
+    })),
+  } : undefined;
+  const questions = faq?.length ? {
+    '@type': 'FAQPage',
+    '@id': url + '#faq',
+    url: url + '#faq',
+    name: faqTitle,
+    inLanguage,
+    isPartOf: { '@id': pageId },
+    mainEntity: faq.map(({ question, answer }) => ({
+      '@type': 'Question', name: question,
+      acceptedAnswer: { '@type': 'Answer', text: answer },
+    })),
+  } : undefined;
+  const page = {
+    '@type': 'WebPage',
+    '@id': pageId,
+    url, name, description, inLanguage,
+    about: place ? { '@id': place['@id'] } : parkGuide ? { '@id': parkId } : undefined,
+    mainEntity: place ? { '@id': place['@id'] } : undefined,
+    primaryImageOfPage: place?.image ? { '@type': 'ImageObject', url: place.image } : undefined,
+    breadcrumb: breadcrumb && { '@id': breadcrumb['@id'] },
+    hasPart: questions && { '@id': questions['@id'] },
   };
-}
-
-// WebPage node for a topic guide. It points at the site-level attraction entity so
-// every language version is understood to be about the same place.
-export function buildTopicWebPageJsonLd(
-  locale: string,
-  slug: string,
-  name: string,
-  description: string,
-  htmlLang: string,
-  visit?: TopicContent['visit']
-) {
-  const image = visit?.image?.startsWith('/') ? SITE_URL + visit.image : visit?.image;
   return {
     '@context': 'https://schema.org',
-    '@type': 'WebPage',
-    '@id': localizedPath(locale, `/${slug}#webpage`),
-    name,
-    description,
-    url: localizedPath(locale, `/${slug}`),
-    inLanguage: htmlLang,
-    isPartOf: { '@id': SITE_URL },
-    about: visit ? {
-      '@type': 'TouristAttraction',
-      '@id': localizedPath('en', '/' + slug + '#place'),
-      name,
-      address: visit.address,
-      hasMap: visit.map,
-      ...(image && { image }),
-    } : { '@id': SITE_URL + '#attraction' },
-    ...(image && { primaryImageOfPage: { '@type': 'ImageObject', url: image } }),
+    '@graph': [page, place, breadcrumb, questions].filter(Boolean),
   };
 }

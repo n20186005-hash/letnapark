@@ -204,7 +204,7 @@ export function getNearbyContent(locale: string, slug: string): TopicContent | u
       { heading: planning.stay, body: stay },
     ],
     visit: {
-      address, operator, hours: visitHours, admission: visitAdmission, map,
+      placeName: name, address, operator, hours: visitHours, admission: visitAdmission, map,
       mapLabel: labels.navigate(name), directionsHeading: labels.directions,
       official: place.official, image: place.image, detailImage: place.detailImage,
     },

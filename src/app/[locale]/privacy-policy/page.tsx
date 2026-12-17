@@ -1,7 +1,8 @@
+import PageSchema from '@/components/PageSchema';
 import { getTranslations, setRequestLocale } from 'next-intl/server';
 import { useTranslations, useLocale, useMessages } from 'next-intl';
 import type { Metadata } from 'next';
-import { LOCALES, HREFLANG, localizedPath } from '@/data/site';
+import { type AppLocale, LOCALES, HREFLANG, localizedPath } from '@/data/site';
 
 const PAGE_SUFFIX = '/privacy-policy';
 
@@ -88,5 +89,12 @@ export default async function PrivacyPage({
 }) {
   const { locale } = await params;
   setRequestLocale(locale);
-  return <PrivacyContent />;
+  const t = await getTranslations({ locale, namespace: 'privacy' });
+  return (
+    <>
+      <PageSchema locale={locale as AppLocale} url={localizedPath(locale, PAGE_SUFFIX)}
+        name={t('title')} description={t('metaDescription')} />
+      <PrivacyContent />
+    </>
+  );
 }
