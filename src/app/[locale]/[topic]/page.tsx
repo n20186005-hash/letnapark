@@ -107,6 +107,7 @@ export default async function TopicGuidePage({
         parkGuide={!content.visit} faq={content.faq} faqTitle={labels.faqTitle}
       />
 
+      <a className="skip-link" href="#main-content">{ht('skip')}</a>
       <header
         className="sticky top-0 z-50"
         style={{ background: 'var(--bg-secondary)', borderBottom: '1px solid var(--border-color)' }}
@@ -122,7 +123,7 @@ export default async function TopicGuidePage({
         </div>
       </header>
 
-      <main className="flex-1">
+      <main id="main-content" tabIndex={-1} className="flex-1">
         <TopicPage locale={locale} topic={topicMeta} content={content} labels={labels} crumbs={crumbs} />
       </main>
 

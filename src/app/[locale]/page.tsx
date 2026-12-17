@@ -45,8 +45,9 @@ export default async function HomePage({
         description={description} place={buildPark(lang, description)}
         faq={faq} faqTitle={t('faq.title')}
       />
+      <a className="skip-link" href="#main-content">{t('header.skip')}</a>
       <Header locale={lang} labels={t.raw('header')} />
-      <main>
+      <main id="main-content" tabIndex={-1}>
         <Hero />
         <Intro />
         <ViewpointsSection />

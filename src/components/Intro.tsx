@@ -27,7 +27,7 @@ export default function Intro() {
           className="mb-8 p-4 sm:p-6 rounded-lg border border-dashed"
           style={{ borderColor: 'var(--border-color)', background: 'var(--bg-tertiary)' }}
         >
-          <nav aria-label="Breadcrumb" className="mb-4">
+          <nav aria-label={messages.header.breadcrumb} className="mb-4">
             <ol className="flex flex-wrap items-center text-sm" style={{ color: 'var(--text-muted)' }}>
               {messages?.intro?.breadcrumb?.map((crumb: string, i: number, arr: string[]) => (
                 <li key={i} className="flex items-center">
@@ -110,8 +110,8 @@ export default function Intro() {
                 className="flex items-center gap-3 p-4 rounded-lg border transition-colors hover:border-[var(--accent)]"
                 style={{ borderColor: 'var(--border-color)', background: 'var(--bg-primary)' }}
               >
-                <span className="flex-shrink-0 w-8 h-8 rounded-full flex items-center justify-center" style={{ background: 'var(--accent)', color: '#fff' }}>
-                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2">
+                <span className="flex-shrink-0 w-8 h-8 rounded-full flex items-center justify-center" style={{ background: 'var(--button-bg)', color: '#fff' }}>
+                  <svg aria-hidden="true" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2">
                     <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/>
                     <circle cx="12" cy="10" r="3"/>
                   </svg>

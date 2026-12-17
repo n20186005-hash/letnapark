@@ -26,7 +26,7 @@ export default function MapEmbed() {
             allowFullScreen
             loading="lazy"
             referrerPolicy="strict-origin-when-cross-origin"
-            title={`${ATTRACTION.name} (${ATTRACTION.nameLocal}) location map`}
+            title={t('locationTitle')}
           />
         </div>
 
@@ -40,9 +40,9 @@ export default function MapEmbed() {
             target="_blank"
             rel="noopener noreferrer"
             className="inline-flex items-center gap-2 px-6 py-3 rounded-full font-medium transition-colors"
-            style={{ background: 'var(--accent)', color: '#fff' }}
+            style={{ background: 'var(--button-bg)', color: '#fff' }}
           >
-            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2">
+            <svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2">
               <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/>
               <circle cx="12" cy="10" r="3"/>
             </svg>

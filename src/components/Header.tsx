@@ -22,7 +22,7 @@ export default function Header({ locale, labels }: {
     <header
       className="fixed top-0 left-0 right-0 z-50 transition-all duration-300"
       style={{
-        background: scrolled ? 'var(--bg-secondary)' : 'transparent',
+        background: scrolled ? 'var(--bg-secondary)' : 'linear-gradient(rgba(10, 22, 16, 0.32), rgba(10, 22, 16, 0.08))',
         borderBottom: scrolled ? '1px solid var(--border-color)' : 'none',
         backdropFilter: scrolled ? 'blur(12px)' : 'none',
       }}
@@ -44,7 +44,7 @@ export default function Header({ locale, labels }: {
               key={item.key}
               href={item.href}
               className="text-sm font-medium transition-colors"
-              style={{ color: scrolled ? 'var(--text-secondary)' : 'rgba(255,255,255,0.85)' }}
+              style={{ color: scrolled ? 'var(--text-secondary)' : '#fff' }}
             >
               {labels[item.key]}
             </a>

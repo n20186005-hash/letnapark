@@ -1,6 +1,6 @@
 'use client';
 
-import { useState, useEffect } from 'react';
+import { useState, useEffect, useId } from 'react';
 
 function CookieToggle({
   label,
@@ -17,16 +17,17 @@ function CookieToggle({
   locked?: boolean;
   badge?: string;
 }) {
+  const id = useId();
   return (
     <div
       className="flex items-start justify-between gap-4 p-5 sm:p-6 rounded-xl"
       style={{ background: 'var(--card-bg)', border: '1px solid var(--border-color)' }}
     >
       <div className="flex-1">
-        <div className="flex items-center gap-2 mb-1">
-          <h3 className="font-display text-base font-semibold" style={{ color: 'var(--text-primary)' }}>
+        <div className="flex flex-wrap items-center gap-2 mb-1">
+          <h2 id={id} className="font-display text-base font-semibold" style={{ color: 'var(--text-primary)' }}>
             {label}
-          </h3>
+          </h2>
           {badge && (
             <span
               className="text-xs px-2 py-0.5 rounded-full"
@@ -36,12 +37,15 @@ function CookieToggle({
             </span>
           )}
         </div>
-        <p className="text-sm" style={{ color: 'var(--text-muted)' }}>{description}</p>
+        <p id={id + '-description'} className="text-sm" style={{ color: 'var(--text-muted)' }}>{description}</p>
       </div>
       <button
         onClick={locked ? undefined : onToggle}
         className={`cookie-toggle flex-shrink-0 ${enabled ? 'active' : ''} ${locked ? 'opacity-60 cursor-not-allowed' : ''}`}
-        aria-label={`Toggle ${label}`}
+        role="switch"
+        aria-checked={enabled}
+        aria-labelledby={id}
+        aria-describedby={id + '-description'}
         disabled={locked}
       />
     </div>
@@ -74,14 +78,14 @@ export default function CookieSettingsClient({ locale, labels, back }: {
   }
 
   return (
-    <div className="min-h-screen" style={{ background: 'var(--bg-primary)' }}>
+    <main className="min-h-screen" style={{ background: 'var(--bg-primary)' }}>
       <div className="max-w-3xl mx-auto px-4 sm:px-6 py-16 sm:py-24">
         <a
           href={homeHref}
           className="inline-flex items-center gap-2 text-sm font-medium mb-10 transition-colors"
           style={{ color: 'var(--accent)' }}
         >
-          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2">
+          <svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2">
             <line x1="19" y1="12" x2="5" y2="12" />
             <polyline points="12 19 5 12 12 5" />
           </svg>
@@ -120,11 +124,11 @@ export default function CookieSettingsClient({ locale, labels, back }: {
         <button
           onClick={handleSave}
           className="px-6 py-2.5 rounded-full text-sm font-medium text-white transition-colors"
-          style={{ background: 'var(--accent)' }}
+          style={{ background: 'var(--button-bg)' }}
         >
-          {saved ? labels.saved : labels.save}
+          <span aria-live="polite" aria-atomic="true">{saved ? labels.saved : labels.save}</span>
         </button>
       </div>
-    </div>
+    </main>
   );
 }

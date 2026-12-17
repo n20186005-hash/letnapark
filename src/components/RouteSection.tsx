@@ -24,7 +24,7 @@ export default function RouteSection() {
           </h3>
           {(t.raw('steps') as string[]).map((step, i) => (
             <div key={i} className="flex gap-4">
-              <div className="w-8 h-8 rounded-full flex items-center justify-center flex-shrink-0 text-sm font-medium" style={{ background: 'var(--accent)', color: '#fff' }}>
+              <div className="w-8 h-8 rounded-full flex items-center justify-center flex-shrink-0 text-sm font-medium" style={{ background: 'var(--button-bg)', color: '#fff' }}>
                 {i + 1}
               </div>
               <p className="pt-1" style={{ color: 'var(--text-secondary)' }}>{step}</p>

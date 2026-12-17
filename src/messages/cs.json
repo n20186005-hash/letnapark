@@ -7,7 +7,8 @@
   },
   "header": {
     "switchLanguage": "Změnit jazyk",
-    "toggleTheme": "Přepnout světlý a tmavý režim",
+    "toggleTheme": "Tmavý režim",
+    "skip": "Přejít na hlavní obsah",
     "breadcrumb": "Drobečková navigace",
     "home": "Hlavní stránka",
     "gallery": "Galerie",

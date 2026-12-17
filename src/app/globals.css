@@ -70,11 +70,12 @@
   --bg-tertiary: var(--color-sand-100);
   --text-primary: var(--color-nature-900);
   --text-secondary: #4a5568;
-  --text-muted: #718096;
+  --text-muted: #566579;
   --border-color: var(--color-sand-200);
-  --accent: var(--color-water-600);
+  --accent: #285e7a;
+  --button-bg: #306782;
   --accent-hover: var(--color-water-700);
-  --hero-overlay: rgba(15, 32, 21, 0.55);
+  --hero-overlay: rgba(15, 32, 21, 0.63);
   --card-bg: #ffffff;
   --card-shadow: 0 1px 3px rgba(0,0,0,0.06);
   --tag-bg: var(--color-sand-200);
@@ -88,9 +89,9 @@
   --bg-tertiary: #162d22;
   --text-primary: #e8dfd1;
   --text-secondary: #a0aec0;
-  --text-muted: #718096;
+  --text-muted: #a0afbf;
   --border-color: #1e3a28;
-  --accent: var(--color-water-500);
+  --accent: #85c4e6;
   --accent-hover: var(--color-water-600);
   --hero-overlay: rgba(10, 20, 15, 0.7);
   --card-bg: #162d22;
@@ -196,13 +197,13 @@ h1, h2, h3, h4, h5, h6 {
   position: relative;
   width: 48px;
   height: 26px;
-  background: var(--border-color);
+  background: #68788a;
   border-radius: 13px;
   cursor: pointer;
   transition: background 0.3s;
 }
 .cookie-toggle.active {
-  background: var(--accent);
+  background: var(--button-bg);
 }
 .cookie-toggle::after {
   content: '';
@@ -237,3 +238,45 @@ a {
   main { overflow-wrap: anywhere; }
 }
 main [id] { scroll-margin-top: 4.5rem; }
+
+/* A two-tone ring stays visible on photographs and in either theme. */
+:where(a, button, summary, iframe):focus-visible {
+  outline: 3px solid #fff;
+  outline-offset: 1px;
+  box-shadow: 0 0 0 6px #123e58;
+}
+#language-options button:focus-visible {
+  outline-color: var(--accent);
+  outline-offset: -4px;
+}
+:where(a, button, summary, iframe) { scroll-margin-block: 5rem 1rem; }
+.skip-link {
+  position: fixed;
+  z-index: 100;
+  top: 0.75rem;
+  left: 0.75rem;
+  padding: 0.75rem 1rem;
+  background: var(--card-bg);
+  color: var(--text-primary);
+  border-radius: 0.5rem;
+  transform: translateY(-160%);
+}
+.skip-link:focus { transform: none; }
+[data-theme="dark"] .cookie-toggle.active { background: #4287a5; }
+
+/* Expand touch areas without changing the size of the painted controls. */
+@media (pointer: coarse), (max-width: 767px) {
+  header button, header a, footer a, main a.inline-flex, summary {
+    min-height: 44px;
+    display: inline-flex;
+    align-items: center;
+  }
+  header button[aria-pressed] { min-width: 44px; justify-content: center; }
+  footer a.block { display: flex; }
+  .cookie-toggle::before {
+    content: "";
+    position: absolute;
+    inset: -9px 0;
+  }
+  summary { display: list-item; min-height: 0; padding-block: 10px; margin-block: -10px; }
+}

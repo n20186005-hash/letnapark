@@ -19,11 +19,11 @@ export default function PhotoSpotsSection() {
           {spots.map((spot, i) => (
             <div key={i} className="p-5 rounded-xl" style={{ background: 'var(--bg-tertiary)' }}>
               <div className="flex items-start gap-3">
-                <div className="w-8 h-8 rounded-full flex items-center justify-center flex-shrink-0" style={{ background: 'var(--accent)', color: '#fff' }}>
+                <div className="w-8 h-8 rounded-full flex items-center justify-center flex-shrink-0" style={{ background: 'var(--button-bg)', color: '#fff' }}>
                   {i + 1}
                 </div>
                 <div>
-                  <h4 className="font-medium mb-1" style={{ color: 'var(--text-primary)' }}>{spot.name}</h4>
+                  <h3 className="font-medium mb-1" style={{ color: 'var(--text-primary)' }}>{spot.name}</h3>
                   <p className="text-sm" style={{ color: 'var(--text-secondary)' }}>{spot.desc}</p>
                 </div>
               </div>
@@ -32,7 +32,7 @@ export default function PhotoSpotsSection() {
         </div>
 
         <div className="p-4 rounded-lg border" style={{ background: 'var(--bg-tertiary)', borderColor: 'var(--border-color)' }}>
-          <h4 className="font-medium mb-2" style={{ color: 'var(--text-primary)' }}>{t('tips')}</h4>
+          <h3 className="font-medium mb-2" style={{ color: 'var(--text-primary)' }}>{t('tips')}</h3>
           <p className="text-sm" style={{ color: 'var(--text-secondary)' }}>{t('tipsContent')}</p>
         </div>
       </div>
