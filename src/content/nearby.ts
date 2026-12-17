@@ -1,3 +1,4 @@
+import searchCopy from './nearby-search.json';
 import { nearbyRecommendations } from './routes';
 import visitorData from './nearby-visitor.json';
 import { planningLabels, stayNear, visitTime } from './nearby-planning';
@@ -149,14 +150,16 @@ export function getNearbyContent(locale: string, slug: string): TopicContent | u
   const t = nearbyLabels[locale as AppLocale];
   if (slug === 'nearby') {
     return {
-      h1: t.nearby, metaTitle: t.nearby + ' | Letná Park', metaDescription: t.intro,
+      ...searchCopy.nearby[locale],
       intro: t.intro, sections: [], faq: nearbyFaq[locale], related: data.map((place) => place.slug),
     };
   }
   const index = data.findIndex((place) => place.slug === slug);
   if (index < 0) return;
   const place = data[index];
-  const name = place.names[locale];
+  const search = searchCopy[slug as keyof typeof searchCopy]?.[locale];
+  if (!search) throw new Error('Missing nearby metadata for ' + locale + '/' + slug);
+  const name = 'h1' in search ? search.h1 : place.names[locale];
   const tip = place.tips[locale];
   const publicAccess = ['park', 'bridge', 'outside'].includes(place.kind);
   const hoursByKind: Record<string, string> = {
@@ -185,7 +188,7 @@ export function getNearbyContent(locale: string, slug: string): TopicContent | u
   const answers = [place.highlights[locale], arrival + ' — ' + detail.approach, visitHours, visitAdmission, detail.photograph, detail.onward, visitor.note];
 
   return {
-    h1: name, metaTitle: name + ' | Letná Park', metaDescription: tip, intro: tip,
+    ...search, h1: name, intro: tip,
     guide: { tagline: visitor.tagline, localName: place.names.cs, district },
     about: { heading: labels.about(name), body: labels.managed(operator) },
     sections: [

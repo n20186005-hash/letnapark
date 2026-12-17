@@ -5,8 +5,8 @@ import type { TopicContentMap } from './topics-types';
 export const topicsCs: TopicContentMap = {
   viewpoints: {
     h1: 'Vyhlídky v Letenských sadech – odkud uvidíte pražské mosty',
-    metaTitle: 'Vyhlídky na Letné – mosty, Metronom a zahradní restaurace',
-    metaDescription: 'Od Hanavského pavilonu uvidíte několik mostů za sebou, od Metronomu přímo Čechův most. Projděte se od zámečku na západ a zjistěte, kde čekat svah.',
+    metaTitle: 'Vyhlídky na Letné – odkud uvidíte pražské mosty',
+    metaDescription: 'Na řadu mostů dohlédnete od Hanavského pavilonu. Porovnejte výhled od Metronomu s panoramatem u Letenského zámečku.',
     intro: 'Chcete-li jediný záběr s řadou mostů, začněte na západě u Hanavského pavilonu. Na delší procházku vyrazte od zahradní restaurace na východě a sledujte, jak se po cestě podél řeky mění úhel pohledu.',
     sections: [
       {
@@ -82,8 +82,8 @@ export const topicsCs: TopicContentMap = {
 
   sunset: {
     h1: 'Západ slunce v Letenských sadech: kdy přijít a kde stát',
-    metaTitle: 'Západ slunce na Letné: Místa, Období a Časy',
-    metaDescription: 'Kdy a kde sledovat západ slunce na Letné: jak se slunce pohybuje v průběhu roku, kterou terasu zvolit, co s sebou a jak se po setmění vrátit.',
+    metaTitle: 'Západ slunce na Letné – kdy přijít a kde se zastavit',
+    metaDescription: 'Vyberte si místo na západ slunce, přizpůsobte příchod roční době a naplánujte si návrat k tramvaji po setmění.',
     intro: 'Na Letné si vyberte, zda chcete vidět samotný západ slunce, nebo mosty ve večerním světle. S obloukem řeky se mění i směr pohledu. K Hanavskému pavilonu přijďte ještě za světla, ať si prohlédnete cestu.',
     sections: [
       {
@@ -149,8 +149,8 @@ export const topicsCs: TopicContentMap = {
 
   map: {
     h1: 'Mapa Letenských sadů – vstupy, cesty a orientační body',
-    metaTitle: 'Mapa Letenských sadů – vstupy, Metronom a vyhlídky',
-    metaDescription: 'Od zahradní restaurace přes Metronom k Hanavskému pavilonu. Najděte na mapě správnou zastávku, vstup i místa s prudkým sklonem.',
+    metaTitle: 'Mapa Letenských sadů – vstupy, cesty a orientační body',
+    metaDescription: 'Najděte zámeček, Metronom a Hanavský pavilon od východu k západu. Vyberte si vstup do parku a zjistěte, kde se od řeky prudce stoupá.',
     intro: 'Odkaz na Mapy Google níže otevře Letenské sady. Při pěší cestě zadávejte jednotlivé orientační body zvlášť. Značka parku neoznačuje konkrétní vchod.',
     sections: [
       {
@@ -232,7 +232,7 @@ export const topicsCs: TopicContentMap = {
   'getting-here': {
     h1: 'Jak se dostat do Letenských sadů tramvají, metrem i pěšky',
     metaTitle: 'Tramvají do Letenských sadů – kde vystoupit a kudy dál',
-    metaDescription: 'Vyberte si zastávku podle cíle. Přestup na Hradčanské, cesta k zahradní restauraci, rovný vstup od Korunovační a přístup k vyhlídce od Chotkových sadů.',
+    metaDescription: 'K zahrádce jeďte na Letenské náměstí, pro mírnější přístup na Korunovační. Zjistěte, kde přestoupit z metra A na tramvaj.',
     intro: 'Nejdřív si vyberte cíl v parku, pak hledejte spoj. Bod na nábřeží může být na mapě těsně u vyhlídky, ale ve skutečnosti vás od ní dělí dlouhé schodiště.',
     sections: [
       {
@@ -311,8 +311,8 @@ export const topicsCs: TopicContentMap = {
 
   parking: {
     "h1": "Parkování u Letné: zóny, parkoviště a park-and-ride",
-    "metaTitle": "Parkování u Letné: Zóny, Parkoviště a P+R",
-    "metaDescription": "Kde parkovat u Letenských sad v Praze: rezidentské modré zóny, placená parkoviště, která se plní první, park-and-ride, výluky při akcích a jak oficiálně zkontrolovat ceny.",
+    "metaTitle": "Parkování na Letné – garáže, modré zóny a P+R Letňany",
+    "metaDescription": "Najděte vjezd do Garáží Letná z Milady Horákové, ověřte limit modré zóny nebo při akcích využijte metro C z P+R Letňany.",
     "intro": "Před jízdou k parku ověřte provoz Garáží Letná v ulici Milady Horákové. Na delší výlet zvažte přestup na metro na P+R Letňany.",
     "sections": [
       {
@@ -391,9 +391,9 @@ export const topicsCs: TopicContentMap = {
   },
 
   'letenska-plan': {
-    h1: 'Letenská pláň: k čemu plochá plocha vedle Letenských sad slouží',
-    metaTitle: 'Letenská pláň Vysvětlena: Rozdíl od Letenských sad',
-    metaDescription: 'Co je Letenská pláň a čím se liší od Letenských sad: rovná otevřená plocha pro sport, trhy a open-air koncerty a jak jsou obě oblasti spojené pěšky.',
+    h1: 'Letenská pláň a cesty do Letenských sadů',
+    metaTitle: 'Letenská pláň a Letenské sady – kudy z pláně do parku',
+    metaDescription: 'Od zastávky Sparta najděte pláň naproti stadionu a pokračujte směrem k řece k Metronomu a vyhlídkám v Letenských sadech.',
     intro: 'Letenská pláň je volná plocha naproti stadionu. Letenské sady jsou park nad řekou. Před výběrem zastávky se domluvte na konkrétním místě srazu.',
     sections: [
       {
@@ -454,8 +454,8 @@ export const topicsCs: TopicContentMap = {
 
   'beer-garden': {
     h1: 'Pivní zahrada na Letné: terasa s pražskou panoramou',
-    metaTitle: 'Zahrádka na Letné – tramvaj, platba v hotovosti a výhled',
-    metaDescription: 'Jak dojít od tramvaje k zahradní restauraci u Letenského zámečku, čím zaplatit a kde se projít, když jsou stoly obsazené.',
+    metaTitle: 'Pivní zahrada na Letné – provoz, placení a tramvaj',
+    metaDescription: 'Ze zastávky Letenské náměstí dojděte na zahrádku u zámečku. Ověřte sezónní provoz a placení a zjistěte, kudy na vyhlídku při plných stolech.',
     intro: 'Zahradní restaurace je u Letenského zámečku na východě sadů. Mezi stromy zahlédnete střechy za řekou. Za výhledem na několik mostů za sebou pokračujte na západ až za Metronom.',
     sections: [
       {
@@ -522,9 +522,9 @@ export const topicsCs: TopicContentMap = {
   },
 
   metronome: {
-    h1: 'Pražský Metronom na Letné: historie a současnost',
-    metaTitle: 'Metronom v Praze (Letná): Historie, Rozměry a Návštěva',
-    metaDescription: 'Metronom v Letenských sadech: kinetická plastika z roku 1991 na podstavci Stalinova pomníku, její rozměry, skate areál pod ní a jak se na plošinu dostat.',
+    h1: 'Metronom na Letné a výhled na Čechův most',
+    metaTitle: 'Pražský metronom na Letné – přístup a vyhlídka',
+    metaDescription: 'Najděte Metronom nad Čechovým mostem, porovnejte schodiště od řeky s přístupem z parku a prohlédněte si podstavec bývalého pomníku.',
     intro: 'Pražský metronom stojí nad Čechovým mostem na podstavci někdejšího Stalinova pomníku. Z parkové cesty se díváte přímo v ose mostu. Ke kyvadlu vás čeká ještě výstup.',
     sections: [
       {
@@ -585,9 +585,9 @@ export const topicsCs: TopicContentMap = {
   },
 
   'hanavsky-pavilion': {
-    h1: 'Hanavský pavilon: litinový vyhled na Letné',
-    metaTitle: 'Hanavský Pavilon (Letná): Historie, Terasa a Přístup',
-    metaDescription: 'Hanavský pavilon v Letenských sadech: litinová výstavní hala z roku 1891, terasa před ní, jak strmé jsou přístupy a jaké očekávat přístupnosti.',
+    h1: 'Hanavský pavilon a vyhlídka na Vltavu',
+    metaTitle: 'Hanavský pavilon – architektura a vyhlídka na mosty',
+    metaDescription: 'Najděte litinový pavilon z roku 1891 na západě Letné. Podívejte se, kudy na veřejnou vyhlídku a jak prudká je cesta od řeky.',
     intro: 'Hanavský pavilon stojí západně od Metronomu. Z veřejné vyhlídky před ním se otevírá pohled na oblouk Vltavy s několika mosty za sebou. Kvůli fotografii nemusíte dovnitř.',
     sections: [
       {
@@ -648,8 +648,8 @@ export const topicsCs: TopicContentMap = {
 
   'walking-route': {
     h1: 'Procházka Letnou od zámečku k vyhlídce na mosty',
-    metaTitle: 'Pěšky Letnou – zámeček, Metronom a vyhlídka na mosty',
-    metaDescription: 'Od Letenského zámečku na západ k Hanavskému pavilonu za 60 až 90 minut se zastávkami. Kratší procházku můžete otočit u Metronomu.',
+    metaTitle: 'Procházka Letnou za 60 až 90 minut od zámečku k mostům',
+    metaDescription: 'Od zámečku jděte kolem Metronomu k vyhlídce u Hanavského pavilonu. Pokud máte méně času, můžete se vrátit už od Metronomu.',
     intro: 'Od zahradní restaurace jděte k pavilonu s Vltavou po levé ruce. Můžete skončit u zastávky Chotkovy sady nebo se vrátit stejnou cestou. Vyberte si návrat předem, zvlášť pokud se chcete vyhnout prudkým svahům.',
     sections: [
       {
@@ -718,8 +718,8 @@ export const topicsCs: TopicContentMap = {
 
   'from-old-town': {
     h1: 'Ze Starého Města do Letenských sad pěšky',
-    metaTitle: 'Staré Město na Letnou: Pěší Trasa a Doprava',
-    metaDescription: 'Jak se dostat z pražského Starého Města na Letnou: pěší trasa přes řeku a nahoru, jak dlouho trvá a rychlejší alternativy tramvají a metrem.',
+    metaTitle: 'Ze Starého Města na Letnou přes Čechův most',
+    metaDescription: 'Ze Staroměstského náměstí počítejte přes Pařížskou a Čechův most s 20–30 minutami. Porovnejte schody k Metronomu s cestou tramvají.',
     intro: 'Ze Staroměstského náměstí vede přímá cesta k Metronomu přes Čechův most a dlouhé schodiště. Pro pohodlnější vstup jeďte MHD nahoru na Letnou.',
     sections: [
       {
@@ -859,9 +859,9 @@ export const topicsCs: TopicContentMap = {
   },
 
   'opening-hours-fees': {
-    h1: 'Otevírací doba a vstupné na Letně, rozdělené podle zařízení',
-    metaTitle: 'Otevírací Doba a Vstupné na Letně (2026)',
-    metaDescription: 'Veřejné cesty a vyhlídky jsou zdarma. Provoz zahrádky, muzeí a kolotoče ověřte zvlášť.',
+    h1: 'Otevírací doba a vstupné v Letenských sadech',
+    metaTitle: 'Letenské sady – otevírací doba a vstupné',
+    metaDescription: 'Na cesty a vyhlídky v parku je vstup zdarma. Kolotoč, muzea a občerstvení mají vlastní provozní dobu a ceny.',
     intro: 'Letná není jedno místo s jednou otevírací dobou a pochopit to před návštěvou je nejužitečnější. Park se nikdy nezavírá a nikdy nic nestojí; věci na něm a kolem něj mají každý svého provozovatele, časy a ceny.',
     sections: [
       {
@@ -924,7 +924,7 @@ export const topicsCs: TopicContentMap = {
 
   facilities: {
     "h1": "Zařízení na Letné: toalety, voda, hřiště a popelnice",
-    "metaTitle": "Zařízení na Letné: Toalety, Voda, Hřiště a Popelnice",
+    "metaTitle": "Toalety, voda a dětská hřiště v Letenských sadech",
     "metaDescription": "Kde jsou u Letenských sad toalety, hřiště, občerstvení a popelnice, co je sezónní a co si s sebou vzít.",
     "intro": "Letná je městský park, ne řízená atrakce, takže zařízení jsou omezená a zčásti sezónní. Poctivé shrnutí: toalety a občerstvení jsou na dvou místech, hřiště je výborné a jinak moc nic – vodu si vezměte a odpad si odneste.",
     "sections": [
@@ -998,7 +998,7 @@ export const topicsCs: TopicContentMap = {
 
   'with-kids': {
     h1: 'Letná s dětmi: hřiště, kočárky a tempo',
-    metaTitle: 'Letná s Dětmi: Hřiště, Kočárky a Tipy',
+    metaTitle: 'Letná s dětmi – hřiště, kolotoč a cesty s kočárkem',
     metaDescription: 'Návštěva Letenských sad s dětmi: dvě hřiště, trasa vhodná pro kočárek, kolotoč, toalety a jak rozvrhnout rodinné odpoledne.',
     intro: 'S dětmi si vyberte mezi kolotočem u muzeí a mírnější cestou do středu sadů od Korunovační. S kočárkem můžete vynechat výstup k Metronomu.',
     sections: [
@@ -1065,9 +1065,9 @@ export const topicsCs: TopicContentMap = {
   },
 
   picnic: {
-    "h1": "Piknik na Letně: kde se rozložit a co vědět",
-    "metaTitle": "Piknik na Letně: Nejlepší Trávníky, Pravidla a Zásoby",
-    "metaDescription": "Piknik na Letné, nákup jídla cestou do parku, stín a pravidla Prahy 7 pro grilování.",
+    "h1": "Kam na piknik v Letenských sadech",
+    "metaTitle": "Piknik na Letné – trávníky, stín a pravidla grilování",
+    "metaDescription": "Vyberte si stinné místo na piknik, nakupte u Letenského náměstí a ověřte si pravidla Prahy 7 pro grilování v Letenských sadech.",
     "intro": "Piknik na trávě je to, k čemu Letná je – přinejmenším pro Pražany. V teplý večer se trávníky plní dekami a nikomu to nevadí, dokud dodržíte základní pravidla.\n\nTahle stránka řeší, kde se posadit, co je vlastně dovolené a jak to udělat, aniž byste se stali tím, na koho si každy stěžuje.",
     "sections": [
       {
@@ -1203,8 +1203,8 @@ export const topicsCs: TopicContentMap = {
 
   cycling: {
     h1: 'Na kole na Letnu a kolem ní',
-    metaTitle: 'Na Kole na Letnou: Nabřežní Trasy a Pravidla',
-    metaDescription: 'Jak dojet na Letnu na kole: trasy podél řeky, jak strmé je stoupání, kde je cyklistika v parku omezená a jak ji zkombinovat s procházkou na vyhlídku.',
+    metaTitle: 'Na kole na Letnou – příjezd od řeky a pravidla v parku',
+    metaDescription: 'Naplánujte výjezd od Vltavy na Letnou. Zjistěte, kde sesednout z kola a jak spojit jízdu s procházkou k vyhlídce na mosty.',
     intro: 'Cyklistika na Letnu je jeden z nejpříjemnějších přístupů: nábřežní cesty jsou rovné a souvislé a výstup od břehu na plošinu je krátký, ale poctivý. Uvnitř parku je cyklistika v praxi omezená – po promenádách kolo veďte.',
     sections: [
       {
@@ -1260,7 +1260,7 @@ export const topicsCs: TopicContentMap = {
 
   skateboarding: {
     h1: 'Skateboarding na Letně: areál pod Metronomem',
-    metaTitle: 'Skate na Letně: Areál pod Metronomem',
+    metaTitle: 'Skateboarding na Letné pod Metronomem',
     metaDescription: 'Skate areál pod Metronomem na Letné: co to za místo je, kdo ho používá, jak se tam dostat a jak se dívat, aniž byste někomu stáli v cestě.',
     intro: 'Rovnatý prostor pod Metronomem je jeden z nejznámějších skate spotů ve střední Evropě a je jím už desítky let. Prague City Tourism ho popisuje téměř jako kultovní místo, kde začátečníci i profesionálé sdílejí stejnou plochu.\n\nPro návštěvníky je to podívaná; pro skejťáky fungující park.',
     sections: [
@@ -1321,7 +1321,7 @@ export const topicsCs: TopicContentMap = {
 
   photography: {
     h1: 'Fotografování na Letné: pozice, objektivy a světlo',
-    metaTitle: 'Fotografie na Letné: Místa, Objektivy a Nejlepší Světlo',
+    metaTitle: 'Fotografování na Letné – mosty, objektivy a světlo',
     metaDescription: 'Vyfoťte mosty od Hanavského pavilonu a Čechův most od Metronomu. Jak zvolit ohnisko a pracovat se světlem na Letné.',
     intro: 'Letná je spíš široké panorama než vertikála: fotíte napříč řekou do města. To znamená, že užitečné vybavení je standardní zoom a krátký teleobjektiv a užitečná dovednost je vybrat pro dané světlo správnou část hřebene.',
     sections: [
@@ -1385,8 +1385,8 @@ export const topicsCs: TopicContentMap = {
 
   'at-night': {
     h1: 'Letná v noci: osvětlené cesty, východy a cesta domů',
-    metaTitle: 'Letná v Noci: Osvětlené Trasy, Bezpečnost a Doprava',
-    metaDescription: 'Návštěva Letenských sad po setmění: které cesty jsou osvětlené, jak vypadají Metronom a panorama v noci, jak se dostat zpět k tramvaji a rozumné opatření.',
+    metaTitle: 'Letná v noci – osvětlení cest a návrat tramvají',
+    metaDescription: 'Porovnejte osvětlení hlavních a bočních cest, naplánujte zastávku u Metronomu a najděte cestu k tramvaji po setmění.',
     intro: 'Letná je jednou z mála pražských vyhlídek, které se dají po setmění vážně použít – zdarma, otevřené a plné místních. Protihodnotou je, že osvětlení alejí je spíš střední než silné a park se po opuštění hlavní promenády rychle zatmívá.',
     sections: [
       {
@@ -1445,9 +1445,9 @@ export const topicsCs: TopicContentMap = {
   },
 
   'letensky-chateau': {
-    h1: 'Letenský zámeček: vila s pivní zahradou',
-    metaTitle: 'Letenský Zámeček: Vila, Pivní Zahrada a Návštěva',
-    metaDescription: 'Letenský zámeček na Letné: novorenesanční vila s dvoupatrovou věží, restaurace a velká pivní zahrada kolem ní, hřiště a jak se dostat.',
+    h1: 'Letenský zámeček a okolí vily',
+    metaTitle: 'Letenský zámeček – vila a restaurace v Letenských sadech',
+    metaDescription: 'Najděte věž Letenského zámečku u kolotoče. Zjistěte, kde je restaurace ve vile, kde začíná zahrádka a kudy vede veřejná cesta.',
     intro: 'Letenský zámeček je stavba, kterou většina návštěvníků vyfotí, aniž zná její jméno: novorenesanční vila s dvoupatrovou věží, stojící na východním konci Letenských sad, s velkou pivní zahradou a hřištěm kolem sebe.\n\nJe to také sociální srdce parku – místo, kam místní skutečně chodí, ne jen se dívají.',
     sections: [
       {
@@ -1509,9 +1509,9 @@ export const topicsCs: TopicContentMap = {
   },
 
   'letna-carousel': {
-    h1: 'Letenský kolotoč: nejstarší zachovaný kolotoč v Evropě',
-    metaTitle: 'Letenský Kolotoč: Dřevěný Kolotoč z roku 1892',
-    metaDescription: 'Letenský kolotoč v Letenských sadech: dřevený kolotoč z roku 1892 v původním dvanáctistěném pavlonu, provozuje ho Národní technické muzeum – sezóna 2026, dny a cena jízdy.',
+    h1: 'Historický Letenský kolotoč',
+    metaTitle: 'Letenský kolotoč – sezóna, vstupné a cesta k pavilonu',
+    metaDescription: 'Najděte dřevěný kolotoč u Kostelní, prohlédněte si termíny a cenu pro rok 2026 a před jízdou ověřte aktuální provoz u muzea.',
     intro: 'Málokdo si všimne dřevěného pavilonu s dvanáctistěnnou půdou vedle cesty vzhůru z Kostelní ulice. Je to nejstarší zachovaný kolotoč v Evropě: dřevený stroj postavený tesařským mistrem Matějem Bílkem z Vinohrad na konci 19. století, na Letně od roku 1894 a stále v sezóně v provozu.',
     sections: [
       {
@@ -1641,9 +1641,9 @@ export const topicsCs: TopicContentMap = {
   },
 
   'national-technical-museum': {
-    h1: 'Národní technické muzeum a Letná: půldenní kombinace',
-    metaTitle: 'Národní Technické Muzeum a Letná: Půldenní Průvodce',
-    metaDescription: 'Spojení Národního technického muzea (Kostelní 42, Praha 7) s Letnou: co zhlédnout, otevírací dny, kolotoč vedle a reálný půldenní plán.',
+    h1: 'Národní technické muzeum na Letné',
+    metaTitle: 'Národní technické muzeum v Praze – expozice a doprava',
+    metaDescription: 'Národní technické muzeum najdete v Kostelní 42. Vyberte si expozice, ověřte otevírací dny a najděte historický kolotoč naproti muzeu.',
     intro: 'Národní technické muzeum stojí přímo před Letnou na Kostelní ulici – největší technické muzeum v České republice se 26 stálými expozicemi ve třech budovách. Park a muzeum jsou přirozeným párem na půl dne: odpolední hodiny v interiéru, večerní světlo na hřebeni.',
     sections: [
       {
@@ -1710,9 +1710,9 @@ export const topicsCs: TopicContentMap = {
   },
 
   'national-agricultural-museum': {
-    "h1": "Národní zemědělské muzeum vedle Letné",
-    "metaTitle": "Národní Zemědělské Muzeum (Letná): Průvodce",
-    "metaDescription": "Národní zemědělské muzeum na Kostelní ulici, vedle Národního technického muzea a Letné: funkcionalistická budova, střešní terasa a jak navštívit.",
+    "h1": "Národní zemědělské muzeum na Letné",
+    "metaTitle": "Národní zemědělské muzeum v Praze – střecha a přístup",
+    "metaDescription": "V Kostelní 44 najdete zemědělské stroje a expozice o potravinách. Ověřte si přístup na střechu, výtahy a vstup vedle technického muzea.",
     "intro": "Národní zemědělské muzeum v Kostelní 44 nabízí zemědělské stroje, expozice o potravinách a při otevřené střeše vyhlídku na Prahu.",
     "sections": [
       {
@@ -1784,7 +1784,7 @@ export const topicsCs: TopicContentMap = {
 
   'to-stromovka': {
     "h1": "Pěšky z Letny do Stromovky",
-    "metaTitle": "Z Letny do Stromovky: Pěší Trasa a Co Zhlédnout",
+    "metaTitle": "Z Letné do Stromovky pěšky nebo tramvají",
     "metaDescription": "Pěšky z Kostelní přes Oveneckou do horní části Stromovky nebo od Výstaviště k rybníkům a planetáriu.",
     "intro": "Nejprve vyberte cíl. Od letenských muzeí dojdete do horní části parku, od Výstaviště je blíž k planetáriu a dolním cestám.",
     "sections": [
@@ -1849,7 +1849,7 @@ export const topicsCs: TopicContentMap = {
 
   'to-prague-castle': {
     h1: 'Pěšky z Letny na Pražský hrad',
-    metaTitle: 'Z Letny na Pražský Hrad: Pěší Trasa a Čas',
+    metaTitle: 'Z Letné na Pražský hrad přes Chotkovy sady',
     metaDescription: 'Z Letné přes lávku do Chotkových sadů a dál k Pražskému hradu. Ověřte si přístup do zahrad i možnost dojet tramvají.',
     intro: 'Pražský hrad a Letná leží na stejném břehu Vltavy. Ze západní části Letenských sadů můžete pokračovat po výšině. Nemusíte sestupovat k řece ani přecházet Karlův most.',
     sections: [
@@ -1918,8 +1918,8 @@ export const topicsCs: TopicContentMap = {
 
   'from-prague-airport': {
     h1: 'Z letiště Praha do Letenských sad',
-    metaTitle: 'Letiště Praha na Letnou: Dopravní Průvodce',
-    metaDescription: 'Jak se dostat z Letiště Václava Havla Praha do Letenských sad: trolejbus a metro, doba přepravy, poznámky k batožině a poslední úsek pěšky.',
+    metaTitle: 'Z letiště do Letenských sadů trolejbusem 59 a metrem A',
+    metaDescription: 'Jeďte trolejbusem 59 na Nádraží Veleslavín a metrem A na Hradčanskou. Podle vstupu do parku vyberte tramvaj a nechte si čas na zavazadla.',
     intro: 'Cestu si rozdělte na trolejbus, metro a tramvaj k vybrané části Letné. Připočtěte čas na zavazadla a závěrečnou pěší cestu.',
     sections: [
       {
@@ -1981,8 +1981,8 @@ export const topicsCs: TopicContentMap = {
 
   'from-main-station': {
     h1: 'Z hlavního nádraží Praha na Letnou',
-    metaTitle: 'Hlavní Nádraží Praha na Letnou: Dopravní Průvodce',
-    metaDescription: 'Jak se dostat z Praha hlavní nádraží do Letenských sad: varianty metrem a tramvají, pěší trasa, časy přepravy a co dělat se sestupem na konci.',
+    metaTitle: 'Z hlavního nádraží v Praze na Letnou metrem a tramvají',
+    metaDescription: 'Z hlavního nádraží porovnejte aktuální spoje v PID s trasou přes Muzeum. Vyberte zastávku podle vstupu do parku a počítejte s cestou se zavazadly.',
     intro: 'Z hlavního nádraží porovnejte v PID nejbližší spoj s cestou metrem přes Muzeum. Jako cíl zadejte zastávku u vybraného vstupu.',
     sections: [
       {
@@ -2044,7 +2044,7 @@ export const topicsCs: TopicContentMap = {
 
   'lesser-town-walk': {
     h1: 'Z Malé Strany nahoru do Letenských sad',
-    metaTitle: 'Malá Strana na Letnou: Pěší Trasa a Čas',
+    metaTitle: 'Z Malé Strany na Letnou pěšky nebo tramvají',
     metaDescription: 'Jak dojít z Malé Strany nahoru do Letenských sad: stoupání, vzdálenost a čas, kde jsou schody a alternativy tramvají a metrem.',
     intro: 'Malá Strana leží přímo pod letenskou plošinou na stejném břehu řeky, takže chůze je krátká – a strmá. Je to nejpřímější pěší přístup k parku a ten, kterého po dopoledni na hradě využívá většina návštěvníků.',
     sections: [
@@ -2105,9 +2105,9 @@ export const topicsCs: TopicContentMap = {
   },
 
   'half-day-itinerary': {
-    h1: 'Letná za půl dne: reálný itinerář',
-    metaTitle: 'Letná za Půl Dne: Muzeum, Hřeben a Západ Slunce',
-    metaDescription: 'Naplánujte si muzeum, posezení u zámečku a procházku kolem Metronomu na západ k vyhlídce na mosty podle času západu slunce.',
+    h1: 'Půl dne na Letné od muzeí k večerní vyhlídce',
+    metaTitle: 'Půl dne na Letné od muzea po západ slunce',
+    metaDescription: 'Začněte v Kostelní, zastavte se u zámečku a pokračujte kolem Metronomu na západ. Podle západu slunce si rozvrhněte čas v muzeu.',
     intro: 'Plánujte od času západu slunce zpět. Na promenádu s focením počítejte s 60 až 90 minutami a podle otevírací doby vyberte muzeum nebo kolotoč.',
     sections: [
       {
@@ -2167,8 +2167,8 @@ heading: 'Varianty',
 
   history: {
     "h1": "Historie Letny: z vinic na balkón města",
-    "metaTitle": "Historie Letny: Vinice, Stalin a Metronom",
-    "metaDescription": "Doložená časová osa Letenských sad: vinice mimo hradbami, výstava 1891, Stalinův pomník z roku 1955, jeho zboření v roce 1962, Metronom z roku 1991 a demonstrace 1989.",
+    "metaTitle": "Historie Letenských sadů od vinic po Metronom",
+    "metaDescription": "Poznejte dějiny Letné od výstavy v roce 1891 přes Stalinův pomník a demonstrace v roce 1989 až po instalaci Metronomu v roce 1991.",
     "intro": "Při procházce Letnou spojíte park z 19. století, místo někdejšího pomníku a pláň, kde se v roce 1989 scházeli demonstranti.",
     "sections": [
       {
@@ -2249,8 +2249,8 @@ heading: 'Varianty',
 
   'stalin-monument': {
     "h1": "Místo Stalinova pomníku na Letné",
-    "metaTitle": "Stalinův Pomník Praha: Místo na Letné 1955–1962",
-    "metaDescription": "Stalinův pomník na Letné: patnáctiapůlmetrová žulová socha odhalená v roce 1955, její zboření v roce 1962, co dnes na podstavci zbývá a jak ho Metronom nahradil.",
+    "metaTitle": "Stalinův pomník na Letné – co zůstalo po demolici",
+    "metaDescription": "Stalinův pomník stál nad Čechovým mostem v letech 1955 až 1962. Najděte jeho podstavec pod Metronomem a prohlédněte si ho od řeky.",
     "intro": "Největší věcí, jaká kdy na Letně stála, nebyl park. Sedm let nesla tato plošina největší ztvárnění Stalina na světě – a toto místo je dnes stále čitelné, když víte, na co se dívat.",
     "sections": [
       {
@@ -2321,9 +2321,9 @@ heading: 'Varianty',
   },
 
   'velvet-revolution': {
-    "h1": "Letná a Sametová revoluce 1989",
-    "metaTitle": "Letná a Sametová Revoluce: Demonstrace 1989",
-    "metaDescription": "Co se na Letenské pláni stalo během demonstrací roku 1989, které vedly k Sametové revoluci, a jak toto místo souvisí s událostmi, které změnily Československo.",
+    "h1": "Letenská pláň a sametová revoluce v roce 1989",
+    "metaTitle": "Sametová revoluce na Letné v listopadu 1989",
+    "metaDescription": "Najděte místo demonstrací z 25. a 26. listopadu 1989 naproti stadionu a zjistěte, jak se odtud dostat k pozdějšímu Metronomu.",
     "intro": "Ve dnech 25. a 26. listopadu 1989 zaplnili demonstranti Letenskou pláň. Rozměry shromáždění si představíte na volné ploše naproti stadionu.",
     "sections": [
       {
@@ -2390,9 +2390,9 @@ heading: 'Varianty',
   },
 
   events: {
-    h1: 'Akce na Letenské pláni: jak zjistit, co se jede',
-    metaTitle: 'Akce na Letenské Pláni: Jak Zjistit Program',
-    metaDescription: 'Dlouhodobý průvodce kontrolou akcí na Letenské pláni: oficiální výpisy, festivalový areál mezi Kramářovou vilou a Hanavským pavilonem, nejbližší zastávky a dopravní dopady.',
+    h1: 'Jak zjistit program akcí na Letenské pláni',
+    metaTitle: 'Akce na Letenské pláni – program, uzavírky a doprava',
+    metaDescription: 'Ověřte program u pořadatele, vyberte zastávku podle vstupu na akci a naplánujte cestu při uzavírkách na Letenské pláni.',
     intro: 'Letenská pláň je hlavní pražské místo pro venkovní akce a programy se mění každý týden. Tahle stránka je schválně dlouhodobým návodem, ne živým kalendářem: říká vám, kde se dívat, kde je festivalový areál a co akční den s parkem dělá.',
     sections: [
       {
@@ -2454,8 +2454,8 @@ heading: 'Varianty',
 
   'letni-letna': {
     h1: 'Letní Letná: letní festival cirkusu a divadla na Letné',
-    metaTitle: 'Letní Letná: Průvodce Festivalem, Termín a Vstupenky',
-    metaDescription: 'Průvodce festivalem Letní Letná, mezinárodním festivalem současného cirkusu a divadla každý srpen v Letenských sadech: místo, program, vstupenky a doprava.',
+    metaTitle: 'Festival Letní Letná – program, vstupenky a místo konání',
+    metaDescription: 'Najděte areál u Hanavského pavilonu, ověřte si program festivalu Letní Letná a vstupenky a naplánujte si návrat tramvají po představení.',
     intro: 'Letní Letná je mezinárodní festival současného cirkusu a divadla, který se každý srpen koná v Letenských sadech mezi Kramářovou vilou a Hanavským pavilonem. Více než dvě desetiletí udává tón nového cirkusu v České republice.',
     sections: [
       {
@@ -2516,8 +2516,8 @@ heading: 'Varianty',
 
   seasons: {
     h1: 'Nejlepší čas na návštěvu Letny: po ročních obdobích',
-    metaTitle: 'Nejlepší Čas na Letnou: Srovnání Ročních Období',
-    metaDescription: 'Kdy navštívit Letenské sady: jaro a podzim pro čisté výhledy, léto pro dlouhé večery a pivní zahradu, zima pro prázdné terasy – s rozdíly počasí, světla a zařízení.',
+    metaTitle: 'Kdy navštívit Letenské sady během roku',
+    metaDescription: 'Porovnejte jarní a podzimní procházky, dlouhé letní večery a zimní návštěvu Letné podle počasí, délky dne a sezónního provozu.',
     intro: 'Letná funguje v každém ročním období, ale funguje jinak. Park se nikdy nezavírá, takže otázka nezní, zda tam můžete jít, ale co dostanete: světlo, davy a to, která zařízení jsou vůbec otevřená.',
     sections: [
       {
@@ -2584,7 +2584,7 @@ heading: 'Varianty',
 
   'prague-parks-comparison': {
     h1: 'Letná, Stromovka nebo Petřín? Jak vybrat pražský park',
-    metaTitle: 'Letná vs Stromovka vs Petřín: Pražské Parky ve Srovnání',
+    metaTitle: 'Letná, Stromovka nebo Petřín? Srovnání pražských parků',
     metaDescription: 'Porovnejte tři centrální pražské parky – Letnu, Stromovku a Petřín – podle dopravy, stoupání, výhledů, davů a vhodnosti pro rodiny a fotografy.',
     intro: 'Praha má tři centrální zeleně, na které se návštěvníci neustále ptají, a nejsou zaměnitelné. Letná je hřeben s panoramatem, Stromovka je údolní park na procházky, Petřín je kopec s věží. Tady je, čím se liší na osách, které návštěvu opravdu rozhodují.',
     sections: [
@@ -2651,8 +2651,8 @@ heading: 'Varianty',
 
   'where-to-stay': {
     h1: 'Kde bydlet u Letné: srovnání oblastí',
-    metaTitle: 'Kde Bydlet u Letné: Nejlepší Oblasti',
-    metaDescription: 'Ve které oblasti bydlet u Letenských sad: Letná a Holešovice, Malá Strana, Staré Město a koridor metra A – s reálnými kompromisy vzdálenosti, kopců a hluku.',
+    metaTitle: 'Kde se ubytovat poblíž Letné v Praze',
+    metaDescription: 'Porovnejte Letnou a Holešovice s Malou Stranou a Starým Městem podle dopravy, stoupání a hluku. Kdy se vyplatí bydlet u metra A?',
     intro: 'Tenhle průvodce nedoporučuje jednotlivé hotely – jsme nezávislé místo a nemůžeme ověřovat aktuální provozovatele. Místo toho tu jsou čtyři oblasti, které pro návštěvu zaměřenou na Letnou fungují, s kompromisy, na kterých opravdu záleží.',
     sections: [
       {

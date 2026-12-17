@@ -1,7 +1,7 @@
 {
   "meta": {
-    "title": "Letná Park Prague – Tram Stops, Viewpoints & Walking Map",
-    "description": "Which tram stop for Letná Park in Prague? Walk from Letenské náměstí to the beer garden, find the bridge view by Hanavský Pavilion or choose a gentler entrance.",
+    "title": "Letná Park Prague – Free Entry, River Views & Visitor Guide",
+    "description": "Visit Letná Park in Prague for free views of the Vltava bridges. Choose a short walk to the Metronome or spend an afternoon at the beer garden.",
     "siteName": "Letná Park Prague Guide",
     "ogImageAlt": "View over the Vltava river and Prague's bridges from Letná Park"
   },
@@ -20,7 +20,7 @@
     "backToHome": "Back to Home"
   },
   "hero": {
-    "title": "Letná Park Prague — Letenské sady",
+    "title": "Letná Park in Prague (Letenské sady)",
     "subtitle": "A free viewpoint terrace high above the Vltava in Prague 7",
     "rating": "4.7",
     "reviewCount": "29,739 Google Maps reviews, checked October 2026",
@@ -356,6 +356,7 @@
     "ratingNote": "Google Maps rating snapshot: 4.7 / 5 (29,739 reviews), recorded October 2026. Always check Google Maps for current figures."
   },
   "privacy": {
+    "metaDescription": "How the Letná Park guide handles information, cookies and tracking, and what choices visitors have.",
     "title": "Privacy Policy",
     "lastUpdated": "Last updated: October 2026",
     "sections": [
@@ -378,6 +379,7 @@
     ]
   },
   "terms": {
+    "metaDescription": "Read the terms for using the Letná Park guide, including permitted use of its content and limitations of liability.",
     "title": "Terms of Service",
     "lastUpdated": "Last updated: October 2026",
     "sections": [
@@ -400,6 +402,7 @@
     ]
   },
   "cookieSettings": {
+    "metaDescription": "Review essential cookies and manage analytics and marketing preferences for the Letná Park guide.",
     "title": "Cookie Settings",
     "description": "Manage your cookie preferences.",
     "essential": {

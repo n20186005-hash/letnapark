@@ -1,0 +1,518 @@
+{
+  "bio-oko": {
+    "en": {
+      "metaTitle": "Bio Oko Prague – Film Language, Subtitles & Box Office",
+      "metaDescription": "Check the original audio and subtitles before choosing a screening. Find the box office and the trams at Strossmayerovo náměstí."
+    },
+    "cs": {
+      "metaTitle": "Bio Oko Praha – jazyk filmů, titulky a pokladna",
+      "metaDescription": "Před nákupem ověřte původní znění a titulky filmu. Zjistěte, kdy otevírá pokladna a kudy k tramvajím na Strossmayerově náměstí."
+    },
+    "zh": {
+      "metaTitle": "布拉格 Bio Oko 电影院｜影片语言、字幕与售票时间",
+      "metaDescription": "选场次前核对影片原声和字幕语言。查看售票处开放时间，以及散场后前往 Strossmayerovo náměstí 电车站的路线。"
+    }
+  },
+  "cech-bridge": {
+    "en": {
+      "metaTitle": "Čech Bridge Prague – Pařížská, River Views & Steps",
+      "metaDescription": "Look up at the sculpted columns of Čechův most. Find Pařížská on the Old Town bank and the stairs to the Metronome across the Vltava.",
+      "h1": "Čech Bridge in Prague"
+    },
+    "cs": {
+      "metaTitle": "Čechův most v Praze – Pařížská a schody k Metronomu",
+      "metaDescription": "Prohlédněte si plastiky na sloupech Čechova mostu. Na staroměstském břehu najdete Pařížskou, naproti schodiště k Metronomu.",
+      "h1": "Čechův most v Praze"
+    },
+    "zh": {
+      "metaTitle": "布拉格捷克桥 Čechův most｜老城河岸与节拍器阶梯",
+      "metaDescription": "看捷克桥桥柱上的雕塑，辨认老城一侧的 Pařížská 街和对岸通往节拍器的阶梯，安排沿河散步和拍照。",
+      "h1": "布拉格捷克桥（Čechův most）"
+    }
+  },
+  "charles-bridge": {
+    "en": {
+      "metaTitle": "Charles Bridge Prague – Towers, Statues & Kampa Walk",
+      "metaDescription": "Walk from the Old Town Bridge Tower towards Lesser Town, look back for the skyline and turn off towards Kampa on the west bank."
+    },
+    "cs": {
+      "metaTitle": "Karlův most v Praze – věže, sochy a odbočka na Kampu",
+      "metaDescription": "Od Staroměstské mostecké věže přejděte k Malé Straně, ohlédněte se za věžemi Starého Města a odbočte na Kampu."
+    },
+    "zh": {
+      "metaTitle": "布拉格查理大桥｜桥塔、雕塑与坎帕岛步行路线",
+      "metaDescription": "从老城桥塔一侧上桥，沿途看雕像，回望老城天际线。抵达小城区一岸后可沿河走向坎帕岛。"
+    }
+  },
+  "cross-club": {
+    "en": {
+      "metaTitle": "Cross Club Prague – Events, Entrance & Night Transport",
+      "metaDescription": "Find the metalwork entrance near Nádraží Holešovice, check your event room and ticket, and plan a late return before the show."
+    },
+    "cs": {
+      "metaTitle": "Cross Club Praha – program, vstup a noční doprava",
+      "metaDescription": "U Nádraží Holešovice hledejte kovové plastiky před klubem. Ověřte si sál a vstupenku na akci a předem naplánujte noční návrat."
+    },
+    "zh": {
+      "metaTitle": "布拉格 Cross Club｜演出、入口与夜间交通",
+      "metaDescription": "在 Nádraží Holešovice 车站附近找金属装置入口，核对演出场地、开始时间与门票，开场前查好深夜返程。"
+    }
+  },
+  "dox": {
+    "en": {
+      "metaTitle": "DOX Prague – Contemporary Art, Airship & Admission",
+      "metaDescription": "Find the Gulliver airship above DOX in Holešovice. Check gallery hours and ticket types, then walk from Ortenovo náměstí to Poupětova.",
+      "h1": "DOX Centre for Contemporary Art in Prague"
+    },
+    "cs": {
+      "metaTitle": "Centrum DOX Praha – výstavy, vzducholoď a vstupné",
+      "metaDescription": "Najděte vzducholoď Gulliver nad centrem DOX v Holešovicích. Ověřte otevírací dobu, vstupné a cestu z Ortenova náměstí do Poupětovy.",
+      "h1": "Centrum současného umění DOX"
+    },
+    "zh": {
+      "metaTitle": "布拉格 DOX 当代艺术中心｜展览、木飞艇与门票",
+      "metaDescription": "在霍莱绍维采寻找 DOX 屋顶的格列佛木飞艇。查看展厅开放时间、普通票与家庭票，以及从 Ortenovo náměstí 站到入口的走法。",
+      "h1": "布拉格 DOX 当代艺术中心"
+    }
+  },
+  "holesovice-market": {
+    "en": {
+      "metaTitle": "Holešovice Market Prague – Hall 22, Hours & Tram Stop",
+      "metaDescription": "Find produce in Hall 22, check trading hours separately from access to the grounds and leave by the river for the HolKa footbridge."
+    },
+    "cs": {
+      "metaTitle": "Holešovická tržnice – hala 22, otevírací doba a doprava",
+      "metaDescription": "V hale 22 najdete ovoce a zeleninu. Ověřte si prodejní dobu nezávisle na přístupu do areálu a vyjděte k lávce HolKa."
+    },
+    "zh": {
+      "metaTitle": "布拉格霍莱绍维采市场｜22 号厅、营业时间与电车站",
+      "metaDescription": "到 22 号厅逛果蔬摊，分清摊位营业时间和市场园区开放时间。从临河出口离开可接上 HolKa 人行桥。"
+    }
+  },
+  "holka-footbridge": {
+    "en": {
+      "metaTitle": "HolKa Footbridge – Holešovice to Karlín via Štvanice",
+      "metaDescription": "From Holešovice Market, follow the footbridge to the island turnoff or cross both arms of the Vltava to reach Karlín.",
+      "h1": "HolKa Footbridge in Prague"
+    },
+    "cs": {
+      "metaTitle": "Štvanická lávka HolKa – z Holešovic do Karlína",
+      "metaDescription": "Od Holešovické tržnice přejděte po lávce k odbočce na Štvanici nebo pokračujte přes obě ramena Vltavy do Karlína.",
+      "h1": "Štvanická lávka HolKa"
+    },
+    "zh": {
+      "metaTitle": "布拉格 HolKa 人行桥｜从市场经什特瓦尼采岛到卡林区",
+      "metaDescription": "从霍莱绍维采市场沿人行桥走，在岔口转向 Štvanice 岛，或继续跨过伏尔塔瓦河两条河汊到达卡林区。",
+      "h1": "布拉格 HolKa 人行桥"
+    }
+  },
+  "industrial-palace": {
+    "en": {
+      "metaTitle": "Industrial Palace Prague – Výstaviště Halls & Entry",
+      "metaDescription": "Locate the clock tower at Výstaviště, match your ticket to the right hall and see where to view the exterior on public paths.",
+      "h1": "Industrial Palace at Výstaviště Prague"
+    },
+    "cs": {
+      "metaTitle": "Průmyslový palác v Praze – vstupy a akce na Výstavišti",
+      "metaDescription": "Na Výstavišti najděte věž s hodinami, ověřte si sál podle vstupenky a prohlédněte si průčelí z veřejných cest.",
+      "h1": "Průmyslový palác na Výstavišti"
+    },
+    "zh": {
+      "metaTitle": "布拉格工业宫｜展览场入口、展厅与活动票",
+      "metaDescription": "在 Výstaviště 展览场寻找工业宫钟楼。按活动票确认展厅和入口，了解从哪些公共步道能看到建筑外观。",
+      "h1": "布拉格展览场工业宫"
+    }
+  },
+  "la-fabrika": {
+    "en": {
+      "metaTitle": "La Fabrika Prague – Theatre Halls, Language & Tickets",
+      "metaDescription": "Check the language of your performance, match the hall on your ticket to its entrance and find the way from Dělnická tram stop."
+    },
+    "cs": {
+      "metaTitle": "La Fabrika v Holešovicích – sály, jazyk a vstupenky",
+      "metaDescription": "Ověřte jazyk představení, vyberte správný vchod podle sálu na vstupence a naplánujte cestu od zastávky Dělnická."
+    },
+    "zh": {
+      "metaTitle": "布拉格 La Fabrika 剧场｜演出语言、票务与入口",
+      "metaDescription": "订票前确认演出语言，到场后按票面厅名找入口。查看从 Dělnická 电车站步行到剧场和演出后返程的建议。"
+    }
+  },
+  "lapidarium": {
+    "en": {
+      "metaTitle": "Prague Lapidarium – Temporary Closure & Exterior Visit",
+      "metaDescription": "The National Museum’s Lapidarium is temporarily closed. Check the reopening notice, view the façade at Výstaviště or walk into Stromovka.",
+      "h1": "Lapidarium of the National Museum in Prague"
+    },
+    "cs": {
+      "metaTitle": "Lapidárium Národního muzea – dočasné uzavření",
+      "metaDescription": "Lapidárium je dočasně uzavřeno. Ověřte oznámení Národního muzea, prohlédněte si průčelí na Výstavišti nebo pokračujte do Stromovky.",
+      "h1": "Lapidárium Národního muzea"
+    },
+    "zh": {
+      "metaTitle": "布拉格石雕馆暂时闭馆｜复开公告与馆外参观",
+      "metaDescription": "捷克国家博物馆石雕馆暂时闭馆。查看复开公告，在展览场开放步道看建筑外观，或改去附近的斯特罗莫夫卡公园。",
+      "h1": "捷克国家博物馆石雕馆"
+    }
+  },
+  "letna-water-tower": {
+    "en": {
+      "metaTitle": "Letná Water Tower Prague – Hours, Tickets & Stairs",
+      "metaDescription": "Check tower hours separately from courtyard access at Na Výšinách 1. Find the stairs to the periscope and the step-free entrance to the annex."
+    },
+    "cs": {
+      "metaTitle": "Letenská vodárenská věž – otevírací doba a vstupné",
+      "metaDescription": "V ulici Na Výšinách 1 má věž jinou otevírací dobu než dvůr. Zjistěte, kudy po schodech k periskopu a bez schodů do přístavby."
+    },
+    "zh": {
+      "metaTitle": "布拉格莱特纳水塔｜登塔时间、门票与楼梯",
+      "metaDescription": "莱特纳水塔与院落开放时间不同。查看登塔票价、前往潜望镜的楼梯，以及通往附楼的无台阶入口。"
+    }
+  },
+  "lobkowicz-palace": {
+    "en": {
+      "metaTitle": "Lobkowicz Palace Prague – Museum & Concert Tickets",
+      "metaDescription": "Find the palace on Jiřská at the eastern end of Prague Castle. Check how collection and concert tickets differ from the castle circuit."
+    },
+    "cs": {
+      "metaTitle": "Lobkowiczký palác na Pražském hradě – muzeum a koncerty",
+      "metaDescription": "Na východě Pražského hradu najděte palác v Jiřské ulici. Porovnejte vstupenky do sbírek a na koncert s hradním okruhem."
+    },
+    "zh": {
+      "metaTitle": "布拉格洛布科维茨宫｜博物馆票与音乐会门票",
+      "metaDescription": "从布拉格城堡东侧 Jiřská 街寻找宫殿入口。比较馆藏参观票、音乐会门票与城堡常规套票的区别。"
+    }
+  },
+  "museum-kampa": {
+    "en": {
+      "metaTitle": "Museum Kampa Prague – Exhibitions, Tickets & River Walk",
+      "metaDescription": "Visit the former mills by the Vltava. Compare permanent and temporary exhibition tickets, check last entry and walk towards Charles Bridge.",
+      "h1": "Museum Kampa in Prague"
+    },
+    "cs": {
+      "metaTitle": "Museum Kampa – výstavy, vstupné a cesta podél Vltavy",
+      "metaDescription": "V bývalých mlýnech u Vltavy porovnejte vstupné na stálou expozici a výstavy. Ověřte poslední vstup a cestu ke Karlovu mostu.",
+      "h1": "Museum Kampa"
+    },
+    "zh": {
+      "metaTitle": "布拉格坎帕博物馆｜展览、门票与沿河步道",
+      "metaDescription": "到伏尔塔瓦河畔的旧磨坊看展，比较常设展与临时展门票，核对最后入场时间，离馆后可沿河走向查理大桥。",
+      "h1": "布拉格坎帕博物馆"
+    }
+  },
+  "museum-of-decorative-arts": {
+    "en": {
+      "metaTitle": "Museum of Decorative Arts Prague – Exhibits & Hours",
+      "metaDescription": "Plan a visit to the main museum opposite the Rudolfinum. Choose glass, textiles or design and check opening hours before leaving Staroměstská."
+    },
+    "cs": {
+      "metaTitle": "Uměleckoprůmyslové museum v Praze – expozice a provoz",
+      "metaDescription": "V hlavní budově naproti Rudolfinu si vyberte sklo, textil nebo design. Zjistěte, kdy je otevřeno a kudy jít ze Staroměstské."
+    },
+    "zh": {
+      "metaTitle": "布拉格工艺美术博物馆｜展厅、开放时间与交通",
+      "metaDescription": "在鲁道夫音乐厅对面的主馆看玻璃、织物与设计展品。查看开放时间和从 Staroměstská 站步行到馆的方向。"
+    }
+  },
+  "nearby": {
+    "en": {
+      "metaTitle": "What to See Near Letná Park – 6 Areas to Explore",
+      "metaDescription": "Explore 32 Prague sights by area. Pair Stromovka with the planetarium, cross Čech Bridge into Josefov or plan a separate trip to Troja.",
+      "h1": "Places to visit from Letná Park"
+    },
+    "cs": {
+      "metaTitle": "Kam z Letné v Praze – tipy na výlety podle čtvrtí",
+      "metaDescription": "Vyberte si z 32 míst v Praze. Spojte Stromovku s planetáriem, přejděte Čechův most do Josefova nebo si naplánujte výlet do Troji.",
+      "h1": "Kam na výlet z Letné"
+    },
+    "zh": {
+      "metaTitle": "莱特纳公园周边景点｜按六个区域安排行程",
+      "metaDescription": "按区域挑选 32 个布拉格景点。可把斯特罗莫夫卡公园和天文馆排在一起，过捷克桥去约瑟夫区，或另留一天游特罗亚。",
+      "h1": "从莱特纳公园出发的周边游"
+    }
+  },
+  "old-jewish-cemetery": {
+    "en": {
+      "metaTitle": "Old Jewish Cemetery Prague – Entrance & Circuit Ticket",
+      "metaDescription": "Find the cemetery entrance by the Pinkas Synagogue, check Jewish Town ticket coverage and avoid Saturday and Jewish holiday closures.",
+      "h1": "Old Jewish Cemetery in Prague"
+    },
+    "cs": {
+      "metaTitle": "Starý židovský hřbitov v Praze – vstup a okruh",
+      "metaDescription": "Najděte vstup u Pinkasovy synagogy, ověřte platnost vstupenky na okruh a počítejte s uzavřením o sobotách a židovských svátcích.",
+      "h1": "Starý židovský hřbitov v Josefově"
+    },
+    "zh": {
+      "metaTitle": "布拉格老犹太公墓｜入口、联票与闭馆日",
+      "metaDescription": "在平卡斯犹太会堂旁寻找公墓入口，核对犹太区联票范围、季节性关闭时间及周六和犹太节日的闭馆安排。",
+      "h1": "布拉格老犹太公墓"
+    }
+  },
+  "old-new-synagogue": {
+    "en": {
+      "metaTitle": "Old-New Synagogue Prague – Visiting Hours & Admission",
+      "metaDescription": "Approach from Červená for the stepped gable, check Friday closing and allow time for the walk to Široká on the Jewish Town circuit."
+    },
+    "cs": {
+      "metaTitle": "Staronová synagoga v Praze – návštěvní doba a vstupné",
+      "metaDescription": "Z Červené uvidíte stupňovitý štít. Ověřte páteční zavírací dobu a nechte si čas na pokračování po okruhu do Široké."
+    },
+    "zh": {
+      "metaTitle": "布拉格旧新犹太会堂｜参观时间、周五安排与门票",
+      "metaDescription": "从 Červená 街看阶梯形山墙，确认周五提前关闭的时间与联票安排，再沿犹太区参观路线走到 Široká 街。"
+    }
+  },
+  "old-town-square": {
+    "en": {
+      "metaTitle": "Old Town Square Prague – Clock, Týn Church & Pařížská",
+      "metaDescription": "Locate the astronomical clock on the Old Town Hall, spot the towers of Týn Church and follow Pařížská north to Josefov."
+    },
+    "cs": {
+      "metaTitle": "Staroměstské náměstí – orloj, Týn a cesta do Josefova",
+      "metaDescription": "Najděte orloj na Staroměstské radnici, prohlédněte si věže Týnského chrámu a pokračujte Pařížskou do Josefova."
+    },
+    "zh": {
+      "metaTitle": "布拉格老城广场｜天文钟、泰恩教堂与犹太区路线",
+      "metaDescription": "在老市政厅南侧找天文钟，从广场中央辨认泰恩教堂双塔，随后沿 Pařížská 街向北步行去约瑟夫区。"
+    }
+  },
+  "pinkas-synagogue": {
+    "en": {
+      "metaTitle": "Pinkas Synagogue Prague – Memorial & Cemetery Route",
+      "metaDescription": "Find the memorial on Široká and allow time to read the names before following the signs to the Old Jewish Cemetery. Check circuit admission.",
+      "h1": "Pinkas Synagogue in Prague"
+    },
+    "cs": {
+      "metaTitle": "Pinkasova synagoga – památník a cesta na hřbitov",
+      "metaDescription": "V Široké si vyhraďte čas na jména na stěnách památníku. Ověřte vstupenku na okruh a pokračujte na Starý židovský hřbitov.",
+      "h1": "Pinkasova synagoga v Praze"
+    },
+    "zh": {
+      "metaTitle": "布拉格平卡斯犹太会堂｜纪念墙与公墓参观路线",
+      "metaDescription": "从 Široká 街进入会堂，留时间阅读纪念墙上的名字。核对联票后按指示走向老犹太公墓。",
+      "h1": "布拉格平卡斯犹太会堂"
+    }
+  },
+  "prague-botanical-garden": {
+    "en": {
+      "metaTitle": "Prague Botanical Garden – Troja Gates & Fata Morgana",
+      "metaDescription": "Compare online and gate prices, choose the bus stop for the vineyard or upper garden and check Fata Morgana greenhouse hours.",
+      "h1": "Prague Botanical Garden in Troja"
+    },
+    "cs": {
+      "metaTitle": "Botanická zahrada Praha – vstupy a skleník Fata Morgana",
+      "metaDescription": "Porovnejte ceny online a na pokladně, vyberte zastávku pro vinici nebo horní vstup a ověřte provoz skleníku Fata Morgana.",
+      "h1": "Botanická zahrada v Troji"
+    },
+    "zh": {
+      "metaTitle": "布拉格植物园｜园区入口、温室与在线票价",
+      "metaDescription": "比较在线票价与现场购票，按葡萄园或上方入口选公交站。法塔莫尔加纳温室与户外园区开放时段不同。",
+      "h1": "布拉格特罗亚植物园"
+    }
+  },
+  "prague-castle": {
+    "en": {
+      "metaTitle": "Prague Castle – Courtyards, Tickets & Opening Hours",
+      "metaDescription": "Compare free courtyards with ticketed interiors at Prague Castle. Check seasonal hours, cathedral access and the route towards Jiřská."
+    },
+    "cs": {
+      "metaTitle": "Pražský hrad – nádvoří, vstupenky a otevírací doba",
+      "metaDescription": "Rozlište volně přístupná nádvoří a placené interiéry Pražského hradu. Ověřte sezónní časy, přístup do katedrály a cestu k Jiřské."
+    },
+    "zh": {
+      "metaTitle": "布拉格城堡｜免费庭院、参观套票与开放时间",
+      "metaDescription": "分清布拉格城堡免费庭院与收费建筑，查看季节性开放时间和大教堂参观安排，再沿 Jiřská 街往东走。"
+    }
+  },
+  "prague-planetarium": {
+    "en": {
+      "metaTitle": "Prague Planetarium – Dome Shows, Tickets & Directions",
+      "metaDescription": "Choose a dome show by language and age range. Find the walk from Výstaviště and allow time for ticket checks before the screening."
+    },
+    "cs": {
+      "metaTitle": "Planetárium Praha – projekce, vstupenky a cesta",
+      "metaDescription": "Vyberte si projekci podle jazyka a věku diváků. Naplánujte cestu od zastávky Výstaviště a nechte si čas na kontrolu vstupenek."
+    },
+    "zh": {
+      "metaTitle": "布拉格天文馆｜放映语言、场次与购票",
+      "metaDescription": "按语言和适合年龄选择穹幕影片，查看如何从 Výstaviště 站步行到天文馆，放映前留出检票时间。"
+    }
+  },
+  "prague-zoo": {
+    "en": {
+      "metaTitle": "Prague Zoo – Troja Bus Stop, Tickets & Animal Trails",
+      "metaDescription": "Get off at Zoo Praha – Troja, compare upper and lower walking loops and check when the gates and animal houses close for the season.",
+      "h1": "Prague Zoo in Troja"
+    },
+    "cs": {
+      "metaTitle": "Zoo Praha – autobusem do Troji, vstupné a trasy",
+      "metaDescription": "Vystupte na zastávce Zoo Praha – Troja, vyberte si horní nebo dolní okruh a ověřte sezónní zavírací dobu areálu i pavilonů.",
+      "h1": "Zoo Praha v Troji"
+    },
+    "zh": {
+      "metaTitle": "布拉格动物园｜公交站、门票与上下园区路线",
+      "metaDescription": "在 Zoo Praha – Troja 站下车，按想看的动物选择上坡或低处路线。入园前查看季节性闭园时间和动物馆最后开放时段。",
+      "h1": "布拉格动物园"
+    }
+  },
+  "rudolfinum": {
+    "en": {
+      "metaTitle": "Rudolfinum Prague – Concert Hall & Gallery Entrances",
+      "metaDescription": "Arrive from Staroměstská, check the concert entrance on your ticket and distinguish box office hours from gallery opening times."
+    },
+    "cs": {
+      "metaTitle": "Rudolfinum Praha – koncerty, galerie a vstupy",
+      "metaDescription": "Od Staroměstské zamiřte k Rudolfinu. Ověřte vstup podle koncertní vstupenky a rozlište provoz pokladny od otevírací doby galerie."
+    },
+    "zh": {
+      "metaTitle": "布拉格鲁道夫音乐厅｜音乐会、美术馆与入口",
+      "metaDescription": "从 Staroměstská 站前往鲁道夫音乐厅，按演出票找入口。区分售票处、音乐会和美术馆的开放时段。"
+    }
+  },
+  "sea-world": {
+    "en": {
+      "metaTitle": "Sea World Prague Aquarium – Tickets & Last Entry",
+      "metaDescription": "Plan a visit to Mořský svět at Výstaviště. Check adult and child tickets, last entry and the walk from the aquarium towards Stromovka.",
+      "h1": "Sea World Aquarium in Prague"
+    },
+    "cs": {
+      "metaTitle": "Mořský svět Praha – vstupné a poslední vstup",
+      "metaDescription": "Naplánujte návštěvu Mořského světa na Výstavišti. Ověřte vstupné pro děti i dospělé, poslední vstup a cestu od akvárií do Stromovky.",
+      "h1": "Mořský svět na Výstavišti"
+    },
+    "zh": {
+      "metaTitle": "布拉格海洋世界水族馆｜门票、最晚入场与交通",
+      "metaDescription": "查阅布拉格海洋世界成人票与儿童票、最晚入场和展览场内路线。看完水族箱后，可往斯特罗莫夫卡公园散步。",
+      "h1": "布拉格海洋世界水族馆"
+    }
+  },
+  "spanish-synagogue": {
+    "en": {
+      "metaTitle": "Spanish Synagogue Prague – Interior, Hours & Tickets",
+      "metaDescription": "See the patterned interior on Vězeňská, check the Jewish Museum calendar and plan a walk towards the Convent of St Agnes."
+    },
+    "cs": {
+      "metaTitle": "Španělská synagoga v Praze – interiér a vstupné",
+      "metaDescription": "Ve Vězeňské si prohlédněte zdobený interiér synagogy. Ověřte kalendář Židovského muzea a naplánujte cestu k Anežskému klášteru."
+    },
+    "zh": {
+      "metaTitle": "布拉格西班牙犹太会堂｜室内装饰、开放时间与联票",
+      "metaDescription": "在 Vězeňská 街欣赏会堂的室内纹饰。核对犹太博物馆开放日与联票，参观后可步行前往圣阿格尼丝修道院。"
+    }
+  },
+  "st-agnes-convent": {
+    "en": {
+      "metaTitle": "Convent of St Agnes Prague – Entrances & Medieval Art",
+      "metaDescription": "Use the Anežská or Na Františku entrance for the National Gallery’s medieval collection. Check tickets and the walk from Dlouhá třída.",
+      "h1": "Convent of St Agnes of Bohemia in Prague"
+    },
+    "cs": {
+      "metaTitle": "Klášter sv. Anežky České – vstupy a středověké umění",
+      "metaDescription": "Do kláštera vstupte z Anežské nebo z nábřeží Na Františku. Ověřte vstupné na středověké umění a cestu od zastávky Dlouhá třída.",
+      "h1": "Klášter sv. Anežky České v Praze"
+    },
+    "zh": {
+      "metaTitle": "布拉格圣阿格尼丝修道院｜入口与中世纪艺术展",
+      "metaDescription": "从 Anežská 街或 Na Františku 河岸进入修道院，参观国立美术馆中世纪艺术收藏。查看票务与从 Dlouhá třída 站出发的走法。",
+      "h1": "布拉格圣阿格尼丝修道院"
+    }
+  },
+  "st-anthony-church": {
+    "en": {
+      "metaTitle": "St Anthony of Padua Church in Holešovice – Visiting Guide",
+      "metaDescription": "Spot the twin spires from Strossmayerovo náměstí, check service times and find a safe place on the square to photograph the façade.",
+      "h1": "Church of St Anthony of Padua in Holešovice"
+    },
+    "cs": {
+      "metaTitle": "Kostel sv. Antonína v Holešovicích – návštěva a doprava",
+      "metaDescription": "Ze Strossmayerova náměstí uvidíte obě věže kostela. Ověřte časy bohoslužeb a vyberte místo pro fotografování mimo koleje.",
+      "h1": "Kostel sv. Antonína Paduánského v Holešovicích"
+    },
+    "zh": {
+      "metaTitle": "布拉格圣安东尼教堂｜双塔、开放时段与电车站",
+      "metaDescription": "从 Strossmayerovo náměstí 电车站辨认教堂双塔，查阅礼拜和参观时段，在远离轨道的广场一侧拍正面。",
+      "h1": "霍莱绍维采圣安东尼教堂"
+    }
+  },
+  "stromovka": {
+    "en": {
+      "metaTitle": "Stromovka Park Prague – Ponds, Paths & Entrances",
+      "metaDescription": "Start near Výstaviště for a gentle loop around the ponds or climb towards the summer residence. Find the planetarium on the lower paths.",
+      "h1": "Stromovka Park in Prague"
+    },
+    "cs": {
+      "metaTitle": "Stromovka v Praze – rybníky, cesty a vstupy",
+      "metaDescription": "Od Výstaviště se vydejte na mírný okruh kolem rybníků nebo vystoupejte k letohrádku. Na dolních cestách najdete planetárium.",
+      "h1": "Královská obora Stromovka"
+    },
+    "zh": {
+      "metaTitle": "布拉格斯特罗莫夫卡公园｜池塘步道与入口",
+      "metaDescription": "从 Výstaviště 一侧进入斯特罗莫夫卡，沿池塘走平缓环线，或上坡前往夏宫。还可从低处步道去天文馆。",
+      "h1": "斯特罗莫夫卡公园"
+    }
+  },
+  "trade-fair-palace": {
+    "en": {
+      "metaTitle": "Trade Fair Palace Prague – National Gallery Collections",
+      "metaDescription": "Reach Veletržní palác by tram, choose a gallery from the central hall and check which exhibitions require a separate ticket.",
+      "h1": "Trade Fair Palace at the National Gallery Prague"
+    },
+    "cs": {
+      "metaTitle": "Veletržní palác v Praze – sbírky Národní galerie",
+      "metaDescription": "Přijeďte tramvají k Veletržnímu paláci, z centrální haly si vyberte expozici a ověřte, na které výstavy potřebujete zvláštní vstupenku.",
+      "h1": "Veletržní palác Národní galerie Praha"
+    },
+    "zh": {
+      "metaTitle": "布拉格国立美术馆展览宫｜常设展、特展与门票",
+      "metaDescription": "搭电车到 Veletržní palác，从中央大厅选择展层。了解常设展门票和特展单独购票安排，分清展览宫与工业宫。",
+      "h1": "布拉格国立美术馆展览宫"
+    }
+  },
+  "troja-chateau": {
+    "en": {
+      "metaTitle": "Troja Château Prague – Palace & Garden Opening Seasons",
+      "metaDescription": "Check the château and garden calendars separately. The interiors close for winter and frost may affect garden access near Prague Zoo.",
+      "h1": "Troja Château and Gardens in Prague"
+    },
+    "cs": {
+      "metaTitle": "Zámek Troja v Praze – návštěva zámku a zahrady",
+      "metaDescription": "Zámek je v zimě uzavřen a za mrazu se zavírá i zahrada. Ověřte oba kalendáře a cestu od zastávky Zoo Praha – Troja.",
+      "h1": "Zámek Troja a zámecká zahrada"
+    },
+    "zh": {
+      "metaTitle": "布拉格特罗亚宫｜宫殿参观季与冬季花园开放",
+      "metaDescription": "特罗亚宫室内冬季关闭，花园另有开放时段，霜冻也可能影响入园。查看门票和从 Zoo Praha – Troja 站到宫殿的路线。",
+      "h1": "布拉格特罗亚宫与花园"
+    }
+  },
+  "vnitroblock": {
+    "en": {
+      "metaTitle": "Vnitroblock Prague – Café, Courtyard & Events",
+      "metaDescription": "Enter from Tusarova for a coffee in a former factory. Check café hours separately from workshops and continue towards Holešovice Market."
+    },
+    "cs": {
+      "metaTitle": "Vnitroblock Praha – kavárna, průchod a akce",
+      "metaDescription": "Z Tusarovy vejděte do dvora bývalé továrny. Ověřte provoz kavárny i termíny workshopů a pokračujte k Holešovické tržnici."
+    },
+    "zh": {
+      "metaTitle": "布拉格 Vnitroblock｜庭院咖啡馆、入口与活动",
+      "metaDescription": "从 Tusarova 街进入旧厂房庭院喝咖啡。分开查看咖啡馆营业时间与工作坊场次，离开后可顺路逛市场。"
+    }
+  },
+  "wallenstein-garden": {
+    "en": {
+      "metaTitle": "Wallenstein Garden Prague – Seasonal Hours & Gates",
+      "metaDescription": "Check the garden season and weekend hours before walking from Malostranská. Find the pond, grotto wall and a route around closed gates.",
+      "h1": "Wallenstein Garden in Prague"
+    },
+    "cs": {
+      "metaTitle": "Valdštejnská zahrada v Praze – sezóna a vstupy",
+      "metaDescription": "Před cestou od Malostranské ověřte sezónu a víkendové hodiny. Najděte jezírko, krápníkovou stěnu i cestu kolem zavřených bran.",
+      "h1": "Valdštejnská zahrada"
+    },
+    "zh": {
+      "metaTitle": "布拉格华伦斯坦花园｜开放季、园门与小城区步道",
+      "metaDescription": "从 Malostranská 出发前确认花园开放季和周末时段。寻找池塘与人工洞穴墙，园门关闭时可改走小城区街道。",
+      "h1": "布拉格华伦斯坦花园"
+    }
+  }
+}

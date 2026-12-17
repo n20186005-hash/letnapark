@@ -5,8 +5,8 @@ import type { TopicContentMap } from './topics-types';
 export const topicsEn: TopicContentMap = {
   viewpoints: {
     h1: 'Letná Park viewpoints: where to see Prague’s bridges',
-    metaTitle: 'Letná Park Viewpoints – Bridge Views, Metronome & Beer Garden',
-    metaDescription: 'See several bridges from Hanavský Pavilion or face Čechův most at the Metronome. Plan a westbound walk from the beer garden and know where the path steepens.',
+    metaTitle: 'Letná Park Viewpoints – Where to See Prague’s Bridges',
+    metaDescription: 'For bridges in a row, head to the lookout by Hanavský Pavilion. Compare the view from the Metronome with the panorama at the beer garden.',
     intro: 'If you have time for one photograph of the bridges in a row, start at the western end near Hanavský Pavilion. For a longer walk, begin by the beer garden in the east and watch the angle change as you follow the river.',
     sections: [
       {
@@ -82,8 +82,8 @@ export const topicsEn: TopicContentMap = {
 
   sunset: {
     h1: 'Sunset at Letná Park: when to come and where to stand',
-    metaTitle: 'Letná Park Sunset: Best Spots, Season & Timing Guide',
-    metaDescription: 'When and where to watch sunset at Letná Park: how the sun moves through the year, which terrace to choose, what to bring and how to get back down after dark.',
+    metaTitle: 'Letná Park Sunset – When to Arrive and Where to Stand',
+    metaDescription: 'Choose a sunset spot along the ridge, adjust your arrival for the season and find the way back to the tram after dark.',
     intro: 'On Letná, decide whether you want the sun itself or the bridges in evening light. The sightline changes as the river bends. For the bridge panorama, start near Hanavský Pavilion while there is still daylight to check the path.',
     sections: [
       {
@@ -149,8 +149,8 @@ export const topicsEn: TopicContentMap = {
 
   map: {
     h1: 'Letná Park map: entrances, paths and landmarks',
-    metaTitle: 'Letná Park Map – Entrances, Metronome & Bridge Views',
-    metaDescription: 'Find the beer garden, Metronome and Hanavský Pavilion in walking order. Match each end of Letná Park to a tram stop and spot the steep approaches.',
+    metaTitle: 'Letná Park Map – Entrances, Paths & Landmarks',
+    metaDescription: 'Locate the château, Metronome and Hanavský Pavilion from east to west. Pick the right park entrance and spot the steep paths from the river.',
     intro: 'The Google Maps link below opens Letná Park. For the walk, set each Czech landmark as a separate waypoint. The park pin marks the area, not a specific entrance.',
     sections: [
       {
@@ -231,8 +231,8 @@ export const topicsEn: TopicContentMap = {
 
   'getting-here': {
     h1: 'Getting to Letná Park by tram, metro or on foot',
-    metaTitle: 'Letná Park Prague by Tram: Which Stop for Each Entrance?',
-    metaDescription: 'Change at Hradčanská for the beer garden, choose Korunovační for a level entrance or approach the bridge viewpoint from Chotkovy sady.',
+    metaTitle: 'How to Get to Letná Park – Tram Stops & Metro Transfers',
+    metaDescription: 'Take a tram to Letenské náměstí for the beer garden or Korunovační for a gentler approach. See where to change from metro line A.',
     intro: 'Choose your first stop in the park before looking up a tram. A pin on the riverbank can put you directly below your destination with a long staircase still to climb.',
     sections: [
       {
@@ -311,8 +311,8 @@ export const topicsEn: TopicContentMap = {
 
   parking: {
     "h1": "Parking near Letná Park: zones, car parks and park-and-ride",
-    "metaTitle": "Parking near Letná Park: Zones, Car Parks & Park+Ride",
-    "metaDescription": "Where to park near Letná Park in Prague: resident blue zones, the paid car parks that fill first, park-and-ride options, event-day closures and how to check current tariffs officially.",
+    "metaTitle": "Letná Park Parking – Garage, Blue Zones & P+R Letňany",
+    "metaDescription": "Find the Garáže Letná entrance on Milady Horákové, check blue-zone visitor limits or take metro C from P+R Letňany on event days.",
     "intro": "If you need to drive, check Garáže Letná on Milady Horákové before setting out. For a longer stay, compare the drive into Prague with a metro transfer from P+R Letňany.",
     "sections": [
       {
@@ -391,9 +391,9 @@ export const topicsEn: TopicContentMap = {
   },
 
   'letenska-plan': {
-    h1: 'Letenská pláň: what the flat plain next to Letná Park is used for',
-    metaTitle: 'Letenská pláň Explained: Letná Park vs the Open Plain',
-    metaDescription: 'What Letenská pláň is and how it differs from Letenské sady: the flat open ground used for sport, markets and open-air concerts, and how the two areas connect on foot.',
+    h1: 'Letenská pláň and the paths into Letná Park',
+    metaTitle: 'Letenská pláň – The Open Plain Beside Letná Park',
+    metaDescription: 'Find the open ground opposite the stadium at Sparta, then walk towards the river for the Metronome and the park’s viewpoints.',
     intro: 'Letenská pláň is the open ground opposite the stadium. Letenské sady is the park along the river. For a meeting, agree on a landmark before choosing a tram stop.',
     sections: [
       {
@@ -454,8 +454,8 @@ export const topicsEn: TopicContentMap = {
 
   'beer-garden': {
     h1: 'Letná Beer Garden: the terrace with the Prague panorama',
-    metaTitle: 'Letná Beer Garden – Tram Stop, Cash Payment and River Views',
-    metaDescription: 'Reach Letná Beer Garden from the tram, check cash payment and opening before you go, and find the riverside promenade if the tables are full.',
+    metaTitle: 'Letná Beer Garden – Opening Times, Payment & Tram Stop',
+    metaDescription: 'Walk from Letenské náměstí to the beer garden beside the château. Check seasonal opening and payment options, with a riverside walk if seats are full.',
     intro: 'The beer garden is beside Letenský zámeček at the eastern end of the park. Choose it for a seat under the trees and glimpses of the roofs across the river. For the row of bridges, continue west beyond the Metronome.',
     sections: [
       {
@@ -522,9 +522,9 @@ export const topicsEn: TopicContentMap = {
   },
 
   metronome: {
-    h1: 'The Prague Metronome on Letná: history and what it is now',
-    metaTitle: 'Prague Metronome (Letná): History, Size & How to Visit',
-    metaDescription: 'The Metronome on Letná Park: the 1991 kinetic sculpture standing on the Stalin Monument plinth, its measurements, the skate area below, and how to reach the platform.',
+    h1: 'The Prague Metronome and its viewing platform',
+    metaTitle: 'Prague Metronome – How to Reach the Letná Platform',
+    metaDescription: 'Find the Prague Metronome above Čech Bridge, compare the river stairs with the upper approach and see what remains of the former monument.',
     intro: 'The Prague Metronome stands on the former Stalin Monument plinth above Čechův most. From the park path you can see the bridge straight ahead. Going up to the pendulum is a separate climb.',
     sections: [
       {
@@ -585,9 +585,9 @@ export const topicsEn: TopicContentMap = {
   },
 
   'hanavsky-pavilion': {
-    h1: 'Hanavský Pavilion: the cast-iron lookout on Letná',
-    metaTitle: 'Hanavský Pavilion Letná: History, Terrace & Access',
-    metaDescription: 'The Hanavský Pavilion on Letná Park: an 1891 cast-iron exhibition hall, the terrace in front of it, how steep the approaches are, and what access to expect.',
+    h1: 'Hanavský Pavilion and the lookout over the Vltava',
+    metaTitle: 'Hanavský Pavilion – Architecture & Bridge Lookout',
+    metaDescription: 'Find the 1891 cast-iron pavilion on western Letná, reach the public lookout and check the slope before walking up from the river.',
     intro: 'Hanavský Pavilion stands west of the Metronome. The public lookout in front gives a view along the bend of the Vltava, with several bridges lined up. You can take the photograph without going inside.',
     sections: [
       {
@@ -648,8 +648,8 @@ export const topicsEn: TopicContentMap = {
 
   'walking-route': {
     h1: 'Walking through Letná Park from the beer garden to the bridges',
-    metaTitle: 'Letná Park Walk – Beer Garden, Metronome and Bridge Views',
-    metaDescription: 'Follow the river west from Letenský zámeček to Hanavský Pavilion. Allow 60–90 minutes with stops, or turn back at the Metronome to shorten the walk.',
+    metaTitle: 'Letná Park Walking Route – A 60–90 Minute Ridge Walk',
+    metaDescription: 'Walk west from the beer garden past the Metronome to the bridge lookout by Hanavský Pavilion. See where to turn back for a shorter walk.',
     intro: 'Walk with the Vltava on your left from the beer garden to the pavilion. You can finish at Chotkovy sady or retrace your steps. Choose your exit before setting out, especially if you need to avoid steep paths.',
     sections: [
       {
@@ -718,8 +718,8 @@ export const topicsEn: TopicContentMap = {
 
   'from-old-town': {
     h1: 'From the Old Town to Letná Park on foot',
-    metaTitle: 'Old Town to Letná Park: Walking Route & Transport Options',
-    metaDescription: 'How to get from Prague’s Old Town to Letná Park: the walking route across the river and up, how long it takes, and the faster tram and metro alternatives.',
+    metaTitle: 'Old Town Square to Letná Park – Čech Bridge & Stairs',
+    metaDescription: 'Allow 20–30 minutes from Old Town Square via Pařížská and Čech Bridge. Compare the steps to the Metronome with a tram approach.',
     intro: 'From Old Town Square, the direct walk to the Metronome crosses Čechův most and climbs a long staircase. For an easier arrival take public transport to the plateau.',
     sections: [
       {
@@ -859,9 +859,9 @@ export const topicsEn: TopicContentMap = {
   },
 
   'opening-hours-fees': {
-    h1: 'Letná Park opening hours and fees, separated by facility',
-    metaTitle: 'Letná Park Opening Hours & Entrance Fees (2026)',
-    metaDescription: 'Public paths and lookouts are free. Check the beer garden, museum and carousel schedules separately before planning your day.',
+    h1: 'Letná Park opening hours and admission',
+    metaTitle: 'Letná Park Opening Hours – Free Entry & Paid Attractions',
+    metaDescription: 'The park paths and viewpoints are free. Check separate opening times and fees for the carousel, museums and refreshments before you go.',
     intro: 'Letná is not one venue with one opening time, and that is the single most useful thing to understand before you visit. The park itself never closes and never charges; the things on and around it each have their own operator, hours and tariffs.',
     sections: [
       {
@@ -924,7 +924,7 @@ export const topicsEn: TopicContentMap = {
 
   facilities: {
     "h1": "Letná Park facilities: toilets, water, playgrounds and bins",
-    "metaTitle": "Letná Park Facilities: Toilets, Water, Playgrounds & Bins",
+    "metaTitle": "Letná Park Facilities – Toilets, Water & Playgrounds",
     "metaDescription": "Where the toilets, playgrounds, refreshment points and bins are around Letná Park, what is seasonal, and what to bring with you.",
     "intro": "Letná is a city park, not a managed attraction, so facilities are limited and partly seasonal. The honest summary: there are toilets and refreshment at a couple of points, a good playground, and not much else — plan to carry water and take your rubbish with you.",
     "sections": [
@@ -998,7 +998,7 @@ export const topicsEn: TopicContentMap = {
 
   'with-kids': {
     h1: 'Letná Park with kids: playgrounds, pushchairs and pacing',
-    metaTitle: 'Letná Park with Kids: Playgrounds, Pushchairs & Tips',
+    metaTitle: 'Letná Park with Kids – Playgrounds & Stroller Routes',
     metaDescription: 'Visiting Letná Park with children: the two playgrounds, the pushchair-friendly route, the carousel, toilets, and how to pace a family afternoon.',
     intro: 'For a family outing, choose between the carousel near the museums and a gentler approach to the central paths from Korunovační. With a pushchair you can skip the raised platform at the Metronome.',
     sections: [
@@ -1065,9 +1065,9 @@ export const topicsEn: TopicContentMap = {
   },
 
   picnic: {
-    "h1": "Picnic at Letná Park: where to spread out and what to know",
-    "metaTitle": "Picnic at Letná Park: Best Lawns, Rules & Supplies",
-    "metaDescription": "Picnic lawns at Letná, where to pick up food, how to find shade and what Prague 7 says about grilling.",
+    "h1": "Where to picnic in Letná Park",
+    "metaTitle": "Picnic at Letná Park – Lawns, Shade & Grilling Rules",
+    "metaDescription": "Find a picnic spot in the shade, buy food near Letenské náměstí and check Prague 7 rules on grilling in Letenské sady.",
     "intro": "Picnicking on the grass is what Letná is for, at least as far as Praguers are concerned. On a warm evening the lawns fill with blankets, and nobody minds as long as you follow the basic rules.\n\nThis page covers where to sit, what is actually allowed, and how to do it without becoming the person everyone complains about.",
     "sections": [
       {
@@ -1203,8 +1203,8 @@ export const topicsEn: TopicContentMap = {
 
   cycling: {
     h1: 'Cycling to and around Letná Park',
-    metaTitle: 'Cycling to Letná Park: River Routes & Riding Rules',
-    metaDescription: 'How to cycle to Letná Park from the river and the city, what the climb is like, where cycling is restricted in the park, and how to combine it with the viewpoint walk.',
+    metaTitle: 'Cycling to Letná Park – River Routes & Riding Rules',
+    metaDescription: 'Plan the climb from the Vltava to Letná, check where to dismount and see how to combine cycling with a walk to the bridge lookout.',
     intro: 'Cycling to Letná is one of the nicest approaches: the riverside paths are flat and continuous, and the climb from the riverbank to the plateau is short but honest. Inside the park itself, cycling is restricted in practice — plan to walk the bike on the promenades.',
     sections: [
       {
@@ -1260,7 +1260,7 @@ export const topicsEn: TopicContentMap = {
 
   skateboarding: {
     h1: 'Skateboarding at Letná: the spot below the Metronome',
-    metaTitle: 'Skateboarding at Letná: The Metronome Skate Spot',
+    metaTitle: 'Skateboarding at Letná – The Spot Below the Metronome',
     metaDescription: 'The skate area below the Metronome on Letná: what the spot is, who uses it, how to get there, and how visitors can watch without getting in the way.',
     intro: 'The flat space under the Metronome is one of the best-known skate spots in central Europe, and it has been for decades. Prague City Tourism describes it as almost a cult venue where beginners and professionals share the same ground.\n\nFor visitors it is a spectacle; for skaters it is a working park.',
     sections: [
@@ -1321,7 +1321,7 @@ export const topicsEn: TopicContentMap = {
 
   photography: {
     h1: 'Photography at Letná Park: positions, lenses and light',
-    metaTitle: 'Letná Park Photography: Spots, Lenses & Best Light',
+    metaTitle: 'Letná Park Photography – Bridge Shots, Lenses & Light',
     metaDescription: 'Photograph the Vltava bridges by Hanavský Pavilion, frame Čechův most at the Metronome and plan for changing light along the Letná promenade.',
     intro: 'Letná is a wide panorama rather than a vertical one: you are shooting across a river at a city. That means the useful kit is a standard zoom and a short telephoto, and the useful skill is choosing the right part of the ridge for the light you have.',
     sections: [
@@ -1385,8 +1385,8 @@ export const topicsEn: TopicContentMap = {
 
   'at-night': {
     h1: 'Letná Park at night: lit routes, exits and getting home',
-    metaTitle: 'Letná Park at Night: Lit Routes, Safety & Transport',
-    metaDescription: 'Visiting Letná Park after dark: which routes are lit, what the Metronome and skyline look like at night, how to get back to the tram, and sensible precautions.',
+    metaTitle: 'Letná Park at Night – Lighting, Exits & Trams',
+    metaDescription: 'Compare the main paths with darker side trails, plan a stop by the Metronome and find your tram home after the evening views.',
     intro: 'Letná is one of the few central Prague viewpoints that is genuinely usable after dark — free, open, and full of locals. The trade-off is that lighting along the allées is moderate rather than bright, and the park gets dark quickly once you leave the main promenade.',
     sections: [
       {
@@ -1445,9 +1445,9 @@ export const topicsEn: TopicContentMap = {
   },
 
   'letensky-chateau': {
-    h1: 'Letná Château (Letenský zámeček): the villa with the beer garden',
-    metaTitle: 'Letná Château (Letenský zámeček): Villa, Beer Garden',
-    metaDescription: 'Letná Château on Letná: a Neo-Renaissance villa with a two-storey tower, the restaurant and large beer garden around it, the playground, and how to visit.',
+    h1: 'Letná Château and its riverside terrace',
+    metaTitle: 'Letná Château – The Villa and Restaurant in Prague 7',
+    metaDescription: 'Find the tower of Letenský zámeček near the carousel. Distinguish the villa restaurant from the outdoor beer garden and public paths.',
     intro: 'Letná Château is the building most visitors photograph without knowing its name: a Neo-Renaissance villa with a two-storey tower, standing at the eastern end of Letenské sady with a large beer garden and a playground around it.\n\nIt is also the social heart of the park — the place locals actually go, rather than look at.',
     sections: [
       {
@@ -1509,9 +1509,9 @@ export const topicsEn: TopicContentMap = {
   },
 
   'letna-carousel': {
-    h1: 'The Letná Carousel (Letenský kolotoč): Europe’s oldest preserved carousel',
-    metaTitle: 'Letná Carousel (Letenský kolotoč): 1892 Wooden Carousel',
-    metaDescription: 'The Letná Carousel in Letenské sady: a wooden carousel from 1892 in its original twelve-sided pavilion, operated by the National Technical Museum — 2026 season, days and ticket price.',
+    h1: 'The historic Letná Carousel in Prague',
+    metaTitle: 'Letná Carousel – Seasonal Rides, Tickets & Location',
+    metaDescription: 'Find the wooden carousel near Kostelní, see the published 2026 season and fares, and check the museum’s latest schedule before planning a ride.',
     intro: 'Few visitors notice the wooden pavilion with the twelve-sided ground plan beside the path up from Kostelní street. It is the oldest preserved carousel in Europe: a wooden machine built by master carpenter Matěj Bílek of Vinohrady in the 1890s, at Letná since 1894, still running in season.',
     sections: [
       {
@@ -1641,9 +1641,9 @@ export const topicsEn: TopicContentMap = {
   },
 
   'national-technical-museum': {
-    h1: 'National Technical Museum and Letná Park: a half-day combination',
-    metaTitle: 'National Technical Museum & Letná Park: Half-Day Guide',
-    metaDescription: 'Combining the National Technical Museum (Kostelní 42, Prague 7) with Letná Park: what to see, opening days, the carousel next door, and a workable half-day plan.',
+    h1: 'National Technical Museum in Prague',
+    metaTitle: 'National Technical Museum Prague – Exhibits & Access',
+    metaDescription: 'Find the National Technical Museum at Kostelní 42. Choose exhibitions, check opening days and locate the historic carousel across the street.',
     intro: 'The National Technical Museum sits directly in front of Letná Park on Kostelní street — the largest technical museum in the Czech Republic, with 26 permanent exhibitions across three buildings. The park and the museum are a natural half-day pair: indoor hours in the afternoon, ridge light in the evening.',
     sections: [
       {
@@ -1710,9 +1710,9 @@ export const topicsEn: TopicContentMap = {
   },
 
   'national-agricultural-museum': {
-    "h1": "National Museum of Agriculture next to Letná Park",
-    "metaTitle": "National Museum of Agriculture (Letná): Visit Guide",
-    "metaDescription": "The National Museum of Agriculture on Kostelní street, next to the National Technical Museum and Letná Park: the functionalist building, the roof terrace and how to visit.",
+    "h1": "National Museum of Agriculture in Prague",
+    "metaTitle": "National Museum of Agriculture Prague – Rooftop & Access",
+    "metaDescription": "Visit Kostelní 44 for farm machinery and food exhibits. Check rooftop access, lifts and the entrance next to the technical museum.",
     "intro": "The National Museum of Agriculture at Kostelní 44 combines farming machinery and food exhibits with a rooftop view when the terrace is open.",
     "sections": [
       {
@@ -1784,7 +1784,7 @@ export const topicsEn: TopicContentMap = {
 
   'to-stromovka': {
     "h1": "Walking from Letná Park to Stromovka",
-    "metaTitle": "Letná Park to Stromovka: Walking Route & What to See",
+    "metaTitle": "Letná to Stromovka – Walk via Ovenecká or Take a Tram",
     "metaDescription": "Walk from Kostelní via Ovenecká to upper Stromovka or start near Výstaviště for the ponds and planetarium.",
     "intro": "Choose your destination first. The museum side of Letná leads to the upper park, while Výstaviště is closer to the planetarium and the lower paths.",
     "sections": [
@@ -1849,7 +1849,7 @@ export const topicsEn: TopicContentMap = {
 
   'to-prague-castle': {
     h1: 'Walking from Letná Park to Prague Castle',
-    metaTitle: 'Letná Park to Prague Castle: Walking Route & Time',
+    metaTitle: 'Letná Park to Prague Castle via Chotkovy sady',
     metaDescription: 'Walk west from Letná through Chotkovy sady towards Prague Castle. Find the footbridge, check garden access and choose a tram alternative.',
     intro: 'Prague Castle and Letná are on the same bank of the Vltava. From the western part of Letenské sady you can stay on the high ground. There is no need to descend to the river or cross Charles Bridge.',
     sections: [
@@ -1918,8 +1918,8 @@ export const topicsEn: TopicContentMap = {
 
   'from-prague-airport': {
     h1: 'From Prague Airport to Letná Park',
-    metaTitle: 'Prague Airport to Letná Park: Transport Guide',
-    metaDescription: 'How to get from Václav Havel Airport Prague to Letná Park: trolleybus and metro connections, journey time, luggage notes, and the last stretch on foot.',
+    metaTitle: 'Prague Airport to Letná Park – Trolleybus 59 & Metro A',
+    metaDescription: 'Take trolleybus 59 to Nádraží Veleslavín and metro A to Hradčanská. Pick a tram for your park entrance and allow time for luggage.',
     intro: 'Plan the trip in three stages: trolleybus, metro and a tram to the part of Letná you want to visit. Allow extra time for luggage and the final walk.',
     sections: [
       {
@@ -1981,8 +1981,8 @@ export const topicsEn: TopicContentMap = {
 
   'from-main-station': {
     h1: 'From Prague’s main station to Letná Park',
-    metaTitle: 'Prague Main Station to Letná Park: Transport Guide',
-    metaDescription: 'How to get from Praha hlavní nádraží to Letná Park: metro and tram options, the walking route, journey times and what to do about the climb at the end.',
+    metaTitle: 'Prague Main Station to Letná Park – Metro & Tram',
+    metaDescription: 'Compare departures from Praha hlavní nádraží with the metro route via Muzeum. Pick a tram stop for your entrance and plan the final walk with luggage.',
     intro: 'From Praha hlavní nádraží, compare the next departure in PID with the metro connection via Muzeum. Use the stop closest to your chosen entrance as the destination.',
     sections: [
       {
@@ -2044,7 +2044,7 @@ export const topicsEn: TopicContentMap = {
 
   'lesser-town-walk': {
     h1: 'From Malá Strana to Letná Park: the uphill walk',
-    metaTitle: 'Malá Strana to Letná Park: Walking Route & Time',
+    metaTitle: 'Malá Strana to Letná Park – Uphill Walk & Tram Options',
     metaDescription: 'How to walk from Malá Strana (Lesser Town) up to Letná Park: the climb, distance and time, where the steps are, and the tram and metro alternatives.',
     intro: 'Malá Strana sits directly below the Letná plateau on the same bank of the river, which makes the walk short — and steep. It is the most direct walking approach to the park and the one most visitors use after a morning at the castle.',
     sections: [
@@ -2105,9 +2105,9 @@ export const topicsEn: TopicContentMap = {
   },
 
   'half-day-itinerary': {
-    h1: 'Letná in half a day: a workable itinerary',
-    metaTitle: 'Letná Park Half-Day Itinerary: Museum, Ridge & Sunset',
-    metaDescription: 'Plan a museum stop, a break at the beer garden and a walk west past the Metronome to the bridges, timed around sunset in Prague.',
+    h1: 'Half a day at Letná Park from the museums to sunset',
+    metaTitle: 'Letná Park Half-Day Itinerary – Museum to Sunset',
+    metaDescription: 'Start on Kostelní, stop for a drink by the château and walk west past the Metronome. Work backwards from sunset to plan your museum time.',
     intro: 'Plan backwards from local sunset. Allow 60–90 minutes for the promenade with photo stops, then choose a museum or the carousel according to opening hours.',
     sections: [
       {
@@ -2167,8 +2167,8 @@ export const topicsEn: TopicContentMap = {
 
   history: {
     "h1": "The history of Letná Park: from vineyards to the city’s balcony",
-    "metaTitle": "History of Letná Park: Vineyards, Stalin & the Metronome",
-    "metaDescription": "A sourced timeline of Letná Park: vineyards outside the walls, the 1891 Jubilee Exhibition, the Stalin Monument of 1955, its demolition in 1962, the Metronome of 1991 and the 1989 demonstrations.",
+    "metaTitle": "Letná Park History – From Vineyards to the Metronome",
+    "metaDescription": "Trace Letná’s transformation through the 1891 exhibition, the Stalin monument, the 1989 demonstrations and the arrival of the Metronome in 1991.",
     "intro": "A walk across Letná links a nineteenth-century public park, a former monument site and the open ground where demonstrators gathered in 1989.",
     "sections": [
       {
@@ -2249,8 +2249,8 @@ export const topicsEn: TopicContentMap = {
 
   'stalin-monument': {
     "h1": "The Stalin Monument site on Letná",
-    "metaTitle": "Stalin Monument Prague: Letná Site, 1955–1962",
-    "metaDescription": "The Stalin Monument on Letná: the 15.5-metre granite statue unveiled in 1955, its demolition in 1962, what survives on the plinth today and how the Metronome replaced it.",
+    "metaTitle": "Prague’s Stalin Monument – What Remains on Letná?",
+    "metaDescription": "The Stalin monument stood above Čech Bridge from 1955 to 1962. Find the surviving base below the Metronome and see it from the river.",
     "intro": "The biggest thing ever built on Letná was not the park. For seven years the plateau carried the world’s largest representation of Stalin — and the site is still readable today, if you know what to look for.",
     "sections": [
       {
@@ -2321,9 +2321,9 @@ export const topicsEn: TopicContentMap = {
   },
 
   'velvet-revolution': {
-    "h1": "Letná and the Velvet Revolution of 1989",
-    "metaTitle": "Letná Park & the Velvet Revolution: 1989 Demonstrations",
-    "metaDescription": "What happened on Letenská pláň during the 1989 demonstrations that led to the Velvet Revolution, and how the site relates to the events that changed Czechoslovakia.",
+    "h1": "The Velvet Revolution on Letná Plain in 1989",
+    "metaTitle": "Letná Plain in November 1989 – Velvet Revolution Rallies",
+    "metaDescription": "Find the site of the 25–26 November 1989 rallies opposite the stadium. See how the plain differs from the later Metronome site.",
     "intro": "On 25 and 26 November 1989 demonstrators filled Letenská pláň. To see the scale of those gatherings, walk out onto the open ground across from the stadium.",
     "sections": [
       {
@@ -2390,9 +2390,9 @@ export const topicsEn: TopicContentMap = {
   },
 
   events: {
-    h1: 'Events on Letenská pláň: how to check what is on',
-    metaTitle: 'Events on Letenská pláň: How to Check What Is On',
-    metaDescription: 'A long-term guide to checking events on Letenská pláň: official listings, the festival area between the Kramář Villa and Hanavský Pavilion, nearest stops and transport impact.',
+    h1: 'Finding events on Letná Plain',
+    metaTitle: 'Letná Plain Events – Listings, Closures & Tram Access',
+    metaDescription: 'Check the organiser’s event listing, match the entrance to your tram stop and plan around temporary closures on Letenská pláň.',
     intro: 'Letenská pláň is Prague’s main outdoor event ground, and line-ups change weekly. This page is deliberately a long-term query guide rather than a live calendar: it tells you where to check, where the festival area is, and what an event day does to the park.',
     sections: [
       {
@@ -2454,8 +2454,8 @@ export const topicsEn: TopicContentMap = {
 
   'letni-letna': {
     h1: 'Letní Letná: the summer circus and theatre festival on Letná',
-    metaTitle: 'Letní Letná Festival Guide: Dates, Venue & Tickets',
-    metaDescription: 'A guide to Letní Letná, the international festival of contemporary circus and theatre held each August in Letenské sady: venue, programme, tickets and how to get there.',
+    metaTitle: 'Letní Letná Festival – Programme, Tickets & Venue',
+    metaDescription: 'Find the festival area by Hanavský Pavilion, check the Letní Letná programme and tickets, and plan your tram ride after the show.',
     intro: 'Letní Letná ("Summer Letná") is an international festival of contemporary circus and theatre held every August in Letenské sady, between the Kramář Villa and the Hanavský Pavilion. It has been setting the tone for new circus in the Czech Republic for more than two decades.',
     sections: [
       {
@@ -2516,8 +2516,8 @@ export const topicsEn: TopicContentMap = {
 
   seasons: {
     h1: 'Best time to visit Letná Park: a season-by-season guide',
-    metaTitle: 'Best Time to Visit Letná Park: Seasons Compared',
-    metaDescription: 'When to visit Letná Park: spring and autumn for clear views, summer for long evenings and the beer garden, winter for empty terraces — with weather, light and facility differences.',
+    metaTitle: 'Best Time to Visit Letná Park – Season by Season',
+    metaDescription: 'Compare spring and autumn walks, long summer evenings and winter visits to Letná Park. Check daylight, weather and seasonal facilities.',
     intro: 'Letná works in every season, but it works differently. The park never closes, so the question is not whether you can visit but what you will get: light, crowds, and which facilities are actually open.',
     sections: [
       {
@@ -2584,7 +2584,7 @@ export const topicsEn: TopicContentMap = {
 
   'prague-parks-comparison': {
     h1: 'Letná, Stromovka or Petřín? Choosing a Prague park',
-    metaTitle: 'Letná vs Stromovka vs Petřín: Prague Parks Compared',
+    metaTitle: 'Letná vs Stromovka vs Petřín – Which Prague Park?',
     metaDescription: 'Compare Prague’s three central parks — Letná, Stromovka and Petřín — on transport, gradients, views, crowds and suitability for families and photographers.',
     intro: 'Prague has three central green spaces that visitors ask about constantly, and they are not interchangeable. Letná is a ridge with a panorama, Stromovka is a valley park for walking, Petřín is a hill with a tower. Here is how they differ on the dimensions that actually decide a visit.',
     sections: [
@@ -2651,8 +2651,8 @@ export const topicsEn: TopicContentMap = {
 
   'where-to-stay': {
     h1: 'Where to stay near Letná Park: areas compared',
-    metaTitle: 'Where to Stay Near Letná Park: Best Areas',
-    metaDescription: 'Which area to stay in near Letná Park: Letná/Holešovice, Malá Strana, the Old Town and the Metro A corridor — with real trade-offs on distance, hills and noise.',
+    metaTitle: 'Where to Stay Near Letná Park – Prague Areas Compared',
+    metaDescription: 'Compare Letná, Holešovice, Lesser Town and the Old Town for tram access, hills and evening noise. See when a base near metro A makes sense.',
     intro: 'This guide does not recommend individual hotels — we are an independent site and cannot verify current operators. Instead, here are the four areas that work for a Letná-focused visit, with the trade-offs that matter.',
     sections: [
       {

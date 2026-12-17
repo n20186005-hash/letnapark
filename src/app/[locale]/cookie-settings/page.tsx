@@ -1,4 +1,4 @@
-import { setRequestLocale } from 'next-intl/server';
+import { getTranslations, setRequestLocale } from 'next-intl/server';
 import type { Metadata } from 'next';
 import CookieSettingsClient from './CookieSettingsClient';
 import { LOCALES, HREFLANG, localizedPath } from '@/data/site';
@@ -19,7 +19,14 @@ export async function generateMetadata({
   }
   languages['x-default'] = localizedPath('en', PAGE_SUFFIX);
 
+  const t = await getTranslations({ locale, namespace: 'cookieSettings' });
+  const title = t('title');
+  const description = t('metaDescription');
   return {
+    title,
+    description,
+    openGraph: { title, description, url: selfUrl },
+    twitter: { title, description },
     alternates: {
       canonical: selfUrl,
       languages,

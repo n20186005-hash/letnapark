@@ -1,7 +1,7 @@
 {
   "meta": {
-    "title": "布拉格莱特纳公园 Letná Park｜电车站、观景步道与入口地图",
-    "description": "去布拉格莱特纳公园看伏尔塔瓦河上的桥群，从哪站下车？从 Letenské náměstí 走到啤酒花园，沿河岸高地经节拍器去哈纳夫斯基亭，或从 Korunovační 选择坡度较缓的入口。",
+    "title": "布拉格莱特纳公园 Letná Park｜免费入园与游览指南",
+    "description": "布拉格莱特纳公园免费开放，可俯瞰伏尔塔瓦河上的桥群。时间有限可先去节拍器，有半天则可沿山脊散步，在啤酒花园歇脚。",
     "siteName": "莱特纳公园布拉格旅游指南",
     "ogImageAlt": "从莱特纳公园俯瞰伏尔塔瓦河与布拉格各座桥"
   },
@@ -20,7 +20,7 @@
     "backToHome": "返回首页"
   },
   "hero": {
-    "title": "Letná Park 布拉格莱特纳公园（萊特納公園）",
+    "title": "布拉格莱特纳公园（Letná Park）",
     "subtitle": "位于布拉格七区高地、俯瞰伏尔塔瓦河的免费观景台",
     "rating": "4.7",
     "reviewCount": "Google 地图 29,739 条评价，2026 年 10 月核对",
@@ -356,6 +356,7 @@
     "ratingNote": "Google 地图评分快照：4.7 / 5（29,739 条评价），2026 年 10 月记录。最新数字请一律以 Google 地图为准。"
   },
   "privacy": {
+    "metaDescription": "了解莱特纳公园指南如何处理访客信息、使用 Cookie 和跟踪技术。",
     "title": "隐私政策",
     "lastUpdated": "最后更新：2026 年 10 月",
     "sections": [
@@ -378,6 +379,7 @@
     ]
   },
   "terms": {
+    "metaDescription": "查看莱特纳公园指南的网站使用条款、内容使用规则与责任限制。",
     "title": "服务条款",
     "lastUpdated": "最后更新：2026 年 10 月",
     "sections": [
@@ -400,6 +402,7 @@
     ]
   },
   "cookieSettings": {
+    "metaDescription": "查看莱特纳公园指南的必要 Cookie，管理分析与营销偏好。",
     "title": "Cookie 设置",
     "description": "管理您的 Cookie 偏好设置。",
     "essential": {

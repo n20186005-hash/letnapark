@@ -1,7 +1,7 @@
 {
   "meta": {
-    "title": "Letenské sady v Praze – tramvaje, vyhlídky a mapa cest",
-    "description": "Kudy do Letenských sadů v Praze? Z Letenského náměstí k zahradní restauraci, za výhledem na mosty k Hanavskému pavilonu nebo po rovině od Korunovační.",
+    "title": "Letenské sady v Praze – výhledy na Vltavu a tipy na výlet",
+    "description": "Z Letenských sadů v Praze uvidíte vltavské mosty zdarma. Vyberte si krátkou procházku k Metronomu nebo odpoledne u Letenského zámečku.",
     "siteName": "Průvodce Letnou",
     "ogImageAlt": "Pohled z Letenských sadů na Vltavu a pražské mosty"
   },
@@ -20,7 +20,7 @@
     "backToHome": "Zpět na hlavní stránku"
   },
   "hero": {
-    "title": "Letenské sady a Letenská pláň v Praze",
+    "title": "Letenské sady v Praze",
     "subtitle": "Bezplatná vyhlídka vysoko nad Vltavou v Praze 7",
     "rating": "4,7",
     "reviewCount": "29 739 hodnocení na Google Maps, ověřeno v říjnu 2026",
@@ -356,6 +356,7 @@
     "ratingNote": "Snímek hodnocení Google Maps: 4,7 / 5 (29 739 recenzí), říjen 2026. Aktuální údaje vždy ověřte na Google Maps."
   },
   "privacy": {
+    "metaDescription": "Jak průvodce po Letné nakládá s údaji návštěvníků a jak používá soubory cookie a sledovací technologie.",
     "title": "Zásady ochrany osobních údajů",
     "lastUpdated": "Poslední aktualizace: říjen 2026",
     "sections": [
@@ -378,6 +379,7 @@
     ]
   },
   "terms": {
+    "metaDescription": "Podmínky používání průvodce po Letné, pravidla pro práci s obsahem webu a omezení odpovědnosti.",
     "title": "Podmínky služby",
     "lastUpdated": "Poslední aktualizace: říjen 2026",
     "sections": [
@@ -400,6 +402,7 @@
     ]
   },
   "cookieSettings": {
+    "metaDescription": "Zkontrolujte nezbytné soubory cookie a nastavte analytické a marketingové předvolby průvodce po Letné.",
     "title": "Nastavení souborů cookie",
     "description": "Spravujte své preference souborů cookie.",
     "essential": {
