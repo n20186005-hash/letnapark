@@ -28,6 +28,7 @@ export const ATTRACTION = {
   longitude: 14.4152831,
   plusCode: '3CW8+94 Prague 7, Czechia',
   mapsShareUrl: 'https://maps.app.goo.gl/ZbALGJAhPn7YohZaA',
+  shareImage: '/responsive/letna-prague.jpg',
   heroImage: '/gallery/images%20(1).jpg',
   openingHours: 'Open 24 hours, year-round',
   isAccessibleForFree: true,

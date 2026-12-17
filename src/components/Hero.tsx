@@ -6,12 +6,19 @@ import { ATTRACTION, RATING_SNAPSHOT } from '@/data/site';
 export default function Hero() {
   const t = useTranslations('hero');
 
+  const meta = useTranslations('meta');
+
   return (
     <section className="relative min-h-screen flex items-end pb-16 sm:pb-24 overflow-hidden">
       <div className="absolute inset-0">
         <img
           src={ATTRACTION.heroImage}
-          alt={`${ATTRACTION.name} (${ATTRACTION.nameLocal}) - Main viewpoint in Prague, Czechia`}
+          alt={meta('ogImageAlt')}
+          width={6000}
+          height={4000}
+          srcSet="/responsive/letna-1-960.webp 960w, /responsive/letna-1-1440.webp 1440w, /responsive/letna-1-1920.webp 1920w, /responsive/letna-1-2560.webp 2560w"
+          sizes="(max-aspect-ratio: 3/4) 80vh, 100vw"
+          fetchPriority="high"
           className="w-full h-full object-cover"
           loading="eager"
         />

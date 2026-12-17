@@ -1,0 +1,507 @@
+{
+  "/nearby/beer-garden.webp": {
+    "width": 1200,
+    "height": 675,
+    "en": "Outdoor tables beneath the trees overlooking Prague",
+    "cs": "Venkovní stoly pod stromy s výhledem na Prahu",
+    "zh": "树下可俯瞰布拉格的露天餐桌"
+  },
+  "/nearby/bio-oko.webp": {
+    "width": 1200,
+    "height": 800,
+    "en": "Illuminated Bio Oko sign above the cinema entrance",
+    "cs": "Světelný nápis Bio Oko nad vchodem do kina",
+    "zh": "Bio Oko 影院入口上方的灯牌"
+  },
+  "/nearby/bio-oko-detail.webp": {
+    "width": 900,
+    "height": 523,
+    "en": "Auditorium seats and balcony at Bio Oko",
+    "cs": "Sedadla a balkon v sále kina Bio Oko",
+    "zh": "Bio Oko 影院的座席与楼座"
+  },
+  "/nearby/cech-bridge.webp": {
+    "width": 1133,
+    "height": 850,
+    "en": "Steel arches and stone pier of Čech Bridge",
+    "cs": "Ocelové oblouky a kamenný pilíř Čechova mostu",
+    "zh": "捷克桥的钢拱与石砌桥墩"
+  },
+  "/nearby/cech-bridge-detail.webp": {
+    "width": 778,
+    "height": 700,
+    "en": "Sculpture on a Čech Bridge pier beside a passing boat",
+    "cs": "Socha na pilíři Čechova mostu a projíždějící loď",
+    "zh": "游船驶过捷克桥桥墩旁的雕像"
+  },
+  "/nearby/charles-bridge.webp": {
+    "width": 1189,
+    "height": 850,
+    "en": "Charles Bridge and the towers of the Old Town",
+    "cs": "Karlův most a věže Starého Města",
+    "zh": "查理大桥和老城塔楼"
+  },
+  "/nearby/charles-bridge-detail.webp": {
+    "width": 900,
+    "height": 600,
+    "en": "Stone arches of Charles Bridge seen from the river",
+    "cs": "Kamenné oblouky Karlova mostu z hladiny Vltavy",
+    "zh": "从河面看查理大桥的石拱"
+  },
+  "/nearby/cross-club.webp": {
+    "width": 800,
+    "height": 532,
+    "en": "Coloured lights among the gears inside Cross Club",
+    "cs": "Barevně nasvícená ozubená kola v klubu Cross",
+    "zh": "Cross Club 室内彩灯映照的齿轮"
+  },
+  "/nearby/cross-club-detail.webp": {
+    "width": 900,
+    "height": 593,
+    "en": "Metal machinery around the Cross Club sign",
+    "cs": "Kovové mechanismy kolem nápisu Cross Club",
+    "zh": "Cross Club 招牌周围的金属机械装置"
+  },
+  "/nearby/dox.webp": {
+    "width": 1200,
+    "height": 766,
+    "en": "Wooden airship above the roof of DOX",
+    "cs": "Dřevěná vzducholoď nad střechou centra DOX",
+    "zh": "DOX 艺术中心屋顶上的木制飞艇"
+  },
+  "/nearby/dox-detail.webp": {
+    "width": 799,
+    "height": 635,
+    "en": "DOX courtyard and airship seen from above",
+    "cs": "Pohled shora na nádvoří centra DOX a vzducholoď",
+    "zh": "俯瞰 DOX 庭院与飞艇"
+  },
+  "/nearby/expo-58.webp": {
+    "width": 1200,
+    "height": 711,
+    "en": "Curved glass façade of the Expo 58 pavilion",
+    "cs": "Prosklené průčelí pavilonu Expo 58 se zaobleným nárožím",
+    "zh": "Expo 58 展馆的弧形玻璃外墙"
+  },
+  "/nearby/hanavsky-pavilion.webp": {
+    "width": 1024,
+    "height": 681,
+    "en": "Steps to the ornate Hanavský Pavilion among the trees",
+    "cs": "Schody ke zdobenému Hanavskému pavilonu mezi stromy",
+    "zh": "林间通往哈纳夫斯基亭的台阶"
+  },
+  "/nearby/holesovice-market.webp": {
+    "width": 1200,
+    "height": 799,
+    "en": "Red roofs of Holešovice Market beside the river",
+    "cs": "Červené střechy Holešovické tržnice u řeky",
+    "zh": "河边霍莱绍维采市场的红屋顶"
+  },
+  "/nearby/holesovice-market-detail.webp": {
+    "width": 900,
+    "height": 600,
+    "en": "Produce stalls at Hall 22 of Holešovice Market",
+    "cs": "Stánky s ovocem a zeleninou u haly 22 v Holešovické tržnici",
+    "zh": "霍莱绍维采市场 22 号厅的果蔬摊位"
+  },
+  "/nearby/holka-footbridge.webp": {
+    "width": 1200,
+    "height": 798,
+    "en": "White span of the HolKa footbridge reflected in the Vltava",
+    "cs": "Bílá lávka HolKa se zrcadlí ve Vltavě",
+    "zh": "白色 HolKa 人行桥倒映在伏尔塔瓦河中"
+  },
+  "/nearby/holka-footbridge-detail.webp": {
+    "width": 900,
+    "height": 503,
+    "en": "Branch of the HolKa footbridge leading down to the island",
+    "cs": "Odbočka z lávky HolKa na ostrov",
+    "zh": "HolKa 人行桥通往河心岛的岔道"
+  },
+  "/nearby/industrial-palace.webp": {
+    "width": 800,
+    "height": 450,
+    "en": "Glass front of the Industrial Palace lit at dusk",
+    "cs": "Osvětlené prosklené průčelí Průmyslového paláce za soumraku",
+    "zh": "暮色中亮灯的工业宫玻璃正面"
+  },
+  "/nearby/industrial-palace-detail.webp": {
+    "width": 857,
+    "height": 617,
+    "en": "Industrial Palace clock tower seen from the fountain",
+    "cs": "Hodinová věž Průmyslového paláce od fontány",
+    "zh": "从喷泉望向工业宫钟楼"
+  },
+  "/nearby/la-fabrika.webp": {
+    "width": 1200,
+    "height": 798,
+    "en": "Blue tiered seats under the steel beams at La Fabrika",
+    "cs": "Modré stupňovité hlediště pod ocelovými nosníky v La Fabrice",
+    "zh": "La Fabrika 钢梁下的蓝色阶梯座席"
+  },
+  "/nearby/la-fabrika-detail.webp": {
+    "width": 800,
+    "height": 533,
+    "en": "Blue stage lighting and a city backdrop at La Fabrika",
+    "cs": "Modře nasvícená scéna s městskou kulisou v La Fabrice",
+    "zh": "La Fabrika 蓝色舞台灯光与城市布景"
+  },
+  "/nearby/lapidarium.webp": {
+    "width": 1200,
+    "height": 816,
+    "en": "Stone portal at the entrance to the Lapidarium",
+    "cs": "Kamenný portál u vstupu do Lapidária",
+    "zh": "石雕馆入口的石门"
+  },
+  "/nearby/lapidarium-detail.webp": {
+    "width": 880,
+    "height": 542,
+    "en": "Stone sculptures in the Lapidarium hall",
+    "cs": "Kamenné sochy v sále Lapidária",
+    "zh": "石雕馆展厅内的雕塑"
+  },
+  "/nearby/letenska-plan.webp": {
+    "width": 1134,
+    "height": 850,
+    "en": "Letná Plain beyond the trees and the Metronome",
+    "cs": "Letenská pláň za stromy a metronomem",
+    "zh": "节拍器和树林后方的莱特纳平原"
+  },
+  "/nearby/letensky-chateau.webp": {
+    "width": 1200,
+    "height": 800,
+    "en": "Tower and shaded terrace of Letná Chateau",
+    "cs": "Věž a zastíněná terasa Letenského zámečku",
+    "zh": "莱特纳小城堡的塔楼和树荫下的露台"
+  },
+  "/nearby/letna-carousel.webp": {
+    "width": 1200,
+    "height": 800,
+    "en": "Green shutters on the wooden Letná Carousel pavilion",
+    "cs": "Zelené okenice dřevěného pavilonu Letenského kolotoče",
+    "zh": "莱特纳旋转木马木亭的绿色百叶窗"
+  },
+  "/nearby/letna-water-tower.webp": {
+    "width": 1200,
+    "height": 843,
+    "en": "Clock on Letná Water Tower above the branches",
+    "cs": "Hodiny Letenské vodárenské věže nad větvemi",
+    "zh": "树梢上方的莱特纳水塔钟面"
+  },
+  "/nearby/letna-water-tower-detail.webp": {
+    "width": 560,
+    "height": 460,
+    "en": "Letná Water Tower among red rooftops seen from above",
+    "cs": "Letecký pohled na Letenskou vodárenskou věž mezi červenými střechami",
+    "zh": "俯瞰红屋顶之间的莱特纳水塔"
+  },
+  "/nearby/lobkowicz-palace.webp": {
+    "width": 900,
+    "height": 603,
+    "en": "Archway in the courtyard of Lobkowicz Palace",
+    "cs": "Oblouk na nádvoří Lobkowiczkého paláce",
+    "zh": "洛布科维茨宫庭院里的拱门"
+  },
+  "/nearby/lobkowicz-palace-detail.webp": {
+    "width": 900,
+    "height": 600,
+    "en": "Piano and string instrument displayed at Lobkowicz Palace",
+    "cs": "Klavír a strunný nástroj v Lobkowiczkém paláci",
+    "zh": "洛布科维茨宫展出的钢琴与弦乐器"
+  },
+  "/nearby/metronome.webp": {
+    "width": 1000,
+    "height": 750,
+    "en": "Red arm of the Prague Metronome above visitors on the terrace",
+    "cs": "Červené rameno pražského metronomu nad lidmi na terase",
+    "zh": "观景台游客头顶的布拉格节拍器红色摆臂"
+  },
+  "/nearby/museum-kampa.webp": {
+    "width": 1007,
+    "height": 850,
+    "en": "Museum Kampa buildings reflected in the river",
+    "cs": "Budovy Musea Kampa se zrcadlí v řece",
+    "zh": "坎帕博物馆建筑在河中的倒影"
+  },
+  "/nearby/museum-kampa-detail.webp": {
+    "width": 900,
+    "height": 675,
+    "en": "Red animal sculpture in the Museum Kampa courtyard",
+    "cs": "Červená zvířecí plastika na nádvoří Musea Kampa",
+    "zh": "坎帕博物馆庭院里的红色动物雕塑"
+  },
+  "/nearby/museum-of-decorative-arts.webp": {
+    "width": 1200,
+    "height": 675,
+    "en": "Corner façade of Prague’s Museum of Decorative Arts",
+    "cs": "Nárožní průčelí Uměleckoprůmyslového musea v Praze",
+    "zh": "布拉格装饰艺术博物馆转角外墙"
+  },
+  "/nearby/museum-of-decorative-arts-detail.webp": {
+    "width": 900,
+    "height": 675,
+    "en": "Staircase, columns and stained glass in the Museum of Decorative Arts",
+    "cs": "Schodiště, sloupy a vitráže v Uměleckoprůmyslovém museu",
+    "zh": "装饰艺术博物馆内的楼梯、立柱和彩色玻璃"
+  },
+  "/nearby/national-agricultural-museum.webp": {
+    "width": 1200,
+    "height": 799,
+    "en": "Grass roof of the National Museum of Agriculture seen from above",
+    "cs": "Pohled shora na travnatou střechu Národního zemědělského muzea",
+    "zh": "俯瞰国家农业博物馆的草坪屋顶"
+  },
+  "/nearby/national-technical-museum.webp": {
+    "width": 1200,
+    "height": 800,
+    "en": "Metal sculpture outside the National Technical Museum",
+    "cs": "Kovová plastika před Národním technickým muzeem",
+    "zh": "国家技术博物馆门前的金属雕塑"
+  },
+  "/nearby/old-jewish-cemetery.webp": {
+    "width": 704,
+    "height": 469,
+    "en": "Closely spaced headstones under trees in the Old Jewish Cemetery",
+    "cs": "Husté řady náhrobků pod stromy na Starém židovském hřbitově",
+    "zh": "老犹太公墓树下密集的墓碑"
+  },
+  "/nearby/old-jewish-cemetery-detail.webp": {
+    "width": 900,
+    "height": 675,
+    "en": "Weathered inscriptions on leaning headstones in the Old Jewish Cemetery",
+    "cs": "Zvětralé nápisy na nakloněných náhrobcích Starého židovského hřbitova",
+    "zh": "老犹太公墓倾斜石碑上的斑驳铭文"
+  },
+  "/nearby/old-new-synagogue.webp": {
+    "width": 1200,
+    "height": 780,
+    "en": "Stepped gable and steep roof of the Old New Synagogue",
+    "cs": "Stupňovitý štít a strmá střecha Staronové synagogy",
+    "zh": "老新犹太会堂的阶梯形山墙与陡屋顶"
+  },
+  "/nearby/old-new-synagogue-detail.webp": {
+    "width": 800,
+    "height": 538,
+    "en": "Side windows of the Old New Synagogue along a cobbled street",
+    "cs": "Boční okna Staronové synagogy u dlážděné ulice",
+    "zh": "石板街旁老新犹太会堂的侧窗"
+  },
+  "/nearby/old-town-square.webp": {
+    "width": 1200,
+    "height": 750,
+    "en": "Old Town Square and the twin towers of Týn Church from above",
+    "cs": "Staroměstské náměstí a věže Týnského chrámu z výšky",
+    "zh": "俯瞰老城广场和泰恩教堂双塔"
+  },
+  "/nearby/old-town-square-detail.webp": {
+    "width": 900,
+    "height": 610,
+    "en": "Evening lights on the façades of Old Town Square",
+    "cs": "Večerní osvětlení domů na Staroměstském náměstí",
+    "zh": "老城广场上灯光映照的建筑立面"
+  },
+  "/nearby/pinkas-synagogue.webp": {
+    "width": 1024,
+    "height": 622,
+    "en": "Arched windows and red roof of Pinkas Synagogue",
+    "cs": "Oblouková okna a červená střecha Pinkasovy synagogy",
+    "zh": "平卡斯犹太会堂的拱窗与红屋顶"
+  },
+  "/nearby/pinkas-synagogue-detail.webp": {
+    "width": 900,
+    "height": 600,
+    "en": "Names inscribed on the memorial walls inside Pinkas Synagogue",
+    "cs": "Jména na stěnách památníku v Pinkasově synagoze",
+    "zh": "平卡斯犹太会堂纪念墙上的姓名"
+  },
+  "/nearby/prague-botanical-garden.webp": {
+    "width": 1024,
+    "height": 768,
+    "en": "Path beside the long glasshouse at Prague Botanical Garden",
+    "cs": "Cesta podél skleníku v pražské botanické zahradě",
+    "zh": "布拉格植物园玻璃温室旁的小径"
+  },
+  "/nearby/prague-botanical-garden-detail.webp": {
+    "width": 900,
+    "height": 600,
+    "en": "Benches and flowering trees along a botanical garden path",
+    "cs": "Lavičky a kvetoucí stromy podél cesty v botanické zahradě",
+    "zh": "植物园步道旁的长椅和开花的树木"
+  },
+  "/nearby/prague-castle.webp": {
+    "width": 1133,
+    "height": 850,
+    "en": "St Vitus Cathedral rising above Prague Castle’s red roofs",
+    "cs": "Katedrála svatého Víta nad červenými střechami Pražského hradu",
+    "zh": "布拉格城堡红屋顶上方的圣维特大教堂"
+  },
+  "/nearby/prague-castle-detail.webp": {
+    "width": 900,
+    "height": 563,
+    "en": "St Vitus Cathedral seen from the castle courtyard",
+    "cs": "Katedrála svatého Víta z hradního nádvoří",
+    "zh": "从城堡庭院仰望圣维特大教堂"
+  },
+  "/nearby/prague-planetarium.webp": {
+    "width": 1200,
+    "height": 794,
+    "en": "Dome and columned entrance of Prague Planetarium",
+    "cs": "Kopule a sloupový vstup pražského planetária",
+    "zh": "布拉格天文馆的穹顶与门廊"
+  },
+  "/nearby/prague-planetarium-detail.webp": {
+    "width": 525,
+    "height": 700,
+    "en": "Earth projected above the seats in Prague Planetarium",
+    "cs": "Projekce Země nad sedadly pražského planetária",
+    "zh": "布拉格天文馆座席上方的地球投影"
+  },
+  "/nearby/prague-zoo.webp": {
+    "width": 1200,
+    "height": 801,
+    "en": "Visitors at the entrance to Prague Zoo",
+    "cs": "Návštěvníci u vstupu do Zoo Praha",
+    "zh": "布拉格动物园入口处的游客"
+  },
+  "/nearby/prague-zoo-detail.webp": {
+    "width": 900,
+    "height": 506,
+    "en": "Giraffes reaching for leaves at Prague Zoo",
+    "cs": "Žirafy se natahují pro listy v Zoo Praha",
+    "zh": "布拉格动物园里伸颈吃树叶的长颈鹿"
+  },
+  "/nearby/rudolfinum.webp": {
+    "width": 1200,
+    "height": 799,
+    "en": "Rudolfinum façade and broad entrance steps",
+    "cs": "Průčelí Rudolfina se širokým vstupním schodištěm",
+    "zh": "鲁道夫音乐厅正面与宽阔的入口台阶"
+  },
+  "/nearby/rudolfinum-detail.webp": {
+    "width": 900,
+    "height": 617,
+    "en": "Corner view of the Rudolfinum and its rooftop statues",
+    "cs": "Nároží Rudolfina se sochami na střeše",
+    "zh": "从街角看鲁道夫音乐厅屋顶的雕像"
+  },
+  "/nearby/sea-world.webp": {
+    "width": 768,
+    "height": 511,
+    "en": "Suspended sea creatures above the Sea World aquarium displays",
+    "cs": "Zavěšení mořští živočichové nad akvárii v Mořském světě",
+    "zh": "海洋世界水族箱上方悬挂的海洋生物模型"
+  },
+  "/nearby/sea-world-detail.webp": {
+    "width": 900,
+    "height": 528,
+    "en": "Curved open tank in a blue-lit Sea World gallery",
+    "cs": "Zaoblená otevřená nádrž v modře osvětleném sále Mořského světa",
+    "zh": "海洋世界蓝光展厅里的弧形开放水池"
+  },
+  "/nearby/spanish-synagogue.webp": {
+    "width": 1200,
+    "height": 800,
+    "en": "Patterned arches and rose window inside the Spanish Synagogue",
+    "cs": "Zdobené oblouky a rozetové okno ve Španělské synagoze",
+    "zh": "西班牙犹太会堂内的彩饰拱顶和玫瑰窗",
+    "alternate": "/nearby/spanish-synagogue-detail.webp"
+  },
+  "/nearby/st-agnes-convent.webp": {
+    "width": 1200,
+    "height": 800,
+    "en": "Stone walls and red roofs of St Agnes Convent",
+    "cs": "Kamenné zdi a červené střechy Anežského kláštera",
+    "zh": "圣阿格尼丝修道院的石墙与红屋顶"
+  },
+  "/nearby/st-agnes-convent-detail.webp": {
+    "width": 900,
+    "height": 600,
+    "en": "Vaulted corridor beside the cloister windows at St Agnes Convent",
+    "cs": "Klenutá chodba s okny v Anežském klášteře",
+    "zh": "圣阿格尼丝修道院临窗的拱顶回廊"
+  },
+  "/nearby/st-anthony-church.webp": {
+    "width": 1200,
+    "height": 800,
+    "en": "Red tram in front of St Anthony’s Church",
+    "cs": "Červená tramvaj před kostelem svatého Antonína",
+    "zh": "圣安东尼教堂前的红色电车"
+  },
+  "/nearby/st-anthony-church-detail.webp": {
+    "width": 900,
+    "height": 600,
+    "en": "Twin spires of St Anthony’s Church above the tram wires",
+    "cs": "Dvě věže kostela svatého Antonína nad trolejemi",
+    "zh": "电车架空线上方的圣安东尼教堂双尖塔"
+  },
+  "/nearby/stromovka.webp": {
+    "width": 900,
+    "height": 600,
+    "en": "Winding paths between Stromovka’s ponds in autumn",
+    "cs": "Klikaté cesty mezi rybníky ve Stromovce na podzim",
+    "zh": "秋日斯特罗莫夫卡公园池塘间的蜿蜒小径"
+  },
+  "/nearby/stromovka-detail.webp": {
+    "width": 900,
+    "height": 600,
+    "en": "Wooded slope reflected in a Stromovka pond",
+    "cs": "Zalesněný svah se zrcadlí v rybníku ve Stromovce",
+    "zh": "斯特罗莫夫卡公园池塘里的山林倒影"
+  },
+  "/nearby/trade-fair-palace.webp": {
+    "width": 850,
+    "height": 850,
+    "en": "Stacked white galleries around the Trade Fair Palace atrium",
+    "cs": "Bílé ochozy kolem atria Veletržního paláce",
+    "zh": "展览宫中庭四周层叠的白色回廊"
+  },
+  "/nearby/trade-fair-palace-detail.webp": {
+    "width": 900,
+    "height": 600,
+    "en": "Sculpture and paintings in a Trade Fair Palace gallery",
+    "cs": "Socha a obrazy ve výstavním sále Veletržního paláce",
+    "zh": "展览宫展厅里的雕塑与绘画"
+  },
+  "/nearby/troja-chateau.webp": {
+    "width": 1000,
+    "height": 667,
+    "en": "Clipped hedges in front of Troja Chateau’s red and white façade",
+    "cs": "Stříhané živé ploty před červenobílým průčelím Trojského zámku",
+    "zh": "特洛亚宫红白外墙前修剪整齐的绿篱"
+  },
+  "/nearby/troja-chateau-detail.webp": {
+    "width": 900,
+    "height": 600,
+    "en": "Geometric gardens of Troja Chateau seen from above",
+    "cs": "Pohled shora na geometrické záhony Trojského zámku",
+    "zh": "俯瞰特洛亚宫花园的几何形花坛"
+  },
+  "/nearby/vnitroblock.webp": {
+    "width": 1133,
+    "height": 850,
+    "en": "Colourful murals around the entrance to VNITROBLOCK",
+    "cs": "Barevné malby kolem vstupu do VNITROBLOCKU",
+    "zh": "VNITROBLOCK 入口两旁的彩色壁画"
+  },
+  "/nearby/vnitroblock-detail.webp": {
+    "width": 800,
+    "height": 533,
+    "en": "Café tables beneath exposed beams inside VNITROBLOCK",
+    "cs": "Stolky kavárny pod odkrytými trámy ve VNITROBLOCKU",
+    "zh": "VNITROBLOCK 裸露横梁下的咖啡桌"
+  },
+  "/nearby/wallenstein-garden.webp": {
+    "width": 960,
+    "height": 540,
+    "en": "Fountain and pond in Wallenstein Garden",
+    "cs": "Fontána a jezírko ve Valdštejnské zahradě",
+    "zh": "华伦斯坦花园里的喷泉与水池"
+  },
+  "/nearby/wallenstein-garden-detail.webp": {
+    "width": 900,
+    "height": 599,
+    "en": "Statues lining the path to the three arches of the Wallenstein Garden loggia",
+    "cs": "Sochy podél cesty ke třem obloukům sala terreny ve Valdštejnské zahradě",
+    "zh": "华伦斯坦花园通往三拱凉廊的小径和两侧雕像"
+  }
+}

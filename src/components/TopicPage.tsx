@@ -1,3 +1,4 @@
+import { photoProps, samePhoto } from '@/lib/photos';
 import type { Crumb } from '@/lib/schema';
 import { routeNotes, nearbyAreas } from '@/content/routes';
 import { planningLabels } from '@/content/nearby-planning';
@@ -132,7 +133,7 @@ export default function TopicPage({
 
         {visit?.image && (
           // eslint-disable-next-line @next/next/no-img-element
-          <img src={visit.image} alt={content.h1} className="mb-8 w-full aspect-video object-cover rounded-lg" loading={guide ? 'eager' : 'lazy'} referrerPolicy="no-referrer" />
+          <img {...photoProps(visit.image, locale as AppLocale)} className="mb-8 w-full aspect-video object-cover rounded-lg" loading="eager" fetchPriority="high" referrerPolicy="no-referrer" />
         )}
 
         {guide && (
@@ -182,10 +183,10 @@ export default function TopicPage({
 
         {!guide && routeNote}
 
-        {visit?.detailImage && (
+        {visit?.detailImage && !samePhoto(visit.image, visit.detailImage.image) && (
           <figure className="mt-8">
             {/* eslint-disable-next-line @next/next/no-img-element */}
-            <img src={visit.detailImage.image} alt={content.h1} className="max-h-[34rem] w-full rounded-lg object-contain" loading="lazy" decoding="async" />
+            <img {...photoProps(visit.detailImage.image, locale as AppLocale)} className="max-h-[34rem] w-full rounded-lg object-contain" loading="lazy" decoding="async" />
           </figure>
         )}
 

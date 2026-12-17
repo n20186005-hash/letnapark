@@ -1,7 +1,8 @@
+import { photoProps } from '@/lib/photos';
 import { setRequestLocale, getTranslations } from 'next-intl/server';
 import { notFound } from 'next/navigation';
 import type { Metadata } from 'next';
-import { HREFLANG, LOCALES, SITE_URL, localizedPath, type AppLocale } from '@/data/site';
+import { ATTRACTION, HREFLANG, LOCALES, SITE_URL, localizedPath, type AppLocale } from '@/data/site';
 import { TOPICS, getTopic } from '@/data/topics';
 import { getTopicContent } from '@/content/topics';
 import { buildPlace, type Crumb } from '@/lib/schema';
@@ -34,8 +35,9 @@ export async function generateMetadata({
   }
   languages['x-default'] = `${SITE_URL}/en/${topic}`;
 
+  const meta = await getTranslations({ locale, namespace: 'meta' });
   const photo = content.visit?.image;
-  const image = (photo?.startsWith('/') ? SITE_URL + photo : photo) ?? `${SITE_URL}/gallery/images%20(1).jpg`;
+  const image = (photo?.startsWith('/') ? SITE_URL + photo : photo) ?? `${SITE_URL}${ATTRACTION.shareImage}`;
 
   return {
     title: content.metaTitle,
@@ -51,7 +53,7 @@ export async function generateMetadata({
       siteName: 'Letná Park Guide',
       locale: locale === 'cs' ? 'cs_CZ' : locale === 'zh' ? 'zh_CN' : 'en_US',
       type: 'article',
-      images: [{ url: image, alt: content.h1 }],
+      images: [{ url: image, alt: photo ? photoProps(photo, locale as AppLocale).alt : meta('ogImageAlt') }],
     },
     twitter: {
       card: 'summary_large_image',

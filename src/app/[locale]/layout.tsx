@@ -37,7 +37,7 @@ export async function generateMetadata({ params }: LocaleParam): Promise<Metadat
   const t = await getTranslations({ locale, namespace: 'meta' });
 
   const selfUrl = localizedPath(locale);
-  const image = `${SITE_URL}${ATTRACTION.heroImage}`;
+  const image = `${SITE_URL}${ATTRACTION.shareImage}`;
 
   return {
     title: t('title'),
