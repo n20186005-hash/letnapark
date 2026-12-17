@@ -1,7 +1,8 @@
-import { useTranslations } from 'next-intl';
+import { useLocale, useTranslations } from 'next-intl';
 import { ATTRACTION, RATING_SNAPSHOT } from '@/data/site';
 
 export default function Hero() {
+  const locale = useLocale();
   const t = useTranslations('hero');
 
   const meta = useTranslations('meta');
@@ -37,7 +38,7 @@ export default function Hero() {
               <svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="#f0b429" stroke="none">
                 <polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/>
               </svg>
-              <span className="text-white text-sm font-medium">{RATING_SNAPSHOT.value}</span>
+              <span className="text-white text-sm font-medium">{RATING_SNAPSHOT.value.toLocaleString(locale)}</span>
               <span className="text-white text-xs">({t('reviewCount')})</span>
             </div>
             <div className="flex items-center gap-1.5 bg-black/20 backdrop-blur-sm rounded-full px-4 py-2">

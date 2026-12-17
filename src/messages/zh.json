@@ -22,11 +22,11 @@
   },
   "hero": {
     "title": "布拉格莱特纳公园（Letná Park）",
-    "subtitle": "位于布拉格七区高地、俯瞰伏尔塔瓦河的免费观景台",
+    "subtitle": "从布拉格七区的高地俯瞰伏尔塔瓦河，公园免费开放",
     "rating": "4.7",
     "reviewCount": "Google 地图 29,739 条评价，2026 年 10 月核对",
     "hours": "全天开放，全年无休",
-    "openMaps": "查看位置",
+    "openMaps": "在 Google 地图中打开",
     "ratingNote": "评分与评价数会持续变动，请在 Google 地图查看最新数字。"
   },
   "intro": {
@@ -41,7 +41,7 @@
         "免费入园，步道在日落后仍然通行",
         "只走观景点与林荫道建议预留 60–90 分钟",
         "想在平台上占到位置，请比日落时间提前 30–45 分钟抵达",
-        "可与下山步行至小城区、或走过查理大桥的行程串联",
+        "下山后可步行前往小城区，或继续走到查理大桥",
         "春秋两季能见度最好；夏季炎热午后常有雾霭"
       ]
     },
@@ -113,7 +113,7 @@
       {
         "id": "culture",
         "title": "文化价值",
-        "content": "对布拉格市民来说，莱特纳不是纪念碑，而是日常公园：慢跑、野餐、遛狗、在节拍器下玩滑板、周日下午躺在草地上。正因为这种日常性，这里的观景台即使在免费的情况下，人潮也远少于佩特任山或老城市政厅塔楼。"
+        "content": "布拉格居民常来莱特纳慢跑、野餐、遛狗，或在节拍器下玩滑板。周日下午，也有人躺在草坪上晒太阳。这里的观景平台免费开放，游客通常比佩特任山或老城市政厅塔楼少。"
       },
       {
         "id": "experience",
@@ -131,13 +131,13 @@
     "country": "国家",
     "countryValue": "捷克",
     "city": "城市",
-    "cityValue": "布拉格七区，布拉格",
+    "cityValue": "布拉格七区",
     "googleRating": "Google 地图评分",
-    "googleRatingValue": "4.7 / 5，最新评价数请在 Google 地图查看",
+    "googleRatingValue": "4.7 / 5，最新评价数请查看 Google 地图",
     "address": "地址",
-    "addressValue": "Letná, 170 00 Prague 7, Czechia",
-    "plusCode": "Plus Code",
-    "plusCodeValue": "3CW8+94 Prague 7, Czechia",
+    "addressValue": "捷克布拉格七区 Letná，邮编 170 00",
+    "plusCode": "开放位置编码",
+    "plusCodeValue": "3CW8+94 布拉格七区，捷克",
     "coordinates": "坐标",
     "coordinatesValue": "50.0959864, 14.4152831"
   },
@@ -162,7 +162,7 @@
     "airport": "机场交通",
     "airportDesc": "从机场乘 59 路无轨电车到 Nádraží Veleslavín，换地铁 A 线到 Hradčanská，出站前查好接驳电车。",
     "intercity": "城际交通",
-    "intercityDesc": "从布拉格中央车站乘地铁 C 线到 Muzeum，转 A 线到 Hradčanská，再用 PID 查前往目标入口的电车。",
+    "intercityDesc": "从布拉格中央火车站乘地铁 C 线到 Muzeum，转 A 线到 Hradčanská，再用 PID 查前往目标入口的电车。",
     "metro": "地铁转电车",
     "metroDesc": "在地铁 A 线 Hradčanská 站换乘往 Sparta、Letenské náměstí 方向的电车。上车前确认该班次停靠目的站。",
     "tram": "电车",
@@ -191,8 +191,8 @@
   },
   "events": {
     "title": "Letenská pláň 上的活动",
-    "body": "大型露天演唱会、音乐节与季节性市集多在紧邻公园的开阔平地 Letenská pláň 举行，而不是在莱特纳公园内部。演出阵容每周都在变，因此本站不维护「今天有什么活动」清单——请在 Prague City Tourism（prague.eu）发布的活动日历查询，或在 Google 地图中搜索「Letenská pláň」查看最新动态。大型活动期间，平地部分区域会封闭，电车拥挤，噪音会传遍整座山丘。",
-    "linkText": "Prague City Tourism 官方活动列表"
+    "body": "大型露天演唱会、音乐节与季节性市集多在紧邻公园的开阔平地 Letenská pláň 举行，而不是在莱特纳公园内部。演出阵容每周都在变，因此本站不维护「今天有什么活动」清单——请在 布拉格市旅游局（prague.eu）发布的活动日历查询，或在 Google 地图中搜索「Letenská pláň」查看最新动态。大型活动期间，平地部分区域会封闭，电车拥挤，噪音会传遍整座山丘。",
+    "linkText": "布拉格市旅游局活动日历"
   },
   "route": {
     "title": "游览路线",
@@ -211,7 +211,7 @@
       "Badeniho 入口高差小，但局部路面开裂且有横坡。",
       "部分步道未铺装，雨后容易泥泞",
       "开阔山脊常年有风，夏天也建议带一件外套",
-      "圣托马斯棱堡附近 Na Baště 有部分无障碍洗手间，请先核对开放情况。"
+      "圣托马斯棱堡附近的 Na Baště 有洗手间，部分设施适合轮椅使用者。出发前请确认开放时间。"
     ]
   },
   "photoSpots": {
@@ -281,7 +281,7 @@
       "池塘小岛周围的树影",
       "粉色晚霞下亮起灯的布拉格桥群"
     ],
-    "viewAll": "在 Google 地图查看位置"
+    "viewAll": "在 Google 地图中打开"
   },
   "reviews": {
     "title": "游客评价",
@@ -326,7 +326,7 @@
       },
       {
         "question": "今天 Letenská pláň 有活动吗？",
-        "answer": "大型演唱会与音乐节会在 Letenská pláň 举行，但节目每周更动，本站不维护即时日历。出发前请在 Prague City Tourism（prague.eu）的活动列表查询，或在 Google 地图打开「Letenská pláň」的地点页面查看最新动态。"
+        "answer": "大型演唱会与音乐节会在 Letenská pláň 举行，但活动安排每周都有变化，本站不维护即时日历。出发前请在 布拉格市旅游局（prague.eu）的活动列表查询，或在 Google 地图打开「Letenská pláň」的地点页面查看最新动态。"
       },
       {
         "question": "去节拍器高台能避开台阶吗？",
@@ -337,10 +337,12 @@
   "mapSection": {
     "locationTitle": "莱特纳公园位置与交通方式",
     "title": "交通指南",
-    "subtitle": "Letná, 170 00 Prague 7, Czechia — Plus Code 3CW8+94",
-    "openMaps": "在 Google 地图查看"
+    "subtitle": "捷克布拉格七区 Letná，邮编 170 00 — 开放位置编码 3CW8+94",
+    "openMaps": "在 Google 地图中打开"
   },
   "footer": {
+    "navigation": "网站导航",
+    "legal": "法律与隐私",
     "rights": "© 2026 莱特纳公园独立旅游指南 · 保留所有权利。",
     "privacy": "隐私政策",
     "terms": "服务条款",
@@ -348,13 +350,13 @@
     "officialResourcesTitle": "相关资源与资讯",
     "officialLinks": {
       "pragueCity": "布拉格市",
-      "pragueTourism": "Prague City Tourism",
+      "pragueTourism": "布拉格市旅游局",
       "czechRepublic": "捷克共和国",
-      "czechEnvironment": "捷克环境",
-      "czechTourism": "捷克旅游"
+      "czechEnvironment": "捷克环境信息局",
+      "czechTourism": "捷克旅游局"
     },
-    "disclaimer": "本网站是一个独立的第三方旅游资讯项目，与当地政府或其他官方机构没有任何关联。",
-    "ratingNote": "Google 地图评分快照：4.7 / 5（29,739 条评价），2026 年 10 月记录。最新数字请一律以 Google 地图为准。"
+    "disclaimer": "本站是独立旅游指南，与当地政府及其他官方机构无隶属关系。",
+    "ratingNote": "截至 2026 年 10 月，Google 地图评分为 4.7 分（满分 5 分，共 29,739 条评价）。最新评分请查看 Google 地图。"
   },
   "privacy": {
     "metaDescription": "了解莱特纳公园指南如何处理访客信息、使用 Cookie 和跟踪技术。",
@@ -431,7 +433,7 @@
     "attractionsTitle": "附近景点",
     "toursTitle": "推荐行程与活动",
     "govtTourismNote": "关于官方最新动态与区域旅游资讯，请访问",
-    "govtTourismLink": "Prague City Tourism 官方旅游门户",
+    "govtTourismLink": "布拉格市旅游局官网",
     "attractions": [
       {"name": "布拉格城堡", "slug": "prague-castle"},
       {"name": "查理大桥", "slug": "charles-bridge"},
@@ -451,22 +453,22 @@
     "groups": {
       "viewpoints": "观景与摄影",
       "transport": "交通与地图",
-      "landmarks": "高原上的地标",
+      "landmarks": "莱特纳高地的地标",
       "routes": "步行与活动路线",
       "practical": "实用信息",
       "history": "历史与活动"
     },
     "groupsIntro": {
-      "viewpoints": "该站在哪里、光线何时最好，以及入夜后的高原是什么样子。",
+      "viewpoints": "在哪儿看风景、什么时候光线最好，以及入夜后怎样游览。",
       "transport": "电车、地铁、停车、无障碍，以及从老城、小城区、中央火车站与机场步行进入的路线。",
-      "landmarks": "节拍器、哈纳夫斯基亭阁、莱特纳城堡、旋转木马、Expo 58 展馆与莱特纳平原。",
-      "routes": "完整步行环线、跑步、骑行、滑板点，以及通往布拉格城堡与 Stromovka 的路线。",
+      "landmarks": "节拍器、哈纳夫斯基亭、莱特纳城堡、旋转木马、Expo 58 展馆与莱特纳平原。",
+      "routes": "完整步行环线、跑步、骑行、滑板点，以及通往布拉格城堡与斯特罗莫夫卡公园的路线。",
       "practical": "开放时间与费用、设施、亲子、野餐、博物馆、啤酒花园与住宿区域。",
-      "history": "高原如何变成公园、斯大林纪念碑旧址、1989 年示威与当前活动。"
+      "history": "莱特纳高地如何成为公园、斯大林纪念碑旧址、1989 年示威与当前活动。"
     },
     "faqTitle": "常见问题",
     "relatedTitle": "相关专题",
     "sourcesTitle": "来源与官方链接",
-    "checked": "信息核对"
+    "checked": "上次核对"
   }
 }

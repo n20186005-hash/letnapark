@@ -24,10 +24,10 @@
     "title": "Letenské sady v Praze",
     "subtitle": "Bezplatná vyhlídka vysoko nad Vltavou v Praze 7",
     "rating": "4,7",
-    "reviewCount": "29 739 hodnocení na Google Maps, ověřeno v říjnu 2026",
+    "reviewCount": "29 739 hodnocení v Mapách Google, ověřeno v říjnu 2026",
     "hours": "Otevřeno denně, celý den",
-    "openMaps": "Zobrazit polohu",
-    "ratingNote": "Hodnocení i počet recenzí se průběžně mění – aktuální údaje najdete na Google Maps."
+    "openMaps": "Otevřít v Mapách Google",
+    "ratingNote": "Hodnocení i počet recenzí se průběžně mění – aktuální údaje najdete v Mapách Google."
   },
   "intro": {
     "aboutTitle": "O Letenských sadech (Letná Park)",
@@ -132,8 +132,8 @@
     "countryValue": "Česko",
     "city": "Město",
     "cityValue": "Praha 7, Praha",
-    "googleRating": "Hodnocení Google Maps",
-    "googleRatingValue": "4,7 / 5 – aktuální počet ověřte na Google Maps",
+    "googleRating": "Hodnocení v Mapách Google",
+    "googleRatingValue": "4,7 / 5 – aktuální počet ověřte v Mapách Google",
     "address": "Adresa",
     "addressValue": "Letná, 170 00 Praha 7, Česko",
     "plusCode": "Plus kód",
@@ -281,13 +281,13 @@
       "Odraz stromů na hladině jezírka kolem ostrůvku",
       "Rozsvícené pražské mosty pod růžovou večerní oblohou"
     ],
-    "viewAll": "Zobrazit na Google Maps"
+    "viewAll": "Otevřít v Mapách Google"
   },
   "reviews": {
     "title": "Hodnocení návštěvníků",
-    "intro": "Letenské sady mají na Google Maps hodnocení 4,7 z 5, při 29 739 recenzích zaznamenaných v říjnu 2026.",
-    "policy": "Recenze z jiných platforem nekopírujeme, nepřekládáme ani znovu nepublikujeme – zde tedy nenajdete nic než samotné číslo. Aktuální hodnocení, nejnovější recenze i fotografie návštěvníků otevřete na Google Maps.",
-    "moreReviews": "Aktuální recenze na Google Maps"
+    "intro": "Letenské sady mají v Mapách Google hodnocení 4,7 z 5, při 29 739 recenzích zaznamenaných v říjnu 2026.",
+    "policy": "Recenze z jiných platforem nekopírujeme, nepřekládáme ani znovu nepublikujeme – zde tedy nenajdete nic než samotné číslo. Aktuální hodnocení, nejnovější recenze i fotografie návštěvníků otevřete v Mapách Google.",
+    "moreReviews": "Aktuální recenze v Mapách Google"
   },
   "faq": {
     "title": "Časté dotazy",
@@ -338,9 +338,11 @@
     "locationTitle": "Poloha a cesta na Letnou v Praze",
     "title": "Jak se sem dostat",
     "subtitle": "Letná, 170 00 Praha 7, Česko – Plus kód 3CW8+94",
-    "openMaps": "Zobrazit na Google Maps"
+    "openMaps": "Otevřít v Mapách Google"
   },
   "footer": {
+    "navigation": "Navigace",
+    "legal": "Právní informace",
     "rights": "© 2026 Nezávislý návštěvnický průvodce Letnou · Všechna práva vyhrazena.",
     "privacy": "Zásady ochrany osobních údajů",
     "terms": "Podmínky služby",
@@ -350,11 +352,11 @@
       "pragueCity": "Hlavní město Praha",
       "pragueTourism": "Prague City Tourism",
       "czechRepublic": "Česká republika",
-      "czechEnvironment": "České životní prostředí",
-      "czechTourism": "Czech Tourism"
+      "czechEnvironment": "Česká informační agentura životního prostředí",
+      "czechTourism": "CzechTourism"
     },
-    "disclaimer": "Tento web je nezávislý projekt turistických informací třetí strany. Nejsme spojeni s městem ani s žádnou oficiální institucí.",
-    "ratingNote": "Snímek hodnocení Google Maps: 4,7 / 5 (29 739 recenzí), říjen 2026. Aktuální údaje vždy ověřte na Google Maps."
+    "disclaimer": "Tento nezávislý průvodce není webem města ani žádné jiné veřejné instituce.",
+    "ratingNote": "V říjnu 2026 měly Letenské sady v Mapách Google hodnocení 4,7 z 5 na základě 29 739 recenzí. Aktuální hodnocení najdete v Mapách Google."
   },
   "privacy": {
     "metaDescription": "Jak průvodce po Letné nakládá s údaji návštěvníků a jak používá soubory cookie a sledovací technologie.",
@@ -460,7 +462,7 @@
       "viewpoints": "Kde stát, kdy je nejlepší světlo a jak plošina vypadá po setmění.",
       "transport": "Tramvaje, metro, parkování, bezbariérovost a příchody ze Starého Města, Malé Strany, hlavního nádraží i letiště.",
       "landmarks": "Metronom, Hanavský pavilon, Letenský zámeček, kolotoč, pavilon Expo 58 a Letenská pláň.",
-      "routes": "Kompletní pěší okruhy, běh, kola, skate spot a trasy na Pražský hrad a do Stromovky.",
+      "routes": "Kompletní pěší okruhy, běh, kola, místa pro skateboarding a trasy na Pražský hrad a do Stromovky.",
       "practical": "Otevírací doba a vstupné, zařízení, děti, piknik, muzea, pivní zahrada a kde bydlet.",
       "history": "Jak se z plošiny stal park, místo Stalinova pomníku, demonstrace 1989 a co se právě jede."
     },

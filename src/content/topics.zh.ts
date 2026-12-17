@@ -1,6 +1,6 @@
 import type { TopicContentMap } from './topics-types';
 
-// 中文专题指南。事实与英文版同源：布拉格城市旅游（prague.eu）、国家技术博物馆（NTM）、
+// 中文专题指南。事实与英文版同源：布拉格市旅游局（prague.eu）、国家技术博物馆（NTM）、
 // 国家农业博物馆（NZM）、Letenský zámeček 官方站与 Letní Letná 官网。
 export const topicsZh: TopicContentMap = {
   viewpoints: {
@@ -371,11 +371,11 @@ export const topicsZh: TopicContentMap = {
     ],
     "sources": [
       {
-        "label": "Parking Praha – P+R Letňany",
+        "label": "布拉格停车指南：Letňany 换乘停车场",
         "url": "https://parking.praha.eu/en/parking-options-in-prague/pr-park-ride/letnany/"
       },
       {
-        "label": "Parking Praha – Modrá zóna",
+        "label": "布拉格停车指南：蓝色停车区",
         "url": "https://parking.praha.eu/en/parking-options-in-prague/parking-in-zones/blue-zone/"
       },
       {
@@ -383,7 +383,7 @@ export const topicsZh: TopicContentMap = {
         "url": "https://pid.cz/en/"
       },
       {
-        "label": "Google Maps – Garáže Letná",
+        "label": "Google 地图：莱特纳停车库（Garáže Letná）",
         "url": "https://www.google.com/maps/search/?api=1&query=Gar%C3%A1%C5%BEe%20Letn%C3%A1%2C%20Praha%207"
       }
     ],
@@ -398,7 +398,7 @@ export const topicsZh: TopicContentMap = {
     sections: [
       {
         heading: '一句话区别',
-        body: 'Letenské sady = 有观景墙、散步道与亭阁的公园。Letenská pláň = 用于运动、市集、滑板与露天演唱会的大片开阔地。公园是看景的地方，平原是布拉格办大型户外活动的地方。',
+        body: '地图上的 Letenské sady 指莱特纳公园，观景墙、林荫步道和哈纳夫斯基亭都在这里。旁边的 Letenská pláň 是莱特纳平原，平时有人运动、玩滑板，也会举办市集和大型露天演唱会。',
       },
       {
         heading: '平原上发生什么',
@@ -446,7 +446,7 @@ export const topicsZh: TopicContentMap = {
     ],
     related: ['metronome', 'events', 'letni-letna', 'skateboarding', 'parking', 'viewpoints', 'map'],
     sources: [
-      { label: '布拉格城市旅游——Letná without barriers', url: 'https://prague.eu/en/home/information/practical-information/accessible-prague/letna-without-barriers' },
+      { label: '布拉格市旅游局：莱特纳无障碍路线', url: 'https://prague.eu/en/home/information/practical-information/accessible-prague/letna-without-barriers' },
       { label: 'Letní Letná——实用信息（场地与站点）', url: 'https://letniletna.cz/en/practical-frequently-asked-questions/' },
     ],
     checked: '2026 年 12 月',
@@ -464,7 +464,7 @@ export const topicsZh: TopicContentMap = {
         list: [
           '从 Letenské náměstí 沿 Ovenecká 到博物馆，再从 Kostelní 走旋转木马旁的铺石短坡。',
           '城堡一层部分无障碍；上层只能走楼梯',
-          '台地旁有儿童游乐场',
+          '观景平台旁有儿童游乐场',
         ],
       },
       {
@@ -516,7 +516,7 @@ export const topicsZh: TopicContentMap = {
       { label: 'Letenský zámeček 啤酒花园', url: 'https://www.letenskyzamecek.cz/en/zahradky' },
       { label: 'Přes bariéry 公园通行调查', url: 'https://www.presbariery.cz/cz/parky/item/9966-letenske-sady' },
       { label: 'Letenský zámeček——经营方官网', url: 'https://www.letenskyzamecek.cz/' },
-      { label: '布拉格城市旅游——Letná without barriers', url: 'https://prague.eu/en/home/information/practical-information/accessible-prague/letna-without-barriers' },
+      { label: '布拉格市旅游局：莱特纳无障碍路线', url: 'https://prague.eu/en/home/information/practical-information/accessible-prague/letna-without-barriers' },
     ],
     checked: '2026 年 12 月',
   },
@@ -578,8 +578,8 @@ export const topicsZh: TopicContentMap = {
     related: ['stalin-monument', 'viewpoints', 'skateboarding', 'history', 'sunset', 'accessibility', 'map'],
     sources: [
       { label: 'Přes bariéry 公园通行调查', url: 'https://www.presbariery.cz/cz/parky/item/9966-letenske-sady' },
-      { label: '布拉格城市旅游——Letná without barriers', url: 'https://prague.eu/en/home/information/practical-information/accessible-prague/letna-without-barriers' },
-      { label: '布拉格城市旅游——Letná', url: 'https://prague.eu/en' },
+      { label: '布拉格市旅游局：莱特纳无障碍路线', url: 'https://prague.eu/en/home/information/practical-information/accessible-prague/letna-without-barriers' },
+      { label: '布拉格市旅游局：Letná', url: 'https://prague.eu/en' },
     ],
     checked: '2026 年 12 月',
   },
@@ -592,10 +592,10 @@ export const topicsZh: TopicContentMap = {
     sections: [
       {
         heading: '建筑',
-        body: '该亭由 Komárov 铁厂为 1891 年布拉格领地百年博览会（Jubilee Territorial Exhibition）制作的展览与推广亭。它是布拉格历史上第一座以铸铁与混凝土建造的建筑，装饰性新巴洛克造型对工业产品而言刻意异域。它矗立于莱特纳平原的岩台上，与主散步道稍隔开。',
+        body: 'Komárov 铁厂为 1891 年布拉格百年博览会建造了这座展亭，用来展示工厂的产品。它是布拉格首座采用铸铁和混凝土建造的建筑。新巴洛克风格的繁复装饰与工业材料形成鲜明对比。亭子坐落在莱特纳高地的岩石平台上，离主步道稍有一段距离。',
       },
       {
-        heading: '台地',
+        heading: '亭外的观景平台',
         body: '沿河道方向取景。先用广角从树隙中找到桥群，再收紧画面。若想正对一座桥拍摄，向东去 Čechův most 上方的节拍器。',
       },
       {
@@ -603,29 +603,29 @@ export const topicsZh: TopicContentMap = {
         list: [
           '从节拍器过来的一侧更陡，坡度接近另一侧的两倍。',
           '从 Chotkovy sady 经 Badeniho 入园，起初高差小，但柏油路有裂缝和横坡。亭子附近较缓的一侧也有约 6% 的坡度。',
-          '通往亭阁本体有台阶；台地可由步道到达',
+          '进入亭内要走台阶，沿公园步道则能到达亭外的观景平台。',
         ],
       },
       {
         heading: '开放与现状',
-        body: '亭阁为受保护历史建筑，内部以文化与商业用途对外出租并时有变动。不要假定能进入——请把台地当作观景点，并当天确认是否有开放活动。',
+        body: '哈纳夫斯基亭是受保护的历史建筑，室内会出租举办文化或商业活动。看风景可直接去亭外的平台，想进楼参观则要先确认当天是否开放。',
       },
     ],
     faq: [
       {
-        question: '哈纳夫斯基亭阁是什么？',
-        answer: '为 1891 年布拉格领地百年博览会由 Komárov 铁厂建造的铸铁混凝土展览亭，是布拉格第一座此类结构的建筑。',
+        question: '哈纳夫斯基亭是什么？',
+        answer: '为 1891 年布拉格百年博览会由 Komárov 铁厂建造的铸铁混凝土展览亭，是布拉格第一座此类结构的建筑。',
       },
       {
-        question: '哈纳夫斯基亭阁观景免费吗？',
-        answer: '免费。亭外台地为公共、全天开放；能否进入建筑内部则取决于当前用途。',
+        question: '哈纳夫斯基亭观景免费吗？',
+        answer: '免费。亭外的公共观景平台全天开放，能否进入亭内要看当天的安排。',
       },
       {
-        question: '哈纳夫斯基亭阁轮椅可达吗？',
+        question: '坐轮椅能到哈纳夫斯基亭吗？',
         answer: '建筑入口有台阶，室外观景处也有坡。如果无法应付陡坡，可从 Korunovační 进入中部步道，在亭子前折返。',
       },
       {
-        question: '捷克语地图搜什么？',
+        question: '在地图上输入哪个捷克语地名？',
         answer: '搜布拉格七区的 Hanavský pavilon。桥群观景处在建筑外。',
       },
       {
@@ -640,8 +640,8 @@ export const topicsZh: TopicContentMap = {
     related: ['viewpoints', 'photography', 'metronome', 'accessibility', 'history', 'map'],
     sources: [
       { label: 'Přes bariéry 公园通行调查', url: 'https://www.presbariery.cz/cz/parky/item/9966-letenske-sady' },
-      { label: '布拉格城市旅游——Letná without barriers', url: 'https://prague.eu/en/home/information/practical-information/accessible-prague/letna-without-barriers' },
-      { label: '布拉格城市旅游——Hanavský Pavilion', url: 'https://prague.eu/en/objevujte/hanavsky-pavilion-hanavsky-pavilon/' },
+      { label: '布拉格市旅游局：莱特纳无障碍路线', url: 'https://prague.eu/en/home/information/practical-information/accessible-prague/letna-without-barriers' },
+      { label: '布拉格市旅游局：哈纳夫斯基亭', url: 'https://prague.eu/en/objevujte/hanavsky-pavilion-hanavsky-pavilon/' },
     ],
     checked: '2026 年 12 月',
   },
@@ -756,7 +756,7 @@ export const topicsZh: TopicContentMap = {
       },
       {
         question: '能从查理大桥走到莱特纳公园吗？',
-        answer: '能。过查理大桥，穿小城区继续，向东北爬上高原——约 30 分钟。',
+        answer: '能。过查理大桥，穿小城区继续，向东北爬上高地——约 30 分钟。',
       },
       {
         question: '哪座桥通往长阶？',
@@ -775,7 +775,7 @@ export const topicsZh: TopicContentMap = {
     sources: [
       { label: '布拉格市旅游局：Chotkovy sady', url: 'https://prague.eu/en/objevujte/chotek-gardens-chotkovy-sady/' },
       { label: 'PID——换乘查询', url: 'https://pid.cz/en/' },
-      { label: '布拉格城市旅游——查理大桥', url: 'https://prague.eu/en/objevujte/charles-bridge-karluv-most/' },
+      { label: '布拉格市旅游局：查理大桥', url: 'https://prague.eu/en/objevujte/charles-bridge-karluv-most/' },
     ],
     checked: '2026 年 12 月',
   },
@@ -880,7 +880,7 @@ export const topicsZh: TopicContentMap = {
       },
       {
         heading: '临时活动',
-        body: '莱特纳平原的演唱会、音乐节与市集按主办方日程运行，并可能封闭部分高原。活动时间由主办方而非城市公园设定，请查具体活动页面。',
+        body: '莱特纳平原的演唱会、音乐节与市集按主办方日程运行，并可能封闭部分高地。活动时间由主办方而非城市公园设定，请查具体活动页面。',
       },
       {
         heading: '实际意义',
@@ -890,7 +890,7 @@ export const topicsZh: TopicContentMap = {
     faq: [
       {
         question: '莱特纳公园几点开关门？',
-        answer: '不关门。公园与观景台地每天 24 小时、全年、免费开放。',
+        answer: '不关门。公园与观景平台每天 24 小时、全年、免费开放。',
       },
       {
         question: '莱特纳公园免费吗？',
@@ -930,7 +930,7 @@ export const topicsZh: TopicContentMap = {
     "sections": [
       {
         "heading": "厕所",
-        "body": "Na Bašťe 餐饮点（圣托马斯棱堡附近）的公共厕所为部分无障碍（厕间宽约 157 厘米，有折叠与固定扶手）。啤酒花园与城堡餐厅有顾客设施。高原其他地方的厕所不要指望，冬季尤甚。"
+        "body": "圣托马斯棱堡附近的 Na Baště 餐饮点有一间公共洗手间，部分设施适合轮椅使用者。厕间宽约 157 厘米，配有折叠扶手和固定扶手。啤酒花园和莱特纳城堡餐厅也有顾客洗手间。园内其他地方不一定有开放的洗手间，冬季尤其如此。"
       },
       {
         "heading": "饮水",
@@ -943,7 +943,7 @@ export const topicsZh: TopicContentMap = {
       {
         "heading": "餐饮与垃圾桶",
         "list": [
-          "Na Bašťe——圣托马斯棱堡附近带露天座的餐饮点",
+          "Na Baště：圣托马斯棱堡附近设有露天座位的餐饮点",
           "公园东端啤酒花园与城堡餐厅",
           "主散步道上的售货亭，多为季节性",
           "热门点设桶；人少时请把垃圾带走"
@@ -957,7 +957,7 @@ export const topicsZh: TopicContentMap = {
     "faq": [
       {
         "question": "莱特纳公园有厕所吗？",
-        "answer": "有——Na Bašťe（圣托马斯棱堡附近）的公共厕所为部分无障碍，啤酒花园与城堡餐厅有顾客设施。"
+        "answer": "有。圣托马斯棱堡附近的 Na Baště 有公共洗手间，部分设施适合轮椅使用者。啤酒花园和莱特纳城堡餐厅也为顾客提供洗手间。"
       },
       {
         "question": "莱特纳公园有直饮水吗？",
@@ -968,7 +968,7 @@ export const topicsZh: TopicContentMap = {
         "answer": "有。圣托马斯棱堡附近一座大型游乐场，莱特纳城堡啤酒花园旁一座较小的。"
       },
       {
-        "question": "Na Baště 的卫生间轮椅能进吗？",
+        "question": "Na Baště 的卫生间方便轮椅进出吗？",
         "answer": "隔间宽约 157 厘米，有扶手，入口路面不平。请提前确认轮椅转向空间和当天通行情况。"
       },
       {
@@ -989,7 +989,7 @@ export const topicsZh: TopicContentMap = {
     ],
     "sources": [
       {
-        "label": "布拉格城市旅游——Letná without barriers",
+        "label": "布拉格市旅游局：莱特纳无障碍路线",
         "url": "https://prague.eu/en/home/information/practical-information/accessible-prague/letna-without-barriers"
       }
     ],
@@ -1008,7 +1008,7 @@ export const topicsZh: TopicContentMap = {
         list: [
           '需要赶回去午睡时，只选一个游乐场即可。',
           '铺石路不平和坡道处要多留时间。',
-          '厕所：Na Bašťe（部分无障碍）与城堡餐厅',
+          '厕所：Na Baště（部分无障碍）与城堡餐厅',
         ],
       },
       {
@@ -1059,7 +1059,7 @@ export const topicsZh: TopicContentMap = {
     sources: [
       { label: 'Přes bariéry 公园通行调查', url: 'https://www.presbariery.cz/cz/parky/item/9966-letenske-sady' },
       { label: 'NTM——莱特纳旋转木马', url: 'https://www.ntm.cz/en/for-visitors/admission/the-letna-carousel' },
-      { label: '布拉格城市旅游——Letná without barriers', url: 'https://prague.eu/en/home/information/practical-information/accessible-prague/letna-without-barriers' },
+      { label: '布拉格市旅游局：莱特纳无障碍路线', url: 'https://prague.eu/en/home/information/practical-information/accessible-prague/letna-without-barriers' },
     ],
     checked: '2026 年 12 月',
   },
@@ -1128,7 +1128,7 @@ export const topicsZh: TopicContentMap = {
     "checked": "2026 年 12 月",
     "sources": [
       {
-        "label": "Praha 7 – Pořádání pikniků",
+        "label": "布拉格七区：野餐规定",
         "url": "https://www.praha7.cz/potrebuji-zaridit/poradani-akci/poradani-pikniku/"
       }
     ]
@@ -1155,7 +1155,7 @@ export const topicsZh: TopicContentMap = {
       },
       {
         heading: '共享空间',
-        body: '山脊在日落时行人很多，节拍器下方平地是有盲区的滑板场。窄路请礼让、过滑板区请减速，傍晚墙上人多请预期拥挤。',
+        body: '日落时步道上行人较多，观景墙边也常有人停留。遇到窄路请礼让行人。节拍器下方有人玩滑板，部分角落视线受阻，经过时请放慢脚步。',
       },
       {
         heading: '实务提示',
@@ -1174,7 +1174,7 @@ export const topicsZh: TopicContentMap = {
       },
       {
         question: '莱特纳公园适合跑步吗？',
-        answer: '适合轻松带景的跑——平坦山脊路、铺装路面与景观——而非结构化场地训练。',
+        answer: '适合边跑边看风景。高处的铺装步道比较平坦，适合轻松慢跑，但不适合需要标准跑道的训练。',
       },
       {
         question: '跑步时水和包放哪？',
@@ -1205,11 +1205,11 @@ export const topicsZh: TopicContentMap = {
     h1: '骑行前往与游览莱特纳公园',
     metaTitle: '骑行去莱特纳公园｜河岸上坡路线与园内规则',
     metaDescription: '从伏尔塔瓦河岸骑上莱特纳，了解哪些路段需下车推行，以及如何把骑行和桥群观景步道串起来。',
-    intro: '骑车去莱特纳是最舒服的进山方式之一：沿河路径平坦连续，从河岸到高原的爬坡短但实在。公园内部骑行实际受限——散步道上请推车。',
+    intro: '骑车前往莱特纳，可以沿平坦的河滨车道骑到山脚。从河岸到公园的上坡路不长，但要费些力气。园内部分路段限制骑行，走上散步道后请下车推行。',
     sections: [
       {
         heading: '骑车到达',
-        body: '伏尔塔瓦河滨自行车道连接老城、Holešovice 与 Karlín 到莱特纳脚下，再爬约四十米到高原。共享单车随处可见，但请在上车前查清运营商对公园与山坡骑行的规定。',
+        body: '伏尔塔瓦河滨自行车道连接老城、Holešovice 与 Karlín 到莱特纳脚下，再爬约四十米到高地。共享单车随处可见，但请在上车前查清运营商对公园与山坡骑行的规定。',
       },
       {
         heading: '爬坡',
@@ -1262,7 +1262,7 @@ export const topicsZh: TopicContentMap = {
     h1: '莱特纳滑板：节拍器下方的场地',
     metaTitle: '莱特纳滑板场｜节拍器下方的位置与观看提示',
     metaDescription: '节拍器下方的滑板区：场地背景、使用者、如何到达，以及游客如何观看而不挡路。',
-    intro: '节拍器下方的平地是中欧最知名的滑板场地之一，已持续数十年。布拉格城市旅游称其为「几乎是邪典场所」，初学者与高手共享同一片地。\n\n对游客它是景观；对滑板者它是可用的场地。',
+    intro: '几十年来，节拍器下方的平地一直是中欧知名的滑板场地。布拉格市旅游局把它形容为滑板爱好者心目中的圣地。初学者和高手都在这里练习，想旁观的话，请站在滑行路线以外。',
     sections: [
       {
         heading: '场地',
@@ -1314,7 +1314,7 @@ export const topicsZh: TopicContentMap = {
     ],
     related: ['metronome', 'letenska-plan', 'photography', 'walking-route', 'at-night', 'getting-here'],
     sources: [
-      { label: '布拉格城市旅游——Letná without barriers', url: 'https://prague.eu/en/home/information/practical-information/accessible-prague/letna-without-barriers' },
+      { label: '布拉格市旅游局：莱特纳无障碍路线', url: 'https://prague.eu/en/home/information/practical-information/accessible-prague/letna-without-barriers' },
     ],
     checked: '2026 年 12 月',
   },
@@ -1323,7 +1323,7 @@ export const topicsZh: TopicContentMap = {
     h1: '莱特纳公园摄影：机位、镜头与光线',
     metaTitle: '莱特纳公园摄影｜桥群机位、镜头与光线',
     metaDescription: '从哈纳夫斯基亭拍伏尔塔瓦河桥群，在节拍器旁正对 Čechův most。按步道视角选焦距、安排光线。',
-    intro: '莱特纳是横向全景而非纵向：你是隔河拍一座城。这意味着实用器材是标准变焦加一支短长焦，实用技术是为手中的光线选对山脊段落。',
+    intro: '从莱特纳隔河拍布拉格，桥群和老城沿河展开。标准变焦镜头适合拍全景，短长焦镜头可以拉近桥梁和屋顶。拍摄前，先看光线落在哪一段河面，再沿步道选择机位。',
     sections: [
       {
         heading: '机位',
@@ -1408,7 +1408,7 @@ export const topicsZh: TopicContentMap = {
       },
       {
         heading: '合理注意事项',
-        body: '台地与散步道夜间有人使用、结伴时安全感正常，但这仍是夜间城市公园：走有灯路、在墙上收好手机相机、深夜避开莱特纳平原空旷段。冬季请带手电。',
+        body: '夜里仍有人在观景平台和主步道散步。建议结伴走有照明的路，在观景墙旁收好手机和相机。深夜避开莱特纳平原的空旷地段，冬季记得带手电筒。',
       },
     ],
     faq: [
@@ -1418,7 +1418,7 @@ export const topicsZh: TopicContentMap = {
       },
       {
         question: '莱特纳公园夜里安全吗？',
-        answer: '主散步道与台地夜间有人使用，总体可以。走有灯路、避开小径与开阔平原，并采取常规城市防范。',
+        answer: '夜间仍有人在主步道和观景平台散步。请走有照明的路，避开偏僻小径和空旷地带，注意保管随身物品。',
       },
       {
         question: '夜里怎么从莱特纳公园回去？',
@@ -1459,7 +1459,7 @@ export const topicsZh: TopicContentMap = {
         list: [
           '一层餐厅——部分无障碍，花园可达',
           '户外啤酒花园：带好现金，单独确认营业情况。',
-          '台地旁儿童游乐场',
+          '观景平台旁儿童游乐场',
           '建筑本身也是婚礼与私人活动热门场地',
         ],
       },
@@ -1469,7 +1469,7 @@ export const topicsZh: TopicContentMap = {
       },
       {
         heading: '它对公园的意义',
-        body: '没有城堡，莱特纳就是「一个带草的观景点」。有了它，公园才有运转的社交生活：带全景的晚间小酌、邻里的游乐场、散步道东端的锚点。它也是布拉格城市旅游无障碍路线的参照点。',
+        body: '莱特纳城堡是东侧步道上很容易辨认的地标。傍晚可以在附近喝一杯、看河景，带孩子的家庭也可以去旁边的游乐场。布拉格市旅游局的无障碍路线也以这里为参照点。',
       },
     ],
     faq: [
@@ -1503,7 +1503,7 @@ export const topicsZh: TopicContentMap = {
       { label: 'Letenský zámeček 啤酒花园', url: 'https://www.letenskyzamecek.cz/en/zahradky' },
       { label: 'Přes bariéry 公园通行调查', url: 'https://www.presbariery.cz/cz/parky/item/9966-letenske-sady' },
       { label: 'Letenský zámeček——经营方官网', url: 'https://www.letenskyzamecek.cz/' },
-      { label: '布拉格城市旅游——Letenský Chateau', url: 'https://prague.eu/en/objevujte/letensky-chateau-letensky-zamecek/' },
+      { label: '布拉格市旅游局：莱特纳城堡', url: 'https://prague.eu/en/objevujte/letensky-chateau-letensky-zamecek/' },
     ],
     checked: '2026 年 12 月',
   },
@@ -1516,7 +1516,7 @@ export const topicsZh: TopicContentMap = {
     sections: [
       {
         heading: '旋转木马本身',
-        body: '旋转木马造于 1892 年，最初立于 Královské Vinohrady，两年后移至莱特纳并延续至今。它是带木马与座舱的地面旋转木马，安置在原新文艺复兴木亭内——按十二边形平面、带金字塔形屋顶。布拉格城市旅游称其为「很可能是欧洲现存最古老的旋转木马」。',
+        body: '旋转木马造于 1892 年，最初立于 Královské Vinohrady，两年后移至莱特纳并延续至今。它是带木马与座舱的地面旋转木马，安置在原新文艺复兴木亭内——按十二边形平面、带金字塔形屋顶。布拉格市旅游局称其为「很可能是欧洲现存最古老的旋转木马」。',
       },
       {
         heading: '季节与票价',
@@ -1566,7 +1566,7 @@ export const topicsZh: TopicContentMap = {
     sources: [
       { label: 'Přes bariéry 公园通行调查', url: 'https://www.presbariery.cz/cz/parky/item/9966-letenske-sady' },
       { label: 'NTM——莱特纳旋转木马（季节、运营日、票价）', url: 'https://www.ntm.cz/en/for-visitors/admission/the-letna-carousel' },
-      { label: '布拉格城市旅游——The Letná Carousel', url: 'https://prague.eu/en/objevujte/the-letna-carousel-letensky-kolotoc' },
+      { label: '布拉格市旅游局：The Letná Carousel', url: 'https://prague.eu/en/objevujte/the-letna-carousel-letensky-kolotoc' },
     ],
     checked: '2026 年 12 月',
   },
@@ -1629,7 +1629,7 @@ export const topicsZh: TopicContentMap = {
     ],
     "sources": [
       {
-        "label": "Prague City Tourism – Expo 58 ART",
+        "label": "布拉格市旅游局：Expo 58 ART",
         "url": "https://prague.eu/en/objevujte/expo-58-art/"
       },
       {
@@ -1685,7 +1685,7 @@ export const topicsZh: TopicContentMap = {
       },
       {
         question: '博物馆和莱特纳公园能一天逛完吗？',
-        answer: '轻松可以——馆内两小时加山脊步行与日落就是自然的半日。',
+        answer: '可以。在馆内参观两小时，再沿公园步道散步、看日落，正好安排半天。',
       },
       {
         question: '去博物馆选哪站？',
@@ -1704,7 +1704,7 @@ export const topicsZh: TopicContentMap = {
     sources: [
       { label: 'Přes bariéry 公园通行调查', url: 'https://www.presbariery.cz/cz/parky/item/9966-letenske-sady' },
       { label: 'NTM——官网', url: 'https://www.ntm.cz/' },
-      { label: '布拉格城市旅游——National Technical Museum', url: 'https://prague.eu/en/objevujte/national-technical-museum-narodni-technicke-muzeum/' },
+      { label: '布拉格市旅游局：国家技术博物馆', url: 'https://prague.eu/en/objevujte/national-technical-museum-narodni-technicke-muzeum/' },
     ],
     checked: '2026 年 12 月',
   },
@@ -1767,11 +1767,11 @@ export const topicsZh: TopicContentMap = {
     ],
     "sources": [
       {
-        "label": "布拉格城市旅游——National Museum of Agriculture",
+        "label": "布拉格市旅游局：国家农业博物馆",
         "url": "https://prague.eu/en/objevujte/national-museum-of-agriculture-narodni-zemedelske-muzeum/"
       },
       {
-        "label": "布拉格城市旅游——Letná without barriers",
+        "label": "布拉格市旅游局：莱特纳无障碍路线",
         "url": "https://prague.eu/en/home/information/practical-information/accessible-prague/letna-without-barriers"
       },
       {
@@ -1793,8 +1793,8 @@ export const topicsZh: TopicContentMap = {
         "body": "从 Kostelní 沿 Ovenecká 向北，在 Letenské náměstí 走人行横道过电车轨道，继续沿 Ovenecká 到 Místodržitelský letohrádek 一带的公园入口，再循指示下坡去池塘。"
       },
       {
-        "heading": "Stromovka 有何不同",
-        "body": "Stromovka 是谷地公园——平坦、多树、夹在河与铁路之间；莱特纳是有景的山脊。Stromovka 更适合长距离荫下散步、天文馆与水族馆；莱特纳更适合全景与日落。两者互补而非替代。"
+        "heading": "斯特罗莫夫卡公园有什么不同",
+        "body": "斯特罗莫夫卡公园（Stromovka）位于河流和铁路之间的谷地，地势平坦，树荫多，适合长距离散步，也方便顺路去天文馆和水族馆。想登高看布拉格全景和日落，可以选莱特纳。"
       },
       {
         "heading": "实务提示",
@@ -1837,7 +1837,7 @@ export const topicsZh: TopicContentMap = {
     "checked": "2026 年 12 月",
     "sources": [
       {
-        "label": "Prague City Tourism – Stromovka",
+        "label": "布拉格市旅游局：斯特罗莫夫卡公园",
         "url": "https://prague.eu/en/objevujte/royal-game-reserve-stromovka/"
       },
       {
@@ -1937,7 +1937,7 @@ export const topicsZh: TopicContentMap = {
       },
       {
         heading: '出租车与网约车',
-        body: '出租车或网约车约 30–45 分钟（视交通），直接送到高原顶部。出发前确认计价方式，并预期高峰时莱特纳周边道路缓慢。',
+        body: '从机场乘出租车或网约车到莱特纳高地，车程约 30–45 分钟。出发前确认计价方式，早晚高峰时公园附近可能堵车。',
       },
       {
         heading: '当天查询',
@@ -1983,15 +1983,15 @@ export const topicsZh: TopicContentMap = {
     h1: '从布拉格中央火车站到莱特纳公园',
     metaTitle: '布拉格中央火车站到莱特纳公园｜地铁与电车接驳',
     metaDescription: '从布拉格中央火车站出发，比较 PID 实时班次与经 Muzeum 换乘地铁的走法。按入园方向选择电车站，带行李时留出步行时间。',
-    intro: '从布拉格中央车站出发，在 PID 比较下一班车与经 Muzeum 的地铁路线。目的地填所选入口旁的车站。',
+    intro: '从布拉格中央火车站出发，用 PID 比较下一班可乘的车和经 Muzeum 换乘的地铁路线。目的地填所选入口旁的车站。',
     sections: [
       {
-        heading: '地铁接电车',
+        heading: '地铁换乘电车',
         body: '乘地铁 C 线到 Muzeum，转 A 线到 Hradčanská，换往 Sparta 方向的电车，查看站牌确认下车站。',
         list: [
           '换乘站：Muzeum 和 Hradčanská',
           '去博物馆：从 Letenské náměstí 沿 Ovenecká 步行',
-          '适合：乘城际列车抵达、只带轻便日用包',
+          '适合：乘城际列车抵达、只带随身小包',
         ],
       },
       {
@@ -2000,7 +2000,7 @@ export const topicsZh: TopicContentMap = {
       },
       {
         heading: '步行',
-        body: '步行约 3 公里、35–45 分钟：向西北穿过中心、过河、再上爬。有时间且无行李时是愉快路线，并经过多数中心景点。',
+        body: '全程约 3 公里，步行约 35–45 分钟。向西北穿过市中心，过河后还要爬坡。沿途经过不少市中心景点，适合时间充裕、没有大件行李的游客。',
       },
       {
         heading: '带行李',
@@ -2018,7 +2018,7 @@ export const topicsZh: TopicContentMap = {
       },
       {
         question: '中央火车站步行到莱特纳公园多远？',
-        answer: '约 3 公里，35–45 分钟，含上高原的爬坡。',
+        answer: '约 3 公里，35–45 分钟，包括过河后的上坡路段。',
       },
       {
         question: '在哪换地铁线？',
@@ -2046,20 +2046,20 @@ export const topicsZh: TopicContentMap = {
     h1: '从小城区步行上莱特纳公园',
     metaTitle: '布拉格小城区到莱特纳公园｜上坡步行与电车路线',
     metaDescription: '从小城区（Malá Strana）步行上莱特纳公园：爬坡、距离时间、台阶位置，以及电车与地铁替代方案。',
-    intro: '小城区就在莱特纳高原下方的同岸，因此步行路线很短——而且陡。这是最直接的步行进山方式，也是多数游客上午逛完城堡后用的路线。',
+    intro: '小城区和莱特纳在伏尔塔瓦河同一侧。从小城区步行上山，路程短，坡度却不小。上午逛完布拉格城堡，可以沿这条路接着去公园。',
     sections: [
       {
         heading: '步行',
-        body: '从小城区向东北朝河方向，再沿莱特纳下方的街道爬上高原。是稳定的 15–20 分钟爬坡，而非山径，走城市街道与台阶，出口在 Letenské sady 东端啤酒花园附近。',
+        body: '从小城区往东北方向走向河边，再沿街道和台阶上山。一路持续上坡约 15–20 分钟，不用走山间小径，最后到达公园东端的啤酒花园附近。',
         list: [
           '时间：上行 15–20 分钟',
           '爬升：从河面约 40 米',
-          '路面：街道与台阶——勿穿高跟或不稳轮子',
+          '沿途有街道和台阶，建议穿平底鞋。推车或拖行李箱时要留意路面。',
         ],
       },
       {
         heading: '选哪条线',
-        body: '从小城区上莱特纳有好几条街，实际差别在荫凉与台阶。挑能找到的最宽那条，视野开阔处休息，并朝城堡与啤酒花园而不是主墙走——可省一段山脊往返。',
+        body: '从小城区上山的几条街道，主要区别在于树荫和台阶多少。尽量选宽一些的街道，走到视野开阔处可以歇一歇。若目的地是莱特纳城堡或啤酒花园，直接朝那里走，可省去绕到观景墙再折返的路程。',
       },
       {
         heading: '与城堡串联',
@@ -2138,11 +2138,11 @@ export const topicsZh: TopicContentMap = {
       },
       {
         question: '莱特纳公园最佳游览时段？',
-        answer: '傍晚到日落——光线最好、一日游客已散，台地在最热闹的同时也最美。',
+        answer: '傍晚到日落前，光线柔和，白天的观光客逐渐散去，观景平台上仍很热闹。',
       },
       {
         question: '博物馆和莱特纳公园能一天逛完吗？',
-        answer: '可以——馆内两小时加山脊步行与日落就是自然的半日。',
+        answer: '可以。先在博物馆参观两小时，再去公园散步、看日落，半天就能走完。',
       },
       {
         question: '冬季下午时间短，怎么取舍？',
@@ -2173,15 +2173,15 @@ export const topicsZh: TopicContentMap = {
     "sections": [
       {
         "heading": "葡萄园与城墙",
-        "body": "成为公园之前，莱特纳高原是城墙外的葡萄园与开阔地。位置——高出伏尔塔瓦河约四十米的崖顶，隔河望老城——才是它的价值所在，并最终使其公共化。"
+        "body": "成为公园之前，莱特纳高地是城墙外的葡萄园与开阔地。位置——高出伏尔塔瓦河约四十米的崖顶，隔河望老城——才是它的价值所在，并最终使其公共化。"
       },
       {
         "heading": "19 世纪公园与 1891 年博览会",
-        "body": "莱特纳在 19 世纪被辟为公共绿地，按散步功能布局：沿山脊的林荫道、草坪，以及顺崖壁而上的铺装台地。1891 年布拉格领地百年博览会带来了铸铁的哈纳夫斯基亭阁——由 Komárov 铁厂建造，是布拉格历史上第一座铸铁与混凝土建筑。至今仍在 Letenské sady 运转的木制旋转木马也属同一时代。"
+        "body": "莱特纳在 19 世纪被辟为公共绿地，按散步功能布局：沿山脊的林荫道、草坪，以及顺崖壁而上的铺装台地。1891 年布拉格百年博览会带来了铸铁的哈纳夫斯基亭——由 Komárov 铁厂建造，是布拉格历史上第一座铸铁与混凝土建筑。至今仍在 Letenské sady 运转的木制旋转木马也属同一时代。"
       },
       {
         "heading": "斯大林纪念碑及其拆除",
-        "body": "高原上建造过的最宏大构筑物是斯大林纪念碑：一座 15.5 米花岗岩雕像，由 Otakar Švec 创作，1955 年 5 月 1 日揭幕，历时五年余，是当时世界最大的斯大林形象。它于 1962 年底被拆除，只留下巨大的混凝土基座。"
+        "body": "高地上建造过的最宏大构筑物是斯大林纪念碑：一座 15.5 米花岗岩雕像，由 Otakar Švec 创作，1955 年 5 月 1 日揭幕，历时五年余，是当时世界最大的斯大林形象。它于 1962 年底被拆除，只留下巨大的混凝土基座。"
       },
       {
         "heading": "节拍器与现代公园",
@@ -2195,7 +2195,7 @@ export const topicsZh: TopicContentMap = {
     "faq": [
       {
         "question": "莱特纳公园是什么时候建的？",
-        "answer": "高原在 19 世纪被辟为公共绿地，此前为城墙外的葡萄园。"
+        "answer": "高地在 19 世纪被辟为公共绿地，此前为城墙外的葡萄园。"
       },
       {
         "question": "节拍器位置上原来是什么？",
@@ -2203,7 +2203,7 @@ export const topicsZh: TopicContentMap = {
       },
       {
         "question": "1989 年莱特纳发生了什么？",
-        "answer": "高原承办了导致天鹅绒革命的 1989 年示威中的大型集会，详见专题页。"
+        "answer": "高地承办了导致天鹅绒革命的 1989 年示威中的大型集会，详见专题页。"
       },
       {
         "question": "哪座建筑来自 1891 年的展览？",
@@ -2228,19 +2228,19 @@ export const topicsZh: TopicContentMap = {
     ],
     "sources": [
       {
-        "label": "布拉格城市旅游——Letná without barriers",
+        "label": "布拉格市旅游局：莱特纳无障碍路线",
         "url": "https://prague.eu/en/home/information/practical-information/accessible-prague/letna-without-barriers"
       },
       {
-        "label": "布拉格城市旅游——Hanavský Pavilion",
+        "label": "布拉格市旅游局：哈纳夫斯基亭",
         "url": "https://prague.eu/en/objevujte/hanavsky-pavilion-hanavsky-pavilon/"
       },
       {
-        "label": "Prague City Tourism – Letenské sady",
+        "label": "布拉格市旅游局：莱特纳公园",
         "url": "https://prague.eu/en/objevujte/letna-parks-letenske-sady/"
       },
       {
-        "label": "Radio Prague International – Letná",
+        "label": "捷克广播电台国际台：莱特纳",
         "url": "https://english.radio.cz/places-velvet-revolution-3-wenceslas-square-and-letna-plain-8115621"
       }
     ],
@@ -2251,7 +2251,7 @@ export const topicsZh: TopicContentMap = {
     "h1": "莱特纳的斯大林纪念碑旧址",
     "metaTitle": "布拉格斯大林纪念碑旧址｜拆除经过与现存基座",
     "metaDescription": "斯大林纪念碑于 1955 年落成、1962 年拆除。了解拆除经过，寻找节拍器下方的基座，也可从捷克桥远眺旧址。",
-    "intro": "莱特纳上建造过最大的东西不是公园。有七年，这座高原扛着世界最大的斯大林形象——而这个旧址今天依然可读，只要你知道该看什么。",
+    "intro": "从 1955 年到 1962 年，莱特纳高地上曾矗立着当时世界上最大的斯大林雕像。如今站在节拍器下方，仍能从巨大的基座看出纪念碑当年的规模。",
     "sections": [
       {
         "heading": "建造了什么",
@@ -2265,7 +2265,7 @@ export const topicsZh: TopicContentMap = {
         "heading": "今天还剩什么",
         "list": [
           "巨大的混凝土基座，如今是节拍器的平台",
-          "场地尺度：仅基座就解释了为何选这座高原",
+          "场地尺度：仅基座就解释了为何选这座高地",
           "下方的滑板区，把基座坡道当实用场地使用"
         ]
       },
@@ -2309,11 +2309,11 @@ export const topicsZh: TopicContentMap = {
     ],
     "sources": [
       {
-        "label": "布拉格城市旅游——Letná without barriers",
+        "label": "布拉格市旅游局：莱特纳无障碍路线",
         "url": "https://prague.eu/en/home/information/practical-information/accessible-prague/letna-without-barriers"
       },
       {
-        "label": "Prague City Tourism – Metronom",
+        "label": "布拉格市旅游局：节拍器",
         "url": "https://prague.eu/en/objevujte/metronome/"
       }
     ],
@@ -2328,7 +2328,7 @@ export const topicsZh: TopicContentMap = {
     "sections": [
       {
         "heading": "为什么用这片平原",
-        "body": "莱特纳平原是城边一大片平坦开阔地，且有多个交通approach——正是大规模集会所需。1989 年 11 月示威期间，它成为挤满布拉格中心的人群的集会地之一。"
+        "body": "莱特纳平原地势平坦、空间开阔，从市中心有多条路线可以到达，适合举行大型集会。1989 年 11 月示威期间，布拉格市中心的人群曾来到这里集会。"
       },
       {
         "heading": "有据可查的部分",
@@ -2378,11 +2378,11 @@ export const topicsZh: TopicContentMap = {
     ],
     "sources": [
       {
-        "label": "Radio Prague International – Letná",
+        "label": "捷克广播电台国际台：莱特纳",
         "url": "https://english.radio.cz/places-velvet-revolution-3-wenceslas-square-and-letna-plain-8115621"
       },
       {
-        "label": "Prague City Tourism – Letenské sady",
+        "label": "布拉格市旅游局：莱特纳公园",
         "url": "https://prague.eu/en/objevujte/letna-parks-letenske-sady/"
       }
     ],
@@ -2393,12 +2393,12 @@ export const topicsZh: TopicContentMap = {
     h1: '莱特纳平原活动查询与交通安排',
     metaTitle: '莱特纳平原活动｜节目查询、封路与电车接驳',
     metaDescription: '到主办方页面确认莱特纳平原活动日期和入口，按场地选电车站，提前查临时封路和散场返程安排。',
-    intro: '莱特纳平原是布拉格主要户外活动场地，节目每周变动。本页刻意做成长期有效的查询指南而非实时日历：告诉你在哪查、节庆区在哪、活动日对公园意味着什么。',
+    intro: '莱特纳平原经常举办大型户外活动，节目每周都有变化。出发前请查主办方日历，确认活动场地、入口和当天可能受影响的公园步道。',
     sections: [
       {
         heading: '官方查询入口',
         list: [
-          '布拉格城市旅游（prague.eu）——城市官方活动列表',
+          '布拉格市旅游局（prague.eu）——城市官方活动列表',
           'Google 地图——搜「Letenská pláň」看地点页与近期动态',
           '具体音乐节或演唱会的主办方官网',
           'PID——活动日交通变动与拥挤情况',
@@ -2410,7 +2410,7 @@ export const topicsZh: TopicContentMap = {
       },
       {
         heading: '活动日对公园的影响',
-        body: '部分平原封闭、电车双向拥挤、噪声传遍全山——包括几百米外的观景点。公园本身通常开放，但若你为安静台地而来，出行前请查活动情况。',
+        body: '活动期间，莱特纳平原部分区域可能封闭，往返电车也会比较挤。几百米外的观景平台都可能听到现场音乐。公园通常照常开放，想安静看景的话，建议出发前查一下活动安排。',
       },
       {
         heading: '票务与规划',
@@ -2420,7 +2420,7 @@ export const topicsZh: TopicContentMap = {
     faq: [
       {
         question: '怎么查莱特纳平原有什么活动？',
-        answer: '查布拉格城市旅游 prague.eu 活动列表、Google 地图中 Letenská pláň 地点页，或具体主办方网站。',
+        answer: '查布拉格市旅游局 prague.eu 活动列表、Google 地图中 Letenská pláň 地点页，或具体主办方网站。',
       },
       {
         question: '莱特纳节庆区在哪里？',
@@ -2446,7 +2446,7 @@ export const topicsZh: TopicContentMap = {
     related: ['letni-letna', 'letenska-plan', 'parking', 'getting-here', 'velvet-revolution', 'map'],
     sources: [
       { label: 'Letní Letná——实用信息（场地与站点）', url: 'https://letniletna.cz/en/practical-frequently-asked-questions/' },
-      { label: '布拉格城市旅游', url: 'https://prague.eu/en' },
+      { label: '布拉格市旅游局', url: 'https://prague.eu/en' },
       { label: 'PID——出行信息', url: 'https://pid.cz/en/' },
     ],
     checked: '2026 年 12 月',
@@ -2456,7 +2456,7 @@ export const topicsZh: TopicContentMap = {
     h1: 'Letní Letná：莱特纳的夏日马戏与戏剧节',
     metaTitle: 'Letní Letná 马戏与戏剧节｜节目、购票与场地',
     metaDescription: '在哈纳夫斯基亭附近找 Letní Letná 节庆场地。查阅当届演出节目、门票与入口，安排看完演出后的返程电车。',
-    intro: 'Letní Letná（夏日莱特纳）是每年 8 月在 Letenské sady 举办的国际当代马戏与戏剧节，场地位于克拉马尔别墅与哈纳夫斯基亭阁之间。二十多年来，它一直定义着捷克新马戏的风向。',
+    intro: 'Letní Letná（夏日莱特纳）是每年 8 月在 Letenské sady 举办的国际当代马戏与戏剧节，场地位于克拉马尔别墅与哈纳夫斯基亭之间。二十多年来，它一直定义着捷克新马戏的风向。',
     sections: [
       {
         heading: '节庆',
@@ -2487,7 +2487,7 @@ export const topicsZh: TopicContentMap = {
       },
       {
         question: 'Letní Letná 在哪里办？',
-        answer: '在 Letenské sady、克拉马尔别墅与哈纳夫斯基亭阁之间的节庆区。',
+        answer: '在 Letenské sady、克拉马尔别墅与哈纳夫斯基亭之间的节庆区。',
       },
       {
         question: '怎么去 Letní Letná？',
@@ -2534,7 +2534,7 @@ export const topicsZh: TopicContentMap = {
       },
       {
         heading: '冬季（11–2 月）',
-        body: '布拉格最空的台地与晴天里最好的光，代价是山脊寒风、日落早、设施多关。公园完全可走——步道会清理，未铺装小径可能结冰。日落后逗留请带手电。',
+        body: '冬季观景平台人少，晴天很适合拍照。不过高处风大，天黑得早，部分设施也会关闭。主步道通常有人清理，未铺装的小路可能结冰。打算日落后再走，记得带手电筒。',
       },
       {
         heading: '速查',
@@ -2554,7 +2554,7 @@ export const topicsZh: TopicContentMap = {
       },
       {
         question: '冬天值得去莱特纳公园吗？',
-        answer: '值得，为空旷台地与清透光线。设施多关且天黑早，请安排日间行程。',
+        answer: '值得。晴天光线通透，观景平台人也少。不过冬季部分设施会关闭，天黑得早，建议白天游览。',
       },
       {
         question: '莱特纳啤酒花园什么时候开？',
@@ -2583,34 +2583,34 @@ export const topicsZh: TopicContentMap = {
   },
 
   'prague-parks-comparison': {
-    h1: '莱特纳、Stromovka 还是佩特任？布拉格公园怎么选',
+    h1: '莱特纳、斯特罗莫夫卡还是佩特任？布拉格公园怎么选',
     metaTitle: '布拉格公园怎么选｜莱特纳、斯特罗莫夫卡与佩特任',
-    metaDescription: '对比布拉格三座中央公园——莱特纳、Stromovka 与佩特任——的交通、坡度、景观、人群与家庭、摄影适配度。',
-    intro: '布拉格有三座被反复问起的中央绿地，而它们不可互换。莱特纳是带全景的山脊，Stromovka 是散步的谷地公园，佩特任是带塔的山。以下是真正决定一次游览的维度对比。',
+    metaDescription: '比较莱特纳、斯特罗莫夫卡和佩特任的交通、坡度、景色和人流，看看哪座公园适合带孩子散步或拍照。',
+    intro: '想俯瞰伏尔塔瓦河上的桥群，可以去莱特纳。想在树荫下长距离散步，斯特罗莫夫卡公园（Stromovka）更合适。想登高望远，佩特任山上还有一座观景塔。',
     sections: [
       {
         heading: '并排看',
         list: [
           '莱特纳：免费河景，Korunovační 入口平缓',
-          'Stromovka——平坦谷地公园；长荫下散步、天文馆、无天际线',
+          '斯特罗莫夫卡：谷地平坦，林荫道适合散步，附近有天文馆，园内看不到城市全景',
           '佩特任——树林山加索道；真爬坡、塔楼收费、有花园',
         ],
       },
       {
         heading: '交通与坡度',
-        body: '在莱特纳想平缓入园可选 Korunovační。从 Letenské náměstí 过来在博物馆旁有上坡。Stromovka 有较长的谷地步道，Petřín 则在山坡上。',
+        body: '在莱特纳想平缓入园可选 Korunovační。从 Letenské náměstí 过来在博物馆旁有上坡。斯特罗莫夫卡的谷地步道较长，佩特任则要爬坡。',
       },
       {
         heading: '景观',
-        body: '莱特纳从免费公共台地给出经典桥群与老城大全景。佩特任给更高、更多树的视野加收费塔台。Stromovka 给树与河，而非天际线。',
+        body: '莱特纳的公共观景平台免费开放，可以俯瞰桥群与老城。佩特任山更高，树木也更茂密，登观景塔需要买票。斯特罗莫夫卡的看点则是林木和水景。',
       },
       {
         heading: '按游客选',
         list: [
           '首访要明信片视野：莱特纳',
-          '推婴儿车：从 Korunovační 走莱特纳中部步道，或走 Stromovka 谷地步道',
+          '推婴儿车：从 Korunovační 走莱特纳中部步道，或走斯特罗莫夫卡的谷地步道',
           '黄金时刻摄影师：莱特纳',
-          '长而安静的散步：Stromovka',
+          '想安静地多走一会儿：斯特罗莫夫卡',
           '花园、塔与真爬坡：佩特任',
         ],
       },
@@ -2618,11 +2618,11 @@ export const topicsZh: TopicContentMap = {
     faq: [
       {
         question: '莱特纳比佩特任好吗？',
-        answer: '要经典免费全景，是——莱特纳台地视野更宽、无票无排队。佩特任给更高视野、花园与收费塔楼。',
+        answer: '想免费看桥群全景，可以选莱特纳。观景平台视野开阔，无需排队买票。佩特任山更高，沿途有花园，登观景塔要另买票。',
       },
       {
-        question: '散步选莱特纳还是 Stromovka？',
-        answer: 'Stromovka 适合长距离荫下散步；莱特纳适合短步行、终点有天际线。',
+        question: '散步选莱特纳还是斯特罗莫夫卡？',
+        answer: '想在树荫下多走一会儿，选斯特罗莫夫卡。只想走一小段路就能俯瞰市区，选莱特纳。',
       },
       {
         question: '布拉格哪个公园最适合日落？',
@@ -2653,7 +2653,7 @@ export const topicsZh: TopicContentMap = {
     h1: '莱特纳公园周边住宿区域怎么选',
     metaTitle: '莱特纳公园周边住宿｜街区、坡度与交通对比',
     metaDescription: '比较莱特纳、霍莱绍维采、小城区和老城的电车接驳、上坡路段与夜间噪声，了解何时适合住在地铁 A 线附近。',
-    intro: '本指南不推荐具体酒店——我们是独立站点，无法核实当前经营者。这里给出适合「以莱特纳为主」行程的四个区域及其真实取舍。',
+    intro: '如果行程以莱特纳为主，可以比较下面四个街区的步行距离、交通和夜间噪声。本站无法核实各酒店目前的经营情况，因此只介绍区域，不推荐具体酒店。',
     sections: [
       {
         heading: 'Letná 与 Holešovice（布拉格七区）',
@@ -2666,7 +2666,7 @@ export const topicsZh: TopicContentMap = {
       },
       {
         heading: '小城区（Malá Strana）',
-        body: '在高原下方、城堡approach旁——安静、有氛围，且近城堡与上莱特纳的步行路。到公园需 15–20 分钟上坡，第一次浪漫，天天走就烦。',
+        body: '小城区位于莱特纳高地下方，靠近通往布拉格城堡的街道。这里安静，步行去城堡和莱特纳都方便。不过到公园要连续上坡 15–20 分钟，打算每天往返的话，要把这段坡路考虑进去。',
       },
       {
         heading: '老城（Staré Město）',
@@ -2678,7 +2678,7 @@ export const topicsZh: TopicContentMap = {
       },
       {
         heading: '噪声与活动夜',
-        body: '若夏季住在莱特纳一侧又逢莱特纳平原演唱会或节庆，你会听到。预订时问活动日期，或选离高原几条街的住宿。',
+        body: '若夏季住在莱特纳一侧又逢莱特纳平原演唱会或节庆，你会听到。预订时问活动日期，或选离高地几条街的住宿。',
       },
     ],
     faq: [

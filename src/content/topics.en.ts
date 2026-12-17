@@ -1155,7 +1155,7 @@ export const topicsEn: TopicContentMap = {
       },
       {
         heading: 'Sharing the space',
-        body: 'The ridge is busy with walkers at sunset, and the flat area below the Metronome is a skate spot with blind spots. Give way on the narrow paths, slow down through the skate area, and expect crowds on the wall in the evening.',
+        body: 'The ridge and viewing wall get busy around sunset. Give way to walkers on narrow paths and slow down below the Metronome, where skateboarders can come into view suddenly.',
       },
       {
         heading: 'Practical notes',
@@ -1205,7 +1205,7 @@ export const topicsEn: TopicContentMap = {
     h1: 'Cycling to and around Letná Park',
     metaTitle: 'Cycling to Letná Park – River Routes & Riding Rules',
     metaDescription: 'Plan the climb from the Vltava to Letná, check where to dismount and see how to combine cycling with a walk to the bridge lookout.',
-    intro: 'Cycling to Letná is one of the nicest approaches: the riverside paths are flat and continuous, and the climb from the riverbank to the plateau is short but honest. Inside the park itself, cycling is restricted in practice — plan to walk the bike on the promenades.',
+    intro: 'Follow the flat riverside paths to the foot of Letná, then expect a short, steep climb to the park. Cycling is restricted in parts of the park, so dismount and walk your bike along the promenades.',
     sections: [
       {
         heading: 'Getting there by bike',
@@ -1469,7 +1469,7 @@ export const topicsEn: TopicContentMap = {
       },
       {
         heading: 'Why it matters to the park',
-        body: 'Without the château, Letná would be a viewpoint with grass. With it, the park has a working social life: an evening drink with the panorama, a playground for the neighbourhood, and the anchor for the eastern end of the promenade. It is also the reference point for the barrier-free route published by Prague City Tourism.',
+        body: 'Letná Château marks the eastern end of the promenade. Stop here for an evening drink overlooking Prague or take the children to the nearby playground. The château is also a landmark on the accessible route described by Prague City Tourism.',
       },
     ],
     faq: [
@@ -1503,7 +1503,7 @@ export const topicsEn: TopicContentMap = {
       { label: 'Letenský zámeček – beer garden', url: 'https://www.letenskyzamecek.cz/en/zahradky' },
       { label: 'Přes bariéry – park access', url: 'https://www.presbariery.cz/cz/parky/item/9966-letenske-sady' },
       { label: 'Letenský zámeček — operator site', url: 'https://www.letenskyzamecek.cz/' },
-      { label: 'Prague City Tourism — Letenský Chateau', url: 'https://prague.eu/en/objevujte/letensky-chateau-letensky-zamecek/' },
+      { label: 'Prague City Tourism — Letná Château', url: 'https://prague.eu/en/objevujte/letensky-chateau-letensky-zamecek/' },
     ],
     checked: 'December 2026',
   },
@@ -1937,7 +1937,7 @@ export const topicsEn: TopicContentMap = {
       },
       {
         heading: 'Taxi and rideshare',
-        body: 'A taxi or rideshare from the airport takes 30–45 minutes depending on traffic and drops you at the top of the plateau. Agree or check the fare mechanism before departure, and expect the approaches to Letná to be slow at rush hour.',
+        body: 'A taxi or a car booked through an app can take you from the airport to the top of Letná in 30–45 minutes, depending on traffic. Check how the fare is calculated before you leave and allow extra time at rush hour.',
       },
       {
         heading: 'On the day',
@@ -2000,7 +2000,7 @@ export const topicsEn: TopicContentMap = {
       },
       {
         heading: 'Walking',
-        body: 'On foot it is roughly 3 km and 35–45 minutes: head north and west across the centre, cross the river, and climb. It is a pleasant route if you have the time and no luggage, and it passes most of the central sights.',
+        body: 'The walk is about 3 km and takes 35–45 minutes. Head northwest through the centre, cross the river and climb up to Letná. If you have time and no heavy luggage, you can see several city landmarks along the way.',
       },
       {
         heading: 'With luggage',
@@ -2054,7 +2054,7 @@ export const topicsEn: TopicContentMap = {
         list: [
           'Time: 15–20 minutes uphill',
           'Climb: about 40 m from the river level',
-          'Surface: streets and steps — not for heels or unstable wheels',
+          'Wear comfortable shoes for the streets and steps. The stairs can be awkward with a stroller or a wheeled suitcase.',
         ],
       },
       {
@@ -2251,7 +2251,7 @@ export const topicsEn: TopicContentMap = {
     "h1": "The Stalin Monument site on Letná",
     "metaTitle": "Prague’s Stalin Monument – What Remains on Letná?",
     "metaDescription": "The Stalin monument stood above Čech Bridge from 1955 to 1962. Find the surviving base below the Metronome and see it from the river.",
-    "intro": "The biggest thing ever built on Letná was not the park. For seven years the plateau carried the world’s largest representation of Stalin — and the site is still readable today, if you know what to look for.",
+    "intro": "For seven years, Letná was home to the world’s largest monument to Stalin. The massive plinth beneath the Metronome still gives a sense of its scale.",
     "sections": [
       {
         "heading": "What was built",
@@ -2586,7 +2586,7 @@ export const topicsEn: TopicContentMap = {
     h1: 'Letná, Stromovka or Petřín? Choosing a Prague park',
     metaTitle: 'Letná vs Stromovka vs Petřín – Which Prague Park?',
     metaDescription: 'Compare Prague’s three central parks — Letná, Stromovka and Petřín — on transport, gradients, views, crowds and suitability for families and photographers.',
-    intro: 'Prague has three central green spaces that visitors ask about constantly, and they are not interchangeable. Letná is a ridge with a panorama, Stromovka is a valley park for walking, Petřín is a hill with a tower. Here is how they differ on the dimensions that actually decide a visit.',
+    intro: 'Choose Letná for views of Prague’s bridges, Stromovka for a long, level walk among trees or Petřín for a hilltop climb and a lookout tower.',
     sections: [
       {
         heading: 'Side by side',
@@ -2602,7 +2602,7 @@ export const topicsEn: TopicContentMap = {
       },
       {
         heading: 'Views',
-        body: 'Letná gives the classic wide panorama of the bridges and the Old Town from a free public terrace. Petřín gives a higher, more wooded view plus the tower’s paid platform. Stromovka gives trees and river rather than a skyline.',
+        body: 'Letná’s public terrace overlooks the bridges and Old Town and is free to visit. Wooded Petřín takes you higher, with a fee to climb the lookout tower. At Stromovka, the main draws are trees and water rather than skyline views.',
       },
       {
         heading: 'Choosing by visitor',
@@ -2666,7 +2666,7 @@ export const topicsEn: TopicContentMap = {
       },
       {
         heading: 'Malá Strana (Lesser Town)',
-        body: 'Below the plateau beside the castle approach — quiet, atmospheric and close to both the castle and the walk up to Letná. Reaching the park means a 15–20 minute uphill walk, which is charming once and tedious daily.',
+        body: 'The quieter streets of Malá Strana sit below Letná, close to Prague Castle and the paths up to the park. Allow 15–20 minutes for the uphill walk and consider whether you want to make that climb every day.',
       },
       {
         heading: 'Old Town (Staré Město)',

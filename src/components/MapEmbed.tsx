@@ -4,6 +4,7 @@ import { ATTRACTION, mapsEmbedSrc } from '@/data/site';
 export default function MapEmbed() {
   const t = useTranslations('mapSection');
   const locale = useLocale();
+  const info = useTranslations('basicInfo');
 
   return (
     <section id="map" className="section-padding" style={{ background: 'var(--bg-secondary)' }}>
@@ -31,7 +32,7 @@ export default function MapEmbed() {
         </div>
 
         <p className="mt-4 text-sm" style={{ color: 'var(--text-muted)' }}>
-          {ATTRACTION.streetAddress} · {ATTRACTION.plusCode} · {ATTRACTION.latitude}, {ATTRACTION.longitude}
+          {info('addressValue')} · {info('plusCodeValue')} · {ATTRACTION.latitude}, {ATTRACTION.longitude}
         </p>
 
         <div className="text-center mt-8">

@@ -33,7 +33,6 @@ export default function LanguageToggle({ locale, label }: { locale: AppLocale; l
     setOpen(false);
     trigger.current?.focus();
 
-    // 如果当前已经在目标语言，不执行任何操作
     if (next === locale) return;
 
     const segments = pathname.split('/').filter(Boolean);
@@ -46,8 +45,9 @@ export default function LanguageToggle({ locale, label }: { locale: AppLocale; l
     // Construct new path
     const pathWithoutLocale = segments.length > 0 ? `/${segments.join('/')}` : '/';
     
-    // Navigate
-    router.push(`/${next}${pathWithoutLocale === '/' ? '' : pathWithoutLocale}`);
+    // Keep the current section when switching languages within a guide.
+    const target = '/' + next + (pathWithoutLocale === '/' ? '' : pathWithoutLocale);
+    router.push(target + window.location.search + window.location.hash);
   }
 
   return (

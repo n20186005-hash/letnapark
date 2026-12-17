@@ -268,7 +268,7 @@
       "zh": "霍莱绍维采市场"
     },
     "address": "Bubenské nábřeží 306",
-    "stop": "Pražská tržnice",
+    "stop": "Holešovická tržnice",
     "operator": "Výstaviště Praha",
     "kind": "market",
     "tips": {
@@ -413,7 +413,7 @@
       "zh": "HolKa 步行桥"
     },
     "address": "Bubenské nábřeží – Štvanice – Karlín",
-    "stop": "Pražská tržnice",
+    "stop": "Holešovická tržnice",
     "operator": "Hlavní město Praha / TSK Praha",
     "kind": "bridge",
     "tips": {
@@ -439,7 +439,7 @@
     "names": {
       "en": "Čech Bridge Prague",
       "cs": "Čechův most",
-      "zh": "切赫桥"
+      "zh": "捷克桥"
     },
     "address": "Čechův most",
     "stop": "Čechův most",
@@ -700,7 +700,7 @@
     "names": {
       "en": "Wallenstein Garden Prague",
       "cs": "Valdštejnská zahrada",
-      "zh": "瓦伦斯坦花园"
+      "zh": "华伦斯坦花园"
     },
     "address": "Letenská, Malá Strana",
     "stop": "Malostranská",
@@ -787,7 +787,7 @@
     "names": {
       "en": "Kampa Museum Prague",
       "cs": "Museum Kampa",
-      "zh": "康帕博物馆"
+      "zh": "坎帕博物馆"
     },
     "address": "U Sovových mlýnů 2",
     "stop": "Újezd",
@@ -804,7 +804,7 @@
     "highlights": {
       "en": "Set in riverside mills, the museum is a useful indoor stop on a Kampa walk. The courtyard and the nearby park make easy next stops.",
       "cs": "Muzeum v bývalých mlýnech doplní procházku po Kampě. Po výstavě můžete pokračovat do nádvoří a nedalekého parku.",
-      "zh": "博物馆设在临河磨坊，是逛康帕岛时顺路的室内一站。看完展可接着去院子和旁边的公园。"
+      "zh": "博物馆设在临河磨坊，是逛坎帕岛时顺路的室内一站。看完展可接着去院子和旁边的公园。"
     },
     "detailImage": {
       "image": "/nearby/museum-kampa-detail.webp",
@@ -848,7 +848,7 @@
       "zh": "布拉格动物园"
     },
     "address": "U Trojského zámku 120/3",
-    "stop": "Zoo Praha – Troja",
+    "stop": "Zoo Praha - Troja",
     "operator": "Zoo Praha",
     "kind": "ticket",
     "tips": {
@@ -877,7 +877,7 @@
       "zh": "特罗亚宫"
     },
     "address": "U Trojského zámku 1/4",
-    "stop": "Zoo Praha – Troja",
+    "stop": "Zoo Praha - Troja",
     "operator": "Galerie hlavního města Prahy",
     "kind": "ticket",
     "tips": {
@@ -906,7 +906,7 @@
       "zh": "布拉格植物园"
     },
     "address": "Trojská 800/196",
-    "stop": "Botanická zahrada – Troja",
+    "stop": "Botanická zahrada Troja",
     "operator": "Botanická zahrada hl. m. Prahy",
     "kind": "ticket",
     "tips": {

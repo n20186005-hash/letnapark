@@ -303,19 +303,19 @@
     "en": {
       "tagline": "Art Nouveau figures on a bridge between Letná and Josefov",
       "note": "Stay on the pavement when crossing. For the metal arches, take the riverbank detour instead of stopping beside traffic.",
-      "hours": "The bridge pavement is public. Choose daylight if you plan to continue up the river stairs to the Metronome.",
+      "hours": "You can walk across the bridge. If you plan to climb the riverside steps to the Metronome, go before dark.",
       "price": "There is no charge to walk over Čech Bridge. A tram ride across the river requires a valid fare unless you qualify for free travel."
     },
     "cs": {
       "tagline": "Secesní postavy na mostě mezi Letnou a Josefovem",
       "note": "Přecházejte po chodníku. Kovové oblouky si prohlédněte z nábřeží mimo provoz.",
-      "hours": "Chodník na mostě je veřejný. Na výstup po schodech k Metronomu si nechte denní světlo.",
+      "hours": "Přes most můžete přejít pěšky. Pokud chcete pokračovat po schodech k Metronomu, vyrazte ještě za světla.",
       "price": "Pěšky přejdete Čechův most zdarma. V tramvaji potřebujete platný jízdní doklad, pokud nemáte nárok na bezplatnou přepravu."
     },
     "zh": {
       "tagline": "连接莱特纳与约瑟夫城的新艺术桥梁",
       "note": "过桥走人行道。想看金属桥拱就绕到河岸，别在车流旁停留。",
-      "hours": "桥上人行道向公众开放。若接着走台阶上节拍器，建议趁天亮上山。",
+      "hours": "过桥可走两侧的人行道。若想继续沿台阶上到节拍器平台，建议在天黑前出发。",
       "price": "步行过捷克桥免费。搭电车过河则需有效车票，享有免票资格的乘客除外。"
     }
   },

@@ -170,9 +170,9 @@
   "/nearby/letensky-chateau.webp": {
     "width": 1200,
     "height": 800,
-    "en": "Tower and shaded terrace of Letná Chateau",
+    "en": "Tower and shaded terrace of Letná Château",
     "cs": "Věž a zastíněná terasa Letenského zámečku",
-    "zh": "莱特纳小城堡的塔楼和树荫下的露台"
+    "zh": "莱特纳城堡的塔楼和树荫下的露台"
   },
   "/nearby/letna-carousel.webp": {
     "width": 1200,
@@ -235,14 +235,14 @@
     "height": 675,
     "en": "Corner façade of Prague’s Museum of Decorative Arts",
     "cs": "Nárožní průčelí Uměleckoprůmyslového musea v Praze",
-    "zh": "布拉格装饰艺术博物馆转角外墙"
+    "zh": "布拉格工艺美术博物馆转角外墙"
   },
   "/nearby/museum-of-decorative-arts-detail.webp": {
     "width": 900,
     "height": 675,
     "en": "Staircase, columns and stained glass in the Museum of Decorative Arts",
     "cs": "Schodiště, sloupy a vitráže v Uměleckoprůmyslovém museu",
-    "zh": "装饰艺术博物馆内的楼梯、立柱和彩色玻璃"
+    "zh": "工艺美术博物馆内的楼梯、立柱和彩色玻璃"
   },
   "/nearby/national-agricultural-museum.webp": {
     "width": 1200,
@@ -277,14 +277,14 @@
     "height": 780,
     "en": "Stepped gable and steep roof of the Old New Synagogue",
     "cs": "Stupňovitý štít a strmá střecha Staronové synagogy",
-    "zh": "老新犹太会堂的阶梯形山墙与陡屋顶"
+    "zh": "旧新犹太会堂的阶梯形山墙与陡屋顶"
   },
   "/nearby/old-new-synagogue-detail.webp": {
     "width": 800,
     "height": 538,
     "en": "Side windows of the Old New Synagogue along a cobbled street",
     "cs": "Boční okna Staronové synagogy u dlážděné ulice",
-    "zh": "石板街旁老新犹太会堂的侧窗"
+    "zh": "石板街旁旧新犹太会堂的侧窗"
   },
   "/nearby/old-town-square.webp": {
     "width": 1200,
@@ -467,14 +467,14 @@
     "height": 667,
     "en": "Clipped hedges in front of Troja Chateau’s red and white façade",
     "cs": "Stříhané živé ploty před červenobílým průčelím Trojského zámku",
-    "zh": "特洛亚宫红白外墙前修剪整齐的绿篱"
+    "zh": "特罗亚宫红白外墙前修剪整齐的绿篱"
   },
   "/nearby/troja-chateau-detail.webp": {
     "width": 900,
     "height": 600,
     "en": "Geometric gardens of Troja Chateau seen from above",
     "cs": "Pohled shora na geometrické záhony Trojského zámku",
-    "zh": "俯瞰特洛亚宫花园的几何形花坛"
+    "zh": "俯瞰特罗亚宫花园的几何形花坛"
   },
   "/nearby/vnitroblock.webp": {
     "width": 1133,

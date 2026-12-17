@@ -95,9 +95,9 @@ const details: Record<string, Detail> = {
     ['Use the island connection for a riverside detour, or cross the full span to Karlín.', 'Odbočte na Štvanici kvůli procházce u vody, nebo pokračujte přes celý most do Karlína.', '想沿水边走就从连接道下岛，想逛街区则走完全程到卡林。'],
   ],
   'cech-bridge': [
-    ['The early-20th-century Svatopluk Čech Bridge is distinguished by its Art Nouveau decoration. Tall figures rise above the approaches, while its shallow arches are easier to see from below.', 'Most Svatopluka Čecha z počátku 20. století vyniká secesní výzdobou. U předmostí stojí vysoké postavy, mělké oblouky lépe uvidíte zdola.', '切赫桥是 20 世纪初的布拉格新艺术风格桥梁。桥头高柱上立有雕像，低平的桥拱从河岸仰看更容易辨认。'],
+    ['The early-20th-century Svatopluk Čech Bridge is distinguished by its Art Nouveau decoration. Tall figures rise above the approaches, while its shallow arches are easier to see from below.', 'Most Svatopluka Čecha z počátku 20. století vyniká secesní výzdobou. U předmostí stojí vysoké postavy, mělké oblouky lépe uvidíte zdola.', '捷克桥是 20 世纪初的布拉格新艺术风格桥梁。桥头高柱上立有雕像，低平的桥拱从河岸仰看更容易辨认。'],
     ['From the embankment take a diagonal view across the bridge to show the figures and the arches together.', 'Z nábřeží pořiďte šikmý záběr, aby se do něj vešly postavy i oblouky.', '从河岸斜拍，把高柱雕像与桥拱一起收进画面。'],
-    ['Descend from Letná towards the Čechův most stop or approach on the pavement from the riverfront.', 'Z Letné sejděte k zastávce Čechův most nebo přijďte po chodníku od nábřeží.', '从莱特纳下坡走到切赫桥站，或从河边人行道接近桥头。'],
+    ['Descend from Letná towards the Čechův most stop or approach on the pavement from the riverfront.', 'Z Letné sejděte k zastávce Čechův most nebo přijďte po chodníku od nábřeží.', '从莱特纳下坡走到Čechův most 站，或从河边人行道接近桥头。'],
     ['Cross towards Pařížská, then continue on foot to Josefov.', 'Přejděte k Pařížské a pokračujte pěšky do Josefova.', '过桥往 Pařížská 街走，继续进入约瑟夫城。'],
   ],
   rudolfinum: [
@@ -158,7 +158,7 @@ const details: Record<string, Detail> = {
     ['Charles Bridge was commissioned in the 14th century. The stone spans, towers and later rows of statues frame a crossing that still connects Old Town and Lesser Town on foot.', 'Karlův most byl založen ve 14. století. Kamenné oblouky, věže a později osazené sochy rámují pěší spojení Starého Města a Malé Strany.', '查理大桥始建于 14 世纪。石拱、两端桥塔和后来增设的雕像，构成今天仍连接老城区与小城区的步行通道。'],
     ['Start early for a view along the statues. For the complete span, shoot later from the riverbank instead of the crowded deck.', 'Na pohled podél soch se vydejte brzy ráno. Celý most pak vyfoťte raději z nábřeží.', '清早适合沿桥拍雕像与桥塔。想拍完整桥身，随后到河岸取景。'],
     ['Walk from Staroměstská towards the Old Town Bridge Tower and enter beside it.', 'Ze Staroměstské jděte ke Staroměstské mostecké věži a vstupte vedle ní.', '从 Staroměstská 站走向老城桥塔，从塔旁上桥。'],
-    ['On the Lesser Town side, take the streets towards Kampa for riverside views.', 'Na malostranské straně pokračujte ulicemi ke Kampě za pohledy od řeky.', '抵达小城区一侧后，沿街下到康帕岛看河景。'],
+    ['On the Lesser Town side, take the streets towards Kampa for riverside views.', 'Na malostranské straně pokračujte ulicemi ke Kampě za pohledy od řeky.', '抵达小城区一侧后，沿街下到坎帕岛看河景。'],
   ],
   'old-town-square': [
     ['This medieval market square is bordered by buildings from several periods. Pick out the Gothic towers of the Church of Our Lady before Týn, the clock on the town hall and the Rococo Kinský Palace to read the square in layers.', 'Středověké tržiště lemují stavby z různých období. Všimněte si gotických věží Týnského chrámu, orloje na radnici a rokokového paláce Kinských.', '广场由中世纪市场发展而来，边缘汇集不同时代的建筑。可先辨认泰恩教堂哥特双塔、老城市政厅的天文钟与洛可可式金斯基宫。'],
@@ -167,9 +167,9 @@ const details: Record<string, Detail> = {
     ['Circle towards the town hall’s south side for the clock, then head back into the lanes or continue north to Josefov.', 'Obejděte radnici k orloji na jižní straně a vraťte se do uliček nebo pokračujte na sever do Josefova.', '绕到市政厅南侧看钟，再穿回老城巷道，也可向北接约瑟夫城。'],
   ],
   'museum-kampa': [
-    ['Museum Kampa occupies the former Sova Mills on the Vltava. Between the gallery rooms, courtyard and river edge, the site shows both how the mills sat against the water and how exhibition spaces now occupy them.', 'Museum Kampa sídlí v bývalých Sovových mlýnech u Vltavy. Galerie, dvůr a nábřeží ukazují původní vztah mlýnů k vodě i jejich využití pro výstavy.', '康帕博物馆设在伏尔塔瓦河畔的旧索瓦磨坊。展厅、院落与河岸并列，能看出磨坊如何临水布置，以及旧楼怎样改成展览空间。'],
-    ['From the Kampa waterfront, shoot the waterside walls and roofline. Check gallery rules before taking interior photos.', 'Z nábřeží Kampy vyfoťte zdi u vody a střechy. Před focením v sálech zkontrolujte pravidla.', '从康帕岛河边拍临水墙体和屋顶线条，室内按展厅摄影规则取景。'],
-    ['From Újezd, cross towards Kampa Park and follow the riverside path to the mill entrance.', 'Z Újezdu přejděte do parku Kampa a cestou u vody dojděte ke vstupu do mlýnů.', '从 Újezd 站走进康帕公园，沿河岸步道到旧磨坊入口。'],
+    ['Museum Kampa occupies the former Sova Mills on the Vltava. Between the gallery rooms, courtyard and river edge, the site shows both how the mills sat against the water and how exhibition spaces now occupy them.', 'Museum Kampa sídlí v bývalých Sovových mlýnech u Vltavy. Galerie, dvůr a nábřeží ukazují původní vztah mlýnů k vodě i jejich využití pro výstavy.', '坎帕博物馆设在伏尔塔瓦河畔的旧索瓦磨坊。展厅、院落与河岸并列，能看出磨坊如何临水布置，以及旧楼怎样改成展览空间。'],
+    ['From the Kampa waterfront, shoot the waterside walls and roofline. Check gallery rules before taking interior photos.', 'Z nábřeží Kampy vyfoťte zdi u vody a střechy. Před focením v sálech zkontrolujte pravidla.', '从坎帕岛河边拍临水墙体和屋顶线条，室内按展厅摄影规则取景。'],
+    ['From Újezd, cross towards Kampa Park and follow the riverside path to the mill entrance.', 'Z Újezdu přejděte do parku Kampa a cestou u vody dojděte ke vstupu do mlýnů.', '从 Újezd 站走进坎帕公园，沿河岸步道到旧磨坊入口。'],
     ['Finish in the courtyard, then follow the island paths towards Charles Bridge.', 'Návštěvu zakončete ve dvoře a pak po cestách na Kampě pokračujte ke Karlovu mostu.', '参观后到院子停一下，再沿岛上步道走向查理大桥。'],
   ],
   'st-agnes-convent': [
@@ -187,7 +187,7 @@ const details: Record<string, Detail> = {
   'troja-chateau': [
     ['The late-17th-century château uses a Baroque garden axis, a sculpted exterior staircase and a large painted hall. The staircase and façade were composed to be seen from the garden together.', 'Zámek z konce 17. století propojuje barokní osu zahrady, venkovní schodiště se sochami a velký malovaný sál. Schodiště i průčelí vystupují nejlépe při pohledu ze zahrady.', '特罗亚宫建于 17 世纪末，以巴洛克园林中轴、雕塑阶梯和壁画大厅为主要看点。从花园看，阶梯与正面立面原本就是一组构图。'],
     ['Stand on the garden axis for the complete façade, then move to one side to frame the stair sculptures without flattening their relief.', 'Na ose zahrady vyfoťte celé průčelí a potom ze strany zachyťte sochy schodiště s větší hloubkou.', '在花园中轴拍正面全景，再移到侧面拍阶梯雕像，保留立体层次。'],
-    ['From Zoo Praha – Troja bus stop, cross towards the château entrance and check the garden and interior arrangements separately.', 'Od zastávky Zoo Praha – Troja přejděte ke vstupu do zámku a zvlášť si ověřte přístup do zahrady i dovnitř.', '从 Zoo Praha – Troja 公交站过街到宫殿入口，分别确认花园与室内参观安排。'],
+    ['From Zoo Praha - Troja bus stop, cross towards the château entrance and check the garden and interior arrangements separately.', 'Od zastávky Zoo Praha - Troja přejděte ke vstupu do zámku a zvlášť si ověřte přístup do zahrady i dovnitř.', '从 Zoo Praha - Troja 公交站过街到宫殿入口，分别确认花园与室内参观安排。'],
     ['Walk up the garden axis to the staircase, visit the hall with the relevant admission and return through the garden.', 'Po ose zahrady dojděte ke schodišti, s příslušnou vstupenkou navštivte sál a vraťte se zahradou.', '沿花园中轴到阶梯，持对应门票看壁画大厅，再经花园折返。'],
   ],
   'prague-botanical-garden': [

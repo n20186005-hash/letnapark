@@ -383,7 +383,7 @@ export const topicsCs: TopicContentMap = {
         "url": "https://pid.cz/en/"
       },
       {
-        "label": "Google Maps – Garáže Letná",
+        "label": "Mapy Google – Garáže Letná",
         "url": "https://www.google.com/maps/search/?api=1&query=Gar%C3%A1%C5%BEe%20Letn%C3%A1%2C%20Praha%207"
       }
     ],
@@ -398,7 +398,7 @@ export const topicsCs: TopicContentMap = {
     sections: [
       {
         heading: 'Rozdíl v jedné větě',
-        body: 'Letenské sady = park s vyhlídkovou zdí, promenádami a pavilonem. Letenská pláň = otevřená pláň pro sport, trhy, skateboarding a open-air koncerty. Park je místo, kam jdeš pro výhled; pláň je místo, kde Praha pořádá velké venkovní akce.',
+        body: 'V Letenských sadech najdete vyhlídky, promenády a Hanavský pavilon. Na sousední Letenské pláni se sportuje a jezdí na skateboardu. Konají se tu také trhy, velké koncerty pod širým nebem a další venkovní akce.',
       },
       {
         heading: 'Co se na pláni děje',
@@ -446,7 +446,7 @@ export const topicsCs: TopicContentMap = {
     ],
     related: ['metronome', 'events', 'letni-letna', 'skateboarding', 'parking', 'viewpoints', 'map'],
     sources: [
-      { label: 'Prague City Tourism – Letná without barriers', url: 'https://prague.eu/en/home/information/practical-information/accessible-prague/letna-without-barriers' },
+      { label: 'Prague City Tourism – Letná bez bariér', url: 'https://prague.eu/en/home/information/practical-information/accessible-prague/letna-without-barriers' },
       { label: 'Letní Letná – praktické informace (areál a zastávky)', url: 'https://letniletna.cz/en/practical-frequently-asked-questions/' },
     ],
     checked: 'prosinec 2026',
@@ -516,7 +516,7 @@ export const topicsCs: TopicContentMap = {
       { label: 'Letenský zámeček – zahrádky', url: 'https://www.letenskyzamecek.cz/en/zahradky' },
       { label: 'Přes bariéry – přístup do sadů', url: 'https://www.presbariery.cz/cz/parky/item/9966-letenske-sady' },
       { label: 'Letenský zámeček – stránky provozovatele', url: 'https://www.letenskyzamecek.cz/' },
-      { label: 'Prague City Tourism – Letná without barriers', url: 'https://prague.eu/en/home/information/practical-information/accessible-prague/letna-without-barriers' },
+      { label: 'Prague City Tourism – Letná bez bariér', url: 'https://prague.eu/en/home/information/practical-information/accessible-prague/letna-without-barriers' },
     ],
     checked: 'prosinec 2026',
   },
@@ -529,17 +529,17 @@ export const topicsCs: TopicContentMap = {
     sections: [
       {
         heading: 'Co to je',
-        body: 'Metronom je kinetická plastika Vratislava Karla Nováka, instalovaná v roce 1991. S kyvným ramenem měří asi 25 metrů a váží kolem sedmi tun; kyvné rameno kývá v oblouku šedesáti stupňů a je vyváženo kyvným kladivem s dvoutunovou zátěží. Pohonný mechanismus je uložen v pyramidové bázi. Občas se mu říká Stroj času.',
+        body: 'Metronom je kinetická plastika Vratislava Karla Nováka, instalovaná v roce 1991. S kyvným ramenem měří asi 25 metrů a váží kolem sedmi tun; rameno se pohybuje v oblouku šedesáti stupňů a je vyváženo kyvným kladivem s dvoutunovou zátěží. Pohonný mechanismus je uložen v pyramidové bázi. Občas se mu říká Stroj času.',
       },
       {
         heading: 'Proč tam stojí',
-        body: 'Podstavec je to, co zbylo ze Stalinova pomníka – patnáctiapůlmeterské žulové sochy odhalené 1. května 1955 a zbořené koncem roku 1962. Město základnu neodstranilo a nic monumentálního na jeho místo nepostavilo; dali na něj nědo pomíjivého a pohyblivého. Vtip je součástí významu: metronom udává rytmus, což je tichý komentář k režimu, který tvrdil, že historie je u konce.',
+        body: 'Podstavec je to, co zbylo ze Stalinova pomníka – 15,5 metru vysoké žulové sochy odhalené 1. května 1955 a zbořené koncem roku 1962. Město základnu neodstranilo a nic monumentálního na jeho místo nepostavilo; dali na něj nědo pomíjivého a pohyblivého. Vtip je součástí významu: metronom udává rytmus, což je tichý komentář k režimu, který tvrdil, že historie je u konce.',
       },
       {
         heading: 'Návštěva plošiny',
         list: [
           'Od řeky u Čechova mostu vede dlouhé schodiště. Od Korunovační se do sadů dostanete po rovině za budovou ministerstva vnitra.',
-          'Prostor pod ní je fungující skate spot, takže počítejte s deskami, koly a diváky',
+          'Na ploše pod vyhlídkou jezdí skateboardisté. Počítejte také s cyklisty a přihlížejícími.',
           'Na podstavec vedou schody nebo velmi strmá rampa. Obejdete ho zezadu po cestě na straně Letenské pláně.',
           'Za řadou mostů pokračujte na západ k Hanavskému pavilonu. U vyhlídky se sklon cesty zvětšuje.',
         ],
@@ -578,7 +578,7 @@ export const topicsCs: TopicContentMap = {
     related: ['stalin-monument', 'viewpoints', 'skateboarding', 'history', 'sunset', 'accessibility', 'map'],
     sources: [
       { label: 'Přes bariéry – přístup do sadů', url: 'https://www.presbariery.cz/cz/parky/item/9966-letenske-sady' },
-      { label: 'Prague City Tourism – Letná without barriers', url: 'https://prague.eu/en/home/information/practical-information/accessible-prague/letna-without-barriers' },
+      { label: 'Prague City Tourism – Letná bez bariér', url: 'https://prague.eu/en/home/information/practical-information/accessible-prague/letna-without-barriers' },
       { label: 'Prague City Tourism – Letná', url: 'https://prague.eu/en' },
     ],
     checked: 'prosinec 2026',
@@ -640,8 +640,8 @@ export const topicsCs: TopicContentMap = {
     related: ['viewpoints', 'photography', 'metronome', 'accessibility', 'history', 'map'],
     sources: [
       { label: 'Přes bariéry – přístup do sadů', url: 'https://www.presbariery.cz/cz/parky/item/9966-letenske-sady' },
-      { label: 'Prague City Tourism – Letná without barriers', url: 'https://prague.eu/en/home/information/practical-information/accessible-prague/letna-without-barriers' },
-      { label: 'Prague City Tourism – Hanavský Pavilion', url: 'https://prague.eu/en/objevujte/hanavsky-pavilion-hanavsky-pavilon/' },
+      { label: 'Prague City Tourism – Letná bez bariér', url: 'https://prague.eu/en/home/information/practical-information/accessible-prague/letna-without-barriers' },
+      { label: 'Prague City Tourism – Hanavský pavilon', url: 'https://prague.eu/en/objevujte/hanavsky-pavilion-hanavsky-pavilon/' },
     ],
     checked: 'prosinec 2026',
   },
@@ -957,7 +957,7 @@ export const topicsCs: TopicContentMap = {
     "faq": [
       {
         "question": "Jsou na Letně toalety?",
-        "answer": "Ano – veřejná toaleta v Na Baště poblíž bašty sv. Tomáše je částečně bezbariérová a pivní zahrada a restaurace zámečku mají zákaznické zázemí."
+        "answer": "Ano – veřejná toaleta v občerstvení Na Baště poblíž bašty sv. Tomáše je částečně bezbariérová a pivní zahrada a restaurace zámečku mají zákaznické zázemí."
       },
       {
         "question": "Je na Letně pitná voda?",
@@ -989,7 +989,7 @@ export const topicsCs: TopicContentMap = {
     ],
     "sources": [
       {
-        "label": "Prague City Tourism – Letná without barriers",
+        "label": "Prague City Tourism – Letná bez bariér",
         "url": "https://prague.eu/en/home/information/practical-information/accessible-prague/letna-without-barriers"
       }
     ],
@@ -1008,7 +1008,7 @@ export const topicsCs: TopicContentMap = {
         list: [
           'Před odpoledním spánkem si vyberte jen jedno hřiště.',
           'Na nerovné dlažbě a ve svazích počítejte s časovou rezervou.',
-          'Toalety: v Na Baště (částečně bezbariérové) a v restauraci zámečku',
+          'Toalety: v občerstvení Na Baště (částečně bezbariérové) a v restauraci zámečku',
         ],
       },
       {
@@ -1059,7 +1059,7 @@ export const topicsCs: TopicContentMap = {
     sources: [
       { label: 'Přes bariéry – přístup do sadů', url: 'https://www.presbariery.cz/cz/parky/item/9966-letenske-sady' },
       { label: 'NTM – Letenský kolotoč', url: 'https://www.ntm.cz/en/for-visitors/admission/the-letna-carousel' },
-      { label: 'Prague City Tourism – Letná without barriers', url: 'https://prague.eu/en/home/information/practical-information/accessible-prague/letna-without-barriers' },
+      { label: 'Prague City Tourism – Letná bez bariér', url: 'https://prague.eu/en/home/information/practical-information/accessible-prague/letna-without-barriers' },
     ],
     checked: 'prosinec 2026',
   },
@@ -1155,7 +1155,7 @@ export const topicsCs: TopicContentMap = {
       },
       {
         heading: 'Sdílení prostoru',
-        body: 'Hřeben je v soumraku plný chodců a rovnatý prostor pod Metronomem je skate spot se slepými místy. Na úzkých cestách předveďte, v skate zóně zpomalte a s davy na zdi večer počítejte.',
+        body: 'Při západu slunce bývá na promenádě i u vyhlídkové zdi rušno. Na úzkých cestách dejte přednost chodcům. Pod Metronomem zpomalte, na některých místech nemusíte vidět přijíždějící skateboardisty.',
       },
       {
         heading: 'Praktické poznámky',
@@ -1205,7 +1205,7 @@ export const topicsCs: TopicContentMap = {
     h1: 'Na kole na Letnu a kolem ní',
     metaTitle: 'Na kole na Letnou – příjezd od řeky a pravidla v parku',
     metaDescription: 'Naplánujte výjezd od Vltavy na Letnou. Zjistěte, kde sesednout z kola a jak spojit jízdu s procházkou k vyhlídce na mosty.',
-    intro: 'Cyklistika na Letnu je jeden z nejpříjemnějších přístupů: nábřežní cesty jsou rovné a souvislé a výstup od břehu na plošinu je krátký, ale poctivý. Uvnitř parku je cyklistika v praxi omezená – po promenádách kolo veďte.',
+    intro: 'Na Letnou se dobře jede na kole podél řeky. Cesty na nábřeží jsou rovinaté a navazují na sebe, od řeky vás pak čeká krátké, ale prudší stoupání. V parku platí omezení pro cyklisty. Na promenádách kolo veďte.',
     sections: [
       {
         heading: 'Příjezd na kole',
@@ -1262,7 +1262,7 @@ export const topicsCs: TopicContentMap = {
     h1: 'Skateboarding na Letně: areál pod Metronomem',
     metaTitle: 'Skateboarding na Letné pod Metronomem',
     metaDescription: 'Skate areál pod Metronomem na Letné: co to za místo je, kdo ho používá, jak se tam dostat a jak se dívat, aniž byste někomu stáli v cestě.',
-    intro: 'Rovnatý prostor pod Metronomem je jeden z nejznámějších skate spotů ve střední Evropě a je jím už desítky let. Prague City Tourism ho popisuje téměř jako kultovní místo, kde začátečníci i profesionálé sdílejí stejnou plochu.\n\nPro návštěvníky je to podívaná; pro skejťáky fungující park.',
+    intro: 'Na prostranství pod Metronomem se už desítky let scházejí skateboardisté. Patří k nejznámějším místům pro skateboarding ve střední Evropě a podle Prague City Tourism má mezi jezdci téměř kultovní pověst. Na stejné ploše tu trénují začátečníci i profesionálové. Pokud se chcete jen dívat, zůstaňte stranou jízdních drah.',
     sections: [
       {
         heading: 'Spot',
@@ -1288,7 +1288,7 @@ export const topicsCs: TopicContentMap = {
     ],
     faq: [
       {
-        question: 'Kde je letenský skate spot?',
+        question: 'Kde se na Letné jezdí na skateboardu?',
         answer: 'Pod Metronomem nad Čechovým mostem, mezi zahradní restaurací na východě a Hanavským pavilonem na západě.',
       },
       {
@@ -1314,7 +1314,7 @@ export const topicsCs: TopicContentMap = {
     ],
     related: ['metronome', 'letenska-plan', 'photography', 'walking-route', 'at-night', 'getting-here'],
     sources: [
-      { label: 'Prague City Tourism – Letná without barriers', url: 'https://prague.eu/en/home/information/practical-information/accessible-prague/letna-without-barriers' },
+      { label: 'Prague City Tourism – Letná bez bariér', url: 'https://prague.eu/en/home/information/practical-information/accessible-prague/letna-without-barriers' },
     ],
     checked: 'prosinec 2026',
   },
@@ -1469,7 +1469,7 @@ export const topicsCs: TopicContentMap = {
       },
       {
         heading: 'Proč na parku záleží',
-        body: 'Bez zámečku by Letná byla vyhlídka s trávou. S ním má park fungující sociální život: večerní drink s panoramatem, hřiště pro okolí a kotvu pro východní konec promenády. Je to také referenční bod bezbariérové trasy Prague City Tourism.',
+        body: 'Letenský zámeček je dobrým orientačním bodem na východním konci promenády. Večer tu můžete posedět u skleničky s výhledem na Prahu, s dětmi zase zajít na nedaleké hřiště. Kolem zámečku vede i bezbariérová trasa, kterou popisuje Prague City Tourism.',
       },
     ],
     faq: [
@@ -1503,7 +1503,7 @@ export const topicsCs: TopicContentMap = {
       { label: 'Letenský zámeček – zahrádky', url: 'https://www.letenskyzamecek.cz/en/zahradky' },
       { label: 'Přes bariéry – přístup do sadů', url: 'https://www.presbariery.cz/cz/parky/item/9966-letenske-sady' },
       { label: 'Letenský zámeček – stránky provozovatele', url: 'https://www.letenskyzamecek.cz/' },
-      { label: 'Prague City Tourism – Letenský Chateau', url: 'https://prague.eu/en/objevujte/letensky-chateau-letensky-zamecek/' },
+      { label: 'Prague City Tourism – Letenský zámeček', url: 'https://prague.eu/en/objevujte/letensky-chateau-letensky-zamecek/' },
     ],
     checked: 'prosinec 2026',
   },
@@ -1704,7 +1704,7 @@ export const topicsCs: TopicContentMap = {
     sources: [
       { label: 'Přes bariéry – přístup do sadů', url: 'https://www.presbariery.cz/cz/parky/item/9966-letenske-sady' },
       { label: 'NTM – oficiální stránky', url: 'https://www.ntm.cz/' },
-      { label: 'Prague City Tourism – National Technical Museum', url: 'https://prague.eu/en/objevujte/national-technical-museum-narodni-technicke-muzeum/' },
+      { label: 'Prague City Tourism – Národní technické muzeum', url: 'https://prague.eu/en/objevujte/national-technical-museum-narodni-technicke-muzeum/' },
     ],
     checked: 'prosinec 2026',
   },
@@ -1767,11 +1767,11 @@ export const topicsCs: TopicContentMap = {
     ],
     "sources": [
       {
-        "label": "Prague City Tourism – National Museum of Agriculture",
+        "label": "Prague City Tourism – Národní zemědělské muzeum",
         "url": "https://prague.eu/en/objevujte/national-museum-of-agriculture-narodni-zemedelske-muzeum/"
       },
       {
-        "label": "Prague City Tourism – Letná without barriers",
+        "label": "Prague City Tourism – Letná bez bariér",
         "url": "https://prague.eu/en/home/information/practical-information/accessible-prague/letna-without-barriers"
       },
       {
@@ -1936,8 +1936,8 @@ export const topicsCs: TopicContentMap = {
         body: 'S kufrem na kolečkách se cestou od Korunovační vyhnete prudké dlažbě u kolotoče. Ověřte výtahy v metru a přístup na nástupiště ve vašem směru.',
       },
       {
-        heading: 'Taxíkem a ridesharem',
-        body: 'Taxík nebo rideshare z letiště trvá 30–45 minut podle provozu a vysadí vás na horní plošině. Cenový mechanismus si před vyjetím potvrďte a v době špiček počítejte s pomalými příjezdy k Letné.',
+        heading: 'Taxíkem nebo autem přes aplikaci',
+        body: 'Taxíkem nebo autem objednaným přes aplikaci dojedete z letiště až nahoru na Letnou za 30–45 minut podle provozu. Před jízdou si ověřte, jak se počítá jízdné. Ve špičce bývá příjezd na Letnou pomalejší.',
       },
       {
         heading: 'V den cesty',
@@ -2000,7 +2000,7 @@ export const topicsCs: TopicContentMap = {
       },
       {
         heading: 'Pěšky',
-        body: 'Pěšky je to zhruba 3 km a 35–45 minut: na sever a západ přes centrum, přes řeku a pak nahoru. Je to příjemná trasa, když máte čas a žádnou batožinu, a vede kolem většiny centrálních pamětihodností.',
+        body: 'Pěšky je to přibližně 3 km, tedy 35–45 minut. Vydejte se přes centrum na severozápad, přejděte řeku a vystoupejte na Letnou. Máte-li dost času a cestujete bez zavazadel, můžete si po cestě prohlédnout řadu památek.',
       },
       {
         heading: 'S batožinou',
@@ -2054,7 +2054,7 @@ export const topicsCs: TopicContentMap = {
         list: [
           'Čas: 15–20 minut do kopce',
           'Výstup: asi 40 m od hladiny řeky',
-          'Povrch: ulice a schody – ne na podpatcích ani nestabilních kolečkách',
+          'Půjdete ulicemi a po schodech. Vezměte si pevné boty a počítejte s tím, že s kočárkem nebo kufrem se tudy jde hůř.',
         ],
       },
       {
@@ -2228,11 +2228,11 @@ heading: 'Varianty',
     ],
     "sources": [
       {
-        "label": "Prague City Tourism – Letná without barriers",
+        "label": "Prague City Tourism – Letná bez bariér",
         "url": "https://prague.eu/en/home/information/practical-information/accessible-prague/letna-without-barriers"
       },
       {
-        "label": "Prague City Tourism – Hanavský Pavilion",
+        "label": "Prague City Tourism – Hanavský pavilon",
         "url": "https://prague.eu/en/objevujte/hanavsky-pavilion-hanavsky-pavilon/"
       },
       {
@@ -2251,7 +2251,7 @@ heading: 'Varianty',
     "h1": "Místo Stalinova pomníku na Letné",
     "metaTitle": "Stalinův pomník na Letné – co zůstalo po demolici",
     "metaDescription": "Stalinův pomník stál nad Čechovým mostem v letech 1955 až 1962. Najděte jeho podstavec pod Metronomem a prohlédněte si ho od řeky.",
-    "intro": "Největší věcí, jaká kdy na Letně stála, nebyl park. Sedm let nesla tato plošina největší ztvárnění Stalina na světě – a toto místo je dnes stále čitelné, když víte, na co se dívat.",
+    "intro": "Sedm let stál na Letné největší Stalinův pomník na světě. Z jeho rozměrů si i dnes můžete udělat představu podle mohutného podstavce pod Metronomem.",
     "sections": [
       {
         "heading": "Co se postavilo",
@@ -2309,7 +2309,7 @@ heading: 'Varianty',
     ],
     "sources": [
       {
-        "label": "Prague City Tourism – Letná without barriers",
+        "label": "Prague City Tourism – Letná bez bariér",
         "url": "https://prague.eu/en/home/information/practical-information/accessible-prague/letna-without-barriers"
       },
       {
@@ -2586,7 +2586,7 @@ heading: 'Varianty',
     h1: 'Letná, Stromovka nebo Petřín? Jak vybrat pražský park',
     metaTitle: 'Letná, Stromovka nebo Petřín? Srovnání pražských parků',
     metaDescription: 'Porovnejte tři centrální pražské parky – Letnu, Stromovku a Petřín – podle dopravy, stoupání, výhledů, davů a vhodnosti pro rodiny a fotografy.',
-    intro: 'Praha má tři centrální zeleně, na které se návštěvníci neustále ptají, a nejsou zaměnitelné. Letná je hřeben s panoramatem, Stromovka je údolní park na procházky, Petřín je kopec s věží. Tady je, čím se liší na osách, které návštěvu opravdu rozhodují.',
+    intro: 'Za výhledem na pražské mosty se vydejte na Letnou. Na delší procházku po rovině se hodí Stromovka. Pokud se chcete projít do kopce a vystoupat na rozhlednu, zvolte Petřín.',
     sections: [
       {
         heading: 'Vedle sebe',
@@ -2602,7 +2602,7 @@ heading: 'Varianty',
       },
       {
         heading: 'Výhledy',
-        body: 'Letná dává z bezplatné veřejné terasy klasické široké panorama mostů a Starého Města. Petřín dává vyšší, lesnatější výhled plus placenou plošinu věže. Stromovka dává stromy a řeku, ne panorama.',
+        body: 'Z veřejně přístupné terasy na Letné uvidíte zdarma mosty i Staré Město. Na zalesněném Petříně se dostanete výš, za výstup na rozhlednu se platí. Ve Stromovce se místo výhledů na město můžete těšit na stromy a vodu.',
       },
       {
         heading: 'Volba podle návštěvníka',
@@ -2666,7 +2666,7 @@ heading: 'Varianty',
       },
       {
         heading: 'Malá Strana',
-        body: 'Pod plošinou vedle hradního přístupu – tichá, atmosférická a blízko jak hradu, tak cesty nahoru na Letnu. Do parku to znamená 15–20 minut do kopce, což je poprvé romantické a pak už ne.',
+        body: 'Malá Strana je klidná čtvrť pod Letnou, odkud je blízko k Pražskému hradu i k cestám do Letenských sadů. Do parku vás ale čeká 15–20 minut chůze do kopce. Zvažte, zda vám takové stoupání bude vyhovovat každý den.',
       },
       {
         heading: 'Staré Město',

@@ -50,7 +50,7 @@ export async function generateMetadata({
       title: content.metaTitle,
       description: content.metaDescription,
       url: selfUrl,
-      siteName: 'Letná Park Guide',
+      siteName: meta('siteName'),
       locale: locale === 'cs' ? 'cs_CZ' : locale === 'zh' ? 'zh_CN' : 'en_US',
       type: 'article',
       images: [{ url: image, alt: photo ? photoProps(photo, locale as AppLocale).alt : meta('ogImageAlt') }],

@@ -192,7 +192,7 @@ export default function TopicPage({
 
         {content.checked && (
           <p className="text-sm mt-10 mb-4" style={{ color: 'var(--text-muted)' }}>
-            {labels.checked}: {content.checked}
+            {labels.checked}{locale === 'zh' ? '：' : ': '}{content.checked}
           </p>
         )}
 
@@ -246,7 +246,7 @@ export default function TopicPage({
         {visit && (
           <section className="mt-12">
             <h2 className="font-display text-xl font-semibold mb-4">{t.reviews}</h2>
-            <a className="underline" href={visit.map} style={{ color: 'var(--accent)' }}>{content.h1} · Google Maps</a>
+            <a className="underline" href={visit.map} style={{ color: 'var(--accent)' }}>{content.h1} · {t.map}</a>
           </section>
         )}
 

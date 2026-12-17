@@ -11,7 +11,7 @@ export const nearbyPlaces = data;
 export const nearbyLabels = {
   en: { nearby: 'Nearby attractions', intro: 'Explore museums, parks and landmarks around Letná and across the Vltava.', facts: 'Visitor information', address: 'Address', operator: 'Managed by', hours: 'Opening hours', admission: 'Admission', arrival: 'Getting there', map: 'Open in Google Maps', reviews: 'Visitor reviews on Google Maps', official: 'Hours, admission and programme', stop: 'Public transport stop', questions: ['What should I look out for?', 'Which stop should I use?', 'When can I visit?', 'Do I need a ticket?', 'Where can I go next?'], schedule: 'See the venue calendar for your visit date.', ticket: 'Check the venue’s admission or event listing for prices and reservations.', free: 'The outdoor area is free to visit.', public: 'Public outdoor access.', event: 'Entry follows the event or screening schedule.', jewish: 'Follow the visitor calendar, including Saturday and holiday closures.', castle: 'The castle grounds open 06:00–22:00. Interior hours vary by season.', castleTicket: 'Public courtyards are free. Interior circuits require a ticket.' },
   cs: { nearby: 'Zajímavosti v okolí', intro: 'Prozkoumejte muzea, parky a památky v okolí Letné a na druhém břehu Vltavy.', facts: 'Praktické informace', address: 'Adresa', operator: 'Správce', hours: 'Otevírací doba', admission: 'Vstupné', arrival: 'Jak se tam dostat', map: 'Otevřít v Mapách Google', reviews: 'Hodnocení návštěvníků v Mapách Google', official: 'Otevírací doba, vstupné a program', stop: 'Zastávka MHD', questions: ['Čeho si tu všimnout?', 'Na které zastávce vystoupit?', 'Kdy je možné přijít?', 'Potřebuji vstupenku?', 'Kam pokračovat v okolí?'], schedule: 'Otevírací dobu pro svůj termín najdete v návštěvnickém kalendáři.', ticket: 'Ceny a rezervace najdete v ceníku nebo u konkrétní akce.', free: 'Venkovní prostor je přístupný zdarma.', public: 'Volně přístupný venkovní prostor.', event: 'Vstup se řídí programem akce nebo projekce.', jewish: 'Sledujte kalendář návštěv včetně sobotních a svátečních uzavírek.', castle: 'Areál Hradu je otevřen od 6:00 do 22:00. Doba vstupu do budov závisí na sezóně.', castleTicket: 'Nádvoří jsou zdarma, prohlídkové okruhy v interiérech vyžadují vstupenku.' },
-  zh: { nearby: '周边游览', intro: '从莱特纳出发，串联布拉格的博物馆、公园与伏尔塔瓦河两岸地标。', facts: '基础信息', address: '地址', operator: '管理主体', hours: '开放时间', admission: '门票', arrival: '交通方式', map: '在 Google 地图中打开', reviews: '在 Google 地图看游客评分与评价', official: '开放、票务与节目', stop: '公共交通下车站', questions: ['这里有哪些看点？', '搭公共交通在哪一站下？', '什么时候可以去？', '需要买票吗？', '附近还能接着去哪里？'], schedule: '按出行日期查看场馆公布的开放安排。', ticket: '价格和预约方式见场馆票务或当场活动页面。', free: '户外公共区域免费。', public: '户外公共区域开放。', event: '入场时间按具体活动或放映场次安排。', jewish: '按访客日历安排行程，留意周六和节日闭馆。', castle: '城堡区 06:00–22:00 开放，建筑内部的参观时段按季节调整。', castleTicket: '公共庭院免费，参观建筑内部请购买对应路线的套票。' },
+  zh: { nearby: '周边游览', intro: '从莱特纳出发，串联布拉格的博物馆、公园与伏尔塔瓦河两岸地标。', facts: '基础信息', address: '地址', operator: '管理单位', hours: '开放时间', admission: '门票', arrival: '交通方式', map: '在 Google 地图中打开', reviews: '在 Google 地图查看评分和评价', official: '开放时间、票价与活动安排', stop: '建议下车站', questions: ['这里有哪些看点？', '乘公共交通在哪站下车？', '什么时候可以去？', '需要买票吗？', '附近还能接着去哪里？'], schedule: '按出行日期查看场馆公布的开放安排。', ticket: '价格和预约方式见场馆票务或相应的活动页面。', free: '户外公共区域免费。', public: '户外公共区域开放。', event: '入场时间按具体活动或放映场次安排。', jewish: '按访客日历安排行程，留意周六和节日闭馆。', castle: '城堡区 06:00–22:00 开放，建筑内部的参观时段按季节调整。', castleTicket: '公共庭院免费，参观建筑内部请购买对应路线的套票。' },
 };
 
 const detailLabels = {
@@ -20,25 +20,25 @@ const detailLabels = {
     managed: (operator: string) => 'This site is managed by ' + operator + '.',
     advice: 'Visit tips',
     walk: 'Walking route', photo: 'Photo spots', directions: 'Address and directions',
-    navigate: (name: string) => 'Directions to ' + name,
+    navigate: (name: string) => 'View ' + name + ' on Google Maps',
     photoQuestion: 'Where is a good place to take photos?',
     onwardQuestion: 'How can I continue the walk?',
   },
   cs: {
-    about: (name: string) => 'O místě ' + name,
-    managed: (operator: string) => 'O návštěvnický provoz se stará ' + operator + '.',
+    about: (name: string) => 'O místě: ' + name,
+    managed: (operator: string) => 'Správce: ' + operator,
     advice: 'Tipy k návštěvě',
     walk: 'Pěší trasa', photo: 'Místa na focení', directions: 'Adresa a cesta',
-    navigate: (name: string) => 'Trasa k místu ' + name,
+    navigate: (name: string) => 'Zobrazit na mapě: ' + name,
     photoQuestion: 'Odkud se dá dobře fotit?',
     onwardQuestion: 'Jak pokračovat v procházce?',
   },
   zh: {
     about: (name: string) => '关于' + name,
-    managed: (operator: string) => '这里由' + operator + '管理。',
+    managed: (operator: string) => '管理单位：' + operator,
     advice: '游览建议',
     walk: '步行游览路线', photo: '拍摄机位', directions: '地址与导航',
-    navigate: (name: string) => '导航至' + name,
+    navigate: (name: string) => '在 Google 地图中查看' + (/^[A-Za-z]/.test(name) ? ' ' : '') + name,
     photoQuestion: '从哪里拍照更合适？',
     onwardQuestion: '看完以后怎么继续走？',
   },
@@ -185,7 +185,7 @@ export function getNearbyContent(locale: string, slug: string): TopicContent | u
     : index === 14 ? 'Praha 7 / Praha 8'
     : index === 15 ? 'Praha 7 / Praha 1' : 'Praha 1';
   const questions = [...t.questions.slice(0, 4), labels.photoQuestion, labels.onwardQuestion, planning.bookingQuestion];
-  const answers = [place.highlights[locale], arrival + ' — ' + detail.approach, visitHours, visitAdmission, detail.photograph, detail.onward, visitor.note];
+  const answers = [place.highlights[locale], arrival + (locale === 'zh' ? '。' : '. ') + detail.approach, visitHours, visitAdmission, detail.photograph, detail.onward, visitor.note];
 
   return {
     ...search, h1: name, intro: tip,

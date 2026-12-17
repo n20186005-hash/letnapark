@@ -1,9 +1,10 @@
-import { useTranslations } from 'next-intl';
+import { useLocale, useTranslations } from 'next-intl';
 import { RATING_SNAPSHOT, ATTRACTION } from '@/data/site';
 
 // We publish a Google Maps rating snapshot with its check date and link out for the
 // live figures. No third-party reviews are copied or rewritten here.
 export default function Reviews() {
+  const locale = useLocale();
   const t = useTranslations('reviews');
 
   return (
@@ -20,7 +21,7 @@ export default function Reviews() {
         <div className="p-6 sm:p-8 rounded-xl" style={{ background: 'var(--bg-tertiary)' }}>
           <div className="flex items-center gap-3 mb-4">
             <span className="font-display text-3xl font-semibold" style={{ color: 'var(--text-primary)' }}>
-              {RATING_SNAPSHOT.value}
+              {RATING_SNAPSHOT.value.toLocaleString(locale)}
             </span>
             <span className="text-sm" style={{ color: 'var(--text-muted)' }}>/ {RATING_SNAPSHOT.maxValue}</span>
             <div className="flex" aria-hidden="true">

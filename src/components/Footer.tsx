@@ -77,7 +77,7 @@ export default function Footer() {
           </div>
 
           <div>
-            <h4 className="font-medium text-sm mb-3" style={{ color: 'var(--text-primary)' }}>Navigation</h4>
+            <h4 className="font-medium text-sm mb-3" style={{ color: 'var(--text-primary)' }}>{t('navigation')}</h4>
             <div className="space-y-2">
               <a href={'/' + locale + '#viewpoints'} className="block text-sm" style={{ color: 'var(--text-secondary)' }}>{ht('viewpoints')}</a>
               <a href={'/' + locale + '#parking'} className="block text-sm" style={{ color: 'var(--text-secondary)' }}>{ht('parking')}</a>
@@ -90,7 +90,7 @@ export default function Footer() {
           </div>
 
           <div>
-            <h4 className="font-medium text-sm mb-3" style={{ color: 'var(--text-primary)' }}>Legal</h4>
+            <h4 className="font-medium text-sm mb-3" style={{ color: 'var(--text-primary)' }}>{t('legal')}</h4>
             <div className="space-y-2">
               <a href={legalPath('privacy-policy')} className="block text-sm" style={{ color: 'var(--text-secondary)' }}>{t('privacy')}</a>
               <a href={legalPath('terms-of-service')} className="block text-sm" style={{ color: 'var(--text-secondary)' }}>{t('terms')}</a>
