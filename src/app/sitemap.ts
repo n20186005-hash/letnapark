@@ -15,7 +15,7 @@ function alternates(path: string) {
 export default function sitemap(): MetadataRoute.Sitemap {
   const homepages: MetadataRoute.Sitemap = LOCALES.map((locale) => ({
     url: localizedPath(locale),
-    lastModified: LAST_MODIFIED,
+    lastModified: new Date('2026-12-17'),
     changeFrequency: 'weekly' as const,
     priority: locale === 'en' ? 1 : 0.8,
     alternates: alternates(''),

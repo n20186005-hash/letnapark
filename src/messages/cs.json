@@ -1,7 +1,7 @@
 {
   "meta": {
-    "title": "Letenské sady Praha: vyhlídky, západ slunce, pivní zahrada a mapa",
-    "description": "Letenské sady (Letná Park) v Praze 7: bezplatné vyhlídky, kde chytit západ slunce, pivní zahrada u zámečku, Metronom a Hanavský pavilon – plus doprava, parkování a pěší trasa.",
+    "title": "Letenské sady v Praze – tramvaje, vyhlídky a mapa cest",
+    "description": "Kudy do Letenských sadů v Praze? Z Letenského náměstí k zahradní restauraci, za výhledem na mosty k Hanavskému pavilonu nebo po rovině od Korunovační.",
     "siteName": "Průvodce Letnou",
     "ogImageAlt": "Pohled z Letenských sadů na Vltavu a pražské mosty"
   },
@@ -45,13 +45,12 @@
       ]
     },
     "alsoKnownAs": {
-      "title": "Co lidé hledají",
+      "title": "Naplánujte si procházku",
       "items": [
-        "Letenské sady / Letná Park – samotný park",
-        "Letenská pláň – navazující otevřená plošina",
-        "Vyhlídka Letná – panorama přes řeku na mosty",
-        "Letenská pivní zahrada – stejný výhled, k sezení",
-        "Metronom Letná – kinetická socha na starém podstavci"
+        "Tramvají na Letnou",
+        "Vstupy na mapě parku",
+        "Vyhlídky na pražské mosty",
+        "Sklony cest a přístup bez schodů"
       ]
     },
     "nearbyLandmarksTitle": "Památky a zajímavosti v okolí Letné",
@@ -59,42 +58,42 @@
   },
   "viewpoints": {
     "title": "Nejlepší vyhlídky na Letné",
-    "intro": "Čtyři místa na plošině dávají výrazně odlišné fotky. Souřadnice jsou přibližné – před cestou si je ověřte v mapě níže.",
-    "coordsLabel": "Souřadnice",
+    "intro": "V mapě hledejte místa pod těmito názvy. Pláň leží u stadionu, dál od vyhlídek nad řekou.",
+    "coordsLabel": "Hledat v mapě",
     "walkLabel": "Cesta od zastávky",
     "viewLabel": "Co uvidíte",
     "timeLabel": "Nejlepší čas",
     "items": [
       {
         "name": "Terasa pivní zahrady",
-        "coords": "cca 50,0966, 14,4064",
-        "walk": "4 minuty po rovině od zastávky Letenské náměstí",
-        "view": "Na jihovýchod přes Vltavu na skupinu staroměstských mostů, za nimi Petřín",
+        "coords": "Letenský zámeček",
+        "walk": "Z Letenského náměstí Oveneckou kolem muzeí",
+        "view": "Vltava a střechy města za stromy",
         "bestTime": "Pozdní odpoledne; o teplých víkendech se rychle plní"
       },
       {
         "name": "Plošina Metronomu",
-        "coords": "cca 50,0944, 14,4062",
-        "walk": "7 minut od Letenského náměstí, po hřbetu dolů",
-        "view": "Široký oblouk řeky a silueta Pražského hradu na jihu",
+        "coords": "Pražský metronom",
+        "walk": "Od zastávky Korunovační za budovou ministerstva vnitra a dál k řece",
+        "view": "Pohled přes řeku v ose Čechova mostu",
         "bestTime": "Modrá hodina, kdy je rameno Metronomu nasvícené"
       },
       {
         "name": "Terasa Hanavského pavilonu",
-        "coords": "cca 50,0955, 14,4074",
-        "view": "Výhled rámovaný stromy – vhodný pro teleobjektiv na hrad",
-        "walk": "5 minut od Letenského náměstí parkem",
+        "coords": "Hanavský pavilon",
+        "view": "Několik pražských mostů za sebou v ohybu Vltavy",
+        "walk": "Od zastávky Chotkovy sady z Badeniho ulice, u pavilonu počítejte se svahem",
         "bestTime": "Dopoledne, kdy světlo dopadá na mosty"
       },
       {
         "name": "Okraj Letenské pláně",
-        "coords": "cca 50,0975, 14,4040",
-        "walk": "10 minut nahoru od metra Hradčanská",
-        "view": "Otevřený obzor nad střechou stadionu směrem k Hradčanům",
+        "coords": "Letenská pláň",
+        "walk": "Ze zastávky Sparta na volnou plochu naproti stadionu",
+        "view": "Otevřená plocha u stadionu vhodná jako místo srazu",
         "bestTime": "Všední večery bez koncertů, chcete-li prázdné kompozice"
       }
     ],
-    "note": "Terasám patří jihovýchod, takže poloha západu slunce se během roku mění: v létě zapadá na severozápadě, tedy za vyhlídkou, zatímco na jaře a na podzim klesá blíže k Pražskému hradu."
+    "note": "Na krátkou návštěvu si vyberte jeden konec parku. Zahradní restaurace je na východě, Hanavský pavilon západně od Metronomu."
   },
   "knowledge": {
     "historyTitle": "Historie a význam Letenských sadů",
@@ -160,15 +159,15 @@
   "transport": {
     "title": "Jak se sem dostat",
     "airport": "Z letiště",
-    "airportDesc": "Z Letiště Václava Havla Praha jeďte trolejbusem 59 na Nádraží Veleslavín, pak metrem A na Hradčanskou a asi 10 minut stoupejte parkem na terasu.",
+    "airportDesc": "Z letiště jeďte trolejbusem 59 na Nádraží Veleslavín a metrem A na Hradčanskou. Před výstupem si ověřte navazující tramvaj.",
     "intercity": "Z vlakových stanic",
     "intercityDesc": "Z Prahy hlavního nádraží jeďte metrem C na Muzeum a přestupte na linku A na Hradčanskou. Tramvají z zastávek na nábřeží se dostanete také směrem na Letenské náměstí – aktuální linku si kvůli pravidelným opravám v centru ověřte v plánovači PID.",
-    "metro": "Metro (doporučeno)",
-    "metroDesc": "Metro A na Hradčanskou, pak asi 10 minut do kopce Letenskými sady na vyhlídku. Chcete-li kratší, ale prudší stoupání, použijte Malostranskou na stejné lince.",
+    "metro": "Metro a tramvaj",
+    "metroDesc": "Na Hradčanské na trase A přestupte na tramvaj směrem na Spartu a Letenské náměstí. Na tabuli si ověřte, že spoj ve vaší zastávce staví.",
     "tram": "Tramvaj",
-    "tramDesc": "Tramvaje 1, 8, 12, 25 a 26 zastavují na Letenském náměstí – nejrovinnější přístup, asi 4 minuty od terasy bez stoupání.",
+    "tramDesc": "K zahradní restauraci jděte z Letenského náměstí Oveneckou ulicí k muzeím. Z Kostelní vede do parku krátké prudké stoupání po dlažbě.",
     "bus": "Autobus",
-    "busDesc": "Autobus 131 na zastávku Sparta je nejkratší spojení z Holešovic a od stadionu.",
+    "busDesc": "Při cestě autobusem zadejte do vyhledávače PID jako cíl konkrétní tramvajovou zastávku. Podle názvu parku můžete skončit dole u řeky.",
     "selfDrive": "Auto a parkování",
     "selfDriveDesc": "Auto je nejslabší varianta: většina ulic na Letné spadá do modrých rezidentských zón s kontrolou ve všední dny. Placené alternativy najdete níže.",
     "walking": "Pěšky",
@@ -176,7 +175,7 @@
     "cycling": "Na kole",
     "cyclingDesc": "Sdílená kola a cyklostezky podél řeky fungují dobře; stoupání od nábřeží je ale místem strmé.",
     "tips": "Dopravní tipy",
-    "tipsDesc": "Tramvají na Letenské náměstí se vyhnete každému stoupání. Jízdenku si označte před nástupem – kontroly revizorů jsou časté."
+    "tipsDesc": "Zpáteční spoj si v PID vyhledejte zvlášť. Při cestě na vozíku ověřte nízkopodlažní spoj i přístup na nástupiště v daném směru."
   },
   "parking": {
     "title": "Parkování u Letné",
@@ -196,22 +195,19 @@
   },
   "route": {
     "title": "Doporučená trasa",
-    "overview": "Tramvají na Letenské náměstí – vyhnete se stoupání – pak přejděte Letenskými sady na vyhlídkovou terasu, pokračujte po hřbetu k Metronomu, vraťte se kolem Hanavského pavilonu a zakončete večer v pivní zahradě nebo na západním okraji Letenské pláně. Celý okruh měří asi tři kilometry po parkových cestách a trvá 60–90 minut.",
+    "overview": "Od zahradní restaurace jděte na západ k Hanavskému pavilonu, řeku mějte po levé ruce. S focením si nechte 60–90 minut. Kratší procházku můžete u Metronomu otočit zpět.",
     "stepsTitle": "Kroky trasy",
     "steps": [
-      "Přijeďte tramvají na Letenské náměstí a vstupte do parku hlavní alejí",
-      "Dojděte rovnou na vyhlídkovou terasu nad opěrnou zdí – první panorama",
-      "Pokračujte západně po hřbetu dolů k plošině Metronomu",
-      "Vraťte se spodní cestou kolem Hanavského pavilonu",
-      "Zastávka na terase pivní zahrady – stejný výhled, k sezení",
-      "Přejděte na Letenskou pláň pro široký otevřený obzor",
-      "Poslední půlhodinu před západem se vraťte na vyhlídkovou terasu",
-      "Sejděte dolů na Malou Stranu nebo zpět k tramvaji"
+      "K zahradní restauraci jděte z Letenského náměstí Oveneckou ulicí k muzeím. Z Kostelní vede do parku krátké prudké stoupání po dlažbě.",
+      "U Letenského zámečku se podívejte přes řeku od zahradní restaurace.",
+      "Po promenádě pokračujte na západ k Metronomu. Pokud nechcete vystoupat na podstavec, držte se parkové cesty.",
+      "Za výhledem na řadu mostů pokračujte k Hanavskému pavilonu. Před ním je prudký úsek.",
+      "Vraťte se po promenádě nebo vyjděte do Badeniho ulice k zastávce Chotkovy sady."
     ],
     "supplementsTitle": "Další tipy",
     "supplements": [
-      "Trasa je převážně rovinatá; stoupání čeká jen od metra Hradčanská",
-      "Na invalidním vozíku i s kočárkem využijte přístup od Letenského náměstí – k terase vede bezbariérově",
+      "Pro vstup po rovině zvolte zastávku Korunovační v ulici Milady Horákové. Asfaltová cesta za budovou ministerstva vnitra vede do středu sadů. Stejnou cestou zpět se vyhnete schodům k nábřeží.",
+      "Vstup z Badeniho má malé převýšení, asfalt je však místy popraskaný a cesta má příčný sklon.",
       "Cesty jsou místem nezpevněné a po dešti blátivé",
       "Na otevřeném hřbetu fouká i v létě: přibalte vrstvu navíc",
       "Veřejné toalety jsou u pivní zahrady"
@@ -309,7 +305,7 @@
       },
       {
         "question": "Jak se sem dostat tramvají nebo metrem?",
-        "answer": "Tramvají linkami 1, 8, 12, 25 nebo 26 na zastávku Letenské náměstí, odkud je to na vyhlídkovou terasu asi čtyři minuty po rovině. Metrem linkou A na Hradčanskou a asi deset minut do kopce parkem, případně na Malostranskou pro kratší, ale prudší stoupání."
+        "answer": "Na Hradčanské na trase A přestupte na tramvaj směrem na Spartu a Letenské náměstí. Na tabuli si ověřte, že spoj ve vaší zastávce staví. K zahradní restauraci jděte z Letenského náměstí Oveneckou ulicí k muzeím. Z Kostelní vede do parku krátké prudké stoupání po dlažbě."
       },
       {
         "question": "Kde u Letné zaparkovat?",
@@ -321,15 +317,19 @@
       },
       {
         "question": "Kde je na Letné nejlepší vyhlídka?",
-        "answer": "Klasické panorama mostů nabízí dlážděná terasa nad opěrnou zdí u pivní zahrady. Plošina u Metronomu má širší pohled na oblouk řeky a západní okraj Letenské pláně nejotevřenější obzor."
+        "answer": "Pro záběr několika mostů za sebou zvolte veřejnou cestu u Hanavského pavilonu. Přímo v ose Čechova mostu budete u Metronomu."
       },
       {
         "question": "Je Letná vhodná pro invalidní vozík a kočárek?",
-        "answer": "Ano, dorazíte-li tramvají na Letenské náměstí: cesta na vyhlídkovou terasu je bezbariérová a převážně rovinatá. Od metra Hradčanská je znatelné stoupání a některé boční cesty jsou nezpevněné."
+        "answer": "Pro vstup po rovině zvolte zastávku Korunovační v ulici Milady Horákové. Asfaltová cesta za budovou ministerstva vnitra vede do středu sadů. Stejnou cestou zpět se vyhnete schodům k nábřeží."
       },
       {
         "question": "Koná se dnes na Letenské pláni nějaká akce?",
         "answer": "Velké koncerty a festivaly se na pláni konají, ale program se mění každý týden a my neprovozujeme živý kalendář. Ověřte si přehled akcí Prague City Tourism na prague.eu, nebo otevřete zápis Letenské pláně v Google Maps ještě před cestou."
+      },
+      {
+        "question": "Dá se k Metronomu dostat bez schodů?",
+        "answer": "Parkovou cestou dojedete pod podstavec. Nahoru vedou schody nebo velmi strmá rampa. Potřebujete-li mírný sklon, zůstaňte dole a vraťte se stejnou cestou."
       }
     ]
   },

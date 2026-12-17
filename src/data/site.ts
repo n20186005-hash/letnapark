@@ -25,7 +25,7 @@ export const ATTRACTION = {
   addressCountry: 'CZ',
   country: 'Czechia',
   latitude: 50.0959864,
-  longitude: 14.4057559,
+  longitude: 14.4152831,
   plusCode: '3CW8+94 Prague 7, Czechia',
   mapsShareUrl: 'https://maps.app.goo.gl/ZbALGJAhPn7YohZaA',
   heroImage: '/gallery/images%20(1).jpg',

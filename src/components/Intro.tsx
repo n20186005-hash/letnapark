@@ -1,6 +1,8 @@
-import { useTranslations, useMessages } from 'next-intl';
+import { useLocale, useTranslations, useMessages } from 'next-intl';
 
 export default function Intro() {
+  const locale = useLocale();
+  const guidePaths = ['getting-here', 'map', 'viewpoints', 'accessibility'];
   const t = useTranslations('intro');
   const tOff = useTranslations('officialManagement');
   const tRec = useTranslations('recommendations');
@@ -88,7 +90,7 @@ export default function Intro() {
               {alsoKnownAsItems.map((keyword, i) => (
                 <li key={i} className="flex items-start gap-3">
                   <span className="mt-1.5 flex-shrink-0 w-1.5 h-1.5 rounded-full" style={{ background: 'var(--accent)' }} />
-                  <span style={{ color: 'var(--text-secondary)' }}>{keyword}</span>
+                  <a className="underline underline-offset-4" style={{ color: 'var(--accent)' }} href={`/${locale}/${guidePaths[i]}`}>{keyword}</a>
                 </li>
               ))}
             </ul>
