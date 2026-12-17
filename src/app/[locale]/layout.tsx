@@ -12,7 +12,7 @@ import {
   SITE_URL,
   localizedPath,
 } from '@/data/site';
-import { buildAttractionJsonLd, buildFaqJsonLd } from '@/lib/schema';
+import { buildAttractionJsonLd } from '@/lib/schema';
 
 type LocaleParam = { params: Promise<{ locale: string }> };
 
@@ -82,10 +82,7 @@ export default async function LocaleLayout({
   const messages = await getMessages();
   const t = await getTranslations({ locale, namespace: 'meta' });
 
-  const faqItems = ((messages as any)?.faq?.items || []) as Array<{ question: string; answer: string }>;
-
   const attractionJsonLd = buildAttractionJsonLd(locale, t('description'));
-  const faqJsonLd = buildFaqJsonLd(faqItems);
 
   return (
     <html lang={HTML_LANG[locale as keyof typeof HTML_LANG] || 'en'} suppressHydrationWarning>
@@ -94,12 +91,6 @@ export default async function LocaleLayout({
           type="application/ld+json"
           dangerouslySetInnerHTML={{ __html: JSON.stringify(attractionJsonLd) }}
         />
-        {faqItems.length > 0 && (
-          <script
-            type="application/ld+json"
-            dangerouslySetInnerHTML={{ __html: JSON.stringify(faqJsonLd) }}
-          />
-        )}
         <script
           dangerouslySetInnerHTML={{
             __html: `

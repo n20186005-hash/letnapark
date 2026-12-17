@@ -1,8 +1,9 @@
+import { buildFaqJsonLd } from '@/lib/schema';
 import { useTranslations, useMessages } from 'next-intl';
 
 type FaqItem = { question: string; answer: string };
 
-// Visible FAQ: the same items are emitted as FAQPage structured data in the layout,
+// Visible FAQ: the same items are emitted as FAQPage structured data alongside this section,
 // so every answer marked up here is also readable on the page.
 export default function FaqSection() {
   const t = useTranslations('faq');
@@ -13,6 +14,10 @@ export default function FaqSection() {
 
   return (
     <section id="faq" className="section-padding" style={{ background: 'var(--bg-secondary)' }}>
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(buildFaqJsonLd(items)) }}
+      />
       <div className="max-w-4xl mx-auto">
         <h2
           id="frequently-asked-questions"

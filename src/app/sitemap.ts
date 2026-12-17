@@ -24,7 +24,9 @@ export default function sitemap(): MetadataRoute.Sitemap {
   const topics: MetadataRoute.Sitemap = LOCALES.flatMap((locale) =>
     TOPICS.map((topic) => ({
       url: localizedPath(locale, `/${topic.slug}`),
-      lastModified: LAST_MODIFIED,
+      lastModified: ['getting-here', 'map', 'viewpoints', 'accessibility'].includes(topic.slug)
+        ? new Date('2026-12-17')
+        : LAST_MODIFIED,
       changeFrequency: 'monthly' as const,
       priority: 0.7,
       alternates: alternates(`/${topic.slug}`),
