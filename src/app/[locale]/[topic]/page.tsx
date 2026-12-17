@@ -90,7 +90,9 @@ export default async function TopicGuidePage({
     breadcrumb: ht('breadcrumb'),
   };
 
-  const breadcrumbJsonLd = buildTopicBreadcrumbJsonLd(locale, topic, content.h1);
+  const breadcrumbJsonLd = buildTopicBreadcrumbJsonLd(
+    locale, topic, content.h1, content.guide ? getTopicContent(locale, 'nearby')?.h1 : undefined
+  );
   const webPageJsonLd = buildTopicWebPageJsonLd(
     locale,
     topic,

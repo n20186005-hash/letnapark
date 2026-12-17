@@ -84,7 +84,7 @@ export function getTopic(slug: string): TopicMeta | undefined {
 }
 
 export function getTopicsByGroup(group: TopicGroupKey): TopicMeta[] {
-  return TOPICS.filter((t) => t.group === group && !nearbyPlaces.some(({ slug }) => slug === t.slug));
+  return TOPICS.filter((t) => t.group === group && t.slug !== 'nearby' && !nearbyPlaces.some(({ slug }) => slug === t.slug));
 }
 
 export function topicPath(locale: string, slug: string): string {

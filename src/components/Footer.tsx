@@ -79,13 +79,13 @@ export default function Footer() {
           <div>
             <h4 className="font-medium text-sm mb-3" style={{ color: 'var(--text-primary)' }}>Navigation</h4>
             <div className="space-y-2">
-              <a href="#viewpoints" className="block text-sm" style={{ color: 'var(--text-secondary)' }}>{ht('viewpoints')}</a>
-              <a href="#parking" className="block text-sm" style={{ color: 'var(--text-secondary)' }}>{ht('parking')}</a>
-              <a href="#events" className="block text-sm" style={{ color: 'var(--text-secondary)' }}>{ht('events')}</a>
-              <a href="#faq" className="block text-sm" style={{ color: 'var(--text-secondary)' }}>{ht('faq')}</a>
-              <a href="#gallery-section" className="block text-sm" style={{ color: 'var(--text-secondary)' }}>{ht('gallery')}</a>
-              <a href="#reviews" className="block text-sm" style={{ color: 'var(--text-secondary)' }}>{ht('reviews')}</a>
-              <a href="#map" className="block text-sm" style={{ color: 'var(--text-secondary)' }}>{ht('map')}</a>
+              <a href={'/' + locale + '#viewpoints'} className="block text-sm" style={{ color: 'var(--text-secondary)' }}>{ht('viewpoints')}</a>
+              <a href={'/' + locale + '#parking'} className="block text-sm" style={{ color: 'var(--text-secondary)' }}>{ht('parking')}</a>
+              <a href={'/' + locale + '#events'} className="block text-sm" style={{ color: 'var(--text-secondary)' }}>{ht('events')}</a>
+              <a href={'/' + locale + '#faq'} className="block text-sm" style={{ color: 'var(--text-secondary)' }}>{ht('faq')}</a>
+              <a href={'/' + locale + '#gallery-section'} className="block text-sm" style={{ color: 'var(--text-secondary)' }}>{ht('gallery')}</a>
+              <a href={'/' + locale + '#reviews'} className="block text-sm" style={{ color: 'var(--text-secondary)' }}>{ht('reviews')}</a>
+              <a href={'/' + locale + '#map'} className="block text-sm" style={{ color: 'var(--text-secondary)' }}>{ht('map')}</a>
             </div>
           </div>
 

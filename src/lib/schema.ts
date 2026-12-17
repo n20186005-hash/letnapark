@@ -64,8 +64,8 @@ export function ratingLabelParts(countFormatted: string, syncedAt: string) {
   };
 }
 
-// BreadcrumbList for a topic guide: Home → topic.
-export function buildTopicBreadcrumbJsonLd(locale: string, slug: string, name: string) {
+// BreadcrumbList for a topic guide: Home → optional nearby directory → topic.
+export function buildTopicBreadcrumbJsonLd(locale: string, slug: string, name: string, directory?: string) {
   return {
     '@context': 'https://schema.org',
     '@type': 'BreadcrumbList',
@@ -76,9 +76,15 @@ export function buildTopicBreadcrumbJsonLd(locale: string, slug: string, name: s
         name: 'Letná Park',
         item: localizedPath(locale),
       },
-      {
+      ...(directory ? [{
         '@type': 'ListItem',
         position: 2,
+        name: directory,
+        item: localizedPath(locale, '/nearby'),
+      }] : []),
+      {
+        '@type': 'ListItem',
+        position: directory ? 3 : 2,
         name,
         item: localizedPath(locale, `/${slug}`),
       },

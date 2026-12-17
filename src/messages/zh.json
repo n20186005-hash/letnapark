@@ -54,7 +54,7 @@
       ]
     },
     "nearbyLandmarksTitle": "莱特纳公园周边地标与景点",
-    "nearbyLandmarksDescription": "从<strong>莱特纳公园</strong>可步行下到河边，再徒步前往<strong>布拉格城堡</strong>、<strong>小城区</strong>与<strong>查理大桥</strong>，全程不用搭车。"
+    "nearbyLandmarksDescription": "从节拍器下阶梯，经捷克桥去老城。去布拉格城堡可留在山上，往西穿过 Chotkovy sady。查理大桥则连接老城与小城区。"
   },
   "viewpoints": {
     "title": "莱特纳公园最佳观景点",
@@ -429,10 +429,10 @@
     "govtTourismNote": "关于官方最新动态与区域旅游资讯，请访问",
     "govtTourismLink": "Prague City Tourism 官方旅游门户",
     "attractions": [
-      {"name": "布拉格城堡", "url": "https://www.hrad.cz/en"},
-      {"name": "查理大桥", "url": "https://prague.eu/en/objevujte/charles-bridge-karluv-most/"},
-      {"name": "老城广场", "url": "https://prague.eu/en/objevujte/old-town-square-staromestske-namesti/"},
-      {"name": "伏尔塔瓦河游船", "url": "https://www.visitczechia.com/en-uk"}
+      {"name": "布拉格城堡", "slug": "prague-castle"},
+      {"name": "查理大桥", "slug": "charles-bridge"},
+      {"name": "老城广场", "slug": "old-town-square"},
+      {"name": "捷克桥", "slug": "cech-bridge"}
     ],
     "tours": [
       {"name": "布拉格城市步行游", "url": "https://www.visitczechia.com/en-uk"},

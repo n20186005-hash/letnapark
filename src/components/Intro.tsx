@@ -9,7 +9,7 @@ export default function Intro() {
   const messages = useMessages() as any;
   const items: string[] = messages?.intro?.visitGuide?.items || [];
   const alsoKnownAsItems: string[] = messages?.intro?.alsoKnownAs?.items || [];
-  const attractions: Array<{name: string; url: string}> = messages?.recommendations?.attractions || [];
+  const attractions: Array<{name: string; slug: string}> = messages?.recommendations?.attractions || [];
 
   return (
     <section className="section-padding">
@@ -103,12 +103,10 @@ export default function Intro() {
           </h2>
           <p className="mb-6 text-base leading-relaxed" style={{ color: 'var(--text-secondary)', }} dangerouslySetInnerHTML={{ __html: t('nearbyLandmarksDescription') }} />
           <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
-            {attractions.slice(0, 4).map((att, i) => (
+            {attractions.map((att) => (
               <a
-                key={i}
-                href={att.url}
-                target="_blank"
-                rel="noopener noreferrer"
+                key={att.slug}
+                href={'/' + locale + '/' + att.slug}
                 className="flex items-center gap-3 p-4 rounded-lg border transition-colors hover:border-[var(--accent)]"
                 style={{ borderColor: 'var(--border-color)', background: 'var(--bg-primary)' }}
               >
@@ -136,7 +134,7 @@ export default function Intro() {
         <div className="mt-8 text-sm p-4 rounded-lg" style={{ background: 'var(--bg-tertiary)', color: 'var(--text-muted)' }}>
           <p>{tRec('govtTourismNote')}
             <a
-              href="https://www.visitczechia.com/en-uk"
+              href={locale === 'cs' ? 'https://prague.eu/cs/' : 'https://prague.eu/en/'}
               target="_blank"
               rel="noopener noreferrer"
               className="ml-1 underline font-medium"

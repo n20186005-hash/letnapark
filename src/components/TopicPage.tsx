@@ -1,3 +1,4 @@
+import { routeNotes, nearbyAreas } from '@/content/routes';
 import { planningLabels } from '@/content/nearby-planning';
 import { nearbyLabels } from '@/content/nearby';
 import type { AppLocale } from '@/data/site';
@@ -30,9 +31,35 @@ export default function TopicPage({
   const visit = content.visit;
   const guide = content.guide;
   const planning = planningLabels[locale as AppLocale];
+  const note = routeNotes[topic.slug];
+  const [before, anchor, after] = note?.[locale as AppLocale] ?? [];
+  const routeNote = note && (
+    <p className="mt-5 text-base leading-relaxed" style={{ color: 'var(--text-secondary)' }}>
+      {before}<a className="underline underline-offset-4" style={{ color: 'var(--accent)' }} href={'/' + locale + '/' + note.target}>{anchor}</a>{after}
+    </p>
+  );
   const related = (content.related || [])
     .map((slug) => ({ slug, item: getTopicContent(locale, slug) }))
     .filter((entry) => entry.item);
+
+  function renderCards(items: typeof related) {
+    return (
+      <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
+        {items.map(({ slug, item }) => (
+          <a
+            key={slug}
+            href={`/${locale}/${slug}`}
+            className="block rounded-lg p-4 transition-colors"
+            style={{ background: 'var(--card-bg)', border: '1px solid var(--border-color)' }}
+          >
+            <span className="font-medium" style={{ color: 'var(--text-primary)' }}>
+              {item!.h1}
+            </span>
+          </a>
+        ))}
+      </div>
+    );
+  }
 
   function renderSection(section: TopicContent['sections'][number], i: number) {
           const List = section.ordered ? 'ol' : 'ul';
@@ -54,6 +81,7 @@ export default function TopicPage({
                 ))}
               </List>
             )}
+            {guide && section.ordered && routeNote}
           </section>;
   }
 
@@ -75,8 +103,14 @@ export default function TopicPage({
         <nav aria-label={labels.breadcrumb} className="text-sm mb-6" style={{ color: 'var(--text-muted)' }}>
           <a href={`/${locale}`} className="underline" style={{ color: 'var(--text-muted)' }}>{labels.home}</a>
           <span className="mx-2">›</span>
-          <span>{labels.group}</span>
-          <span className="mx-2">›</span>
+          {topic.slug !== 'nearby' && (
+            <>
+              {guide ? (
+                <a href={'/' + locale + '/nearby'} className="underline">{t.nearby}</a>
+              ) : <span>{labels.group}</span>}
+              <span className="mx-2">›</span>
+            </>
+          )}
           <span style={{ color: 'var(--text-secondary)' }}>{content.h1}</span>
         </nav>
 
@@ -115,6 +149,13 @@ export default function TopicPage({
           />
         ))}
 
+        {topic.slug === 'nearby' && nearbyAreas.map((area) => (
+          <section key={area.en} className="mt-10">
+            <h2 className="font-display text-xl sm:text-2xl font-semibold mb-4">{area[locale as AppLocale]}</h2>
+            {renderCards(area.places.flatMap(slug => related.filter(entry => entry.slug === slug)))}
+          </section>
+        ))}
+
         {guide && content.sections.slice(0, 2).map(renderSection)}
 
         {content.about && (
@@ -140,6 +181,8 @@ export default function TopicPage({
           </section>
         )}
         {(guide ? content.sections.slice(2) : content.sections).map(renderSection)}
+
+        {!guide && routeNote}
 
         {visit?.detailImage && (
           <figure className="mt-8">
@@ -216,25 +259,12 @@ export default function TopicPage({
           </section>
         )}
 
-        {related.length > 0 && (
+        {topic.slug !== 'nearby' && related.length > 0 && (
           <section className="mt-12">
             <h2 className="font-display text-xl sm:text-2xl font-semibold mb-6" style={{ color: 'var(--text-primary)' }}>
               {labels.relatedTitle}
             </h2>
-            <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
-              {related.map(({ slug, item }) => (
-                <a
-                  key={slug}
-                  href={`/${locale}/${slug}`}
-                  className="block rounded-lg p-4 transition-colors"
-                  style={{ background: 'var(--card-bg)', border: '1px solid var(--border-color)' }}
-                >
-                  <span className="font-medium" style={{ color: 'var(--text-primary)' }}>
-                    {item!.h1}
-                  </span>
-                </a>
-              ))}
-            </div>
+            {renderCards(related)}
           </section>
         )}
       </div>

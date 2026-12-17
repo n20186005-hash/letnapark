@@ -9,7 +9,7 @@ import type { AppLocale } from '@/data/site';
 export default async function TopicLinks({ locale }: { locale: string }) {
   const t = await getTranslations({ locale, namespace: 'topics' });
   const nearby = nearbyLabels[locale as AppLocale];
-  const featured = ['stromovka', 'dox', 'holka-footbridge', 'charles-bridge'];
+  const featured = ['stromovka', 'dox', 'holka-footbridge', 'prague-planetarium'];
 
   return (
     <section id="topics" className="section-padding" style={{ background: 'var(--bg-secondary)' }}>

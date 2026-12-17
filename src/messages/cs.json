@@ -54,7 +54,7 @@
       ]
     },
     "nearbyLandmarksTitle": "Památky a zajímavosti v okolí Letné",
-    "nearbyLandmarksDescription": "Z <strong>Letenských sadů</strong> sejdete k řece a bez dopravy pokračujete na <strong>Pražský hrad</strong>, <strong>Malou Stranu</strong> a <strong>Karlův most</strong>."
+    "nearbyLandmarksDescription": "Od Metronomu sejděte k Čechovu mostu a pokračujte na Staré Město. K Pražskému hradu zůstaňte nahoře a jděte na západ přes Chotkovy sady. Karlův most spojuje Staré Město s Malou Stranou."
   },
   "viewpoints": {
     "title": "Nejlepší vyhlídky na Letné",
@@ -429,10 +429,10 @@
     "govtTourismNote": "Oficiální aktualizace a regionální turistické informace najdete na",
     "govtTourismLink": "oficiálním portálu Prague City Tourism",
     "attractions": [
-      {"name": "Pražský hrad", "url": "https://www.hrad.cz/cz"},
-      {"name": "Karlův most", "url": "https://prague.eu/cs/objekt/mista/93/karluv-most"},
-      {"name": "Staroměstské náměstí", "url": "https://prague.eu/cs/objevujte/staromestske-namesti/"},
-      {"name": "Plavba po Vltavě", "url": "https://www.visitczechia.com/cs-cz"}
+      {"name": "Pražský hrad", "slug": "prague-castle"},
+      {"name": "Karlův most", "slug": "charles-bridge"},
+      {"name": "Staroměstské náměstí", "slug": "old-town-square"},
+      {"name": "Čechův most", "slug": "cech-bridge"}
     ],
     "tours": [
       {"name": "Pěší prohlídka Prahy", "url": "https://www.visitczechia.com/cs-cz"},

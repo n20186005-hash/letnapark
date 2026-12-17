@@ -1,3 +1,4 @@
+import { nearbyRecommendations } from './routes';
 import visitorData from './nearby-visitor.json';
 import { planningLabels, stayNear, visitTime } from './nearby-planning';
 import type { AppLocale } from '@/data/site';
@@ -180,7 +181,6 @@ export function getNearbyContent(locale: string, slug: string): TopicContent | u
   const district = index <= 13 || index >= 29 ? 'Praha 7'
     : index === 14 ? 'Praha 7 / Praha 8'
     : index === 15 ? 'Praha 7 / Praha 1' : 'Praha 1';
-  const next = data[index + 1] ?? data[index - 1];
   const questions = [...t.questions.slice(0, 4), labels.photoQuestion, labels.onwardQuestion, planning.bookingQuestion];
   const answers = [place.highlights[locale], arrival + ' — ' + detail.approach, visitHours, visitAdmission, detail.photograph, detail.onward, visitor.note];
 
@@ -206,6 +206,6 @@ export function getNearbyContent(locale: string, slug: string): TopicContent | u
       official: place.official, image: place.image, detailImage: place.detailImage,
     },
     faq: questions.map((question, i) => ({ question, answer: answers[i] })),
-    related: [next.slug, 'nearby'],
+    related: nearbyRecommendations[slug],
   };
 }

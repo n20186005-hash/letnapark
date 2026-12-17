@@ -54,7 +54,7 @@
       ]
     },
     "nearbyLandmarksTitle": "Landmarks & Attractions Around Letná Park",
-    "nearbyLandmarksDescription": "From <strong>Letenské sady</strong> you can walk down to the river and continue to <strong>Prague Castle</strong>, <strong>Malá Strana</strong> and <strong>Charles Bridge</strong> without transport."
+    "nearbyLandmarksDescription": "From the Metronome, descend to Čech Bridge for the Old Town. For Prague Castle, stay on the ridge and walk west through Chotkovy sady. Charles Bridge connects the Old Town with Lesser Town."
   },
   "viewpoints": {
     "title": "Best viewpoints in Letná Park",
@@ -429,10 +429,10 @@
     "govtTourismNote": "For official updates and regional tourism information, visit the",
     "govtTourismLink": "Prague City Tourism official portal",
     "attractions": [
-      {"name": "Prague Castle", "url": "https://www.hrad.cz/en"},
-      {"name": "Charles Bridge", "url": "https://prague.eu/en/objevujte/charles-bridge-karluv-most/"},
-      {"name": "Old Town Square", "url": "https://prague.eu/en/objevujte/old-town-square-staromestske-namesti/"},
-      {"name": "Vltava River Cruise", "url": "https://www.visitczechia.com/en-uk"}
+      {"name": "Prague Castle", "slug": "prague-castle"},
+      {"name": "Charles Bridge", "slug": "charles-bridge"},
+      {"name": "Old Town Square", "slug": "old-town-square"},
+      {"name": "Čech Bridge", "slug": "cech-bridge"}
     ],
     "tours": [
       {"name": "Prague City Walking Tour", "url": "https://www.visitczechia.com/en-uk"},
