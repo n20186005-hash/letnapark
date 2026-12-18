@@ -1,7 +1,8 @@
-import { useTranslations } from 'next-intl';
+import { useLocale, useTranslations } from 'next-intl';
 import { OFFICIAL_LINKS } from '@/data/site';
 
 export default function EventsSection() {
+  const locale = useLocale();
   const t = useTranslations('events');
 
   return (
@@ -21,7 +22,7 @@ export default function EventsSection() {
         </p>
 
         <a
-          href={OFFICIAL_LINKS.pragueCityTourism}
+          href={locale === 'cs' ? OFFICIAL_LINKS.pragueCityTourismCs : OFFICIAL_LINKS.pragueCityTourism}
           target="_blank"
           rel="noopener noreferrer"
           className="inline-flex items-center gap-2 text-sm font-medium underline"

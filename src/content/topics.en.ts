@@ -1,3 +1,4 @@
+import { ATTRACTION } from '@/data/site';
 import type { TopicContentMap } from './topics-types';
 
 // English topic guides. Facts are aligned with the sources listed in each entry
@@ -74,7 +75,7 @@ export const topicsEn: TopicContentMap = {
       },
       {
         label: 'Google Maps – Letná Park',
-        url: 'https://maps.app.goo.gl/ZbALGJAhPn7YohZaA'
+        url: ATTRACTION.mapsShareUrl
       }
     ],
     checked: 'December 2026'
@@ -223,7 +224,7 @@ export const topicsEn: TopicContentMap = {
       },
       {
         label: 'Google Maps – Letná Park',
-        url: 'https://maps.app.goo.gl/ZbALGJAhPn7YohZaA'
+        url: ATTRACTION.mapsShareUrl
       }
     ],
     checked: 'December 2026'
@@ -303,7 +304,7 @@ export const topicsEn: TopicContentMap = {
       },
       {
         label: 'Google Maps – Letná Park',
-        url: 'https://maps.app.goo.gl/ZbALGJAhPn7YohZaA'
+        url: ATTRACTION.mapsShareUrl
       }
     ],
     checked: 'December 2026'
@@ -446,7 +447,7 @@ export const topicsEn: TopicContentMap = {
     ],
     related: ['metronome', 'events', 'letni-letna', 'skateboarding', 'parking', 'viewpoints', 'map'],
     sources: [
-      { label: 'Prague City Tourism — Letná without barriers', url: 'https://prague.eu/en/home/information/practical-information/accessible-prague/letna-without-barriers' },
+      { label: 'Prague City Tourism — Letná without barriers', url: 'https://prague.eu/en/home/information/practical-information/accessible-prague/letna-without-barriers/' },
       { label: 'Letní Letná — practical information (festival area and stops)', url: 'https://letniletna.cz/en/practical-frequently-asked-questions/' },
     ],
     checked: 'December 2026',
@@ -515,8 +516,8 @@ export const topicsEn: TopicContentMap = {
     sources: [
       { label: 'Letenský zámeček – beer garden', url: 'https://www.letenskyzamecek.cz/en/zahradky' },
       { label: 'Přes bariéry – park access', url: 'https://www.presbariery.cz/cz/parky/item/9966-letenske-sady' },
-      { label: 'Letenský zámeček — operator site', url: 'https://www.letenskyzamecek.cz/' },
-      { label: 'Prague City Tourism — Letná without barriers', url: 'https://prague.eu/en/home/information/practical-information/accessible-prague/letna-without-barriers' },
+      { label: 'Letenský zámeček — operator site', url: 'https://www.letenskyzamecek.cz/en/' },
+      { label: 'Prague City Tourism — Letná without barriers', url: 'https://prague.eu/en/home/information/practical-information/accessible-prague/letna-without-barriers/' },
     ],
     checked: 'December 2026',
   },
@@ -578,8 +579,8 @@ export const topicsEn: TopicContentMap = {
     related: ['stalin-monument', 'viewpoints', 'skateboarding', 'history', 'sunset', 'accessibility', 'map'],
     sources: [
       { label: 'Přes bariéry – park access', url: 'https://www.presbariery.cz/cz/parky/item/9966-letenske-sady' },
-      { label: 'Prague City Tourism — Letná without barriers', url: 'https://prague.eu/en/home/information/practical-information/accessible-prague/letna-without-barriers' },
-      { label: 'Prague City Tourism — Letná (overview)', url: 'https://prague.eu/en' },
+      { label: 'Prague City Tourism — Letná without barriers', url: 'https://prague.eu/en/home/information/practical-information/accessible-prague/letna-without-barriers/' },
+      { label: 'Prague City Tourism — Letná (overview)', url: 'https://prague.eu/en/objevujte/letna-parks-letenske-sady/' },
     ],
     checked: 'December 2026',
   },
@@ -640,7 +641,7 @@ export const topicsEn: TopicContentMap = {
     related: ['viewpoints', 'photography', 'metronome', 'accessibility', 'history', 'map'],
     sources: [
       { label: 'Přes bariéry – park access', url: 'https://www.presbariery.cz/cz/parky/item/9966-letenske-sady' },
-      { label: 'Prague City Tourism — Letná without barriers', url: 'https://prague.eu/en/home/information/practical-information/accessible-prague/letna-without-barriers' },
+      { label: 'Prague City Tourism — Letná without barriers', url: 'https://prague.eu/en/home/information/practical-information/accessible-prague/letna-without-barriers/' },
       { label: 'Prague City Tourism — Hanavský Pavilion', url: 'https://prague.eu/en/objevujte/hanavsky-pavilion-hanavsky-pavilon/' },
     ],
     checked: 'December 2026',
@@ -852,7 +853,7 @@ export const topicsEn: TopicContentMap = {
       },
       {
         label: 'Google Maps – Letná Park',
-        url: 'https://maps.app.goo.gl/ZbALGJAhPn7YohZaA'
+        url: ATTRACTION.mapsShareUrl
       }
     ],
     checked: 'December 2026'
@@ -917,7 +918,7 @@ export const topicsEn: TopicContentMap = {
     sources: [
       { label: 'Letenský zámeček – beer garden', url: 'https://www.letenskyzamecek.cz/en/zahradky' },
       { label: 'NTM — The Letná Carousel (hours and tickets)', url: 'https://www.ntm.cz/en/for-visitors/admission/the-letna-carousel' },
-      { label: 'NTM — opening hours', url: 'https://www.ntm.cz/' },
+      { label: 'NTM — opening hours', url: 'https://www.ntm.cz/en/for-visitors/opening-hours/main-building-in-prague' },
     ],
     checked: 'December 2026',
   },
@@ -990,7 +991,7 @@ export const topicsEn: TopicContentMap = {
     "sources": [
       {
         "label": "Prague City Tourism — Letná without barriers",
-        "url": "https://prague.eu/en/home/information/practical-information/accessible-prague/letna-without-barriers"
+        "url": "https://prague.eu/en/home/information/practical-information/accessible-prague/letna-without-barriers/"
       }
     ],
     "checked": "December 2026"
@@ -1059,7 +1060,7 @@ export const topicsEn: TopicContentMap = {
     sources: [
       { label: 'Přes bariéry – park access', url: 'https://www.presbariery.cz/cz/parky/item/9966-letenske-sady' },
       { label: 'NTM — The Letná Carousel', url: 'https://www.ntm.cz/en/for-visitors/admission/the-letna-carousel' },
-      { label: 'Prague City Tourism — Letná without barriers', url: 'https://prague.eu/en/home/information/practical-information/accessible-prague/letna-without-barriers' },
+      { label: 'Prague City Tourism — Letná without barriers', url: 'https://prague.eu/en/home/information/practical-information/accessible-prague/letna-without-barriers/' },
     ],
     checked: 'December 2026',
   },
@@ -1314,7 +1315,7 @@ export const topicsEn: TopicContentMap = {
     ],
     related: ['metronome', 'letenska-plan', 'photography', 'walking-route', 'at-night', 'getting-here'],
     sources: [
-      { label: 'Prague City Tourism — Letná without barriers', url: 'https://prague.eu/en/home/information/practical-information/accessible-prague/letna-without-barriers' },
+      { label: 'Prague City Tourism — Letná without barriers', url: 'https://prague.eu/en/home/information/practical-information/accessible-prague/letna-without-barriers/' },
     ],
     checked: 'December 2026',
   },
@@ -1502,7 +1503,7 @@ export const topicsEn: TopicContentMap = {
     sources: [
       { label: 'Letenský zámeček – beer garden', url: 'https://www.letenskyzamecek.cz/en/zahradky' },
       { label: 'Přes bariéry – park access', url: 'https://www.presbariery.cz/cz/parky/item/9966-letenske-sady' },
-      { label: 'Letenský zámeček — operator site', url: 'https://www.letenskyzamecek.cz/' },
+      { label: 'Letenský zámeček — operator site', url: 'https://www.letenskyzamecek.cz/en/' },
       { label: 'Prague City Tourism — Letná Château', url: 'https://prague.eu/en/objevujte/letensky-chateau-letensky-zamecek/' },
     ],
     checked: 'December 2026',
@@ -1566,7 +1567,7 @@ export const topicsEn: TopicContentMap = {
     sources: [
       { label: 'Přes bariéry – park access', url: 'https://www.presbariery.cz/cz/parky/item/9966-letenske-sady' },
       { label: 'NTM — The Letná Carousel (season, days, price)', url: 'https://www.ntm.cz/en/for-visitors/admission/the-letna-carousel' },
-      { label: 'Prague City Tourism — The Letná Carousel', url: 'https://prague.eu/en/objevujte/the-letna-carousel-letensky-kolotoc' },
+      { label: 'Prague City Tourism — The Letná Carousel', url: 'https://prague.eu/en/objevujte/the-letna-carousel-letensky-kolotoc/' },
     ],
     checked: 'December 2026',
   },
@@ -1703,7 +1704,7 @@ export const topicsEn: TopicContentMap = {
     related: ['national-agricultural-museum', 'letna-carousel', 'half-day-itinerary', 'accessibility', 'expo-58'],
     sources: [
       { label: 'Přes bariéry – park access', url: 'https://www.presbariery.cz/cz/parky/item/9966-letenske-sady' },
-      { label: 'NTM — official site', url: 'https://www.ntm.cz/' },
+      { label: 'NTM — official site', url: 'https://www.ntm.cz/en' },
       { label: 'Prague City Tourism — National Technical Museum', url: 'https://prague.eu/en/objevujte/national-technical-museum-narodni-technicke-muzeum/' },
     ],
     checked: 'December 2026',
@@ -1772,7 +1773,7 @@ export const topicsEn: TopicContentMap = {
       },
       {
         "label": "Prague City Tourism — Letná without barriers",
-        "url": "https://prague.eu/en/home/information/practical-information/accessible-prague/letna-without-barriers"
+        "url": "https://prague.eu/en/home/information/practical-information/accessible-prague/letna-without-barriers/"
       },
       {
         "label": "NZM Praha",
@@ -1972,7 +1973,7 @@ export const topicsEn: TopicContentMap = {
     ],
     related: ['getting-here', 'from-main-station', 'from-old-town', 'map', 'accessibility'],
     sources: [
-      { label: 'PID – airport and stations', url: 'https://pid.cz/informace-k-cestovani/doprava-letiste-nadrazi/' },
+      { label: 'PID – airport and stations', url: 'https://pid.cz/en/travel-information/airport-and-stations/' },
       { label: 'Přes bariéry – park access', url: 'https://www.presbariery.cz/cz/parky/item/9966-letenske-sady' },
       { label: 'PID — travel information', url: 'https://pid.cz/en/' },
     ],
@@ -2035,7 +2036,7 @@ export const topicsEn: TopicContentMap = {
     ],
     related: ['getting-here', 'from-prague-airport', 'from-old-town', 'map'],
     sources: [
-      { label: 'PID – airport and stations', url: 'https://pid.cz/informace-k-cestovani/doprava-letiste-nadrazi/' },
+      { label: 'PID – airport and stations', url: 'https://pid.cz/en/travel-information/airport-and-stations/' },
       { label: 'Přes bariéry – park access', url: 'https://www.presbariery.cz/cz/parky/item/9966-letenske-sady' },
       { label: 'PID — journey planner', url: 'https://pid.cz/en/' },
     ],
@@ -2229,7 +2230,7 @@ export const topicsEn: TopicContentMap = {
     "sources": [
       {
         "label": "Prague City Tourism — Letná without barriers",
-        "url": "https://prague.eu/en/home/information/practical-information/accessible-prague/letna-without-barriers"
+        "url": "https://prague.eu/en/home/information/practical-information/accessible-prague/letna-without-barriers/"
       },
       {
         "label": "Prague City Tourism — Hanavský Pavilion",
@@ -2310,7 +2311,7 @@ export const topicsEn: TopicContentMap = {
     "sources": [
       {
         "label": "Prague City Tourism — Letná without barriers",
-        "url": "https://prague.eu/en/home/information/practical-information/accessible-prague/letna-without-barriers"
+        "url": "https://prague.eu/en/home/information/practical-information/accessible-prague/letna-without-barriers/"
       },
       {
         "label": "Prague City Tourism – Metronom",
@@ -2446,7 +2447,7 @@ export const topicsEn: TopicContentMap = {
     related: ['letni-letna', 'letenska-plan', 'parking', 'getting-here', 'velvet-revolution', 'map'],
     sources: [
       { label: 'Letní Letná — practical information (area and stops)', url: 'https://letniletna.cz/en/practical-frequently-asked-questions/' },
-      { label: 'Prague City Tourism', url: 'https://prague.eu/en' },
+      { label: 'Prague City Tourism', url: 'https://prague.eu/en/' },
       { label: 'PID — travel information', url: 'https://pid.cz/en/' },
     ],
     checked: 'December 2026',
@@ -2508,7 +2509,7 @@ export const topicsEn: TopicContentMap = {
     ],
     related: ['events', 'letenska-plan', 'hanavsky-pavilion', 'parking', 'getting-here', 'map'],
     sources: [
-      { label: 'Letní Letná — official site', url: 'https://letniletna.cz/' },
+      { label: 'Letní Letná — official site', url: 'https://letniletna.cz/en/' },
       { label: 'Letní Letná — practical information', url: 'https://letniletna.cz/en/practical-frequently-asked-questions/' },
     ],
     checked: 'December 2026',

@@ -1,3 +1,4 @@
+import { ATTRACTION } from '@/data/site';
 import type { TopicContentMap } from './topics-types';
 
 // 中文专题指南。事实与英文版同源：布拉格市旅游局（prague.eu）、国家技术博物馆（NTM）、
@@ -74,7 +75,7 @@ export const topicsZh: TopicContentMap = {
       },
       {
         label: 'Google 地图：莱特纳公园',
-        url: 'https://maps.app.goo.gl/ZbALGJAhPn7YohZaA'
+        url: ATTRACTION.mapsShareUrl
       }
     ],
     checked: '2026 年 12 月'
@@ -223,7 +224,7 @@ export const topicsZh: TopicContentMap = {
       },
       {
         label: 'Google 地图：莱特纳公园',
-        url: 'https://maps.app.goo.gl/ZbALGJAhPn7YohZaA'
+        url: ATTRACTION.mapsShareUrl
       }
     ],
     checked: '2026 年 12 月'
@@ -303,7 +304,7 @@ export const topicsZh: TopicContentMap = {
       },
       {
         label: 'Google 地图：莱特纳公园',
-        url: 'https://maps.app.goo.gl/ZbALGJAhPn7YohZaA'
+        url: ATTRACTION.mapsShareUrl
       }
     ],
     checked: '2026 年 12 月'
@@ -446,7 +447,7 @@ export const topicsZh: TopicContentMap = {
     ],
     related: ['metronome', 'events', 'letni-letna', 'skateboarding', 'parking', 'viewpoints', 'map'],
     sources: [
-      { label: '布拉格市旅游局：莱特纳无障碍路线', url: 'https://prague.eu/en/home/information/practical-information/accessible-prague/letna-without-barriers' },
+      { label: '布拉格市旅游局：莱特纳无障碍路线', url: 'https://prague.eu/en/home/information/practical-information/accessible-prague/letna-without-barriers/' },
       { label: 'Letní Letná——实用信息（场地与站点）', url: 'https://letniletna.cz/en/practical-frequently-asked-questions/' },
     ],
     checked: '2026 年 12 月',
@@ -515,8 +516,8 @@ export const topicsZh: TopicContentMap = {
     sources: [
       { label: 'Letenský zámeček 啤酒花园', url: 'https://www.letenskyzamecek.cz/en/zahradky' },
       { label: 'Přes bariéry 公园通行调查', url: 'https://www.presbariery.cz/cz/parky/item/9966-letenske-sady' },
-      { label: 'Letenský zámeček——经营方官网', url: 'https://www.letenskyzamecek.cz/' },
-      { label: '布拉格市旅游局：莱特纳无障碍路线', url: 'https://prague.eu/en/home/information/practical-information/accessible-prague/letna-without-barriers' },
+      { label: 'Letenský zámeček——经营方官网', url: 'https://www.letenskyzamecek.cz/en/' },
+      { label: '布拉格市旅游局：莱特纳无障碍路线', url: 'https://prague.eu/en/home/information/practical-information/accessible-prague/letna-without-barriers/' },
     ],
     checked: '2026 年 12 月',
   },
@@ -578,8 +579,8 @@ export const topicsZh: TopicContentMap = {
     related: ['stalin-monument', 'viewpoints', 'skateboarding', 'history', 'sunset', 'accessibility', 'map'],
     sources: [
       { label: 'Přes bariéry 公园通行调查', url: 'https://www.presbariery.cz/cz/parky/item/9966-letenske-sady' },
-      { label: '布拉格市旅游局：莱特纳无障碍路线', url: 'https://prague.eu/en/home/information/practical-information/accessible-prague/letna-without-barriers' },
-      { label: '布拉格市旅游局：Letná', url: 'https://prague.eu/en' },
+      { label: '布拉格市旅游局：莱特纳无障碍路线', url: 'https://prague.eu/en/home/information/practical-information/accessible-prague/letna-without-barriers/' },
+      { label: '布拉格市旅游局：Letná', url: 'https://prague.eu/en/objevujte/letna-parks-letenske-sady/' },
     ],
     checked: '2026 年 12 月',
   },
@@ -640,7 +641,7 @@ export const topicsZh: TopicContentMap = {
     related: ['viewpoints', 'photography', 'metronome', 'accessibility', 'history', 'map'],
     sources: [
       { label: 'Přes bariéry 公园通行调查', url: 'https://www.presbariery.cz/cz/parky/item/9966-letenske-sady' },
-      { label: '布拉格市旅游局：莱特纳无障碍路线', url: 'https://prague.eu/en/home/information/practical-information/accessible-prague/letna-without-barriers' },
+      { label: '布拉格市旅游局：莱特纳无障碍路线', url: 'https://prague.eu/en/home/information/practical-information/accessible-prague/letna-without-barriers/' },
       { label: '布拉格市旅游局：哈纳夫斯基亭', url: 'https://prague.eu/en/objevujte/hanavsky-pavilion-hanavsky-pavilon/' },
     ],
     checked: '2026 年 12 月',
@@ -852,7 +853,7 @@ export const topicsZh: TopicContentMap = {
       },
       {
         label: 'Google 地图：莱特纳公园',
-        url: 'https://maps.app.goo.gl/ZbALGJAhPn7YohZaA'
+        url: ATTRACTION.mapsShareUrl
       }
     ],
     checked: '2026 年 12 月'
@@ -917,7 +918,7 @@ export const topicsZh: TopicContentMap = {
     sources: [
       { label: 'Letenský zámeček 啤酒花园', url: 'https://www.letenskyzamecek.cz/en/zahradky' },
       { label: 'NTM——莱特纳旋转木马（时间与票价）', url: 'https://www.ntm.cz/en/for-visitors/admission/the-letna-carousel' },
-      { label: 'NTM——开放时间', url: 'https://www.ntm.cz/' },
+      { label: 'NTM——开放时间', url: 'https://www.ntm.cz/en/for-visitors/opening-hours/main-building-in-prague' },
     ],
     checked: '2026 年 12 月',
   },
@@ -990,7 +991,7 @@ export const topicsZh: TopicContentMap = {
     "sources": [
       {
         "label": "布拉格市旅游局：莱特纳无障碍路线",
-        "url": "https://prague.eu/en/home/information/practical-information/accessible-prague/letna-without-barriers"
+        "url": "https://prague.eu/en/home/information/practical-information/accessible-prague/letna-without-barriers/"
       }
     ],
     "checked": "2026 年 12 月"
@@ -1059,7 +1060,7 @@ export const topicsZh: TopicContentMap = {
     sources: [
       { label: 'Přes bariéry 公园通行调查', url: 'https://www.presbariery.cz/cz/parky/item/9966-letenske-sady' },
       { label: 'NTM——莱特纳旋转木马', url: 'https://www.ntm.cz/en/for-visitors/admission/the-letna-carousel' },
-      { label: '布拉格市旅游局：莱特纳无障碍路线', url: 'https://prague.eu/en/home/information/practical-information/accessible-prague/letna-without-barriers' },
+      { label: '布拉格市旅游局：莱特纳无障碍路线', url: 'https://prague.eu/en/home/information/practical-information/accessible-prague/letna-without-barriers/' },
     ],
     checked: '2026 年 12 月',
   },
@@ -1314,7 +1315,7 @@ export const topicsZh: TopicContentMap = {
     ],
     related: ['metronome', 'letenska-plan', 'photography', 'walking-route', 'at-night', 'getting-here'],
     sources: [
-      { label: '布拉格市旅游局：莱特纳无障碍路线', url: 'https://prague.eu/en/home/information/practical-information/accessible-prague/letna-without-barriers' },
+      { label: '布拉格市旅游局：莱特纳无障碍路线', url: 'https://prague.eu/en/home/information/practical-information/accessible-prague/letna-without-barriers/' },
     ],
     checked: '2026 年 12 月',
   },
@@ -1502,7 +1503,7 @@ export const topicsZh: TopicContentMap = {
     sources: [
       { label: 'Letenský zámeček 啤酒花园', url: 'https://www.letenskyzamecek.cz/en/zahradky' },
       { label: 'Přes bariéry 公园通行调查', url: 'https://www.presbariery.cz/cz/parky/item/9966-letenske-sady' },
-      { label: 'Letenský zámeček——经营方官网', url: 'https://www.letenskyzamecek.cz/' },
+      { label: 'Letenský zámeček——经营方官网', url: 'https://www.letenskyzamecek.cz/en/' },
       { label: '布拉格市旅游局：莱特纳城堡', url: 'https://prague.eu/en/objevujte/letensky-chateau-letensky-zamecek/' },
     ],
     checked: '2026 年 12 月',
@@ -1566,7 +1567,7 @@ export const topicsZh: TopicContentMap = {
     sources: [
       { label: 'Přes bariéry 公园通行调查', url: 'https://www.presbariery.cz/cz/parky/item/9966-letenske-sady' },
       { label: 'NTM——莱特纳旋转木马（季节、运营日、票价）', url: 'https://www.ntm.cz/en/for-visitors/admission/the-letna-carousel' },
-      { label: '布拉格市旅游局：The Letná Carousel', url: 'https://prague.eu/en/objevujte/the-letna-carousel-letensky-kolotoc' },
+      { label: '布拉格市旅游局：The Letná Carousel', url: 'https://prague.eu/en/objevujte/the-letna-carousel-letensky-kolotoc/' },
     ],
     checked: '2026 年 12 月',
   },
@@ -1703,7 +1704,7 @@ export const topicsZh: TopicContentMap = {
     related: ['national-agricultural-museum', 'letna-carousel', 'half-day-itinerary', 'accessibility', 'expo-58'],
     sources: [
       { label: 'Přes bariéry 公园通行调查', url: 'https://www.presbariery.cz/cz/parky/item/9966-letenske-sady' },
-      { label: 'NTM——官网', url: 'https://www.ntm.cz/' },
+      { label: 'NTM——官网', url: 'https://www.ntm.cz/en' },
       { label: '布拉格市旅游局：国家技术博物馆', url: 'https://prague.eu/en/objevujte/national-technical-museum-narodni-technicke-muzeum/' },
     ],
     checked: '2026 年 12 月',
@@ -1772,7 +1773,7 @@ export const topicsZh: TopicContentMap = {
       },
       {
         "label": "布拉格市旅游局：莱特纳无障碍路线",
-        "url": "https://prague.eu/en/home/information/practical-information/accessible-prague/letna-without-barriers"
+        "url": "https://prague.eu/en/home/information/practical-information/accessible-prague/letna-without-barriers/"
       },
       {
         "label": "NZM Praha",
@@ -1972,7 +1973,7 @@ export const topicsZh: TopicContentMap = {
     ],
     related: ['getting-here', 'from-main-station', 'from-old-town', 'map', 'accessibility'],
     sources: [
-      { label: 'PID 机场与火车站交通', url: 'https://pid.cz/informace-k-cestovani/doprava-letiste-nadrazi/' },
+      { label: 'PID 机场与火车站交通', url: 'https://pid.cz/en/travel-information/airport-and-stations/' },
       { label: 'Přes bariéry 公园通行调查', url: 'https://www.presbariery.cz/cz/parky/item/9966-letenske-sady' },
       { label: 'PID——出行信息', url: 'https://pid.cz/en/' },
     ],
@@ -2035,7 +2036,7 @@ export const topicsZh: TopicContentMap = {
     ],
     related: ['getting-here', 'from-prague-airport', 'from-old-town', 'map'],
     sources: [
-      { label: 'PID 机场与火车站交通', url: 'https://pid.cz/informace-k-cestovani/doprava-letiste-nadrazi/' },
+      { label: 'PID 机场与火车站交通', url: 'https://pid.cz/en/travel-information/airport-and-stations/' },
       { label: 'Přes bariéry 公园通行调查', url: 'https://www.presbariery.cz/cz/parky/item/9966-letenske-sady' },
       { label: 'PID——换乘查询', url: 'https://pid.cz/en/' },
     ],
@@ -2229,7 +2230,7 @@ export const topicsZh: TopicContentMap = {
     "sources": [
       {
         "label": "布拉格市旅游局：莱特纳无障碍路线",
-        "url": "https://prague.eu/en/home/information/practical-information/accessible-prague/letna-without-barriers"
+        "url": "https://prague.eu/en/home/information/practical-information/accessible-prague/letna-without-barriers/"
       },
       {
         "label": "布拉格市旅游局：哈纳夫斯基亭",
@@ -2310,7 +2311,7 @@ export const topicsZh: TopicContentMap = {
     "sources": [
       {
         "label": "布拉格市旅游局：莱特纳无障碍路线",
-        "url": "https://prague.eu/en/home/information/practical-information/accessible-prague/letna-without-barriers"
+        "url": "https://prague.eu/en/home/information/practical-information/accessible-prague/letna-without-barriers/"
       },
       {
         "label": "布拉格市旅游局：节拍器",
@@ -2446,7 +2447,7 @@ export const topicsZh: TopicContentMap = {
     related: ['letni-letna', 'letenska-plan', 'parking', 'getting-here', 'velvet-revolution', 'map'],
     sources: [
       { label: 'Letní Letná——实用信息（场地与站点）', url: 'https://letniletna.cz/en/practical-frequently-asked-questions/' },
-      { label: '布拉格市旅游局', url: 'https://prague.eu/en' },
+      { label: '布拉格市旅游局', url: 'https://prague.eu/en/china/' },
       { label: 'PID——出行信息', url: 'https://pid.cz/en/' },
     ],
     checked: '2026 年 12 月',
@@ -2508,7 +2509,7 @@ export const topicsZh: TopicContentMap = {
     ],
     related: ['events', 'letenska-plan', 'hanavsky-pavilion', 'parking', 'getting-here', 'map'],
     sources: [
-      { label: 'Letní Letná——官网', url: 'https://letniletna.cz/' },
+      { label: 'Letní Letná——官网', url: 'https://letniletna.cz/en/' },
       { label: 'Letní Letná——实用信息', url: 'https://letniletna.cz/en/practical-frequently-asked-questions/' },
     ],
     checked: '2026 年 12 月',

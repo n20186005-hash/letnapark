@@ -1,3 +1,4 @@
+import { officialLink } from './official-links';
 import type { AppLocale } from '@/data/site';
 import type { TopicContent } from './topics-types';
 import { nearbyLabels } from './nearby';
@@ -42,7 +43,7 @@ export function addExistingVisitorInformation(content: TopicContent, locale: App
       placeName: place.names[locale], address: place.address, operator: place.operator, hours,
       admission: place.access === 'venue' ? t.ticket : t.free,
       map: 'https://www.google.com/maps/search/?api=1&query=' + encodeURIComponent(place.mapName + ', Praha'),
-      official: place.official, image: (photos as Record<string, string>)[slug],
+      official: officialLink(place.official, locale), image: (photos as Record<string, string>)[slug],
     },
     related: [...content.related, 'nearby'],
     sections: [...content.sections, { heading: t.arrival, body: t.stop + ' · ' + place.stop }],

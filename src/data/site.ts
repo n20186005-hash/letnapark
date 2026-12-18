@@ -27,7 +27,7 @@ export const ATTRACTION = {
   latitude: 50.0959864,
   longitude: 14.4152831,
   plusCode: '3CW8+94 Prague 7, Czechia',
-  mapsShareUrl: 'https://maps.app.goo.gl/ZbALGJAhPn7YohZaA',
+  mapsShareUrl: 'https://www.google.com/maps/place/Letna+Park/data=!4m2!3m1!1s0x470b94db7467266d:0x945bf38ff60c58da',
   shareImage: '/responsive/letna-prague.jpg',
   heroImage: '/gallery/images%20(1).jpg',
   openingHours: 'Open 24 hours, year-round',
@@ -44,8 +44,8 @@ export const RATING_SNAPSHOT = {
 } as const;
 
 export const OFFICIAL_LINKS = {
-  pragueCityTourism: 'https://www.prague.eu/en',
-  pragueCityTourismCs: 'https://www.prague.eu/cs',
+  pragueCityTourism: 'https://prague.eu/en/',
+  pragueCityTourismCs: 'https://prague.eu/cs/',
   czechTourism: 'https://www.visitczechia.com/en-uk',
   czechTourismCs: 'https://www.visitczechia.com/cs-cz',
   prague7: 'https://www.praha7.cz/',

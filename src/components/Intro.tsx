@@ -134,7 +134,7 @@ export default function Intro() {
         <div className="mt-8 text-sm p-4 rounded-lg" style={{ background: 'var(--bg-tertiary)', color: 'var(--text-muted)' }}>
           <p>{tRec('govtTourismNote')}
             <a
-              href={locale === 'cs' ? 'https://prague.eu/cs/' : 'https://prague.eu/en/'}
+              href={locale === 'cs' ? 'https://prague.eu/cs/' : locale === 'zh' ? 'https://prague.eu/en/china/' : 'https://prague.eu/en/'}
               target="_blank"
               rel="noopener noreferrer"
               className="ml-1 underline font-medium"

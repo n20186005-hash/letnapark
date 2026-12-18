@@ -1,3 +1,4 @@
+import { officialLink } from './official-links';
 import searchCopy from './nearby-search.json';
 import { nearbyRecommendations } from './routes';
 import visitorData from './nearby-visitor.json';
@@ -206,7 +207,7 @@ export function getNearbyContent(locale: string, slug: string): TopicContent | u
     visit: {
       placeName: name, address, operator, hours: visitHours, admission: visitAdmission, map,
       mapLabel: labels.navigate(name), directionsHeading: labels.directions,
-      official: place.official, image: place.image, detailImage: place.detailImage,
+      official: officialLink(place.official, locale), image: place.image, detailImage: place.detailImage,
     },
     faq: questions.map((question, i) => ({ question, answer: answers[i] })),
     related: nearbyRecommendations[slug],

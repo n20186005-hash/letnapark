@@ -3,29 +3,29 @@ import { useLocale } from 'next-intl';
 
 const officialLinkUrls: Record<string, { cs: string; zh: string; en: string }> = {
   pragueCity: {
-    cs: 'https://www.praha.eu/cs',
-    zh: 'https://www.praha.eu/en',
-    en: 'https://www.praha.eu/en',
+    cs: 'https://praha.eu/',
+    zh: 'https://praha.eu/web/eng',
+    en: 'https://praha.eu/web/eng',
   },
   pragueTourism: {
-    cs: 'https://www.prague.eu/cs',
-    zh: 'https://www.prague.eu/en',
-    en: 'https://www.prague.eu/en',
+    cs: 'https://prague.eu/cs/',
+    zh: 'https://prague.eu/en/china/',
+    en: 'https://prague.eu/en/',
   },
   czechRepublic: {
-    cs: 'https://www.vlada.cz/cs/',
-    zh: 'https://www.vlada.cz/en/',
-    en: 'https://www.vlada.cz/en/',
+    cs: 'https://vlada.gov.cz/',
+    zh: 'https://vlada.gov.cz/en/',
+    en: 'https://vlada.gov.cz/en/',
   },
   czechEnvironment: {
-    cs: 'https://www.cenia.cz/cs/',
-    zh: 'https://www.cenia.cz/en/',
-    en: 'https://www.cenia.cz/en/',
+    cs: 'https://cenia.gov.cz/',
+    zh: 'https://cenia.gov.cz/czech-environmental-information-agency/',
+    en: 'https://cenia.gov.cz/czech-environmental-information-agency/',
   },
   czechTourism: {
-    cs: 'https://www.visitczechia.com/cs-cz',
-    zh: 'https://www.visitczechia.com/en-uk',
-    en: 'https://www.visitczechia.com/en-uk',
+    cs: 'https://www.kudyznudy.cz/',
+    zh: 'https://www.visitczechia.com/zh-cn',
+    en: 'https://www.visitczechia.com/en-us',
   },
 };
 
