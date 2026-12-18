@@ -92,5 +92,5 @@ export function localizedPath(locale: string, suffix = ''): string {
 
 export function mapsEmbedSrc(locale: string): string {
   const hl = locale === 'cs' ? 'cs' : locale === 'zh' ? 'zh-CN' : 'en';
-  return MAP_EMBED_SRC.replace(/!1s2112!2s/g, `!1s${hl}!2s`);
+  return MAP_EMBED_SRC.replace(/!1s2112!2s/g, `!1s${hl}!2s`) + `&hl=${hl}`;
 }

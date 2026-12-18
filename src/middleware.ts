@@ -22,6 +22,10 @@ export default function middleware(request: NextRequest) {
   }
 
   const response = intlMiddleware(request);
+  // Keep the site's origin out of cross-site navigations and avoid resolving
+  // third-party link hosts speculatively in the browser.
+  response.headers.set('Referrer-Policy', 'same-origin');
+  response.headers.set('X-DNS-Prefetch-Control', 'off');
   // The CDN inserts its own beacon after rendering. Block it before the
   // browser can fetch it, including on the page where consent is revoked.
   const { analytics } = readPreferences(request.cookies.get(preferenceKey)?.value);

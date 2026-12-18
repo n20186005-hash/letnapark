@@ -20,7 +20,7 @@ export default function MapEmbed() {
         <p className="mb-8" style={{ color: 'var(--text-secondary)' }}>{t('subtitle')}</p>
 
         <div className="map-container rounded-xl overflow-hidden" style={{ border: '1px solid var(--map-border)' }}>
-          <InteractiveMap src={mapsEmbedSrc(locale)} title={t('locationTitle')}
+          <InteractiveMap key={locale} src={mapsEmbedSrc(locale)} title={t('locationTitle')}
             label={t('loadMap')} notice={t('mapNotice')}
           />
         </div>
