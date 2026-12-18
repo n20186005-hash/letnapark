@@ -365,19 +365,19 @@
     "sections": [
       {
         "heading": "1. Information Collection",
-        "content": "We generally do not actively collect personally identifiable information from users. Any information provided by you through contact forms or emails will be kept strictly confidential."
+        "content": "We generally do not actively collect information that identifies you. We keep any information you send us through contact forms or by email strictly confidential."
       },
       {
         "heading": "2. Use of Information",
-        "content": "The information we collect is used solely to provide, maintain, and improve our services, and to communicate with you. We do not sell or share your personal information with third parties for marketing purposes."
+        "content": "We use the information we collect only to provide, maintain and improve our services and to communicate with you. We do not sell or share your personal information with third parties for marketing purposes."
       },
       {
         "heading": "3. Cookies and Tracking",
-        "content": "We use cookies and similar tracking technologies to track the activity on our website and hold certain information. You can instruct your browser to refuse all cookies or to indicate when a cookie is being sent."
+        "content": "We use cookies and similar technologies to track activity on this website and store certain information. You can set your browser to reject all cookies or notify you when a website sends a cookie."
       },
       {
         "heading": "4. Data Security",
-        "content": "The security of your data is important to us. We use commercially acceptable means to protect your Personal Data, though no method of transmission over the Internet is 100% secure."
+        "content": "We take the security of your data seriously. We use commercially accepted measures to protect your personal data, but no method of sending information over the internet is completely secure."
       }
     ]
   },
@@ -388,41 +388,42 @@
     "sections": [
       {
         "heading": "1. Acceptance of Terms",
-        "content": "By accessing and using this website, you agree to be bound by these terms of service. If you disagree with any part of the terms, you may not access the service."
+        "content": "By accessing and using this website, you agree to these terms of service. If you disagree with any part of these terms, you may not access this website."
       },
       {
         "heading": "2. Use of Service",
-        "content": "This website is an independent third-party tourist information project. The information provided is for general informational purposes only. You agree to use the site responsibly and lawfully."
+        "content": "This independent, third-party travel guide provides information for general reference only. You agree to use the website responsibly and lawfully."
       },
       {
         "heading": "3. Intellectual Property",
-        "content": "All content on this website, including texts, images, and logos, is the property of the website owner unless otherwise stated. Unauthorized use, reproduction, or distribution is strictly prohibited."
+        "content": "Unless otherwise stated, all content on this website, including text, images and logos, belongs to the website owner. Unauthorized use, reproduction or distribution is strictly prohibited."
       },
       {
         "heading": "4. Limitation of Liability",
-        "content": "We shall not be held liable for any direct, indirect, incidental, or consequential damages resulting from the use or inability to use this website or the information contained herein."
+        "content": "We are not liable for any direct, indirect, incidental or consequential damages arising from your use of, or inability to use, this website or the information it contains."
       }
     ]
   },
   "cookieSettings": {
     "metaDescription": "Review essential cookies and manage analytics and marketing preferences for the Letná Park guide.",
     "title": "Cookie Settings",
-    "description": "Manage your cookie preferences.",
+    "description": "Choose whether to allow analytics and marketing cookies. Your preferences are saved in this browser.",
     "essential": {
       "title": "Essential Cookies",
-      "description": "Required for basic website functionality.",
+      "description": "Required for the website’s basic functions.",
       "badge": "Always active"
     },
     "analytics": {
       "title": "Analytics Cookies",
-      "description": "Help us understand how visitors interact with the site."
+      "description": "Help us understand how visitors use this website."
     },
     "marketing": {
       "title": "Marketing Cookies",
       "description": "Used to track visitors across websites."
     },
     "save": "Save Preferences",
-    "saved": "Preferences saved!"
+    "saved": "Preferences saved",
+    "saveError": "Your preferences could not be saved. Check that your browser allows this site to store data, then try again."
   },
   "officialManagement": {
     "title": "Who looks after Letná Park",

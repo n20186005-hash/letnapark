@@ -1,3 +1,4 @@
+import LegalNavigation from '@/components/LegalNavigation';
 import PageSchema from '@/components/PageSchema';
 import { getTranslations, setRequestLocale } from 'next-intl/server';
 import type { Metadata } from 'next';
@@ -49,7 +50,9 @@ export default async function CookiePage({
     <>
       <PageSchema locale={locale as AppLocale} url={localizedPath(locale, PAGE_SUFFIX)}
         name={t('title')} description={t('metaDescription')} />
-      <CookieSettingsClient locale={locale} labels={messages.raw('cookieSettings')} back={messages('header.backToHome')} />
+      <CookieSettingsClient labels={messages.raw('cookieSettings')}>
+        <LegalNavigation />
+      </CookieSettingsClient>
     </>
   );
 }

@@ -365,19 +365,19 @@
     "sections": [
       {
         "heading": "1. Shromažďování informací",
-        "content": "Obecně neaktivně shromažďujeme osobní identifikační údaje od uživatelů. Jakékoli údaje, které nám poskytnete prostřednictvím kontaktních formulářů nebo e-mailů, budou přísně důvěrné."
+        "content": "Zpravidla aktivně neshromažďujeme údaje, podle kterých by bylo možné určit vaši totožnost. Veškeré informace, které nám poskytnete přes kontaktní formulář nebo e-mailem, považujeme za přísně důvěrné."
       },
       {
         "heading": "2. Použití informací",
-        "content": "Shromážděné údaje používáme výhradně k poskytování, údržbě a zlepšování našich služeb a ke komunikaci s vámi. Neprodáváme ani nesdílíme vaše osobní údaje s třetími stranami pro marketingové účely."
+        "content": "Údaje používáme výhradně k poskytování, údržbě a zlepšování našich služeb a ke komunikaci s vámi. Vaše osobní údaje neprodáváme ani nesdílíme s třetími stranami pro marketingové účely."
       },
       {
         "heading": "3. Soubory cookie a sledovací technologie",
-        "content": "Používáme soubory cookie a podobné sledovací technologie ke sledování aktivit na našem webu a k ukládání určitých informací. Můžete nastavit prohlížeč tak, aby odmítl všechny soubory cookie nebo upozornil, když je soubor cookie odesílán."
+        "content": "Pomocí souborů cookie a podobných technologií sledujeme aktivitu na webu a ukládáme některé informace. Prohlížeč můžete nastavit tak, aby všechny soubory cookie odmítal nebo vás upozornil na jejich odeslání."
       },
       {
         "heading": "4. Bezpečnost dat",
-        "content": "Bezpečnost vašich údajů je pro nás důležitá. Snažíme se používat komerčně přijatelné způsoby ochrany vašich osobních údajů, i když žádná metoda přenosu přes Internet není 100% bezpečná."
+        "content": "Na bezpečnosti vašich údajů nám záleží. K ochraně vašich osobních údajů se snažíme používat postupy běžně uznávané v praxi. Žádný způsob přenosu dat přes internet však není zcela bezpečný."
       }
     ]
   },
@@ -388,41 +388,42 @@
     "sections": [
       {
         "heading": "1. Přijetí podmínek",
-        "content": "Přístupem a používáním tohoto webu souhlasíte, že budete vázáni těmito podmínkami služby. Pokud nesouhlasíte s jakoukoli částí podmínek, nesmíte přístup ke službě."
+        "content": "Vstupem na tento web a jeho používáním se zavazujete dodržovat tyto podmínky. Pokud s kteroukoli jejich částí nesouhlasíte, nesmíte web používat."
       },
       {
         "heading": "2. Používání služby",
-        "content": "Tento web je nezávislý projekt turistických informací třetí strany. Poskytované informace jsou pouze pro obecné informativní účely. Souhlasíte s tím, že budete web používat zodpovědně a v souladu se zákony."
+        "content": "Tento nezávislý turistický průvodce je projektem třetí strany a poskytuje pouze obecné informace. Zavazujete se používat web odpovědně a v souladu se zákonem."
       },
       {
         "heading": "3. Duševní vlastnictví",
-        "content": "Veškerý obsah na tomto webu, včetně textů, obrázků a log, je vlastnictvím vlastníka webu, pokud není uvedeno jinak. Neoprávněné použití, kopírování nebo šíření je přísně zakázáno."
+        "content": "Není-li uvedeno jinak, veškerý obsah tohoto webu včetně textů, obrázků a log patří vlastníkovi webu. Neoprávněné použití, kopírování nebo šíření obsahu je přísně zakázáno."
       },
       {
         "heading": "4. Omezení odpovědnosti",
-        "content": "Neneseme odpovědnost za žádné přímé, nepřímé, náhodné nebo následné škody vyplývající z použití nebo nemožnosti použití tohoto webu nebo informací, které jsou v něm obsaženy."
+        "content": "Neneseme odpovědnost za žádné přímé, nepřímé, náhodné ani následné škody vzniklé tím, že jste tento web nebo informace na něm použili nebo je nemohli použít."
       }
     ]
   },
   "cookieSettings": {
     "metaDescription": "Zkontrolujte nezbytné soubory cookie a nastavte analytické a marketingové předvolby průvodce po Letné.",
     "title": "Nastavení souborů cookie",
-    "description": "Spravujte své preference souborů cookie.",
+    "description": "Vyberte, které volitelné soubory cookie chcete povolit. Nastavení se uloží v tomto prohlížeči.",
     "essential": {
       "title": "Nezbytné soubory cookie",
-      "description": "Požadované pro základní funkčnost webu.",
+      "description": "Jsou nezbytné pro základní funkce webu.",
       "badge": "Vždy aktivní"
     },
     "analytics": {
       "title": "Analytické soubory cookie",
-      "description": "Pomohou nám pochopit, jak návštěvníci s webem komunikují."
+      "description": "Pomáhají nám zjistit, jak návštěvníci web používají."
     },
     "marketing": {
       "title": "Marketingové soubory cookie",
-      "description": "Používají se ke sledování návštěvníků na webech."
+      "description": "Slouží ke sledování návštěvníků na různých webech."
     },
-    "save": "Uložit preference",
-    "saved": "Preference uloženy!"
+    "save": "Uložit nastavení",
+    "saved": "Nastavení uloženo",
+    "saveError": "Nastavení se nepodařilo uložit. Zkontrolujte, zda prohlížeč umožňuje tomuto webu ukládat data, a zkuste to znovu."
   },
   "officialManagement": {
     "title": "Kdo o Letnou pečuje",

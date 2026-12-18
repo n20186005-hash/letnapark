@@ -1,6 +1,7 @@
+import LegalNavigation from '@/components/LegalNavigation';
 import PageSchema from '@/components/PageSchema';
 import { getTranslations, setRequestLocale } from 'next-intl/server';
-import { useTranslations, useLocale, useMessages } from 'next-intl';
+import { useTranslations } from 'next-intl';
 import type { Metadata } from 'next';
 import { type AppLocale, LOCALES, HREFLANG, localizedPath } from '@/data/site';
 
@@ -38,26 +39,12 @@ export async function generateMetadata({
 
 function PrivacyContent() {
   const t = useTranslations('privacy');
-  const ht = useTranslations('header');
-  const locale = useLocale();
-  const messages = useMessages() as any;
-  const homeHref = `/${locale}`;
-  const sections = (messages?.privacy?.sections || []) as Array<{ heading: string; content: string }>;
+  const sections = t.raw('sections') as Array<{ heading: string; content: string }>;
 
   return (
     <main className="min-h-screen" style={{ background: 'var(--bg-primary)' }}>
       <div className="max-w-3xl mx-auto px-4 sm:px-6 py-16 sm:py-24">
-        <a
-          href={homeHref}
-          className="inline-flex items-center gap-2 text-sm font-medium mb-10 transition-colors"
-          style={{ color: 'var(--accent)' }}
-        >
-          <svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2">
-            <line x1="19" y1="12" x2="5" y2="12" />
-            <polyline points="12 19 5 12 12 5" />
-          </svg>
-          {ht('backToHome')}
-        </a>
+        <LegalNavigation />
 
         <h1 className="font-display text-3xl sm:text-4xl font-bold mb-2" style={{ color: 'var(--text-primary)' }}>
           {t('title')}

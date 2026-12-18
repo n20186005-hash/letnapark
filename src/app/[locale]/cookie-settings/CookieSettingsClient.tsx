@@ -1,6 +1,6 @@
 'use client';
 
-import { useState, useEffect, useId } from 'react';
+import { useState, useEffect, useId, useRef } from 'react';
 
 function CookieToggle({
   label,
@@ -52,45 +52,41 @@ function CookieToggle({
   );
 }
 
-export default function CookieSettingsClient({ locale, labels, back }: {
-  locale: string;
+export default function CookieSettingsClient({ labels, children }: {
+  children: React.ReactNode;
   labels: typeof import('@/messages/en.json')['cookieSettings'];
-  back: string;
 }) {
-  const homeHref = '/' + locale;
-
   const [analytics, setAnalytics] = useState(false);
   const [marketing, setMarketing] = useState(false);
-  const [saved, setSaved] = useState(false);
+  const [status, setStatus] = useState<'idle' | 'saved' | 'error'>('idle');
+  const timer = useRef<ReturnType<typeof setTimeout> | undefined>(undefined);
 
   useEffect(() => {
     try {
       const prefs = JSON.parse(localStorage.getItem('cookiePrefs') || '{}');
-      if (prefs.analytics) setAnalytics(true);
-      if (prefs.marketing) setMarketing(true);
-    } catch {}
+      if (prefs.analytics === true) setAnalytics(true);
+      if (prefs.marketing === true) setMarketing(true);
+    } catch {
+      // Keep optional categories off if storage is unavailable.
+    }
+    return () => clearTimeout(timer.current);
   }, []);
 
   function handleSave() {
-    localStorage.setItem('cookiePrefs', JSON.stringify({ analytics, marketing }));
-    setSaved(true);
-    setTimeout(() => setSaved(false), 2000);
+    clearTimeout(timer.current);
+    try {
+      localStorage.setItem('cookiePrefs', JSON.stringify({ analytics, marketing }));
+      setStatus('saved');
+      timer.current = setTimeout(() => setStatus('idle'), 2000);
+    } catch {
+      setStatus('error');
+    }
   }
 
   return (
     <main className="min-h-screen" style={{ background: 'var(--bg-primary)' }}>
       <div className="max-w-3xl mx-auto px-4 sm:px-6 py-16 sm:py-24">
-        <a
-          href={homeHref}
-          className="inline-flex items-center gap-2 text-sm font-medium mb-10 transition-colors"
-          style={{ color: 'var(--accent)' }}
-        >
-          <svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2">
-            <line x1="19" y1="12" x2="5" y2="12" />
-            <polyline points="12 19 5 12 12 5" />
-          </svg>
-          {back}
-        </a>
+        {children}
 
         <h1 className="font-display text-3xl sm:text-4xl font-bold mb-3" style={{ color: 'var(--text-primary)' }}>
           {labels.title}
@@ -111,23 +107,31 @@ export default function CookieSettingsClient({ locale, labels, back }: {
             label={labels.analytics.title}
             description={labels.analytics.description}
             enabled={analytics}
-            onToggle={() => setAnalytics(!analytics)}
+            onToggle={() => { setStatus('idle'); setAnalytics(!analytics); }}
           />
           <CookieToggle
             label={labels.marketing.title}
             description={labels.marketing.description}
             enabled={marketing}
-            onToggle={() => setMarketing(!marketing)}
+            onToggle={() => { setStatus('idle'); setMarketing(!marketing); }}
           />
         </div>
 
         <button
           onClick={handleSave}
-          className="px-6 py-2.5 rounded-full text-sm font-medium text-white transition-colors"
+          className="min-h-11 px-6 py-2.5 rounded-full text-sm font-medium text-white transition-colors"
           style={{ background: 'var(--button-bg)' }}
         >
-          <span aria-live="polite" aria-atomic="true">{saved ? labels.saved : labels.save}</span>
+          {status === 'saved' ? labels.saved : labels.save}
         </button>
+        <span className="sr-only" role="status" aria-atomic="true">
+          {status === 'saved' ? labels.saved : ''}
+        </span>
+        {status === 'error' && (
+          <p role="alert" className="mt-3 text-sm" style={{ color: 'var(--text-primary)' }}>
+            {labels.saveError}
+          </p>
+        )}
       </div>
     </main>
   );
