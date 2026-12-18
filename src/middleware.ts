@@ -1,5 +1,6 @@
 import { NextResponse, type NextRequest } from 'next/server';
 import createMiddleware from 'next-intl/middleware';
+import { preferenceKey, readPreferences } from './lib/preferences';
 import { routing } from './i18n/routing';
 
 const intlMiddleware = createMiddleware(routing);
@@ -20,7 +21,15 @@ export default function middleware(request: NextRequest) {
     return NextResponse.redirect(url, 301);
   }
 
-  return intlMiddleware(request);
+  const response = intlMiddleware(request);
+  // The CDN inserts its own beacon after rendering. Block it before the
+  // browser can fetch it, including on the page where consent is revoked.
+  const { analytics } = readPreferences(request.cookies.get(preferenceKey)?.value);
+  const allowAnalytics = analytics && !request.nextUrl.pathname.endsWith('/cookie-settings');
+  const sources = allowAnalytics ? ' https://static.cloudflareinsights.com' : '';
+  response.headers.set('Content-Security-Policy', "script-src 'self' 'unsafe-inline'" + sources);
+  if (allowAnalytics) response.headers.set('Cache-Control', 'private, no-store');
+  return response;
 }
 
 export const config = {

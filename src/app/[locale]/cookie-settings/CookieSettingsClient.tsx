@@ -1,5 +1,6 @@
 'use client';
 
+import { browserPreferences, savePreferences, preferenceKey } from '@/lib/preferences';
 import { useState, useEffect, useId, useRef } from 'react';
 
 function CookieToggle({
@@ -59,23 +60,38 @@ export default function CookieSettingsClient({ labels, children }: {
   const [analytics, setAnalytics] = useState(false);
   const [marketing, setMarketing] = useState(false);
   const [status, setStatus] = useState<'idle' | 'saved' | 'error'>('idle');
+  const sync = useRef<BroadcastChannel | null>(null);
   const timer = useRef<ReturnType<typeof setTimeout> | undefined>(undefined);
 
   useEffect(() => {
-    try {
-      const prefs = JSON.parse(localStorage.getItem('cookiePrefs') || '{}');
-      if (prefs.analytics === true) setAnalytics(true);
-      if (prefs.marketing === true) setMarketing(true);
-    } catch {
-      // Keep optional categories off if storage is unavailable.
+    function restore() {
+      try {
+        const prefs = browserPreferences();
+        setAnalytics(prefs.analytics);
+        setMarketing(prefs.marketing);
+        setStatus('idle');
+      } catch { setStatus('error'); }
     }
-    return () => clearTimeout(timer.current);
+    restore();
+    window.addEventListener('pageshow', restore);
+    const channel = typeof BroadcastChannel !== 'undefined' ? new BroadcastChannel(preferenceKey) : null;
+    sync.current = channel;
+    if (channel) channel.onmessage = restore;
+    return () => {
+      clearTimeout(timer.current);
+      window.removeEventListener('pageshow', restore);
+      channel?.close();
+    };
   }, []);
 
   function handleSave() {
     clearTimeout(timer.current);
     try {
-      localStorage.setItem('cookiePrefs', JSON.stringify({ analytics, marketing }));
+      if (!savePreferences(analytics, marketing)) {
+        setStatus('error');
+        return;
+      }
+      sync.current?.postMessage('saved');
       setStatus('saved');
       timer.current = setTimeout(() => setStatus('idle'), 2000);
     } catch {

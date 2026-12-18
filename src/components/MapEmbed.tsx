@@ -1,3 +1,4 @@
+import InteractiveMap from './InteractiveMap';
 import { useTranslations, useLocale } from 'next-intl';
 import { ATTRACTION, mapsEmbedSrc } from '@/data/site';
 
@@ -19,15 +20,8 @@ export default function MapEmbed() {
         <p className="mb-8" style={{ color: 'var(--text-secondary)' }}>{t('subtitle')}</p>
 
         <div className="map-container rounded-xl overflow-hidden" style={{ border: '1px solid var(--map-border)' }}>
-          <iframe
-            src={mapsEmbedSrc(locale)}
-            width="100%"
-            height="450"
-            style={{ border: 0 }}
-            allowFullScreen
-            loading="lazy"
-            referrerPolicy="strict-origin-when-cross-origin"
-            title={t('locationTitle')}
+          <InteractiveMap src={mapsEmbedSrc(locale)} title={t('locationTitle')}
+            label={t('loadMap')} notice={t('mapNotice')}
           />
         </div>
 

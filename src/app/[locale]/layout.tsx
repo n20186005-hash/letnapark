@@ -1,3 +1,4 @@
+import PreferenceSync from '@/components/PreferenceSync';
 import { getTranslations, setRequestLocale } from 'next-intl/server';
 import { notFound } from 'next/navigation';
 import { routing } from '@/i18n/routing';
@@ -100,6 +101,7 @@ export default async function LocaleLayout({
         />
       </head>
       <body className="min-h-screen">
+        <PreferenceSync />
         {children}
       </body>
     </html>

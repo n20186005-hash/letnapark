@@ -338,7 +338,9 @@
     "locationTitle": "Poloha a cesta na Letnou v Praze",
     "title": "Jak se sem dostat",
     "subtitle": "Letná, 170 00 Praha 7, Česko – Plus kód 3CW8+94",
-    "openMaps": "Otevřít v Mapách Google"
+    "openMaps": "Otevřít v Mapách Google",
+    "loadMap": "Načíst Mapy Google",
+    "mapNotice": "Po načtení mapy se prohlížeč připojí ke službě Google. Google získá vaši IP adresu a může používat soubory cookie."
   },
   "footer": {
     "navigation": "Navigace",
@@ -361,7 +363,7 @@
   "privacy": {
     "metaDescription": "Jak průvodce po Letné nakládá s údaji návštěvníků a jak používá soubory cookie a sledovací technologie.",
     "title": "Zásady ochrany osobních údajů",
-    "lastUpdated": "Poslední aktualizace: říjen 2026",
+    "lastUpdated": "Poslední aktualizace: prosinec 2026",
     "sections": [
       {
         "heading": "1. Shromažďování informací",
@@ -372,8 +374,8 @@
         "content": "Údaje používáme výhradně k poskytování, údržbě a zlepšování našich služeb a ke komunikaci s vámi. Vaše osobní údaje neprodáváme ani nesdílíme s třetími stranami pro marketingové účely."
       },
       {
-        "heading": "3. Soubory cookie a sledovací technologie",
-        "content": "Pomocí souborů cookie a podobných technologií sledujeme aktivitu na webu a ukládáme některé informace. Prohlížeč můžete nastavit tak, aby všechny soubory cookie odmítal nebo vás upozornil na jejich odeslání."
+        "heading": "3. Soubory cookie a úložiště prohlížeče",
+        "content": "Pro zapamatování jazyka můžeme použít soubor cookie NEXT_LOCALE. Volbu světlého či tmavého režimu ukládáme do místního úložiště prohlížeče. Při první návštěvě jsou analytické i marketingové funkce vypnuté. Vaši volbu po uložení uchováváme po dobu 180 dní v souboru cookie letnaPrefs. Platí pro všechny tři jazykové verze v tomto prohlížeči. Služba Cloudflare Web Analytics se na ostatních stránkách může načíst až po zapnutí analytiky a uložení volby. Marketingové skripty nyní nepoužíváme. Chcete-li souhlas odmítnout nebo odvolat, příslušnou možnost vypněte a nastavení uložte. Výchozí stav obnovíte také smazáním dat webu. Vložená mapa na úvodní stránce se ke službě Google připojí až na váš pokyn. Google pak získá vaši IP adresu a může používat soubory cookie."
       },
       {
         "heading": "4. Bezpečnost dat",
@@ -407,19 +409,19 @@
   "cookieSettings": {
     "metaDescription": "Zkontrolujte nezbytné soubory cookie a nastavte analytické a marketingové předvolby průvodce po Letné.",
     "title": "Nastavení souborů cookie",
-    "description": "Vyberte, které volitelné soubory cookie chcete povolit. Nastavení se uloží v tomto prohlížeči.",
+    "description": "Obě možnosti jsou ve výchozím nastavení vypnuté. Pokud chcete souhlas odmítnout nebo odvolat, příslušnou možnost vypněte a nastavení uložte. Volba platí 180 dní pro všechny tři jazykové verze v tomto prohlížeči.",
     "essential": {
       "title": "Nezbytné soubory cookie",
-      "description": "Jsou nezbytné pro základní funkce webu.",
+      "description": "Slouží k zapamatování jazyka a uložených předvoleb souborů cookie.",
       "badge": "Vždy aktivní"
     },
     "analytics": {
       "title": "Analytické soubory cookie",
-      "description": "Pomáhají nám zjistit, jak návštěvníci web používají."
+      "description": "Po zapnutí analytiky a uložení volby se při návštěvě dalších stránek může načíst služba Cloudflare Web Analytics, která měří návštěvnost a výkon stránek."
     },
     "marketing": {
       "title": "Marketingové soubory cookie",
-      "description": "Slouží ke sledování návštěvníků na různých webech."
+      "description": "Marketingové skripty nyní nepoužíváme. Zapnutím této možnosti pouze uložíte svou volbu."
     },
     "save": "Uložit nastavení",
     "saved": "Nastavení uloženo",

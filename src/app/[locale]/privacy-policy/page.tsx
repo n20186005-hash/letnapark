@@ -1,7 +1,7 @@
 import LegalNavigation from '@/components/LegalNavigation';
 import PageSchema from '@/components/PageSchema';
 import { getTranslations, setRequestLocale } from 'next-intl/server';
-import { useTranslations } from 'next-intl';
+import { useLocale, useTranslations } from 'next-intl';
 import type { Metadata } from 'next';
 import { type AppLocale, LOCALES, HREFLANG, localizedPath } from '@/data/site';
 
@@ -38,6 +38,8 @@ export async function generateMetadata({
 }
 
 function PrivacyContent() {
+  const locale = useLocale();
+  const settings = useTranslations('cookieSettings');
   const t = useTranslations('privacy');
   const sections = t.raw('sections') as Array<{ heading: string; content: string }>;
 
@@ -60,6 +62,7 @@ function PrivacyContent() {
               </h2>
               <p className="leading-relaxed" style={{ color: 'var(--text-secondary)' }}>
                 {section.content}
+                {i === 2 && <> <a className="underline" href={`/${locale}/cookie-settings`}>{settings('title')}</a></>}
               </p>
             </div>
           ))}

@@ -338,7 +338,9 @@
     "locationTitle": "Location & How to Visit Letná Park in Prague",
     "title": "How to Get Here",
     "subtitle": "Letná, 170 00 Prague 7, Czechia — Plus Code 3CW8+94",
-    "openMaps": "View on Google Maps"
+    "openMaps": "View on Google Maps",
+    "loadMap": "Load Google Maps",
+    "mapNotice": "Loading the map connects your browser to Google. Google receives your IP address and may use cookies."
   },
   "footer": {
     "navigation": "Navigation",
@@ -361,7 +363,7 @@
   "privacy": {
     "metaDescription": "How the Letná Park guide handles information, cookies and tracking, and what choices visitors have.",
     "title": "Privacy Policy",
-    "lastUpdated": "Last updated: October 2026",
+    "lastUpdated": "Last updated: December 2026",
     "sections": [
       {
         "heading": "1. Information Collection",
@@ -372,8 +374,8 @@
         "content": "We use the information we collect only to provide, maintain and improve our services and to communicate with you. We do not sell or share your personal information with third parties for marketing purposes."
       },
       {
-        "heading": "3. Cookies and Tracking",
-        "content": "We use cookies and similar technologies to track activity on this website and store certain information. You can set your browser to reject all cookies or notify you when a website sends a cookie."
+        "heading": "3. Cookies and browser storage",
+        "content": "We may use NEXT_LOCALE to remember your language. Your theme is stored in local storage. Analytics and marketing are off on your first visit. Saving your choices sets a first-party cookie (letnaPrefs) for 180 days across all three languages in this browser. Other pages can load Cloudflare Web Analytics only after you enable analytics and save. We currently use no marketing scripts. To decline or withdraw permission, switch the relevant options off and save. Clearing site data also restores the defaults. The embedded map on the home page connects to Google only when you choose to load it. Google then receives your IP address and may use cookies."
       },
       {
         "heading": "4. Data Security",
@@ -407,19 +409,19 @@
   "cookieSettings": {
     "metaDescription": "Review essential cookies and manage analytics and marketing preferences for the Letná Park guide.",
     "title": "Cookie Settings",
-    "description": "Choose whether to allow analytics and marketing cookies. Your preferences are saved in this browser.",
+    "description": "Both options are off by default. To decline or withdraw permission, turn the options off and save. Your choices apply to all three languages in this browser for 180 days.",
     "essential": {
       "title": "Essential Cookies",
-      "description": "Required for the website’s basic functions.",
+      "description": "Remember your language and your saved cookie choices.",
       "badge": "Always active"
     },
     "analytics": {
       "title": "Analytics Cookies",
-      "description": "Help us understand how visitors use this website."
+      "description": "Once you enable analytics and save, other pages you visit can load Cloudflare Web Analytics to measure traffic and page performance."
     },
     "marketing": {
       "title": "Marketing Cookies",
-      "description": "Used to track visitors across websites."
+      "description": "We currently use no marketing scripts. Turning this on only records your preference."
     },
     "save": "Save Preferences",
     "saved": "Preferences saved",

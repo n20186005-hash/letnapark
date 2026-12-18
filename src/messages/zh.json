@@ -338,7 +338,9 @@
     "locationTitle": "莱特纳公园位置与交通方式",
     "title": "交通指南",
     "subtitle": "捷克布拉格七区 Letná，邮编 170 00 — 开放位置编码 3CW8+94",
-    "openMaps": "在 Google 地图中打开"
+    "openMaps": "在 Google 地图中打开",
+    "loadMap": "加载 Google 地图",
+    "mapNotice": "点击加载后，浏览器会连接 Google。Google 会收到您的 IP 地址，并可能使用 Cookie。"
   },
   "footer": {
     "navigation": "网站导航",
@@ -361,7 +363,7 @@
   "privacy": {
     "metaDescription": "了解莱特纳公园指南如何处理访客信息、使用 Cookie 和跟踪技术。",
     "title": "隐私政策",
-    "lastUpdated": "最后更新：2026 年 10 月",
+    "lastUpdated": "最后更新：2026 年 12 月",
     "sections": [
       {
         "heading": "1. 信息收集",
@@ -372,8 +374,8 @@
         "content": "我们收集的信息仅用于提供、维护和改进服务，以及与您沟通。我们不会出于营销目的向第三方出售或分享您的个人信息。"
       },
       {
-        "heading": "3. Cookie 与跟踪技术",
-        "content": "我们使用 Cookie 和类似技术跟踪网站上的活动，并保存部分信息。您可以将浏览器设置为拒绝所有 Cookie，或在网站发送 Cookie 时提醒您。"
+        "heading": "3. Cookie 与浏览器存储",
+        "content": "本站可能使用 NEXT_LOCALE 记住语言，并在浏览器本地存储中保存主题。首次访问时，分析和营销均关闭。保存后，本站用 letnaPrefs Cookie 在此浏览器中记录三语共用的选择，有效期为 180 天。只有您明确启用分析并保存后，其他页面才可加载 Cloudflare 网站分析。本站目前没有营销脚本。要拒绝或撤回，请关闭相应开关并保存。清除本站数据也会恢复默认设置。首页的内嵌地图只在您点击加载后连接 Google，届时 Google 会收到您的 IP 地址，并可能使用 Cookie。"
       },
       {
         "heading": "4. 数据安全",
@@ -407,19 +409,19 @@
   "cookieSettings": {
     "metaDescription": "查看莱特纳公园指南的必要 Cookie，管理分析与营销偏好。",
     "title": "Cookie 设置",
-    "description": "请选择是否允许分析和营销 Cookie。您的选择将保存在当前浏览器中。",
+    "description": "两项默认关闭。要拒绝或撤回，请关闭相应开关并保存。设置在当前浏览器的三种语言间通用，有效期为 180 天。",
     "essential": {
       "title": "必要的 Cookie",
-      "description": "用于维持网站的基本功能。",
+      "description": "用于记住语言和您保存的 Cookie 选择。",
       "badge": "始终启用"
     },
     "analytics": {
       "title": "分析 Cookie",
-      "description": "帮助我们了解访客如何使用网站。"
+      "description": "启用并保存后，后续访问其他页面时可加载 Cloudflare 网站分析，用于统计访问量和页面性能。"
     },
     "marketing": {
       "title": "营销 Cookie",
-      "description": "用于跨网站跟踪访客。"
+      "description": "本站目前没有营销脚本。开启此项只会保存偏好。"
     },
     "save": "保存设置",
     "saved": "设置已保存",
