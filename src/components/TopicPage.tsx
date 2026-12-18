@@ -1,3 +1,4 @@
+import ExternalSourceLink from '@/components/ExternalSourceLink';
 import { photoProps, samePhoto } from '@/lib/photos';
 import type { Crumb } from '@/lib/schema';
 import { routeNotes, nearbyAreas } from '@/content/routes';
@@ -175,7 +176,7 @@ export default function TopicPage({
             </dl>
             <div className="mt-5 flex flex-wrap gap-4" style={{ color: 'var(--accent)' }}>
               <a className="underline" href={visit.map}>{visit.mapLabel ?? t.map}</a>
-              {visit.official && <a className="underline" href={visit.official}>{t.official}</a>}
+              {visit.official && <ExternalSourceLink className="underline" href={visit.official}>{t.official}</ExternalSourceLink>}
             </div>
           </section>
         )}
@@ -204,7 +205,7 @@ export default function TopicPage({
             <ul className="space-y-2">
               {content.sources.map((source, i) => (
                 <li key={i}>
-                  <a
+                  <ExternalSourceLink
                     href={source.url}
                     target="_blank"
                     rel="noopener noreferrer"
@@ -212,7 +213,7 @@ export default function TopicPage({
                     style={{ color: 'var(--accent)' }}
                   >
                     {source.label}
-                  </a>
+                  </ExternalSourceLink>
                 </li>
               ))}
             </ul>

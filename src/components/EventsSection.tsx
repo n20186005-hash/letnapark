@@ -1,5 +1,5 @@
+import ExternalSourceLink from '@/components/ExternalSourceLink';
 import { useLocale, useTranslations } from 'next-intl';
-import { OFFICIAL_LINKS } from '@/data/site';
 
 export default function EventsSection() {
   const locale = useLocale();
@@ -21,15 +21,15 @@ export default function EventsSection() {
           {t('body')}
         </p>
 
-        <a
-          href={locale === 'cs' ? OFFICIAL_LINKS.pragueCityTourismCs : OFFICIAL_LINKS.pragueCityTourism}
+        <ExternalSourceLink
+          href={locale === 'cs' ? 'https://prague.eu/cs/akce-kategorie/akce/' : 'https://prague.eu/en/akce-kategorie/events/'}
           target="_blank"
           rel="noopener noreferrer"
-          className="inline-flex items-center gap-2 text-sm font-medium underline"
+          className="inline-block text-sm font-medium underline"
           style={{ color: 'var(--accent)' }}
         >
           {t('linkText')}
-        </a>
+        </ExternalSourceLink>
       </div>
     </section>
   );

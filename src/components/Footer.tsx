@@ -1,3 +1,4 @@
+import ExternalSourceLink from '@/components/ExternalSourceLink';
 import { useTranslations } from 'next-intl';
 import { useLocale } from 'next-intl';
 
@@ -61,7 +62,7 @@ export default function Footer() {
               </h4>
               <div className="flex flex-wrap gap-4">
                 {Object.entries(linkLabels).map(([key, value]) => (
-                  <a
+                  <ExternalSourceLink
                     key={key}
                     href={getHref(key)}
                     target="_blank"
@@ -70,7 +71,7 @@ export default function Footer() {
                     style={{ color: 'var(--accent)' }}
                   >
                     {value}
-                  </a>
+                  </ExternalSourceLink>
                 ))}
               </div>
             </div>

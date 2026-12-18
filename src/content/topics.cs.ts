@@ -2242,7 +2242,7 @@ heading: 'Varianty',
       },
       {
         "label": "Radio Prague International – Letná",
-        "url": "https://english.radio.cz/places-velvet-revolution-3-wenceslas-square-and-letna-plain-8115621"
+        "url": "https://cesky.radio.cz/po-stopach-sametove-revoluce-3-vaclavske-namesti-a-letna-8115664"
       }
     ],
     "checked": "prosinec 2026"
@@ -2380,7 +2380,7 @@ heading: 'Varianty',
     "sources": [
       {
         "label": "Radio Prague International – Letná",
-        "url": "https://english.radio.cz/places-velvet-revolution-3-wenceslas-square-and-letna-plain-8115621"
+        "url": "https://cesky.radio.cz/po-stopach-sametove-revoluce-3-vaclavske-namesti-a-letna-8115664"
       },
       {
         "label": "Prague City Tourism – Letenské sady",
