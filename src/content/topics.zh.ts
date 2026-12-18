@@ -776,7 +776,7 @@ export const topicsZh: TopicContentMap = {
     sources: [
       { label: '布拉格市旅游局：Chotkovy sady', url: 'https://prague.eu/en/objevujte/chotek-gardens-chotkovy-sady/' },
       { label: 'PID——换乘查询', url: 'https://pid.cz/en/' },
-      { label: '布拉格市旅游局：查理大桥', url: 'https://prague.eu/en/objevujte/charles-bridge-karluv-most/' },
+      { label: '捷克旅游局：查理大桥', url: 'https://www.visitczechia.com/zh-cn/things-to-do/places/landmarks/urban-architecture/c-prague-charles-bridge-and-bridge-towers' },
     ],
     checked: '2026 年 12 月',
   },

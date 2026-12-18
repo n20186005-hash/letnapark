@@ -2,6 +2,10 @@ import type { AppLocale } from '@/data/site';
 
 // Same-place equivalents confirmed on the operators' or tourism authorities' sites.
 const czech: Record<string, string> = {
+  'https://www.museumkampa.cz/visit/': 'https://www.museumkampa.cz/navsteva/',
+  'https://www.zoopraha.cz/en/before-visit': 'https://www.zoopraha.cz/navsteva',
+  'https://www.botanicka.cz/en/for-visitors/basic-info/entrance-fees': 'https://www.botanicka.cz/pro-navstevniky/zakladni-informace/vstupne.html',
+  'https://www.ngprague.cz/en/about/admission': 'https://www.ngprague.cz/o-nas/vstupne-a-objednavky-akci',
   'https://prague.eu/en/objevujte/bio-oko/': 'https://prague.eu/cs/objevujte/bio-oko/',
   'https://prague.eu/en/objevujte/charles-bridge-karluv-most/': 'https://prague.eu/cs/objevujte/karluv-most/',
   'https://prague.eu/en/objevujte/cross-club/': 'https://prague.eu/cs/objevujte/cross-club/',
@@ -38,7 +42,15 @@ const english: Record<string, string> = {
   'https://www.ntm.cz/': 'https://www.ntm.cz/en',
 };
 
+const chinese: Record<string, string> = {
+  'https://prague.eu/en/objevujte/charles-bridge-karluv-most/': 'https://www.visitczechia.com/zh-cn/things-to-do/places/landmarks/urban-architecture/c-prague-charles-bridge-and-bridge-towers',
+  'https://prague.eu/en/objevujte/old-town-square-staromestske-namesti/': 'https://www.visitczechia.com/zh-cn/things-to-do/places/landmarks/urban-architecture/c-prague-old-town-square',
+  'https://prague.eu/en/objevujte/prague-castle-prazsky-hrad/': 'https://www.visitczechia.com/zh-cn/things-to-do/places/landmarks/castles-and-ruins/c-prague-castle',
+  'https://www.synagogue.cz/en/old-new-synagogue': 'https://www.visitczechia.com/zh-cn/things-to-do/places/landmarks/jewish-monuments/c-prague-old-new-synagogue',
+};
+
 export function officialLink(url: string | undefined, locale: AppLocale) {
   if (!url) return undefined;
-  return (locale === 'cs' ? czech[url] : english[url]) ?? url;
+  const localized = { cs: czech, en: english, zh: chinese };
+  return localized[locale][url] ?? (locale === 'zh' ? english[url] : undefined) ?? url;
 }
