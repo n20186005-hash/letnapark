@@ -212,7 +212,13 @@
       "Paths are unpaved in places and can be muddy after rain",
       "The exposed ridge is windy: bring a layer even in summer",
       "Check the partially accessible toilet at Na Baště near the St Thomas bastion before relying on it."
-    ]
+    ],
+    "tour": {
+      "title": "Optional private tour of Prague’s gardens and parks",
+      "description": "This six-hour guided tour by car lists Letná Park as its fifth stop, with about an hour there. The booking covers the guided tour. Entry to Letná Park is free without a reservation. Check tour availability and confirm park access for your date.",
+      "disclosure": "We may earn a commission if you book through this link. You book and pay on Viator.",
+      "booking": "Check dates and book on Viator"
+    }
   },
   "photoSpots": {
     "title": "Photo Spots",
@@ -380,6 +386,10 @@
       {
         "heading": "4. Data Security",
         "content": "We take the security of your data seriously. We use commercially accepted measures to protect your personal data, but no method of sending information over the internet is completely secure."
+      },
+      {
+        "heading": "5. Viator affiliate link",
+        "content": "The English home page includes an affiliate link to Viator. If you follow it, your browser connects to Viator and sends referral information in the link. Viator may use cookies or similar technologies to attribute the referral. Viator handles booking and payment details under its own privacy policy. We may earn a commission on qualifying bookings. This guide does not collect your booking or payment details. The link does not load Viator scripts or set Viator cookies on this site."
       }
     ]
   },

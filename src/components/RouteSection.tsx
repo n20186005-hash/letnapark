@@ -1,6 +1,9 @@
-import { useTranslations } from 'next-intl';
+import { useLocale, useTranslations } from 'next-intl';
+
+const PRAGUE_PARKS_TOUR_URL = 'https://www.viator.com/en-IE/tours/Prague/6-hours-Prague-Gardens-and-Parks-Private-Tour-by-car/d462-41319P20?pid=P00339361&mcid=42383&medium=link&campaign=letnapark-prague-parks-tour';
 
 export default function RouteSection() {
+  const locale = useLocale();
   const t = useTranslations('route');
 
   return (
@@ -45,6 +48,28 @@ export default function RouteSection() {
             ))}
           </ul>
         </div>
+
+        {locale === 'en' && (
+          <aside className="mt-8 rounded-xl p-6" style={{ background: 'var(--bg-tertiary)' }}>
+            <h3 className="font-medium mb-3" style={{ color: 'var(--text-primary)' }}>
+              {t('tour.title')}
+            </h3>
+            <p className="mb-4 leading-relaxed" style={{ color: 'var(--text-secondary)' }}>
+              {t('tour.description')}
+            </p>
+            <p className="mb-4 text-sm leading-relaxed" style={{ color: 'var(--text-secondary)' }}>
+              {t('tour.disclosure')}
+            </p>
+            <a
+              href={PRAGUE_PARKS_TOUR_URL}
+              rel="sponsored noreferrer"
+              className="flex min-h-[48px] w-full items-center justify-center rounded-full px-6 py-3 text-center font-medium md:inline-flex md:w-auto"
+              style={{ background: 'var(--button-bg)', color: '#fff' }}
+            >
+              {t('tour.booking')}
+            </a>
+          </aside>
+        )}
       </div>
     </section>
   );
